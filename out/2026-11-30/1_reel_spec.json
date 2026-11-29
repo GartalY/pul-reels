@@ -1,0 +1,38 @@
+{
+ "hook": "30-DAN ÇOX DİL, 1 SİRR: «ƏLİ VƏ NİNO»NU KİM YAZIB?",
+ "beats": [
+  "1937-ci ildə Vyanada alman dilində bir roman çıxdı: «Əli və Nino».",
+  "Müəllif kimi «Qurban Səid» adı yazılmışdı.",
+  "Hadisələr 1914–1920-ci illərdə Bakıda keçir.",
+  "Azərbaycanlı Əli xan Şirvanşir gürcü qızı Nino Kipianini sevir.",
+  "Roman 30-dan çox dilə tərcümə olunub. 2016-cı ildə film də çəkildi.",
+  "Amma «Qurban Səid» təxəllüsdür. Bəziləri Bakıda böyümüş Lev Nussimbaumu (Əsəd bəy) müəllif sayır.",
+  "Bəziləri isə Yusif Vəzir Çəmənzəminlini.",
+  "89 il keçib — amma əsl müəllif hələ də mübahisəlidir."
+ ],
+ "pills": [
+  "1937, VYANA",
+  "QURBAN SƏİD",
+  "BAKI, 1914–1920",
+  "ƏLİ VƏ NİNO",
+  "30+ DİL",
+  "1-Cİ VERSİYA",
+  "2-Cİ VERSİYA",
+  "SİRR"
+ ],
+ "photo_beats": {
+  "0": "out/2026-11-30/p1_cover.jpg",
+  "1": "out/2026-11-30/p2_cs1939.jpg",
+  "2": "out/2026-11-30/p3_street.jpg",
+  "3": "out/2026-11-30/p4_phaeton.jpg",
+  "4": "out/2026-11-30/p5_filming.jpg",
+  "5": "out/2026-11-30/p6_nussimbaum.jpg",
+  "6": "out/2026-11-30/p7_chamanzaminli.jpg",
+  "7": "out/2026-11-30/p8_chamanzaminli3.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "seed": 30,
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

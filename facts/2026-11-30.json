@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "status": "planned",
+ "status": "13:00 scheduled (IG 446591940 / TT 446591954 / YT 446591969); 18:30 animated reel to be built by the 14:47 + 15:23 tasks",
  "format": "v4",
  "content_format": "quality_reset_2026-11-12",
  "planned_note": "Planned in the 2026-11-29 09:10 run. Mon 30 Nov = format-test day: 18:30 DATA ANIMATION (3 NEW FORMATS, test to 2 Dec). 13:00 = static photo+words reel from facts[0] («Əli və Nino» 1937 — 30+ languages, author still disputed; PD/CC0 photos: 1937 German first edition cover + Çəmənzəminli 1911 portrait; no voice, silent track, IG normal REEL). 18:30 = animated Arif reel: the 30 Nov 09:10 trend pick told as DATA if it has a real dataset; else facts[1] = Caspian Sea level DATA (line chart 1882 → 2026, record low). Categories: literature/mystery (facts[0]) + geography/nature (facts[1]) — both AZ (MANDATE DECISION 2026-11-11); neither sports nor space (new week 30 Nov–6 Dec: sports 0, space 0). No carousels/quizzes/stories.",
@@ -37,7 +37,7 @@
    "payoff": "89 il keçib — amma «Əli və Nino»nu əslində kimin yazdığı hələ də mübahisəlidir.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Kitab sevən dostuna göndər 📖",
-   "caption": "«Əli və Nino»nu kim yazıb? 📖\n\n1937-ci ildə Vyanada alman dilində «Əli və Nino» romanı çıxdı. Müəllif kimi «Qurban Səid» adı yazılmışdı. Hadisələr 1914–1920-ci illərdə Bakıda keçir: azərbaycanlı Əli xan Şirvanşir və gürcü qızı Nino Kipiani. Roman 30-dan çox dilə tərcümə olunub, 100-dən çox nəşri var. Amma «Qurban Səid» təxəllüsdür: bəzi tədqiqatçılar müəllifi Bakıda böyümüş Lev Nussimbaum (Əsəd bəy), bəziləri Yusif Vəzir Çəmənzəminli sayır. 89 il keçib, mübahisə hələ də bitməyib. Batumidə isə Əli və Ninonun təxminən 8 metrlik hərəkət edən heykəli var — fiqurlar bir-birinə yaxınlaşıb içindən keçir.\n\n📩 Kitab sevən dostuna göndər 📖\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: «Ali und Nino», 1937 (Wikimedia Commons, CC0); Y. V. Çəmənzəminli, 1911 (Wikimedia Commons, ictimai mülkiyyət)\nMənbə: Wikipedia, Azerbaijan International, Sundance, georgia.travel\n\n#bilirdinizmi #ƏliVəNino #QurbanSəid #Çəmənzəminli #azərbaycan",
+   "caption": "«Əli və Nino»nu kim yazıb? 📖\n\n1937-ci ildə Vyanada alman dilində «Əli və Nino» romanı çıxdı. Müəllif kimi «Qurban Səid» adı yazılmışdı. Hadisələr 1914–1920-ci illərdə Bakıda keçir: azərbaycanlı Əli xan Şirvanşir və gürcü qızı Nino Kipiani. Roman 30-dan çox dilə tərcümə olunub, 100-dən çox nəşri var. Amma «Qurban Səid» təxəllüsdür: bəzi tədqiqatçılar Bakıda böyümüş Lev Nussimbaumu (Əsəd bəy), bəziləri isə Yusif Vəzir Çəmənzəminlini müəllif sayır. 89 il keçib, mübahisə hələ də bitməyib. Batumidə isə Əli və Ninonun təxminən 8 metrlik hərəkət edən heykəli var — fiqurlar bir-birinə yaxınlaşıb içindən keçir.\n\n📩 Kitab sevən dostuna göndər 📖\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto (Wikimedia Commons): «Ali und Nino», 1937 (CC0); çex nəşri, 1939; L. Nussimbaum; Y. V. Çəmənzəminli, 1911 və papaqlı portret (ictimai mülkiyyət); 2016 film çəkilişi — ElxanQəniyev, Interfase (CC BY-SA 4.0)\nMənbə: Wikipedia, Azerbaijan International, Sundance, georgia.travel\n\n#bilirdinizmi #ƏliVəNino #QurbanSəid #Çəmənzəminli #azərbaycan",
    "first_comment": "Sizcə «Əli və Nino»nu kim yazıb? 👇",
    "youtube_title": "«Əli və Nino»nu kim yazıb? 30-dan çox dil, 1 sirr 📖 #shorts",
    "context_check": "(1) Nussimbaum born in Kyiv → 'Bakıda böyümüş', never 'bakılı'. (2) Setting 1914–1920 (not 1918). (3) '30-dan çox' (not 33). (4) 'Milli roman' only as 'çox vaxt adlandırılır'. (5) No UNESCO. (6) Don't pick a side in the authorship debate; Ehrenfels left out of cards for simplicity (caption says 'bəzi tədqiqatçılar'). (7) Batumi statue: caption text only — NO statue photo (Georgia has no full freedom of panorama, sculptor alive). (8) The novel's views on neighbouring peoples are NOT discussed (AZ POLITICS RULE).",
@@ -150,5 +150,30 @@
     "checked": "29 Nov ~10:40 contact sheet, clean."
    }
   }
- ]
+ ],
+ "pending_schedule": null,
+ "metricool": {
+  "13:00 «Əli və Nino» (static, silent, IG REEL)": 446591940
+ },
+ "tiktok": {
+  "13:00 «Əli və Nino»": 446591954
+ },
+ "youtube": {
+  "13:00 «Əli və Nino»": 446591969
+ },
+ "media": {
+  "13:00 «Əli və Nino»": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-11-30_1300_ali_nino_silent_v2.mp4"
+ },
+ "ig_type": "REEL",
+ "scheduled_check": "29 Nov 20:53: getScheduledPosts 30 Nov was empty and the JSON had no IDs; no pending_schedule in 26–29 Nov JSONs. 3 posts created (IG/TT/YT 13:00), each accepted on the first try.",
+ "build_1300": {
+  "spec": "out/2026-11-30/1_reel_spec.json",
+  "prep": "out/2026-11-30/prep_photos.py",
+  "duration_s": 30.6,
+  "fps": 30,
+  "audio": "silent, volumedetect max -91 dB",
+  "photos": "8 frames from 7 different PD/CC images, no reuse beyond hook→beat 0 (same 1937 cover, repositioned): 1937 German cover, 1939 Czech title page ('KURBAN SAID'), 2 Baku street shots of the 2016 film shoot (ElxanQəniyev CC BY-SA 4.0), İçərişəhər shoot (Interfase CC BY-SA 4.0), Nussimbaum (PD, small), Çəmənzəminli 1911 + papakha portrait (PD). No Batumi statue photo (FoP).",
+  "fixes": "v2: beat 1 reworded ('Müəllif kimi «Qurban Səid» adı yazılmışdı'); AZ case fix on screen + caption: 'müəllifi … Nussimbaum sayır' → 'Lev Nussimbaumu … müəllif sayır', 'Çəmənzəminlini'. Caption photo credits extended to all 7 images. Re-hosted as _v2.mp4 (raw CDN cached v1 under the old name).",
+  "language_fix": "'bəzi tədqiqatçılar müəllifi Bakıda böyümüş Lev Nussimbaum (Əsəd bəy), bəziləri Yusif Vəzir Çəmənzəminli sayır' → '… Lev Nussimbaumu (Əsəd bəy), bəziləri isə Yusif Vəzir Çəmənzəminlini müəllif sayır'"
+ }
 }

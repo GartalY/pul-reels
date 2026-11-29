@@ -6,7 +6,7 @@
  "planned_note": "Planned in the 2026-11-28 09:10 run. Sun 29 Nov (no format-test day): 13:00 = static photo+words reel from facts[0] («Leyli və Məcnun» 1908 — first opera of the Muslim East; PD 1908 programme/poster + Hacıbəyov portrait; no voice, silent track, IG normal REEL). 18:30 = animated Arif trend reel (29 Nov 09:10 pick); if no fresh AZ story, facts[1] = ceyran 200 → 6 000 (animated, counter). Categories: music/history (facts[0]) + animals/nature (facts[1]) — both AZ (MANDATE DECISION 2026-11-11); neither sports nor space (week 23–29 Nov: sports 3, space 1). No carousels/quizzes/stories.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (backup facts[1] fact/animated)"
+  "18:30": "trend (FIFA Sülh kuboku — AZ sculptors); TikTok swap → chess double or facts[1]"
  },
  "facts": [
   {
@@ -164,5 +164,91 @@
   "audio": "silent, volumedetect max -91 dB",
   "photos": "6 PD images, no reuse: Hacıbəyov 1913 portrait (hook + name beat; cropped above the studio stamp), 1908 poster, 1908 programme, stage photo (opera1908, Füzuli beat), Sarabski as Məcnun, act 4 veiled-chorus photo (twist: Leyli sung by a man)",
   "fixes": "v2: documents/stage photos placed in the upper area so the beat text box doesn't cover them; poster shortened to end above the box; act4 photo moved to the twist beat. Beats split into 7 short lines (pacing); CTA last on-screen line."
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "İncəsənət / Dünya (AZ angle in a world story)",
+  "picked_at": "09:15–10:05 Baku 29 Nov (1st trend check)",
+  "rule_note": "Sun 29 Nov = no format-test day. Freshest story with an AZ face inside a world headline (AZ ANGLE INSIDE WORLD STORIES model, like GTA VI + Qasımovs): NYT report (28 Nov) that FIFA may scrap or rename its 'Peace Prize' — its only laureate so far is Donald Trump (5 Dec 2025), and the trophy is a miniature of a sculpture by Azerbaijani People's Artists Səlhab Məmmədov and Əli İbadullayev. Fresh: APA 29 Nov 02:32, İdman.Biz 29 Nov 09:01, AOL/Telegraph 28 Nov 17:23 UTC. World politics = neutral facts only (section T); the AZ side is art, not politics. Football-adjacent (FIFA) → treat as football for the TikTok FOOTBALL SWAP: TikTok gets runner-up 1 (chess double) or facts[1] ceyran. Sports quota 23–29 Nov already used (3) — this is a culture/art angle, the biggest fresh AZ-angle story wins (NEVER LOCK A TOPIC).",
+  "tiktok_swap": true,
+  "subject": "NEWS: The New York Times (28 Nov 2026), citing 3 senior FIFA sources, reports FIFA is considering abolishing or renaming the 'FIFA Peace Prize – Football Unites the World'; a FIFA committee is reviewing it; FIFA says a decision comes 'in due course' (AOL/Telegraph). İdman.Biz: FIFA Council expected to discuss it in December (single-source → not in voice). Prize announced 5 Nov 2025, presented by Gianni Infantino to Donald Trump on 5 Dec 2025 at the World Cup 2026 draw, Kennedy Center, Washington; FIFA said it would be awarded every year (inside.fifa.com). Trophy = bronze miniature of the sculpture 'Düşüncələr və arzular' ('Thoughts and Desires') by Xalq rəssamları Səlhab Məmmədov and Əli İbadullayev (FIFA site names both). The original stands in Ariana Park, UN Palais des Nations, Geneva, inaugurated 3 Oct 2017 (UN Geneva page) — a gift from Azerbaijan. Məmmədov: the globe symbolises a football held up by people of different countries and continents (İdman.Biz interview Dec 2025). Original 4 m tall = İdman.Biz only → on screen only with care, not in voice.",
+  "context_check": "(1) NOTHING DECIDED: 'considering/may scrap or rename', NYT anonymous sources → say 'bildirilir', 'ləğv oluna bilər'; never 'ləğv edildi' or 'son laureat'. (2) Neutral on Trump/Infantino: no opinions, no 'controversial' words; don't repeat critics' quotes (Klaveness) in voice. (3) The sculptors made the original artwork and FIFA used its miniature — say 'kubok onların heykəlinin kiçik surətidir'. (4) 4 m height + December council meeting single-source → not in voice. (5) No mention of anything negative about AZ. (6) 15:23 task: re-check if FIFA made an official statement since morning.",
+  "reel_hook": "1 MÜKAFAT, 1 LAUREAT: FIFA KUBOKUNU AZƏRBAYCANLI HEYKƏLTƏRAŞLAR YARADIB",
+  "hook_options": [
+   "1 MÜKAFAT, 1 LAUREAT: FIFA KUBOKUNU AZƏRBAYCANLI HEYKƏLTƏRAŞLAR YARADIB",
+   "TRAMPA VERİLƏN FIFA KUBOKU BAKIDAN ÇIXIB — İNDİ ONU LƏĞV EDƏ BİLƏRLƏR",
+   "2017-Cİ İLDƏN BMT-NİN QARŞISINDA DURAN HEYKƏL FIFA KUBOKUNA ÇEVRİLDİ",
+   "HƏR İL VERİLƏCƏKDİ — 1 İLDƏN SONRA LƏĞV OLUNA BİLƏR: AZƏRBAYCANLI RƏSSAMLARIN KUBOKU",
+   "2 AZƏRBAYCANLI RƏSSAM, 1 TRAMP, 1 KUBOK: FIFA-NIN SÜLH MÜKAFATI"
+  ],
+  "hook_pick_reason": "Number-first (1 prize, 1 laureate — FIFA-verified), names the subject (FIFA kuboku) and the AZ surprise (azərbaycanlı heykəltəraşlar) in frame 0; Trump named in sentence 2 (ALWAYS NAME IT). Option 2 is stronger emotionally but 'Bakıdan çıxıb' is inexact (made by AZ artists, cast location unknown). Payoff saved: the original has stood at the UN in Geneva since 2017 and its globe is a football.",
+  "reel_beats": [
+   "2025-ci ilin dekabrında FIFA prezidenti İnfantino ilk «FIFA Sülh Mükafatı»nı Donald Trampa təqdim etdi. FIFA demişdi: mükafat hər il veriləcək.",
+   "Kubokun müəllifləri azərbaycanlılardır: Xalq rəssamları Səlhab Məmmədov və Əli İbadullayev. Kubok onların «Düşüncələr və arzular» heykəlinin kiçik surətidir.",
+   "Noyabrın 28-də «The New York Times» yazdı: FIFA bu mükafatı ləğv etməyi və ya adını dəyişməyi müzakirə edir. Qərar hələ verilməyib.",
+   "Ən maraqlısı: əsl heykəl 2017-ci ildən Cenevrədə, BMT-nin Millətlər Sarayının parkında durur — ortadakı kürə isə futbol topunu simvolizə edir."
+  ],
+  "payoff": "Əsl heykəl 2017-ci ildən Cenevrədə, BMT-nin parkında durur — və ortadakı kürə futbol topudur.",
+  "twist": "Viewers know 'Trump's FIFA trophy' from the news; almost nobody knows it was designed by two Azerbaijani artists and that its full-size original has stood at the UN in Geneva since 2017. Loop: '…kürə futbol topudur' → hook '1 mükafat, 1 laureat'.",
+  "voice_texts_draft": [
+   "Bir mükafat, bir laureat! FIFA-nın Sülh kubokunu azərbaycanlı rəssamlar yaradıb.",
+   "Keçən dekabrda İnfantino bu kuboku Donald Trampa verdi.",
+   "Müəllifləri Səlhab Məmmədov və Əli İbadullayevdir.",
+   "İndi «Nyu-York Tayms» yazır ki, FIFA mükafatı ləğv edə bilər.",
+   "Ən maraqlısı: əsl heykəl Cenevrədə, BMT-nin parkında durur — kürəsi isə futbol topudur.",
+   "Bəyən və izlə — hər gün bilmədiyin bir fakt!"
+  ],
+  "voice_note": "~50 words (VIEWER FEEDBACK 3). 14:47/15:23 tasks finalise + check Azerbaijani (section L). 'Keçən dekabrda' correct for a Nov 2026 post.",
+  "caption": "FIFA-nın Sülh kubokunu azərbaycanlı rəssamlar yaradıb 🏆\n\n2025-ci ilin dekabrında FIFA prezidenti Canni İnfantino ilk «FIFA Sülh Mükafatı»nı Donald Trampa təqdim etdi. Kubok Xalq rəssamları Səlhab Məmmədov və Əli İbadullayevin «Düşüncələr və arzular» heykəlinin kiçik surətidir. Əsl heykəl 2017-ci ildən Cenevrədə, BMT-nin Millətlər Sarayının parkında durur. «The New York Times»un 28 noyabr tarixli yazısına görə, FIFA indi bu mükafatı ləğv etməyi və ya adını dəyişməyi müzakirə edir — qərar hələ verilməyib.\n\n📩 Futbol sevən dostuna göndər ⚽\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nMənbə: FIFA, BMT Cenevrə, APA, İdman.Biz, The New York Times\n\n#bilirdinizmi #FIFA #SəlhabMəmmədov #ƏliİbadullayevXalqRəssamı #azərbaycan",
+  "caption_note": "Replace the 4th hashtag with #heykəl if too long. Add 'Foto: …' credits once photos are chosen.",
+  "first_comment": "Sən bilirdin ki, bu kubok azərbaycanlıların əsəridir? 👇",
+  "youtube_title": "FIFA-nın Sülh kubokunu azərbaycanlı rəssamlar yaradıb 🏆 #shorts",
+  "visual_ideas": [
+   "Frame 0: big '1 MÜKAFAT · 1 LAUREAT' over a gold trophy silhouette (globe held up by hands), counter '1/1'.",
+   "PHOTO STORY (6–10 photos): the Geneva sculpture in Ariana Park (Commons search queued: 2026-11-29_search_thoughts_geneva.json), Palais des Nations, the two sculptors (Commons search 2026-11-29_search_ibadullayev.json; else official AZ sources e.g. Rəssamlar İttifaqı / azertag with credit), the 5 Dec 2025 Kennedy Center presentation (FIFA/agency photo ≤ 2–3 s, credited, logged in agency_photos), Infantino, the FIFA logo/HQ Zürich.",
+   "Motion graphics: map line Bakı → Cenevrə (2017) → Vaşinqton (2025) → Sürix (FIFA, 2026?) with a ticking year counter.",
+   "Twist animation: the globe on the sculpture morphs into a football (hexagon pattern) — payoff frame.",
+   "Newspaper card 'The New York Times, 28.11.2026' with a big '?' stamp: 'ləğv? ad dəyişikliyi?' — no 'LƏĞV EDİLDİ' stamp."
+  ],
+  "runner_ups": [
+   {
+    "story": "Azerbaijan wins BOTH titles at the Turkic Chess Association championship in Turkistan (Kazakhstan): GM Nicat Abasov (men, 9/14) and Gövhər Beydullayeva (women, 10/14); 8-player double round-robin, 14 rounds; prizes 7 M tenge (~25.9k AZN) and 4 M tenge (~14.8k AZN).",
+    "published": "İdman.Biz 27 Nov 20:05; 1news.az 28 Nov 09:45",
+    "catch": "Small regional field (8 players each)",
+    "sources": [
+     "https://www.idman.biz/az/news/chess/168938",
+     "https://1news.az/en/news/20261128093506428-Azerbaijani-chess-players-win-gold-at-the-Turkic-Chess-Association-championship"
+    ],
+    "use": "TikTok FOOTBALL SWAP candidate for 18:30 (not football); 15:23 re-check freshness (by 18:30 it is ~46 h old)."
+   },
+   {
+    "story": "World Boxing Cup Finals, Tashkent (from 28 Nov, ~6 days): Nabi İsgəndərov (70 kg) and Məhəmməd Abdullayev (+90 kg) compete.",
+    "published": "apasport.az preview",
+    "catch": "No results yet; single source",
+    "sources": [
+     "https://apasport.az/boks/iki-bokscumuz-dunya-kubokunun-finalinda-237438"
+    ],
+    "use": "Watch at 15:23 / next days — a gold medal would be a fresh story."
+   }
+  ],
+  "rejected": [
+   "European Deaf Wrestling Ch. 6 medals (held in Tsaghkadzor, Armenia → AZ POLITICS RULE risk)",
+   "LA M5.0 earthquake (no AZ angle, tragedy rules)",
+   "Estonian embassy opening in Baku (no number hook)",
+   "Premier League attendance record (23 Nov, stale)"
+  ],
+  "sources": [
+   "https://en.apa.az/america/nyt-fifa-may-abolish-peace-prize-awarded-to-trump-539161",
+   "https://idman.biz/az/news/world-football/169134",
+   "https://www.aol.co.uk/articles/fifa-peace-prize-given-donald-145906000.html",
+   "https://inside.fifa.com/campaigns/football-unites-the-world/news/president-trump-peace-prize-football-unites-the-world",
+   "https://www.idman.biz/en/news/world-football/112490",
+   "https://www.ungeneva.org/fr/about/director-general/michael-moller/activities/2017/10/art-donation-thoughts-and-desires-republic"
+  ],
+  "source_scan": "Trend.az sidebar (~146 headlines 27 Nov 12:50 → 29 Nov 06:13), en.apa.az feed 27–29 Nov, report.az (az + en), İdman.Biz, apasport.az, 1news.az, axar/publika/azernews via search; searches: AZ gold/medal 28 Nov (az+en), 'ilk dəfə'/record/Guinness, Qarabağ (plays Sumqayıt 29 Nov), judo/wrestling/boxing/gymnastics/chess, AZ scientists/singers/viral; world stories + 'Azərbaycan/azərbaycanlı/Azerbaijani/Bakı' (LA earthquake, FIFA Peace Prize). AZƏRTAC pages and idman.biz/az homepage failed to load."
  }
 }

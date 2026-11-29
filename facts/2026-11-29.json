@@ -288,5 +288,34 @@
    "freedom_of_panorama": "Switzerland allows photos of permanent public artworks → the Geneva sculpture photos are fine.",
    "checked": "29 Nov ~10:40: viewed on a contact sheet; clean, no watermarks."
   }
+ },
+ "reel_1830": {
+  "topic": "FIFA Sülh Mükafatı — kubok azərbaycanlı Xalq rəssamları Səlhab Məmmədov və Əli İbadullayevin «Düşüncələr və arzular» heykəlinin kiçik surətidir; NYT (28 Nov): FIFA mükafatı ləğv etməyi və ya adını dəyişməyi müzakirə edir (qərar yoxdur)",
+  "format": "trend",
+  "picked_at": "14:50–15:00 Baku (2nd trend check): no TOPIC OVERRIDE for 29 Nov; Sunday = no format day; nothing hotter with an AZ angle since 09:10 (apa.az/report.az/trend.az headlines: State Commission conference posts, weather, Ağcabədi fire). Story now also on report.az and 1news.az (29 Nov 09:00) → keeps the 09:10 pick. No official FIFA decision found → still 'bildirilir / ləğv edə bilər'.",
+  "tiktok_swap": true,
+  "sources": [
+   "https://en.apa.az/america/nyt-fifa-may-abolish-peace-prize-awarded-to-trump-539161",
+   "https://report.az/en/other-countries/fifa-considers-abolishing-or-renaming-peace-prize-awarded-to-donald-trump",
+   "https://1news.az/en/news/20261129090012562-NYT-FIFA-may-abolish-the-peace-prize-awarded-to-Trump",
+   "https://www.aol.co.uk/articles/fifa-peace-prize-given-donald-145906000.html",
+   "https://inside.fifa.com/campaigns/football-unites-the-world/news/president-trump-peace-prize-football-unites-the-world",
+   "https://www.ungeneva.org/fr/about/director-general/michael-moller/activities/2017/10/art-donation-thoughts-and-desires-republic",
+   "https://www.idman.biz/en/news/world-football/112490"
+  ],
+  "fact_check": "Trump got the prize Dec 2025 from Infantino (FIFA + AOL); sculptors Məmmədov & İbadullayev (FIFA site + APA/İdman.Biz); original in Geneva, UN park since 2017 (UN Geneva + İdman.Biz); 'may abolish' = NYT via APA, report.az, 1news, AOL (claim, not decision); globe = football per Məmmədov (İdman.Biz interview) + todaypress — kept as 'təmsil edir'.",
+  "hooks": [
+   "Bir mükafat, bir laureat! FIFA-nın Sülh kubokunu azərbaycanlı rəssamlar yaradıb.",
+   "Trampa verilən FIFA kubokunu iki azərbaycanlı rəssam yaradıb — indi o ləğv oluna bilər.",
+   "Hər il veriləcəkdi — bir ildən sonra ləğv oluna bilər: azərbaycanlıların yaratdığı FIFA kuboku.",
+   "2 azərbaycanlı rəssam, 1 Tramp, 1 kubok: FIFA-nın Sülh mükafatı.",
+   "2017-ci ildən BMT-nin parkında duran heykəl FIFA kubokuna çevrildi."
+  ],
+  "hook_pick": 0,
+  "hook_pick_reason": "Number (1 prize / 1 laureate) + surprise/pride (AZ artists) + names FIFA in sentence 1, Trump in sentence 2; short enough for a calm read.",
+  "voice_text": "Bir mükafat, bir laureat! FIFA-nın Sülh kubokunu azərbaycanlı rəssamlar yaradıb. Keçən dekabrda İnfantino onu Donald Trampa verdi. Müəllifləri Səlhab Məmmədov və Əli İbadullayevdir. Bildirilir ki, FIFA bu mükafatı ləğv edə bilər. Əsl heykəl Cenevrədə, BMT-nin parkında durur. Kürəsi futbol topunu təmsil edir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_word_count": 50,
+  "language_check": "Section L: all sentences ≤ 9 words; 'Trampa' (AZ dative), 'Nyu-York Tayms' dropped to keep it short; 'Bildirilir ki' = claim; 'təmsil edir' natural; no Turkish/Russian forms; ı/i, ə/e checked.",
+  "voice": "pending"
  }
 }

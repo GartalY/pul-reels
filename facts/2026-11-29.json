@@ -249,6 +249,44 @@
    "https://www.idman.biz/en/news/world-football/112490",
    "https://www.ungeneva.org/fr/about/director-general/michael-moller/activities/2017/10/art-donation-thoughts-and-desires-republic"
   ],
-  "source_scan": "Trend.az sidebar (~146 headlines 27 Nov 12:50 → 29 Nov 06:13), en.apa.az feed 27–29 Nov, report.az (az + en), İdman.Biz, apasport.az, 1news.az, axar/publika/azernews via search; searches: AZ gold/medal 28 Nov (az+en), 'ilk dəfə'/record/Guinness, Qarabağ (plays Sumqayıt 29 Nov), judo/wrestling/boxing/gymnastics/chess, AZ scientists/singers/viral; world stories + 'Azərbaycan/azərbaycanlı/Azerbaijani/Bakı' (LA earthquake, FIFA Peace Prize). AZƏRTAC pages and idman.biz/az homepage failed to load."
+  "source_scan": "Trend.az sidebar (~146 headlines 27 Nov 12:50 → 29 Nov 06:13), en.apa.az feed 27–29 Nov, report.az (az + en), İdman.Biz, apasport.az, 1news.az, axar/publika/azernews via search; searches: AZ gold/medal 28 Nov (az+en), 'ilk dəfə'/record/Guinness, Qarabağ (plays Sumqayıt 29 Nov), judo/wrestling/boxing/gymnastics/chess, AZ scientists/singers/viral; world stories + 'Azərbaycan/azərbaycanlı/Azerbaijani/Bakı' (LA earthquake, FIFA Peace Prize). AZƏRTAC pages and idman.biz/az homepage failed to load.",
+  "photos": {
+   "found": [
+    {
+     "path": "fetch/img/2026-11-29_T_thoughts2.jpg",
+     "what": "«Thoughts and Desires» close, globe held by hands, UNOG Ariana Park",
+     "license": "CC BY-SA 4.0",
+     "credit": "MHM55 / Wikimedia Commons, CC BY-SA 4.0",
+     "size": [
+      1920,
+      2880
+     ]
+    },
+    {
+     "path": "fetch/img/2026-11-29_T_thoughts_openday.jpg",
+     "what": "same sculpture with UN building + visitors, 2017 Open Day",
+     "license": "CC BY-SA 4.0",
+     "credit": "Mourad Ben Abdallah / Wikimedia Commons, CC BY-SA 4.0",
+     "size": [
+      1920,
+      2560
+     ]
+    },
+    {
+     "path": "fetch/img/2026-11-29_T_thoughts1.jpg",
+     "what": "wide park shot, sculpture right",
+     "license": "CC BY-SA 4.0",
+     "credit": "MHM55 / Wikimedia Commons, CC BY-SA 4.0",
+     "size": [
+      1920,
+      1280
+     ]
+    }
+   ],
+   "more_on_commons": "Thoughts_and_Desires-UNOG-03/-04/-05.jpg (MHM55, CC BY-SA 4.0) — queue for a 6–10 photo story",
+   "still_needed": "the two sculptors (no Commons file found — try official AZ pages: azertag, Rəssamlar İttifaqı, culture.gov.az, with credit), the 5 Dec 2025 presentation (FIFA/agency ≤ 2–3 s, log agency_photos), Infantino/Trump portraits (Commons PD: official White House portrait is PD), Palais des Nations (Commons).",
+   "freedom_of_panorama": "Switzerland allows photos of permanent public artworks → the Geneva sculpture photos are fine.",
+   "checked": "29 Nov ~10:40: viewed on a contact sheet; clean, no watermarks."
+  }
  }
 }

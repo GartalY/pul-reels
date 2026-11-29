@@ -1,0 +1,154 @@
+{
+ "date": "2026-11-30",
+ "status": "planned",
+ "format": "v4",
+ "content_format": "quality_reset_2026-11-12",
+ "planned_note": "Planned in the 2026-11-29 09:10 run. Mon 30 Nov = format-test day: 18:30 DATA ANIMATION (3 NEW FORMATS, test to 2 Dec). 13:00 = static photo+words reel from facts[0] («Əli və Nino» 1937 — 30+ languages, author still disputed; PD/CC0 photos: 1937 German first edition cover + Çəmənzəminli 1911 portrait; no voice, silent track, IG normal REEL). 18:30 = animated Arif reel: the 30 Nov 09:10 trend pick told as DATA if it has a real dataset; else facts[1] = Caspian Sea level DATA (line chart 1882 → 2026, record low). Categories: literature/mystery (facts[0]) + geography/nature (facts[1]) — both AZ (MANDATE DECISION 2026-11-11); neither sports nor space (new week 30 Nov–6 Dec: sports 0, space 0). No carousels/quizzes/stories.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "data (trend as DATA, else backup facts[1] data/animated)"
+ },
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Ədəbiyyat / Sirr",
+   "subject": "Novel «Ali and Nino» (Əli və Nino). First published 1937 in Vienna, in German, by E.P. Tal Verlag (Wikipedia only for publisher → publisher not on cards), under the pseudonym 'Kurban Said' (Wikipedia Ali and Nino + Kurban Said; film page 'Kurban Said's 1937 novel'). Set in Baku 1914–1920 (Wikipedia — NOT 1918–1920). Heroes Ali Khan Shirvanshir (Azerbaijani Muslim) and Nino Kipiani (Georgian Christian) (Wikipedia + film cast). 'More than 30 languages, over 100 editions' (Wikipedia; '33' unsourced → never). 'Commonly considered the national novel of Azerbaijan' (Wikipedia) → 'çox vaxt … adlandırılır'. Authorship disputed (Wikipedia Kurban Said): Lev Nussimbaum / Essad Bey (Tom Reiss 'The Orientalist' 2005) — born 17 Oct 1905 in KYIV (archives), grew up in Baku, left ~1920, died Positano 1942 → 'Bakıda böyümüş', never 'bakılı'; Yusif Vəzir Çəmənzəminli (theory since 1971; Betty Blair, Azerbaijan International 2011 — 'core author'); Baroness Elfriede Ehrenfels registered the novel, the 1937 contract names her as Kurban Said. 1970 English translation (Jenia Graman, Random House) = rediscovery. Film 2016, dir. Asif Kapadia, Sundance 27 Jan 2016, AZ release 27 Oct 2016 (Wikipedia + Sundance archive). Batumi statue 'Ali and Nino' by Tamara Kvesitadze: designed 2007 'Man and Woman', installed Batumi 2010, ~8 m (Wikipedia infobox + georgia.travel; one article says 7 m → 'təxminən 8 metr'), figures move toward each other and pass through without touching (Wikipedia + georgia.travel). UNESCO link: none found → never.",
+   "title": "«Əli və Nino»nu kim yazıb?",
+   "reel_hook": "30-DAN ÇOX DİL, 1 SİRR: «ƏLİ VƏ NİNO»NU KİM YAZIB?",
+   "hook_options": [
+    "30-DAN ÇOX DİL, 1 SİRR: «ƏLİ VƏ NİNO»NU KİM YAZIB?",
+    "89 İLDİR CAVABSIZ SUAL: «QURBAN SƏİD» KİM İDİ?",
+    "AZƏRBAYCANIN ƏN MƏŞHUR ROMANI — MÜƏLLİFİ İSƏ MƏLUM DEYİL",
+    "1937, VYANA: BAKI HAQQINDA ROMAN, SAXTA AD, 3 ŞÜBHƏLİ MÜƏLLİF",
+    "100-DƏN ÇOX NƏŞR, AMMA ƏSL MÜƏLLİF HƏLƏ DƏ MÜBAHİSƏLİDİR"
+   ],
+   "hook_pick_reason": "Number + mystery + names the subject (ALWAYS NAME IT) on card 1. '30-dan çox' is sourced (Wikipedia 'more than 30'). Option 3 rejected ('ən məşhur' unprovable). Payoff saved for the last card: 89 years later nobody knows for sure who wrote it.",
+   "reel_beats": [
+    "1937-ci ildə Vyanada alman dilində bir roman çıxdı: «Əli və Nino». Müəllifin adı — «Qurban Səid».",
+    "Hadisələr 1914–1920-ci illərdə Bakıda keçir: azərbaycanlı Əli xan Şirvanşir gürcü qızı Nino Kipianini sevir.",
+    "Roman 30-dan çox dilə tərcümə olunub, 100-dən çox nəşri var. Onu çox vaxt Azərbaycanın milli romanı adlandırırlar.",
+    "Amma «Qurban Səid» təxəllüsdür. Bəziləri Bakıda böyümüş Lev Nussimbaumu (Əsəd bəy), bəziləri Yusif Vəzir Çəmənzəminlini müəllif sayır."
+   ],
+   "payoff": "89 il keçib — amma «Əli və Nino»nu əslində kimin yazdığı hələ də mübahisəlidir.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Kitab sevən dostuna göndər 📖",
+   "caption": "«Əli və Nino»nu kim yazıb? 📖\n\n1937-ci ildə Vyanada alman dilində «Əli və Nino» romanı çıxdı. Müəllif kimi «Qurban Səid» adı yazılmışdı. Hadisələr 1914–1920-ci illərdə Bakıda keçir: azərbaycanlı Əli xan Şirvanşir və gürcü qızı Nino Kipiani. Roman 30-dan çox dilə tərcümə olunub, 100-dən çox nəşri var. Amma «Qurban Səid» təxəllüsdür: bəzi tədqiqatçılar müəllifi Bakıda böyümüş Lev Nussimbaum (Əsəd bəy), bəziləri Yusif Vəzir Çəmənzəminli sayır. 89 il keçib, mübahisə hələ də bitməyib. Batumidə isə Əli və Ninonun təxminən 8 metrlik hərəkət edən heykəli var — fiqurlar bir-birinə yaxınlaşıb içindən keçir.\n\n📩 Kitab sevən dostuna göndər 📖\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: «Ali und Nino», 1937 (Wikimedia Commons, CC0); Y. V. Çəmənzəminli, 1911 (Wikimedia Commons, ictimai mülkiyyət)\nMənbə: Wikipedia, Azerbaijan International, Sundance, georgia.travel\n\n#bilirdinizmi #ƏliVəNino #QurbanSəid #Çəmənzəminli #azərbaycan",
+   "first_comment": "Sizcə «Əli və Nino»nu kim yazıb? 👇",
+   "youtube_title": "«Əli və Nino»nu kim yazıb? 30-dan çox dil, 1 sirr 📖 #shorts",
+   "context_check": "(1) Nussimbaum born in Kyiv → 'Bakıda böyümüş', never 'bakılı'. (2) Setting 1914–1920 (not 1918). (3) '30-dan çox' (not 33). (4) 'Milli roman' only as 'çox vaxt adlandırılır'. (5) No UNESCO. (6) Don't pick a side in the authorship debate; Ehrenfels left out of cards for simplicity (caption says 'bəzi tədqiqatçılar'). (7) Batumi statue: caption text only — NO statue photo (Georgia has no full freedom of panorama, sculptor alive). (8) The novel's views on neighbouring peoples are NOT discussed (AZ POLITICS RULE).",
+   "language_check": "Titles in «»; 'təxəllüs' = pseudonym ✓; 'gürcü qızı' natural ✓; 'müəllif sayır' ✓; check 'Əsəd bəy' spelling (AZ sources use 'Əsəd bəy') ✓.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ali_and_Nino",
+    "https://en.wikipedia.org/wiki/Kurban_Said",
+    "https://en.wikipedia.org/wiki/Lev_Nussimbaum",
+    "https://en.wikipedia.org/wiki/Ali_and_Nino_(film)",
+    "https://history.sundance.org/films/8891/ali_nino",
+    "https://en.wikipedia.org/wiki/Ali_and_Nino_(sculpture)",
+    "https://georgia.travel/the-legend-of-ali-and-nino"
+   ],
+   "photo": {
+    "path": "fetch/img/2026-11-30_1_cover1937.jpg",
+    "credit": "Foto: «Ali und Nino», 1937 (Wikimedia Commons, CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Ali_nino_german_1937.jpg",
+    "license": "CC0",
+    "size": [
+     1500,
+     2292
+    ],
+    "cy": 0.35,
+    "full": true,
+    "alts": [
+     "fetch/img/2026-11-30_1_chamanzaminli1911.jpg (Y. V. Çəmənzəminli 1911, PD, 1116×1406) — FACES BEAT SYMBOLS: strong 2nd image for the authorship card",
+     "fetch/img/2026-11-30_1_chamanzaminli3.jpg (Çəmənzəminli in papakha, PD, 1280×1790)",
+     "fetch/img/2026-11-30_1_nussimbaum.jpg (Lev Nussimbaum in turban, PD, 184×244 — tiny, ≤ 1/3 frame only)",
+     "fetch/img/2026-11-30_1_alinino_cs1939.jpg (1939 Czech edition title page, PD)",
+     "fetch/img/2026-11-30_1_alinino1.jpg + _alinino4.jpg (2016 film shoot on a Baku street — phaeton/costumed extras; ElxanQəniyev, CC BY-SA 4.0) and _filming.jpg (İçərişəhər walls during the shoot; Interfase, CC BY-SA 4.0) — good B-roll for the 'film 2016' angle"
+    ],
+    "rejected": [
+     "fetch/img/2026-11-30_1_essadbey.jpg — 'Essad Touad Bey' (Bain News Service) is an Ottoman-era man, NOT Lev Nussimbaum (b. 1905) → never use",
+     "Batumi statue photos — freedom-of-panorama risk (Georgia)"
+    ],
+    "checked": "29 Nov ~10:30: viewed on a contact sheet. 1937 cover: clean, no watermark, title + 'Kurban Said' readable. Çəmənzəminli 1911: clean PD studio portrait."
+   }
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "data",
+   "cat": "Coğrafiya / Təbiət (DATA)",
+   "subject": "Caspian Sea level (m, Baltic datum). Dataset (anchor points, mixed sources — label on screen 'təxmini, müxtəlif mənbələr'): 1882 −25.2 (instrumental max; Malinin, Tehran Convention doc); 1977 −29.0 (record low — Naurozbayeva et al. 2025 −29.01, Malinin, Suleymanli/Kazhydromet journal, Russian Min. of Natural Resources via RG 27 Sep 2025); 1978–1995 rose 2.4 m → 1995 −26.6 (Russian ministry via RG; Naurozbayeva −26.5); 2005 −26.91 (Naurozbayeva); 2023 ≈ −28.8 (sources −28.67/−28.75/−28.95 → plot −28.8, 'təxminən'); 2025 below −29 (Moscow Times 24 Jul 2025, Volga-Caspian Fisheries Inst.: 'historic low'; Kazakh sector avg −29.35, Kazakh Ecology Ministry via Astana Times 10 Mar 2026); 9 Jan 2026 −29.11, below the 1977/78 record (researcher Said Hüseynov, German altimetry DB, report.az). Drop: −0.93 m in 5 yrs, −1.5 m in 10, −2.5 m in 30 (Reuters via Arab News 21 Aug 2025 — attribute to Reuters, not the ministry); our check 1995 −26.6 → 2026 −29.1 = 2.5 m ✓. Cause: warming → more evaporation + less inflow; Volga = 80%+ of inflow (Moscow Times + Reuters). Projection: −9 to −18 m this century (Prange, Wilke & Wesselingh 2020, Communications Earth & Environment, Uni Bremen). AZ detail: Reuters 21 Aug 2025 — Dübəndi oil terminal dredged 250 000+ m³ in 2024 (Baku port director Eldar Salakhov). Single-source (NOT in voice): Baku Boulevard shoreline −15–20 m (Hüseynov only); Kazhydromet −32.4…−34 m by 2050.",
+   "title": "Xəzər 30 ildə 2,5 metr endi",
+   "reel_hook": "−2,5 METR: XƏZƏR 30 İLDƏ REKORD SƏVİYYƏYƏ ENDİ",
+   "hook_options": [
+    "−2,5 METR: XƏZƏR 30 İLDƏ REKORD SƏVİYYƏYƏ ENDİ",
+    "XƏZƏR 1977-Cİ İLİN REKORDUNU QIRDI — AŞAĞI DOĞRU",
+    "18 METRƏDƏK? ALİMLƏR XƏZƏRİN GƏLƏCƏYİNDƏN QORXUR",
+    "1995-DƏ XƏZƏR SAHİLLƏRİ BASIRDI, İNDİ İSƏ QAÇIR",
+    "XƏZƏRİN 144 İLLİK QRAFİKİ: ƏN AŞAĞI NÖQTƏ İNDİDİR"
+   ],
+   "hook_pick_reason": "Most shocking verified number first (−2,5 m, Reuters + arithmetic), superlative (rekord), names the subject (Xəzər). Option 4 is the twist → saved for beat 2; option 3 projection is a model range → payoff, with 'alimlərin modelinə görə'.",
+   "reel_beats": [
+    "1882-ci ildə Xəzərin səviyyəsi −25,2 metr idi. 1977-ci ildə −29 metrə endi — o vaxta qədər ölçülən ən aşağı nöqtə.",
+    "Sonra gözlənilməz oldu: 1978–1995-ci illərdə dəniz 2,4 metr qalxdı və sahilləri basdı.",
+    "1995-dən bəri isə yenə enir: təxminən 2,5 metr. 2026-cı ilin yanvarında −29,1 metr ölçüldü — 1977-ci ilin rekordundan da aşağı.",
+    "Səbəb: istiləşmə buxarlanmanı artırır, Xəzərə suyun 80%-dən çoxunu verən Volqa isə azalır. Bakıda Dübəndi terminalında 2024-cü ildə 250 000 kubmetrdən çox dib qazılıb."
+   ],
+   "payoff": "Alimlərin modelinə görə, bu əsrin sonunadək Xəzər daha 9–18 metr enə bilər.",
+   "twist": "In the 1990s the problem was the opposite — the Caspian was flooding coasts (+2.4 m). Line chart dips, rises, dips again below the old record; the projection appears as a dotted line falling off the bottom of the frame.",
+   "data_spec": {
+    "chart": "line grows left→right with a running number (metres) and a year counter; red dashed horizontal line = 1977 record −29.0; points: 1882 −25.2, 1977 −29.0, 1995 −26.6, 2005 −26.9, 2023 −28.8, 2026 −29.1; projection: dotted band −9…−18 m to 2100 (axis break, label 'model, Prange və b. 2020')",
+    "source_on_screen": "Mənbə: Naurozbayeva və b. 2025; Rusiya Təbii Sərvətlər Nazirliyi; Reuters; report.az; Prange və b. 2020"
+   },
+   "voice_texts_draft": [
+    "İki yarım metr! Xəzər otuz ildə rekord səviyyəyə endi.",
+    "Doxsanıncı illərdə dəniz əksinə, qalxırdı və sahilləri basırdı.",
+    "İndi isə min doqquz yüz yetmiş yeddinin rekordundan da aşağıdadır.",
+    "Səbəb: istilik buxarlanmanı artırır, Volqa isə az su gətirir.",
+    "Alimlərin modelinə görə, əsrin sonunadək daha doqquz–on səkkiz metr enə bilər.",
+    "Bəyən və izlə — hər gün bilmədiyin bir fakt!"
+   ],
+   "context_check": "(1) Levels differ by region/source → chart labelled 'təxmini'; no decimals beyond one place. (2) 9–18 m is a model projection, depends on warming → 'enə bilər'. (3) Don't blame any country (Russian Volga dams claim = political) → causes only climate + less Volga inflow. (4) 2.5 m/30 yrs = Reuters → attribute in caption. (5) Boulevard 15–20 m = single source → not used. (6) The 1977 low dated 1978 by Hüseynov — say 1977 (4 sources).",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Xəzəri sevən dostuna göndər 🌊",
+   "caption": "Xəzər 30 ildə 2,5 metr endi 🌊\n\nXəzərin səviyyəsi 1977-ci ildə −29 metrə enmişdi. Sonra dəniz 1995-ə qədər 2,4 metr qalxdı və sahilləri basdı. 1995-dən bəri isə yenə enir — Reuters-ə görə təxminən 2,5 metr. 2026-cı ilin yanvarında −29,1 metr ölçüldü: 1977-ci ilin rekordundan da aşağı. Əsas səbəblər: istiləşmə buxarlanmanı artırır, Xəzərə suyun 80%-dən çoxunu verən Volqa isə daha az su gətirir. Alimlərin modelinə görə, bu əsrin sonunadək Xəzər daha 9–18 metr enə bilər.\n\n📩 Xəzəri sevən dostuna göndər 🌊\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nMənbə: Reuters, report.az, Rusiya Təbii Sərvətlər Nazirliyi, Naurozbayeva və b. (2025), Prange və b. (2020)\n\n#bilirdinizmi #Xəzər #Xəzərdənizi #Bakı #azərbaycan",
+   "first_comment": "Sən Xəzərin geri çəkildiyini sahildə görmüsən? 👇",
+   "youtube_title": "Xəzər 30 ildə 2,5 metr endi — rekord səviyyə 🌊 #shorts",
+   "sources": [
+    "https://www.preprints.org/manuscript/202504.1529",
+    "https://rg.ru/2025/09/27/minprirody-padenie-urovnia-vody-v-kaspijskom-more-prodolzhaetsia-poslednie-30-let.html",
+    "https://journal.kazhydromet.kz/kazgidro/article/download/2376/2634/11222",
+    "https://tehranconvention.org/system/files/web/prilozhenie_2_k_obzoru_dkm-25_statya_bukharicin_i_malinin.pdf",
+    "https://www.astanatimes.com/?p=113183",
+    "https://www.themoscowtimes.com/2025/07/24/caspian-sea-water-levels-drop-to-historic-low-scientists-say-a89947",
+    "https://report.az/en/amp/ecology/researcher-caspian-sea-level-hits-48-year-record-low",
+    "https://www.arabnews.com/node/2612556",
+    "https://www.uni-bremen.de/en/university/university-communication-and-marketing/archive/details/klimakrise-laesst-seen-schrumpfen"
+   ],
+   "photo": {
+    "broll": [
+     {
+      "path": "fetch/img/2026-11-30_2_bulvar.jpg",
+      "credit": "Samir Rəsulov / Wikimedia Commons (ictimai mülkiyyət)",
+      "what": "Baku bay from the Boulevard, dramatic sky"
+     },
+     {
+      "path": "fetch/img/2026-11-30_2_caspian_baku.jpg",
+      "credit": "Saidaa444 / Wikimedia Commons, CC BY-SA 4.0",
+      "what": "sunset over the bay, Flame Towers (tall 1920×4158)"
+     }
+    ],
+    "note": "DATA reel: chart is the main visual; photos as background/intro. Optional: NASA/USGS satellite images of the northern Caspian (PD).",
+    "checked": "29 Nov ~10:40 contact sheet, clean."
+   }
+  }
+ ]
+}

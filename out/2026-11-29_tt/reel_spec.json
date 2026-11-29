@@ -1,0 +1,36 @@
+{
+ "hook": "200-DƏN AZ CEYRAN QALMIŞDI: AZƏRBAYCAN ONLARI NECƏ XİLAS ETDİ?",
+ "beats": [
+  "Bir vaxtlar Azərbaycanın düzlərində on minlərlə ceyran otlayırdı.",
+  "IUCN-a görə, onların sayı 60 000-ə qədər idi.",
+  "1961-ci ildə havadan aparılan sayım 200-dən az ceyran qeydə aldı.",
+  "Növ az qala yox olmuşdu.",
+  "1969-cu ildə Şirvan qoruğu yaradıldı. Ceyranlar qorunmağa başladı.",
+  "Şirvanda onların sayı 6 000-ə çatdı — təxminən 30 dəfə çox!",
+  "2010-cu ildən Şirvanın ceyranları Abşeron, Qobustan və başqa yerlərə yenidən buraxılır."
+ ],
+ "pills": [
+  "XX ƏSRİN ƏVVƏLİ",
+  "60 000",
+  "1961",
+  "200-DƏN AZ",
+  "ŞİRVAN · 1969",
+  "6 000",
+  "YENİ EV"
+ ],
+ "photo_beats": {
+  "0": "out/2026-11-29_tt/b0.jpg",
+  "1": "out/2026-11-29_tt/b1.jpg",
+  "2": "out/2026-11-29_tt/b2.jpg",
+  "3": "out/2026-11-29_tt/b3.jpg",
+  "4": "out/2026-11-29_tt/b4.jpg",
+  "5": "out/2026-11-29_tt/b5.jpg",
+  "6": "out/2026-11-29_tt/b6.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "seed": 30,
+ "cy": 0.5,
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

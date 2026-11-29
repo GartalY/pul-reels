@@ -1,12 +1,12 @@
 {
  "date": "2026-11-29",
- "status": "13:00 scheduled (static «Leyli və Məcnun» 1908, no voice, silent track, IG REEL); 18:30 animated Arif reel = 14:47/15:23 tasks",
+ "status": "13:00 published; 18:30 scheduled: IG 446331417 / YT 446331441 FIFA Sülh kuboku (animated, Arif), TikTok 446331458 ceyran swap (static, silent)",
  "format": "v4",
  "content_format": "quality_reset_2026-11-12",
  "planned_note": "Planned in the 2026-11-28 09:10 run. Sun 29 Nov (no format-test day): 13:00 = static photo+words reel from facts[0] («Leyli və Məcnun» 1908 — first opera of the Muslim East; PD 1908 programme/poster + Hacıbəyov portrait; no voice, silent track, IG normal REEL). 18:30 = animated Arif trend reel (29 Nov 09:10 pick); if no fresh AZ story, facts[1] = ceyran 200 → 6 000 (animated, counter). Categories: music/history (facts[0]) + animals/nature (facts[1]) — both AZ (MANDATE DECISION 2026-11-11); neither sports nor space (week 23–29 Nov: sports 3, space 1). No carousels/quizzes/stories.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (FIFA Sülh kuboku — AZ sculptors); TikTok swap → chess double or facts[1]"
+  "18:30": "trend (FIFA Sülh kuboku — AZ sculptors), IG+YT; TikTok swap = fact (ceyran, static silent)"
  },
  "facts": [
   {
@@ -143,16 +143,21 @@
  ],
  "pending_schedule": null,
  "metricool": {
-  "13:00 «Leyli və Məcnun» 1908 (static, silent, IG REEL)": 445611074
+  "13:00 «Leyli və Məcnun» 1908 (static, silent, IG REEL)": 445611074,
+  "18:30 FIFA Sülh kuboku (animated, Arif, IG REEL)": 446331417
  },
  "tiktok": {
-  "13:00 «Leyli və Məcnun»": 445611205
+  "13:00 «Leyli və Məcnun»": 445611205,
+  "18:30 TikTok swap: ceyran (static, silent)": 446331458
  },
  "youtube": {
-  "13:00 «Leyli və Məcnun»": 445611101
+  "13:00 «Leyli və Məcnun»": 445611101,
+  "18:30 FIFA Sülh kuboku": 446331441
  },
  "media": {
-  "13:00 «Leyli və Məcnun»": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-11-29_1300_leyli_mecnun_silent.mp4"
+  "13:00 «Leyli və Məcnun»": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-11-29_1300_leyli_mecnun_silent.mp4",
+  "18:30 FIFA Sülh kuboku": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-11-29_1830_fifa_sulh_kuboku.mp4",
+  "18:30 TikTok swap ceyran": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-11-29_1830_tt_ceyran_silent.mp4"
  },
  "ig_type": "REEL",
  "scheduled_check": "28 Nov 20:52: getScheduledPosts 29 Nov was empty and the JSON had no IDs before creating; 3 posts created (IG/TT/YT 13:00). TikTok first attempt rejected (title required) — nothing created; retried with tiktokData.title.",
@@ -333,6 +338,48 @@
    "slowed": 26.62
   },
   "words_json": "reels/arif/2026-11-29_1830.words.json",
-  "transcript_check": "Scribe transcript = voice_text exactly (51 tokens incl. '—')."
+  "transcript_check": "Scribe transcript = voice_text exactly (51 tokens incl. '—').",
+  "status": "scheduled 15:55 Baku",
+  "built": {
+   "source": "reels/2026-11-29_1830/",
+   "duration_s": 29.76,
+   "fps": 60,
+   "size_mb": 9.7,
+   "lufs": -14.1,
+   "tp_db": -1.3,
+   "voice": "Arif (arif_mp3 ×0.92) + 0.25 s sentence pauses",
+   "sfx_db": -9,
+   "sfx_ducked_db": -12,
+   "music": "none",
+   "critique": "3 rounds, all ≥8 (reels/2026-11-29_1830/docs/critique.md)",
+   "photos": [
+    "White House PD ×3 (5 Dec 2025 presentation)",
+    "Infantino Dec 2025 (White House, PD)",
+    "Official Draw handshake (U.S. State Dept, PD)",
+    "Səlhab Məmmədov (Elşad İman, CC BY-SA 4.0)",
+    "Thoughts and Desires UNOG-02/03/04/05 (MHM55, CC BY-SA 4.0)",
+    "UN Geneva Open Day 2017 (Mourad Ben Abdallah, CC BY-SA 4.0)",
+    "Palais des Nations (Groov3, CC0)"
+   ],
+   "photo_note": "No free photo of Əli İbadullayev on Commons → the Geneva plaque naming both sculptors. agency_photos: none.",
+   "fifa_decision_recheck": "15:45 Baku: no official FIFA decision; on screen 'QƏRAR YOXDUR', voice 'ləğv edə bilər'"
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-11-29_1830_fifa_sulh_kuboku.mp4",
+  "metricool": {
+   "instagram": 446331417,
+   "youtube": 446331441,
+   "tiktok_swap": 446331458
+  }
+ },
+ "tiktok_1830_swap": {
+  "format": "fact",
+  "subject": "ceyran 200 → 6 000 (facts[1])",
+  "type": "static photo+words, silent (no Arif voice for it)",
+  "reason": "TikTok FOOTBALL SWAP (FIFA story counts as football; runner-up chess double ~46 h old by 18:30)",
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-11-29_1830_tt_ceyran_silent.mp4",
+  "spec": "out/2026-11-29_tt/reel_spec.json",
+  "duration_s": 27.2,
+  "metricool": 446331458,
+  "photos": "Commons CC BY-SA 4.0: Elşad İbrahimov (Ceyran, Female goitered gazelle), Lala ekoloq (Ceyran sürüsü, Ceyranlar), Elshad photo (Ceyrann), Erin Garnett (Shirvan NP 2019), Ulkar Gurbanova (Şirvan milli parkı), Naturefriends (Gazelle Shirvan NP1)"
  }
 }

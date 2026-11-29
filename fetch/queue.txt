@@ -1038,3 +1038,7 @@ wv1129_carroll2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Be
 2026-11-29_2_shirvan_o.jpg https://upload.wikimedia.org/wikipedia/commons/1/16/%C5%9Eirvan_milli_park%C4%B1.jpg
 wv1129_carroll3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ben_Carroll_%28cropped%29.jpg/1920px-Ben_Carroll_%28cropped%29.jpg
 wv1129_carroll4.jpg https://upload.wikimedia.org/wikipedia/commons/5/5a/Ben_Carroll_July_2026_press_conference_cropped.jpg
+wv1129_jw_parl.jpg https://www.parliament.vic.gov.au/4aac20/contentassets/89b3dde7dd4041a392678ebc424a5a60/member-photo/1771.jpg
+wv1129_jw_commons.png https://upload.wikimedia.org/wikipedia/commons/3/31/Jess_Wilson_0026_%28cropped%29.png
+wv1129_jw_info.json https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File:Jess_Wilson_0026_(cropped).png&prop=imageinfo&iiprop=url|size|extmetadata
+search_wv1129_w8.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Jess%20Wilson%200026

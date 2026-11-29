@@ -205,3 +205,39 @@ Sends = IG shares (IGRE21) / TikTok shares (TKPO10). Follows per post: not avail
 | All the gold in a 22 m cube | evergreen number | 17 Nov 03:02 | IG / TikTok / YouTube | 41 / 3 / 49 | 0.26× / 0.02× / 0.35× | 0 | FLOP on all three |
 | Voyager 1 one light-day | space number | 19 Nov 03:03 | YouTube | 308 | 2.2× | – | OUTLIER |
 → Whyverse: finance/report trends flop on YouTube again (Nvidia earnings; emissions last week) — 2nd week in a row for "data/report" stories, consistent with E9. Named pop/space headlines (SpaceX, Simpsons 641, Ronaldinho 419) carry YouTube. TikTok sends read 0 for every Whyverse video (likely not synced, not read as zero).
+
+## 2026-11-29 (new pieces ≥ 72 h at 21:15 Baku 29 Nov: bilirdinizmi 20 Nov 13:00 → 26 Nov 18:30, Whyverse 20 Nov 03:00 → 26 Nov 19:00)
+Medians per format per platform from ALL pieces 16 → 26 Nov (re-pulled 29 Nov). Sends = IG shares (IGRE21) / TikTok shares (TKPO10). † = paid-promo period (bilirdinizmi IG/TikTok). YouTube organic; bilirdinizmi YouTube synced to 26 Nov, Whyverse to 27 Nov 03:00. Follows per post: not in Metricool.
+
+### bilirdinizmi — 18:30 ANIMATED (Arif) — medians IG 494 (n 11) · TikTok 130 (n 9, swaps excluded) · YouTube 1 388 (n 11)
+| Piece | Topic / hook | Posted | Platform | Views | × median | Sends/view | Verdict |
+|---|---|---|---|---|---|---|---|
+| Riemann — Alpöge claim | big world headline + Turkish-roots angle, "167 il, 1 milyon" | 22 Nov 18:30 | IG † | 1 295 | 2.6× | 1 / 1 295 (7 saves) | OUTLIER (jump 306 → 1 289 on 23–24 Nov unexplained; boost not named) |
+| Sabah – Barselona preview | Barça in Baku, "9 yaşlı klub 127 yaşlı nəhəngə qarşı" | 23 Nov 18:30 | IG † | 1 370 | 2.8× | 4 / 1 370 (0.3 %) | OUTLIER |
+| Sabah – Barselona preview | same | 23 Nov 18:30 | YouTube | 3 578 | 2.6× | – | OUTLIER |
+| Sabah – Barselona 1:4 | result, "30 dəqiqədə 4 qol" | 26 Nov 18:30 | IG † | 1 215 | 2.5× | 0 | OUTLIER |
+| GUESS Vyetnam students | AZ history guess | 20 Nov 18:30 | IG † | 109 | 0.22× | 0 | FLOP |
+| BMT e-gov ranking | AZ ranking +36 places | 21 Nov 18:30 | IG † | 185 | 0.37× | 0 | FLOP |
+| Nvidia / Huang +$950 B | finance, AZ GDP comparison | 24 Nov 18:30 | IG † / YouTube | 156 / 357 | 0.32× / 0.26× | 0 / – (TikTok 0 shares) | FLOP on IG + YouTube |
+| Nəzərov boxing 3 golds | AZ athlete wins abroad | 25 Nov 18:30 | IG † | 147 | 0.30× | 0 | FLOP |
+TikTok swaps (not in the median): 23 Nov static «Bakı 160 ildə» 149 views / 21 shares; 26 Nov BTC 113 / 21 → both ≈ TikTok 18:30 median, vs football TikToks 36–103.
+### bilirdinizmi — 13:00 STATIC — medians IG 144 · TikTok 130 · YouTube 525 (n 11)
+| Xalça Muzeyi | AZ place + number | 20 Nov 13:00 | YouTube | 192 | 0.37× | – | FLOP |
+| Möminə Xatun | AZ monument + number | 22 Nov 13:00 | YouTube | 181 | 0.34× | – | FLOP (TikTok 213 = 1.6×, 23 sends) |
+| Nizami → «Layla» | AZ person in world culture | 23 Nov 13:00 | YouTube | 210 | 0.40× | – | FLOP |
+No static outlier (best: Butulka evi YouTube 1 015 = 1.9×, Lahıc YouTube 920 = 1.8×). MYTH Çin səddi 181 / 105 / 525 = around median (not a flop, unlike MYTH brain).
+→ Pattern (≥ 2): **big named event with Azerbaijan inside it** (Sabah–Barça ×2, Riemann; before: Liechtenstein, Andorra, Haaqa, GTA VI) = all IG outliers of the week. **Small AZ achievement / ranking / finance stories** flop on IG (BMT e-gov, Nəzərov, Nvidia; last week Kənan Nəsibov) = 4 flops sharing a pattern. Caveat: the < 72 h Xəzər desalination GUESS (IG 1 296, 11 sends) and Azıx history (IG 1 308) are smaller AZ stories doing well — check next week.
+→ Static on YouTube: 3 flops, all with plain "place/person + year" titles; the two best had a number object in the title ("48 000 butulka", "1725-dən işləyən"). Only suggestive.
+
+### Whyverse — 19:00 TREND — medians IG 176 · TikTok 140 · YouTube 149 (n 11)
+| Deep-sea mining 31.5 M acres | policy + number | 21 Nov 19:07 | IG / YouTube | 1 506 / 51 | 8.6× / 0.34× | 0 | IG OUTLIER, YouTube FLOP |
+| GUESS Anthropic IPO $81 B | finance guess | 20 Nov 19:14 | TikTok / YouTube | 29 / 61 | 0.21× / 0.41× | 0 | FLOP |
+| Nvidia +$950 B | finance | 24 Nov 19:08 | YouTube | 370 | 2.5× | – | OUTLIER (IG 115 = 0.65×) |
+| Pakistan's first astronaut | "first" + named | 25 Nov 19:04 | YouTube | 433 | 2.9× | – | OUTLIER |
+### Whyverse — 03:00 (fact / guess / episode cut) — medians IG 181.5 · TikTok 142.5 · YouTube 76.5 (n 10)
+| GTA 6 first-day sales $2.36 B | record + named | 21 Nov 03:05 | YouTube | 986 | 12.9× | – | OUTLIER |
+| India 720/9 still a draw | record + twist | 24 Nov 03:04 | IG / YouTube | 453 / 8 | 2.5× / 0.10× | 0 | IG OUTLIER, YouTube FLOP |
+| GUESS World Chess: both 20 | youngest-ever + named | 25 Nov 03:04 | YouTube | 783 | 10.2× | – | OUTLIER |
+| Ozone deal (ep10 cut) | evergreen explainer | 26 Nov 03:03 | IG | 6 | 0.03× | 0 | FLOP (IG stuck at first sync — may be a sync problem) |
+→ Pattern (≥ 2): **"first / record / youngest-ever" + a named subject wins on Whyverse YouTube** (GTA 6 986, chess 783, Pakistan 433; Voyager last week). Same pieces are only average on IG and TikTok.
+→ Platform split: the same Whyverse Short is rarely good on two platforms (Deep-sea IG 1 506 / YT 51; India IG 453 / YT 8). TikTok sits at ~120–165 for nearly everything (no TikTok outlier this week).

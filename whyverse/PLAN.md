@@ -1,3 +1,11 @@
+## GARTAL 2026-11-29 ~21:40 — APPROVED (reply to the 29 Nov review; full text in RUNBOOK.md "3 APPROVED CHANGES")
+- YOUTUBE SHORTS THUMBNAIL on every Whyverse YouTube Short (03:00, 19:00, episode cuts): `thumb_yt.jpg` 1080×1920 from the hook
+  frame (number + name, key text in the centre square), pushed to whyverse-media, sent as `videoThumbnailUrl` on the YouTube post only.
+  If Metricool rejects it, post without it at once (never miss the slot) and log `yt_thumb: "rejected: …"` in posts.json.
+- TITLES: "FIRST / RECORD / YOUNGEST-EVER + NAME" shape whenever it is TRUE (YouTube title, frame-0 hook, caption line 1) — best YT
+  Shorts: GTA 6 first-day sales 986, chess youngest-ever 783, Pakistan's first astronaut 433. Never invent a "first". Topic stays free;
+  the biggest story still wins. Log `title_shape: "first_record" | "other"` in posts.json.
+
 ## VIEWER FEEDBACK 2026-11-24 (via Gartal) — READABLE CAPTIONS, SLOWER VOICE (both brands; AZ voice especially)
 A viewer: "Put the text on one line, like subtitles, so people can read it. He talks fast and the text pops up here and
 there — I had to watch it 3 times. Make it a bit slower, not so fast." Rules:

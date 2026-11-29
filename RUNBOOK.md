@@ -8,6 +8,30 @@
 - If two lines in this file disagree, the newer line that quotes Gartal wins; lines written by reviews/reports lose.
 - MANAGER MANDATE below is limited by this section.
 
+## GARTAL 2026-11-29 ~21:40 — 3 APPROVED CHANGES (reply to the 29 Nov weekly review: "Apply all 3 … These look good suggestions")
+1. YOUTUBE SHORTS THUMBNAIL (both brands, every YouTube Short incl. 13:00 static, 18:30/19:00 animated, 03:00 Whyverse posts and
+   episode cut Shorts). YouTube opened custom Shorts thumbnails to all creators on 23 Nov. The task that schedules the YouTube post:
+   - makes `thumb_yt.jpg`, 1080×1920 JPG (< 2 MB): the hook frame (frame 0 — the big NUMBER + subject NAME), with no subtitle bar or
+     platform-UI overlap; key text inside the centre 1080×1080 (shelves crop Shorts to a square). Easiest: `ffmpeg -ss 0.2 -i reel.mp4
+     -frames:v 1 -q:v 2 thumb_yt.jpg`; if that frame has no number/name, render the frame-0 card on its own.
+   - pushes it next to the mp4 on the media branch (bilirdinizmi-media / whyverse-media) and passes its raw.githubusercontent URL as
+     `videoThumbnailUrl` in the YouTube post ONLY (IG/TikTok posts keep `videoCoverMilliseconds` as now).
+   - If Metricool rejects it (VIDEO_THUMBNAIL_NOT_APPLICABLE or any thumbnail error), schedule the same YouTube post WITHOUT the
+     thumbnail at once — never miss a slot for a thumbnail — and log `yt_thumb: "rejected: <error>"` in the day JSON / posts.json;
+     otherwise log `yt_thumb: "<url>"`. Metricool says the thumbnail only shows if the channel is verified and YouTube enabled Shorts
+     thumbnails for it; if the first week shows it never appears, tell Gartal (he may need to verify the channel in YouTube Studio).
+   - Reviews report YouTube views of Shorts with vs without a thumbnail (from 30 Nov 18:30). Report only.
+2. BILIRDINIZMI 18:30 TIE-BREAK (same spirit as NEVER LOCK A TOPIC — the day's biggest AZ-angle story ALWAYS wins): only when two
+   fresh AZ-angle candidates are of similar size, prefer the BIG NAMED EVENT with Azerbaijan inside it (a famous club/person/film/game/
+   world event + an AZ part: Sabah–Barça 1 370 / 1 215 IG, Riemann 1 295, Liechtenstein, Andorra, Haaqa, GTA VI) over a small AZ
+   medal / ranking / finance story (Nəzərov 147, BMT e-gov 185, Nvidia 156, Kənan Nəsibov 199). Log `tiebreak: true` in the day JSON
+   when it decided the pick. TikTok football swap (E11) unchanged. Report in the reviews (E12).
+3. WHYVERSE TITLES — "FIRST / RECORD / YOUNGEST-EVER + NAME" shape whenever the facts allow (both slots, all platforms: YouTube title,
+   frame-0 hook, caption line 1): e.g. "Pakistan's First Astronaut Boards China's Space Station", "World Chess Championship: Both
+   Players Are 20 (Youngest Ever)", "GTA 6 First Day Sales: $2.36 Billion". Evidence: these three were Whyverse's best YouTube Shorts
+   (433 / 783 / 986). It must be TRUE — never invent a "first"/"record"; if the story has none, use the normal hook rules. Topic stays
+   free (the biggest story still wins). Log `title_shape: "first_record"` or `"other"` in posts.json. Report in the reviews (E13).
+
 ## GARTAL 2026-11-22 ~21:30 — NEVER LOCK A TOPIC (both brands; reply to the 22 Nov weekly review)
 "I never told you to focus on the specific topic. You can test the topics, but never specify it. If the most important news is
 something different, just go with that."

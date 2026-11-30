@@ -1,23 +1,21 @@
-// Ep11 thumbnail (1920x1080 → 1280x720): risograph cover — "WE SHOULDN'T EXIST." in two inks, an electron and a positron meeting in a
-// yellow flash, an "ANTIMATTER" tag, Elle pointing, WHYVERSE. Run: tools/thumb.sh
+// Ep12 thumbnail (1920x1080 → 1280x720): paper cutout cover — "FEWER BABIES / EVERYWHERE?" slabs, a crowd of paper dolls (8.2 BILLION)
+// against one lonely baby in a cradle, Stella the stork carrying a bundle, "0.72" tag, WHYVERSE. Run: tools/thumb.sh
 (function () {
   const { U, G, Ch, P } = globalThis; const C = P.C;
-  G.setStyle('flat', { amp: 0, textBoil: 0, post: { paper: 0, grain: 0, vignette: 0.06 } });
+  G.setStyle('flat', { amp: 0, textBoil: 0, post: { paper: 0, grain: 0, vignette: 0 } });
   Studio.film({
     async init() { await Studio.loadFont('PatrickHand', 'fonts/PatrickHand-Regular.ttf', '400'); },
     draw(ctx) {
-      const t = 3; P.bgLine(ctx, t);
-      // the meeting: big electron + positron with the flash between them
-      P.flash(ctx, 1500, 560, 0.35, 0, { r: 330, n: 12, seed: 3, dur: 1.6 });
-      P.part(ctx, 1300, 560, 140, 'e'); P.part(ctx, 1720, 560, 140, 'p');
-      P.tag(ctx, 'ANTIMATTER', 330, 140, t, -5, 1e9, { size: 62, fill: C.acc, color: C.pap, rot: -0.04 });
-      P.rtext(ctx, "WE SHOULDN'T", 90, 420, { size: 160, align: 'left', off: [8, 7] });
-      P.rtext(ctx, 'EXIST.', 90, 610, { size: 210, align: 'left', top: C.acc, under: C.ink, off: [9, 8] });
-      G.text(ctx, 'So why does anything exist?', 100, 760, { size: 70, fam: 'PatrickHand', color: C.ink, boil: 0 });
-      Ch.elle(ctx, { x: 1180, y: 1080, s: 0.75, t, dir: -1, gesture: 'point', eyes: 'wide', mouth: 0.7, look: -1 });
-      P.brandPlanet(ctx, 130, 990, 30, t, 1); G.text(ctx, 'WHYVERSE', 200, 1008, { size: 50, fam: 'Inter', weight: 900, color: C.ink, boil: 0 });
+      const t = 3; P.bgCut(ctx, t, { scheme: 'mus' });
+      for (let i = 0; i < 30; i++) { const r = Math.floor(i / 10), c = i % 10; P.doll(ctx, 90 + c * 74 + (r % 2) * 30, 900 + r * 80, 0.5, t, { kind: ['adult', 'woman', 'elder', 'adult'][i % 4], seed: i + 30 }); }
+      P.slab(ctx, '8.2 BILLION PEOPLE', 470, 690, t, -5, { size: 56, color: C.teal, rot: -0.02 });
+      P.slab(ctx, 'FEWER BABIES', 620, 200, t, -5, { size: 150, color: C.acc, rot: -0.03 });
+      P.slab(ctx, 'EVERYWHERE?', 600, 410, t, -5, { size: 130, color: C.ink, rot: 0.02 });
+      P.cradle(ctx, 1430, 1050, 1.3, { k: 1, t }); P.baby(ctx, 1430, 930, 1.1, t, { seed: 1 });
+      Ch.stork(ctx, { x: 1560, y: 820, s: 0.85, t: 1.2, gesture: 'point', bundle: false, mouth: 0.6, eyes: 'wide', dir: -1 });
+      P.ptag(ctx, '0.72', 1660, 170, t, -5, { size: 100, color: C.wht, fg: C.acc, sub: 'SOUTH KOREA', rot: 0.06, fam: 'Bungee' });
       P.paperPost(ctx, 1);
     },
-    post: { paper: 0, vignette: 0.06, grain: 0 }, fadeOut: 0,
+    post: { paper: 0, vignette: 0, grain: 0 }, fadeOut: 0,
   });
 })();

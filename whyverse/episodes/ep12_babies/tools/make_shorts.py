@@ -10,14 +10,26 @@ os.makedirs(OUT, exist_ok=True)
 s = open(TLF).read(); TL = json.loads(s[s.index('=') + 1:s.index(';if(')]); LINES = {l['id']: l for l in TL['lines']}
 
 SHORTS = [
-    ('ep11_s1_one_in_a_billion', 'c4_3', 'c4_5', ['YOU ARE MADE OF', '1-IN-A-BILLION', 'SURVIVORS']),
+    ('ep12_s1_13_grandchildren', 'c1_4', 'c1_6', ['100 ADULTS,', 'ONLY 13', 'GRANDCHILDREN']),
 ]
 
 def ass_for(t0, t1, path):
     # burned-in word captions for sound-off viewing: chunks of <= 4 words, white Bungee with a navy outline,
     # sitting on the lower part of the 16:9 picture (above the 'Full video' line, clear of the platform UI)
     import re
-    words = [w for l in TL['lines'] for w in l['words'] if w['t'] >= t0 - 0.05 and w['t'] < t1]
+    words = [w for l in TL['lines'] for w in l['words'] if w['t'] >= t0 - 0.05 and w['t'] < t1 - 1.45]
+    # captions read better with digits: merge spelled-out numbers into one token (keeps the first word's start, the last word's end)
+    NUM = [('nineteen-sixties,', '1960s,'), ('twenty twenty-four,', '2024,'), ('twenty twenty-three,', '2023,'), ('two point two five.', '2.25.'), ('two point one', '2.1'),
+           ('zero point seven two,', '0.72,'), ('a hundred adults', '100 adults'), ('thirty-six children,', '36 children,'), ('thirteen grandchildren.', '13 grandchildren.'), ('five children.', '5 children.')]
+    i = 0; out = []
+    while i < len(words):
+        hit = None
+        for src, dst in NUM:
+            n = len(src.split())
+            if ' '.join(x['w'].lower() for x in words[i:i + n]) == src: hit = (n, dst); break
+        if hit: out.append({'w': hit[1], 't': words[i]['t'], 'end': words[i + hit[0] - 1]['end']}); i += hit[0]
+        else: out.append(words[i]); i += 1
+    words = out
     cues, cur = [], []
     for i, w in enumerate(words):
         cur.append(w)
@@ -42,8 +54,8 @@ def overlay(title, path):
     for i, line in enumerate(title):
         w = d.textlength(line, font=big); x = (W - w) / 2
         pad = 26; box = [x - pad, y - 12, x + w + pad, y + 112]
-        d.rounded_rectangle(box, 18, fill=(255, 79, 142, 255) if i % 2 == 0 else (242, 236, 222, 255), outline=(36, 87, 197, 255), width=6)
-        d.text((x, y), line, font=big, fill=(242, 236, 222, 255) if i % 2 == 0 else (36, 87, 197, 255)); y += 136
+        d.rounded_rectangle(box, 18, fill=(232, 96, 76, 255) if i % 2 == 0 else (255, 252, 244, 255), outline=(36, 48, 79, 255), width=6)
+        d.text((x, y), line, font=big, fill=(255, 252, 244, 255) if i % 2 == 0 else (36, 48, 79, 255)); y += 136
     cta = 'Full video on our YouTube: Whyverse'
     w = d.textlength(cta, font=hand); x = (W - w) / 2; yb = 662
     d.rounded_rectangle([x - 26, yb - 2, x + w + 26, yb + 66], 18, fill=(27, 43, 107, 235))

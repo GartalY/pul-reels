@@ -155,7 +155,7 @@
   P.progress = (ctx, t, n, a = 1) => {
     if (a <= 0.01) return; const x0 = G.W - 66 - 5 * 44, y = 66; ctx.save(); ctx.globalAlpha *= a * 0.95;
     for (let i = 0; i < 6; i++) { const on = i < n, cur = i === n - 1; const r = cur ? 17 + Math.sin(t * 3) * 1.2 : 13;
-      P.cEll(ctx, x0 + i * 44, y, r, r, on ? C.acc : 'rgba(255,252,244,0.85)', { seed: 20 + i, depth: on ? 0.8 : 0.3, amp: 1.6 }); }
+      P.at(ctx, x0 + i * 44, y, r / 13, 0, () => P.cEll(ctx, 0, 0, 13, 13, on ? C.acc : 'rgba(255,252,244,0.85)', { seed: 20 + i, depth: on ? 0.8 : 0.3, amp: 1.6 })); }
     P.big(ctx, 'WHYVERSE · EP 12', x0 - 34, y + 9, { size: 24, color: P.dark ? 'rgba(255,252,244,0.7)' : C.ink2, align: 'right', weight: 800, shadow: false });
     ctx.restore();
   };

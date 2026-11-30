@@ -39,7 +39,7 @@
     // sea + ship gliding on after the engine slows
     const sy = 860; P.cPoly(ctx, 'sea1', [[-200, sy], [400, sy - 20], [1000, sy + 10], [1600, sy - 16], [2200, sy], [2200, 1200], [-200, 1200]], C.sky2, { seed: 4, depth: 1, a: shipOn });
     const glide = 1 - Math.exp(-Math.max(0, t - ev.c5_ship) * 0.45); P.ship(ctx, lerp(250, 1300, glide), sy + 10, 1.0, t, { k: shipOn });
-    const smoke = Math.max(0, 1 - Math.max(0, t - ev.c5_engine) / 1.2); for (let i = 0; i < 5; i++) { const u = ((t * 0.7 + i / 5) % 1); P.cEll(ctx, lerp(250, 1300, glide) + 113 - u * 120, sy - 240 - u * 120, 22 + u * 30, 18 + u * 24, 'rgba(255,255,255,' + 0.7 * (1 - u) * smoke * shipOn + ')', { depth: 0, rim: false, seed: i }); }
+    const smoke = Math.max(0, 1 - Math.max(0, t - ev.c5_engine) / 1.2); for (let i = 0; i < 5; i++) { const u = ((t * 0.7 + i / 5) % 1); P.at(ctx, lerp(250, 1300, glide) + 113 - u * 120, sy - 240 - u * 120, 1 + u * 1.3, 0, () => P.cEll(ctx, 0, 0, 22, 18, 'rgba(255,255,255,' + 0.7 * (1 - u) * smoke * shipOn + ')', { depth: 0, rim: false, seed: i })); }
     P.note(ctx, 'engine slowing… still gliding', null, null, 1500, 560, t, ev.c5_engine + 0.2, { size: 42, color: C.ink });
     P.cPoly(ctx, 'sea2', [[-200, sy + 60], [500, sy + 40], [1100, sy + 70], [1700, sy + 46], [2200, sy + 60], [2200, 1200], [-200, 1200]], C.teal2, { seed: 5, depth: 1.4, a: shipOn });
   }, { in: { type: 'push', dir: 'left', dur: 0.5 } });

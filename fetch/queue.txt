@@ -1072,3 +1072,14 @@ search_es1130_congreso.json https://commons.wikimedia.org/w/api.php?action=query
 search_es1130_hemiciclo.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Hemiciclo%20Congreso%20de%20los%20Diputados
 search_es1130_urna.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Elecciones%20generales%20Espa%C3%B1a%20urna%20votaci%C3%B3n
 search_es1130_moncloa.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Palacio%20de%20la%20Moncloa
+2026-11-30_es_sanchez.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pedro_Sanchez_Suarez.jpg/1920px-Pedro_Sanchez_Suarez.jpg
+2026-11-30_es_sanchez_nato.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Pedro_S%C3%A1nchez_greets_delegates_on_arrival_to_NATO_Summit_2025.jpg/1920px-Pedro_S%C3%A1nchez_greets_delegates_on_arrival_to_NATO_Summit_2025.jpg
+2026-11-30_es_congreso.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Congreso_de_los_Diputados%2C_enero_de_2015.JPG/1920px-Congreso_de_los_Diputados%2C_enero_de_2015.JPG
+2026-11-30_es_hemiciclo.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Madrid_-_Hemiciclo_del_Congreso_-_141203_100638.jpg/1920px-Madrid_-_Hemiciclo_del_Congreso_-_141203_100638.jpg
+2026-11-30_es_feijoo.jpg https://upload.wikimedia.org/wikipedia/commons/d/d9/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025a_%28cropped%29.jpg
+2026-11-30_es_feijoo2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_en_Santander_-_52992630177.jpg/1920px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_en_Santander_-_52992630177.jpg
+2026-11-30_es_abascal.jpg https://upload.wikimedia.org/wikipedia/commons/a/a4/Santiago_Abascal_2026_%28cropped%29.jpg
+2026-11-30_es_abascal2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Santiago_Abascal_%282%29.jpg/1920px-Santiago_Abascal_%282%29.jpg
+2026-11-30_es_sanchez3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Comparecencia_de_Pedro_S%C3%A1nchez_en_La_Moncloa_01.jpg/1920px-Comparecencia_de_Pedro_S%C3%A1nchez_en_La_Moncloa_01.jpg
+2026-11-30_es_moncloa.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Palacio_de_la_Moncloa_%28Madrid%29_01.jpg/1920px-Palacio_de_la_Moncloa_%28Madrid%29_01.jpg
+2026-11-30_es_leon.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Leon_del_Congreso_de_los_Diputados_en_Madrid.jpg/1920px-Leon_del_Congreso_de_los_Diputados_en_Madrid.jpg

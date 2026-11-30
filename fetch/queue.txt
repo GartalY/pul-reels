@@ -1086,3 +1086,7 @@ search_es1130_moncloa.json https://commons.wikimedia.org/w/api.php?action=query&
 2026-11-30_es_sanchez25.jpg https://upload.wikimedia.org/wikipedia/commons/9/90/Pedro_S%C3%A1nchez_in_2025_%28cropped%29.jpg
 2026-11-30_es_sanchez22.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Pedro_S%C3%A1nchez%2C_2022.06.26_%2810%29.jpg/1920px-Pedro_S%C3%A1nchez%2C_2022.06.26_%2810%29.jpg
 2026-11-30_es_sanchez_eu.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pedro_S%C3%A1nchez_with_Ursula_von_der_Leyen_-_2025_%28P-067042%29.jpg/1920px-Pedro_S%C3%A1nchez_with_Ursula_von_der_Leyen_-_2025_%28P-067042%29.jpg
+2026-12-01_s_tiger.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Caspian%20tiger
+2026-12-01_s_stamp.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Azerbaijan%201994%20stamp%20Caspian%20tiger
+2026-12-01_s_hirkan.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Hirkan%20national%20park
+2026-12-01_s_lankaran.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Talysh%20mountains%20forest%20Lankaran

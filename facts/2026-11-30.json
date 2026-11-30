@@ -296,6 +296,14 @@
       "source_on_screen": "Mənbə: Naurozbayeva və b. 2025; Rusiya Təbii Sərvətlər Nazirliyi; Reuters; report.az; Prange və b. 2020"
     },
     "caption": "Xəzər 30 ildə 2,5 metr endi 🌊\n\nXəzərin səviyyəsi 1977-ci ildə −29 metrə enmişdi. Sonra dəniz 1995-ə qədər 2,4 metr qalxdı və sahilləri basdı. 1995-dən bəri isə yenə enir — Reuters-ə görə təxminən 2,5 metr. 2026-cı ilin yanvarında −29,1 metr ölçüldü: 1977-ci ilin rekordundan da aşağı. Əsas səbəblər: istiləşmə buxarlanmanı artırır, Xəzərə suyun 80%-dən çoxunu verən Volqa isə daha az su gətirir. Alimlərin modelinə görə, bu əsrin sonunadək Xəzər daha 9–18 metr enə bilər.\n\n📩 Xəzəri sevən dostuna göndər 🌊\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nMənbə: Reuters, report.az, Rusiya Təbii Sərvətlər Nazirliyi, Naurozbayeva və b. (2025), Prange və b. (2020)\n\n#bilirdinizmi #Xəzər #Xəzərdənizi #Bakı #azərbaycan",
-    "voice": "pending"
+    "voice": "arif",
+    "arif_mp3": "reels/arif/2026-11-30_1830.mp3",
+    "arif_raw_mp3": "reels/arif/2026-11-30_1830_raw.mp3",
+    "words_json": "reels/arif/2026-11-30_1830.words.json",
+    "arif_credits": 319,
+    "arif_duration_s": 25.34,
+    "arif_raw_duration_s": 23.33,
+    "arif_generated": "30 Nov ~14:58 Baku, first attempt, eleven_v4, voice ZQJv3hwvRAIC7fvWZ1Qr (Arif), generations_count 1; slowed atempo=0.92; transcript matches voice_text exactly",
+    "elevenlabs_flow": "VaEuRPy4LhwVexVGpAiJ"
   }
 }

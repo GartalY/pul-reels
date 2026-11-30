@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-01",
+ "status": "planned",
+ "format": "v4",
+ "content_format": "quality_reset_2026-11-12",
+ "format_log": {
+  "13:00": "guess",
+  "18:30": "trend (else facts[1] fact/animated)"
+ },
+ "planned_note": "Planned in the 2026-11-30 09:10 run. Tue 1 Dec = 13:00 GUESS THE ANSWER (static photo, 3 NEW FORMATS test to 2 Dec): facts[0] Caspian/Turan tiger — 'son pələng hansı ildə?' 1832/1932/1992 → 1932 Göytəpə (PD Berlin Zoo c.1899 photo + AZ 1994 stamp; no voice, silent track, IG normal REEL). 18:30 = animated Arif reel: the 1 Dec 09:10 trend pick; backup facts[1] = Roman centurion's Latin inscription in Qobustan (easternmost known Latin inscription, Domitian 83–96 AD, real CC BY-SA photo). Categories: animals/nature (facts[0]) + history/mystery (facts[1]) — both AZ (MANDATE DECISION 2026-11-11); neither sports nor space. No carousels/quizzes/stories.",
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "guess",
+   "cat": "Heyvanlar / Təbiət",
+   "subject": "Caspian (Turanian) tiger in Azerbaijan. Wikipedia 'Historical tiger hunts in Azerbaijan': the last documented Caspian tiger hunt in Azerbaijan was in 1932 near Göytəpə (Jalilabad district), a male and a female were killed; tigers lived mainly in the south-east, Talysh region; mid-19th c. 10–20 tigers a year reported around Lankaran (Brandt 1856 per Baku Research Institute: 'seen annually' → 'rast gəlinirdi'). Baku Research Institute (17 Aug 2023) confirms 1932 Göytəpə, 2 tigers; later Lankaran 'sightings' hard to verify, probably leopards. Caspian tiger article: last known tiger in AZ killed 1932; the subspecies is extinct. 2026−1932 = 94. Azerbaijan Post issued 'Turan pələngi / Panthera tigris virgata' stamps in 1994 (Commons, Post of Azerbaijan, PD). Researched for the 15 Nov backup (never aired); re-checked 30 Nov. NOT used: exact world extinction year (sources differ), reintroduction projects (not verified this run), 'woman with an axe 1846' (one source).",
+   "title": "Azərbaycanda son pələng nə vaxt görülüb?",
+   "text": "Azərbaycanda son pələnglər 1932-ci ildə Göytəpə yaxınlığında ovlanıb — 94 il əvvəl.",
+   "reel_hook": "AZƏRBAYCANDA PƏLƏNG YAŞAYIB! SONUNCUSU HANSI İLDƏ? Sənin cavabın? 👇",
+   "hook_options": [
+    "AZƏRBAYCANDA PƏLƏNG YAŞAYIB! SONUNCUSU HANSI İLDƏ? Sənin cavabın? 👇",
+    "HƏR İL 10–20 PƏLƏNG: BU, AZƏRBAYCANDA İDİ. NƏ VAXTA QƏDƏR? 👇",
+    "1832, 1932, 1992: AZƏRBAYCANIN SON PƏLƏNGİ HANSI İLDƏ? 👇",
+    "LƏNKƏRAN MEŞƏLƏRİNİN İTMİŞ SAHİBİ: SON DƏFƏ NƏ VAXT GÖRÜLDÜ? 👇",
+    "94 İL ƏVVƏL NƏ İTİRDİK? İPUCU: ZOLAQLIDIR 👇"
+   ],
+   "hook_pick_reason": "The surprise (tigers in Azerbaijan!) + a clear question with three year options; nobody knows the answer, everyone can guess. Option 3 would put the answer on frame 0.",
+   "guess": {
+    "question": "Azərbaycanda son pələnglər hansı ildə ovlanıb?",
+    "options": [
+     "1832",
+     "1932",
+     "1992"
+    ],
+    "answer": "1932",
+    "clues": [
+     "XIX əsrin ortalarında Lənkəran ətrafında hər il 10–20 pələngə rast gəlinirdi.",
+     "Son ov Cəlilabad rayonunda, Göytəpə yaxınlığında olub."
+    ],
+    "countdown": "3-2-1 (~3 s, visible, tick)"
+   },
+   "reel_beats": [
+    "Sual: Azərbaycanda son pələnglər hansı ildə ovlanıb? 1832, 1932, yoxsa 1992?",
+    "İpucu: bir vaxtlar Talış meşələrində Turan pələngi yaşayırdı. XIX əsrin ortalarında Lənkəran ətrafında hər il 10–20 pələngə rast gəlinirdi.",
+    "Cavab: 1932! Göytəpə yaxınlığında bir erkək və bir dişi pələng öldürüldü. Bu, Azərbaycanda qeydə alınmış son pələng ovudur.",
+    "Ən maraqlısı: sonra pələng gördüyünü deyənlər olub, amma alimlərin fikrincə, bunlar çox güman ki, bəbirlər idi. Turan pələnginin nəsli isə bütün dünyada kəsilib."
+   ],
+   "payoff": "94 il keçib — Turan pələngi indi yalnız köhnə fotolarda və 1994-cü ilin Azərbaycan poçt markalarında qalıb.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Heyvanları sevən dostuna göndər 🐾",
+   "caption": "Azərbaycanda son pələnglər hansı ildə ovlanıb? 🐅 Sənin cavabın? 👇\n\n1832, 1932, yoxsa 1992? Cavab videonun sonundadır.\n\nCavab: 1932. Bir vaxtlar Azərbaycanın cənubunda — Talış meşələrində və Lənkəran ətrafında Turan (Xəzər) pələngi yaşayırdı. XIX əsrin ortalarında Lənkəran ətrafında hər il 10–20 pələngə rast gəlinirdi. 1932-ci ildə Göytəpə yaxınlığında bir erkək və bir dişi pələng öldürüldü — bu, ölkədə qeydə alınmış son pələng ovudur. Sonralar pələng gördüyünü deyənlər olub, amma alimlərin fikrincə, bunlar çox güman ki, bəbirlər idi. Bu gün Turan pələnginin nəsli bütün dünyada kəsilmiş sayılır.\n\n📩 Heyvanları sevən dostuna göndər 🐾\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Turan pələngi, Berlin zooparkı, təq. 1899 (ictimai mülkiyyət, Wikimedia Commons); Azərbaycan Poçtu, 1994\n\n#bilirdinizmi #pələng #turanpələngi #lənkəran #azərbaycan",
+   "first_comment": "Düz tapdın? Bilirdin ki, Azərbaycanda pələng yaşayıb? 👇",
+   "youtube_title": "Azərbaycanda son pələng hansı ildə ovlanıb? Turan pələngi #shorts",
+   "photo": {
+    "path": "fetch/img/2026-12-01_1_tiger_a.jpg",
+    "credit": "Foto: Berlin zooparkı, təq. 1899 (ictimai mülkiyyət) / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Caspian_tiger.JPG",
+    "size": [
+     1200,
+     714
+    ],
+    "cy": 0.5,
+    "full": false,
+    "checked": "30 Nov 10:30: looked — captive Caspian tiger standing in a zoo enclosure, side view, whole animal, colour-enhanced old photo; no watermark/logo/text. Landscape → crop/fit (full:false). Use AFTER the reveal or on frame 0 with the answer hidden (the question is the YEAR, so showing the tiger is fine).",
+    "alt": [
+     {
+      "path": "fetch/img/2026-12-01_1_tiger_stamp.jpg",
+      "credit": "Azərbaycan Poçtu, 1994 (ictimai mülkiyyət) / Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Stamp_of_Azerbaijan_-_1994_-_Colnect_90469_-_Caspian_Tiger_Panthera_tigris_virgata.jpeg",
+      "note": "AZ stamp 'TURAN Pələngi, Panthera tigrus virgata, 50 M.' — clean, great for the payoff card"
+     }
+    ],
+    "rejected": "fetch/img/2026-12-01_1_tiger_b.jpg = a dead tiger after a hunt (N. Iran 1940s) → never use (no animal-kill images)."
+   },
+   "context_check": "(1) '1932' = last DOCUMENTED hunt in Azerbaijan (both sources), not 'the last tiger on Earth'. (2) Later sightings = unverified, 'çox güman ki, bəbirlər' (BRI). (3) 10–20 per year = mid-19th-century reports ('rast gəlinirdi', not 'öldürülürdü'). (4) No hunting imagery, no blood. (5) Options 1832/1992 are clearly wrong per sources.",
+   "language_check": "Turan pələngi (Xəzər pələngi in caption once), Göytəpə, Cəlilabad, Talış, Lənkəran, bəbir. 'ovlanıb' = was hunted. nbsp in 10–20.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Historical_tiger_hunts_in_Azerbaijan",
+    "https://bakuresearchinstitute.org/en/extinct-big-cat-in-azerbaijan-the-turanian-tiger/",
+    "https://en.wikipedia.org/wiki/Caspian_tiger",
+    "https://commons.wikimedia.org/wiki/File:Stamp_of_Azerbaijan_-_1994_-_Colnect_90469_-_Caspian_Tiger_Panthera_tigris_virgata.jpeg"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "Tarix / Sirr",
+   "subject": "Latin inscription of a Roman centurion at Böyükdaş, Gobustan (Qobustan) reserve, ~70 km from Baku. Text: 'IMP DOMITIANO CAESARE AVG GERMANIC, L. IVLIVS MAXIMVS (CENTVRIO) LEG XII FVL' = 'In the time of Emperor Domitian Caesar Augustus Germanicus, Lucius Julius Maximus, (centurion) of the XII Legion Fulminata (\"Lightning\")' (Wikipedia Gobustan reserve; imperiumromanum.pl 10 Dec 2019; Azernews 7 Jan 2016). Date: reign of Domitian; 'between 83 and 96 AD' (Wikiwand 'Roman influence in Caucasian Albania'); Domitian reigned 81–96 (Azernews). Wikipedia: 'the easternmost of all known Latin inscriptions and the only one discovered within the territory of ancient Caucasian Albania'; on a large rock near the south-eastern slope of Böyükdaş. Found June 1948 by an expedition led by Ishag Jafarzadeh (İshaq Cəfərzadə, 1895–1982) (Wikipedia ×2); imperiumromanum/Azernews say 'the 1930s' → voice avoids the year ('keçən əsrdə'), screen may show 1948 (Wikipedia). Rome–Böyükdaş great-circle distance computed by us ≈ 3 080 km → 'düz xətlə təxminən 3 000 km'. Purpose unknown: most experts = Roman military presence; alternative = a secret diplomatic/intelligence mission (Wikipedia). 2026 − 96 = 1 930 → '1 900 ildən çox'. NOT used: Ramana ← 'Romana' (hypothesis), Jerusalem 70 AD (not checked this run), which emperor sent the legion (sources differ).",
+   "title": "Qobustandakı Roma əsgərinin imzası",
+   "reel_hook": "3 000 KM UZAQDAN GƏLDİ: QOBUSTANDA ROMA ƏSGƏRİNİN 1 900 İLLİK İMZASI",
+   "hook_options": [
+    "3 000 KM UZAQDAN GƏLDİ: QOBUSTANDA ROMA ƏSGƏRİNİN 1 900 İLLİK İMZASI",
+    "DÜNYANIN ƏN ŞƏRQ LATIN YAZISI BAKIDAN 70 KM ARALIDADIR",
+    "1 900 İL ƏVVƏL BİR ROMA ƏSGƏRİ QOBUSTANDA QAYAYA ADINI YAZDI",
+    "ROMA İMPERİYASI BURADA NƏ AXTARIRDI? QOBUSTANDAKI SİRLİ YAZI",
+    "1 QAYA, 6 SƏTİR, 1 SİRR: QOBUSTANDA LATIN YAZISI"
+   ],
+   "hook_pick_reason": "Two numbers (distance + age) + the surprise (Roman soldier) + the place name in frame 0. The superlative 'dünyanın ən şərq latın yazısı' is saved as the payoff.",
+   "reel_beats": [
+    "Bakıdan təxminən 70 km aralıda, Qobustanda, Böyükdaş dağının yaxınlığında bir qayanın üstündə latınca yazı var.",
+    "Yazı imperator Domitianın dövrünə aiddir — eramızın 83–96-cı illəri. Yəni 1 900 ildən çox əvvəl.",
+    "Mətn belədir: «İmperator Domitian Sezar Avqust Germanikin dövründə. Lutsi Yuli Maksim, XII «İldırım» legionu.» Bu adam Roma senturionu — yüz nəfərlik dəstənin komandiri idi.",
+    "O, buraya niyə gəlmişdi? Alimlərin çoxu Roma ordusunun bölgədə olduğunu düşünür, bəziləri isə gizli diplomatik missiya ehtimalını irəli sürür."
+   ],
+   "payoff": "Ən maraqlısı: bu, indiyədək tapılmış ən şərq latın yazısıdır — Romadan düz xətlə təxminən 3 000 km uzaqda.",
+   "voice_texts": [
+    "Üç min kilometr uzaqdan gəldi: Qobustanda Roma əsgərinin imzası!",
+    "Böyükdaş dağının yaxınlığında bir qayada latınca yazı var.",
+    "Min doqquz yüz ildən çox əvvəl, imperator Domitianın dövründə yazılıb.",
+    "Yazını Lutsi Yuli Maksim qoyub — on ikinci «İldırım» legionunun senturionu.",
+    "Ən maraqlısı: bu, tapılmış ən şərq latın yazısıdır!",
+    "Bəyən və izlə — hər gün bilmədiyin bir fakt!"
+   ],
+   "voice_note": "~48 words (VIEWER FEEDBACK 3). Names: Domitian, Lutsi Yuli Maksim (AZ reading of Lucius Julius Maximus), senturion, legion. 15:23/14:47 task re-checks section L.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Tarixi sevən dostuna göndər 🏛️",
+   "caption": "Qobustanda Roma əsgərinin 1 900 illik imzası 🏛️\n\nBakıdan təxminən 70 km aralıda, Qobustanda, Böyükdaş dağının yaxınlığında bir qayada latınca yazı var. O, imperator Domitianın dövrünə — eramızın 83–96-cı illərinə aiddir. Yazını XII «İldırım» (Fulminata) legionunun senturionu Lutsi Yuli Maksim qoyub. Yazı 1948-ci ildə arxeoloq İshaq Cəfərzadənin ekspedisiyası tərəfindən öyrənilib. Bu, indiyədək tapılmış ən şərq latın yazısıdır — Romadan düz xətlə təxminən 3 000 km uzaqda.\n\n📩 Tarixi sevən dostuna göndər 🏛️\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: Grandmaster / Wikimedia Commons (CC BY-SA 3.0)\n\n#bilirdinizmi #qobustan #roma #tarix #azərbaycan",
+   "first_comment": "Sənin fikrincə, Roma əsgəri Qobustanda nə edirdi? 👇",
+   "youtube_title": "Qobustanda Roma əsgərinin 1 900 illik yazısı #shorts",
+   "photo": {
+    "path": "fetch/img/2026-12-01_2_roman_inscr.jpg",
+    "credit": "Foto: Grandmaster / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Qobustan_inscription.jpg",
+    "size": [
+     1920,
+     1440
+    ],
+    "cy": 0.45,
+    "full": false,
+    "checked": "30 Nov 10:35: looked — the real inscription on the pale rock, 6 lines legible ('IMP DOMITIANO / CAESARE AVG / GERMANIC / L IVLIVS / MAXIMVS / LEG XII FVL'), grass + flowers around; no watermark/logo. Perfect for PHOTO STORY: slow zoom line by line, each line lit as the voice reads it."
+   },
+   "visual_ideas": [
+    "Frame 0: big '3 000 KM' with a dotted line flying from a Roman helmet icon (Rome) to Qobustan on a flat map; '1 900 İL' stamp; counter 0/4.",
+    "Real photo of the inscription: slow push-in, each Latin line glows as it is translated in the subtitle bar.",
+    "Timeline bar: 81 ←→ 96 Domitian; then a fast scroll 96 → 2026 with the year counter running to '1 930 il'.",
+    "Centurion SILHOUETTE (helmet crest, shield) with '100' soldiers grid ('yüz nəfərlik dəstə').",
+    "Question card 'Niyə buradaydı?' — two options flip: 'ordu' / 'gizli missiya' (both labelled hypothesis).",
+    "Payoff: map zooms out, a pin labelled 'ən şərq latın yazısı'; loop line back to '3 000 km'."
+   ],
+   "sfx": "stone scrape, chisel taps, wind, map whoosh, stamp thud; no music",
+   "context_check": "(1) 'Easternmost' = of all KNOWN Latin inscriptions (Wikipedia) → 'indiyədək tapılmış'. (2) Purpose unknown → both theories as theories. (3) Discovery year conflicts (1948 Wikipedia vs '1930s' two others) → not in voice; caption says '1948-ci ildə … öyrənilib'. (4) 3 000 km = our great-circle calculation, labelled 'düz xətlə təxminən'. (5) 83–96 vs 81–96 → we use the reign/inscription window '83–96' (Wikiwand) in caption, voice only says 'Domitianın dövründə'.",
+   "language_check": "latınca, senturion, legion, «İldırım», Lutsi Yuli Maksim, Böyükdaş, eramızın. Numbers in voice_texts written out.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gobustan_State_Historical_and_Cultural_Reserve",
+    "https://imperiumromanum.pl/en/curiosities/roman-inscription-from-azerbaijan/",
+    "https://www.azernews.az/culture/91386.html",
+    "https://en.wikipedia.org/wiki/Ishag_Jafarzadeh",
+    "https://www.wikiwand.com/en/articles/Roman_Azerbaijan"
+   ]
+  }
+ ]
+}

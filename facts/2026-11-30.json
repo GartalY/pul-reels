@@ -175,5 +175,89 @@
   "photos": "8 frames from 7 different PD/CC images, no reuse beyond hook→beat 0 (same 1937 cover, repositioned): 1937 German cover, 1939 Czech title page ('KURBAN SAID'), 2 Baku street shots of the 2016 film shoot (ElxanQəniyev CC BY-SA 4.0), İçərişəhər shoot (Interfase CC BY-SA 4.0), Nussimbaum (PD, small), Çəmənzəminli 1911 + papakha portrait (PD). No Batumi statue photo (FoP).",
   "fixes": "v2: beat 1 reworded ('Müəllif kimi «Qurban Səid» adı yazılmışdı'); AZ case fix on screen + caption: 'müəllifi … Nussimbaum sayır' → 'Lev Nussimbaumu … müəllif sayır', 'Çəmənzəminlini'. Caption photo credits extended to all 7 images. Re-hosted as _v2.mp4 (raw CDN cached v1 under the old name).",
   "language_fix": "'bəzi tədqiqatçılar müəllifi Bakıda böyümüş Lev Nussimbaum (Əsəd bəy), bəziləri Yusif Vəzir Çəmənzəminli sayır' → '… Lev Nussimbaumu (Əsəd bəy), bəziləri isə Yusif Vəzir Çəmənzəminlini müəllif sayır'"
- }
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend (DATA day — see decision_rule)",
+  "cat": "İdman / Bakı (qol güləşi)",
+  "picked_at": "09:15–10:20 Baku 30 Nov (1st trend check)",
+  "rule_note": "Mon 30 Nov = DATA ANIMATION day (3 NEW FORMATS, to 2 Dec). Scan found no big AZ headline; the freshest story with a clear AZ 'first' is the FIRST-EVER World Team Armwrestling Championship, Baku, 28–29 Nov (final last night). Its RESULT could not be found anywhere at 10:20 (all articles found end before the semi-finals). Sports quota 30 Nov–6 Dec: 0 used. Not football → no TikTok swap.",
+  "decision_rule": "15:23 task: (a) search the result first ('qol güləşi komanda dünya çempionu', idman.biz/az/news/other, apasport.az, report.az/ferdi, news.az). If Azerbaijan WON or reached the final and 2 sources confirm → build THIS story, told with a scoreboard (bracket 12 → 8 → 4 → 2 → 1 with the real match scores = the DATA element). (b) If the result is not confirmed by 2 sources, or AZ finished without a medal → 18:30 = facts[1] Caspian DATA (already planned for today, fully sourced), freshened with runner_ups[0]. Log `tiebreak` / reason in the day JSON.",
+  "subject": "First World Team Armwrestling Championship in history, organised in Baku (Elektra Events Hall), 28–29 Nov 2026. 12 teams selected on recent results (idman.biz 28 Nov 13:22 & 13:36 EN, news.az 28 Nov 14:00, idman.biz 29 Nov 10:01); APA Sport (29 Nov 14:20) says '10 ölkədən 11 komanda' → say '12 komanda' only if the result article confirms, else 'onlarla idmançı'. Each team = 4 men + 1 woman (idman.biz 169149 + 169032). Day 1: 1/8 and 1/4 finals; 29 Nov: semi-finals + final. Azerbaijan entered TWO teams. Opening speeches: IFA president Marian Kapla, Minister of Youth and Sports Fərid Qayıbov (APA Sport). Head coach Samir Babayev: favourites Azerbaijan, Poland, Ukraine. AZ men: 70 kg Əli Məmmədov (4× European, 4× world champion per idman.biz), 86 kg Ramazan Rüstəmov, 95 kg Vadim Əkbərov, +95 kg Azər Məhərrəmov (woman not named). RESULT: NOT FOUND at 10:20.",
+  "context_check": "(1) 'First' = first world championship held in a TEAM format (news.az, idman.biz) — individual world championships exist since long ago; Baku also hosted the 2025 IFA individual worlds (AZ won the team ranking, 84 medals — report.az 3 Nov 2025): never confuse the two. (2) IFA is one of two world bodies (WAF is the other) → say 'Beynəlxalq Qol Güləşi Federasiyasının (IFA)', never 'the only world championship'. (3) 12 vs 11 teams conflict → resolve from the result article. (4) Don't use the 2025 report.az 'Azerbaijan wins…' article as a 2026 source.",
+  "hook_options_if_AZ_won": [
+   "TARİXDƏ İLK DÜNYA KOMANDA ÇEMPİONU — AZƏRBAYCAN!",
+   "12 KOMANDA, 1 KUBOK: QOL GÜLƏŞİNİN İLK KOMANDA ÇEMPİONU BAKIDA BƏLLİ OLDU",
+   "4 KİŞİ + 1 QADIN: DÜNYANIN İLK QOL GÜLƏŞİ KOMANDA ÇEMPİONU",
+   "1-Cİ DƏFƏ TARİXDƏ: QOL GÜLƏŞİNDƏ KOMANDA DÜNYA ÇEMPİONATI — VƏ QALİB…",
+   "5 QOL, 1 MİLLİ: BAKIDA TARİXİ QƏLƏBƏ"
+  ],
+  "reel_hook": "12 KOMANDA, 1 KUBOK: QOL GÜLƏŞİNİN İLK KOMANDA ÇEMPİONU BAKIDA BƏLLİ OLDU",
+  "hook_pick_reason": "Number-first, true whatever the winner is (if 12 is confirmed), names the sport + Baku in frame 0; the winner is the payoff. If AZ won, hook 1 is stronger (emotion) — 15:23 decides.",
+  "reel_beats": [
+   "Qol güləşi tarixində ilk dəfə dünya çempionatı komanda formatında keçirildi — həm də Bakıda, 28–29 noyabrda.",
+   "Hər komandada 5 idmançı: 4 kişi və 1 qadın. Azərbaycan yarışa iki komanda ilə çıxdı.",
+   "Birinci gün 1/8 və 1/4 finallar, noyabrın 29-da isə yarımfinallar və final keçirildi. [15:23: real bracket scores here]",
+   "[15:23: RESULT — e.g. 'Finalda … — və tarixin ilk komanda dünya çempionu … oldu.' ONLY with 2 sources]"
+  ],
+  "payoff": "[15:23] The name of history's first team world champion (+ final score).",
+  "twist": "Everyone knows individual armwrestling; almost nobody knows team world championships didn't exist until this weekend — and the first one was in Baku.",
+  "voice_texts_draft": [
+   "On iki komanda, bir kubok!",
+   "Qol güləşi tarixində ilk dəfə komanda dünya çempionatı keçirildi — Bakıda.",
+   "Hər komandada dörd kişi və bir qadın var.",
+   "Azərbaycan yarışa iki komanda ilə çıxdı.",
+   "[nəticə — 15:23]",
+   "Bəyən və izlə — hər gün bilmədiyin bir fakt!"
+  ],
+  "caption_draft": "Qol güləşinin ilk komanda dünya çempionu Bakıda bəlli oldu 💪\n\nQol güləşi tarixində ilk dəfə dünya çempionatı komanda formatında keçirildi — noyabrın 28–29-da Bakıda, «Elektra Events Hall»da. Hər komandada 4 kişi və 1 qadın idmançı yarışdı, Azərbaycan iki komanda ilə təmsil olundu. [nəticə — 15:23]\n\n📩 İdmanı sevən dostuna göndər 💪\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nMənbə: İdman.Biz, APA Sport, News.az\n\n#bilirdinizmi #qolgüləşi #armwrestling #bakı #azərbaycan",
+  "visual_ideas": [
+   "Frame 0: two forearms locked on a table (flat, thick outlines), giant '12 → 1' counter; subtitle bar fixed.",
+   "Team card: 4 male + 1 female icons slide in ('4 + 1'), AZ flag colours on two team cards.",
+   "DATA: bracket builds itself 12 → 8 → 4 → 2 → 1 with real scores ticking in; trophy at the end.",
+   "Real photos (PHOTO STORY) from idman.biz / APA Sport galleries of the opening (credit, ≤ 2–3 s, no watermark) if usable.",
+   "Payoff: winner's flag fills the trophy; loop line back to '12 komanda, 1 kubok'. Soft SFX: table thud, crowd-free impact, tick."
+  ],
+  "sources": [
+   "https://www.idman.biz/az/news/other/169029",
+   "https://www.idman.biz/en/news/other/169036",
+   "https://www.idman.biz/az/news/other/169149",
+   "https://www.idman.biz/az/news/other/169032",
+   "https://news.az/news/baku-welcomes-12-teams-for-historic-armwrestling-championship",
+   "https://apasport.az/azerbaycan/bakida-qol-gulesi-uzre-ilk-dunya-komanda-cempionatinin-acilis-merasimi-kecirilib-237477"
+  ],
+  "runner_ups": [
+   {
+    "story": "CASPIAN LEVEL (= facts[1] DATA backup, freshen it): Putin on 26 Nov (TASS via Publika.az 26 Nov 23:24): the Caspian level 'is falling more and more', worrying all coastal states; Muxtar Babayev at COP31 (Operativ Media 17 Nov): −14 cm in 2025 alone, ~30 000 ha of new dry land in the AZ sector, even though 2025 precipitation 198.3 mm was the highest in 10 years. Elman Cəfərli (Teleqraf via Publika 18 Nov): −1.33 m and −11 216 km² in 2016–2025 (satellite) — single source → screen only with 'ekspert' attribution. Fits DATA day perfectly; not 24–48 h fresh, but a running AZ conversation.",
+    "sources": [
+     "https://publika.az/news/mdb/650348.html",
+     "https://operativmedia.az/post/148345/2025-ci-ilde-xezerde-su-seviyyesi-14-santimetr-azalib",
+     "https://publika.az/news/yasilsabah/649054.html"
+    ]
+   },
+   {
+    "story": "Judo: two Azerbaijani women won gold at the Rome European Open, 29 Nov (report.az, publika.az, axar.az, operativmedia.az). Names/weights not yet read → 15:23 must fetch them. Small-medal story (tie-break loses to a big named event).",
+    "sources": [
+     "https://report.az/ferdi/azerbaycanin-iki-qadin-cudocusu-avropa-aciq-turnirinde-qizil-medal-qazanib",
+     "https://publika.az/news/idman/650746.html",
+     "https://ijf.org/events/cont_open_ita2026"
+    ]
+   },
+   {
+    "story": "Azeri Light above $100 (CIF Augusta $100.34 on 25 Nov, $102.77 on 26 Nov, $101.40 on 27 Nov; weekly avg $99.09, Trend 28 Nov) vs the 2026 budget assumption of $65 (Trend 26–27 Nov). Catch: prices are still ~20% below the start of the month; driver = attacks in the Gulf/Hormuz → finance + war-adjacent, 3–5 days old. Data-able but lowest priority.",
+    "sources": [
+     "https://az.trend.az/business/energy/4250795.html",
+     "https://az.trend.az/business/4251772.html",
+     "https://az.trend.az/business/energy/4251231.html"
+    ]
+   }
+  ],
+  "source_scan": "09:15–10:20: apa.az, report.az (EN + ferdi), azertag (fetch failed), oxu.az (stale cache), operativmedia.az weekly summary + live feed 29–30 Nov, trend.az (EN/AZ business), idman.biz, apasport.az, news.az, qol.az, publika.az. Skipped by rules: Montenegro detention of 3 AZ citizens (negative), Pashinyan statements / Peace Bridge (conflict-adjacent politics), Hormuz attacks (war), Baku–Tel Aviv flight turned back (unclear cause), Pakistan/Afghanistan tragedies. World stories checked for AZ angle: Spain election (none found), Davis Cup (none), OPEC+ 29 Nov (2027 quotas deferred to June — AZ is a member, no AZ-specific number), Ronaldo Jr (rumour)."
+ },
+ "trend_check_log": [
+  "30 Nov 09:15–10:20 (1st check): pick = first World Team Armwrestling Championship, Baku 28–29 Nov (result pending → decision_rule); runners-up Caspian DATA / Rome judo golds / Azeri Light $100."
+ ]
 }

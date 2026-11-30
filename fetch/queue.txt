@@ -1083,3 +1083,6 @@ search_es1130_moncloa.json https://commons.wikimedia.org/w/api.php?action=query&
 2026-11-30_es_sanchez3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Comparecencia_de_Pedro_S%C3%A1nchez_en_La_Moncloa_01.jpg/1920px-Comparecencia_de_Pedro_S%C3%A1nchez_en_La_Moncloa_01.jpg
 2026-11-30_es_moncloa.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Palacio_de_la_Moncloa_%28Madrid%29_01.jpg/1920px-Palacio_de_la_Moncloa_%28Madrid%29_01.jpg
 2026-11-30_es_leon.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Leon_del_Congreso_de_los_Diputados_en_Madrid.jpg/1920px-Leon_del_Congreso_de_los_Diputados_en_Madrid.jpg
+2026-11-30_es_sanchez25.jpg https://upload.wikimedia.org/wikipedia/commons/9/90/Pedro_S%C3%A1nchez_in_2025_%28cropped%29.jpg
+2026-11-30_es_sanchez22.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Pedro_S%C3%A1nchez%2C_2022.06.26_%2810%29.jpg/1920px-Pedro_S%C3%A1nchez%2C_2022.06.26_%2810%29.jpg
+2026-11-30_es_sanchez_eu.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pedro_S%C3%A1nchez_with_Ursula_von_der_Leyen_-_2025_%28P-067042%29.jpg/1920px-Pedro_S%C3%A1nchez_with_Ursula_von_der_Leyen_-_2025_%28P-067042%29.jpg

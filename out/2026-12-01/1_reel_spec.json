@@ -1,0 +1,38 @@
+{
+ "hook": "1832, 1932, 1992?\nAZƏRBAYCANDA SON PƏLƏNG HANSI İLDƏ OVLANIB?",
+ "beats": [
+  "Azərbaycanda son pələng hansı ildə ovlanıb?\nA) 1832\nB) 1932\nC) 1992",
+  "Bir vaxtlar Talış meşələrində Turan pələngi yaşayırdı.",
+  "XIX əsrin ortalarında Lənkəran ətrafında hər il 10–20 pələngə rast gəlinirdi.",
+  "__CD__",
+  "Cavab: B) 1932! Son ov Cəlilabad rayonunda, Göytəpə yaxınlığında olub.",
+  "Orada bir erkək və bir dişi pələng öldürüldü. Bu, ölkədə qeydə alınmış son pələng ovudur.",
+  "Sonra da pələng görənlər olub. Amma alimlərə görə, bunlar çox güman ki, bəbirlər idi.",
+  "94 il keçib. Turan pələngi indi yalnız köhnə fotolarda və poçt markalarında qalıb."
+ ],
+ "pills": [
+  "SUAL",
+  "İPUCU 1",
+  "İPUCU 2",
+  "SƏNİN CAVABIN?",
+  "CAVAB",
+  "GÖYTƏPƏ, 1932",
+  "ƏN MARAQLISI",
+  "94 İL"
+ ],
+ "photo_beats": {
+  "0": "out/2026-12-01/p1_engraving.jpg",
+  "1": "out/2026-12-01/p2_hirkan_mist.jpg",
+  "2": "out/2026-12-01/p3_hirkan_autumn.jpg",
+  "3": "out/2026-12-01/p4_stamp_cub.jpg",
+  "4": "out/2026-12-01/p5_jalilabad.jpg",
+  "5": "out/2026-12-01/p6_map.jpg",
+  "6": "out/2026-12-01/p7_leopards.jpg",
+  "7": "out/2026-12-01/p8_stamp_face.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "seed": 1,
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

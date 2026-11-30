@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "v4",
  "content_format": "quality_reset_2026-11-12",
  "format_log": {
@@ -83,7 +83,9 @@
     "https://bakuresearchinstitute.org/en/extinct-big-cat-in-azerbaijan-the-turanian-tiger/",
     "https://en.wikipedia.org/wiki/Caspian_tiger",
     "https://commons.wikimedia.org/wiki/File:Stamp_of_Azerbaijan_-_1994_-_Colnect_90469_-_Caspian_Tiger_Panthera_tigris_virgata.jpeg"
-   ]
+   ],
+   "caption_final": "Turan pələngi: Azərbaycanda son pələng hansı ildə ovlanıb? 🐅 Sənin cavabın? 👇\n\n1832, 1932, yoxsa 1992? Cavab videonun sonundadır.\n\nCavab: 1932. Bir vaxtlar Azərbaycanın cənubunda — Talış meşələrində və Lənkəran ətrafında Turan (Xəzər) pələngi yaşayırdı. XIX əsrin ortalarında Lənkəran ətrafında hər il 10–20 pələngə rast gəlinirdi. 1932-ci ildə Cəlilabad rayonunda, Göytəpə yaxınlığında bir erkək və bir dişi pələng öldürüldü — bu, ölkədə qeydə alınmış son pələng ovudur. Sonralar pələng gördüyünü deyənlər olub, amma alimlərin fikrincə, bunlar çox güman ki, bəbirlər idi. Bu gün Turan pələnginin nəsli bütün dünyada kəsilmiş sayılır.\n\n📩 Heyvanları sevən dostuna göndər 🐾\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Turan pələngi, Berlin zooparkı, təq. 1899; 1897-ci il qravürası (ictimai mülkiyyət); Hirkan Milli Parkı — Elvin Samadov (CC BY-SA 4.0); Cəlilabad — Ds02006 (ictimai mülkiyyət); xəritə — NordNordWest (CC BY-SA 3.0); Azərbaycan Poçtu, 1994 və 2005 (Wikimedia Commons)\n\n#bilirdinizmi #pələng #turanpələngi #lənkəran #azərbaycan",
+   "photos_used": "9 frames, 9 different images, no reuse: Caspian tiger Berlin zoo c.1899 (PD, 714 px tall -> sharp on its own blurred copy, hook), 1897 engraving (PD, Extantigerturanianwksciam97), Hirkan NP x2 (Elvin Samadov CC BY-SA 4.0), 1994 AZ stamp tiger+cub (PD), Cəlilabad rayonu sign (Ds02006 PD), Jalilabad District map (NordNordWest CC BY-SA 3.0 de), 2005 AZ WWF leopard stamps (PD, small -> on blur), 1994 AZ stamp tiger face (PD). Rejected: tiger_b (dead tiger), Gartenlaube plate (mixed subspecies), Hirkan well/snake shots."
   },
   {
    "n": 2,
@@ -157,5 +159,35 @@
     "https://www.wikiwand.com/en/articles/Roman_Azerbaijan"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Turan pələngi guess (static, silent, IG REEL)": 448098998
+ },
+ "tiktok": {
+  "13:00 Turan pələngi guess": 448099291
+ },
+ "youtube": {
+  "13:00 Turan pələngi guess": 448099031
+ },
+ "media": {
+  "13:00 Turan pələngi guess": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-01_1300_turan_tiger_guess_silent.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-01_1300_turan_tiger_thumb_yt.jpg",
+ "ig_type": {
+  "13:00": "REEL"
+ },
+ "pending_schedule": [],
+ "scheduled_check": "30 Nov 21:03: getScheduledPosts 1 Dec was empty, JSON had no IDs; no pending_schedule in 25–30 Nov JSONs. IG + YT accepted first try (YT with custom thumbnail); TikTok first refused 'TikTok title is required' -> re-sent with tiktokData.title, accepted (one TikTok post).",
+ "build_1300": {
+  "spec": "out/2026-12-01/1_reel_spec.json",
+  "prep": "out/2026-12-01/prep_photos.py",
+  "thumb": "out/2026-12-01/make_thumb.py",
+  "duration_s": 36.4,
+  "fps": 30,
+  "format": "guess",
+  "audio": "silent, volumedetect max -91 dB (no remux needed)",
+  "photos": "9 frames, 9 different images, no reuse: Caspian tiger Berlin zoo c.1899 (PD, 714 px tall -> sharp on its own blurred copy, hook), 1897 engraving (PD, Extantigerturanianwksciam97), Hirkan NP x2 (Elvin Samadov CC BY-SA 4.0), 1994 AZ stamp tiger+cub (PD), Cəlilabad rayonu sign (Ds02006 PD), Jalilabad District map (NordNordWest CC BY-SA 3.0 de), 2005 AZ WWF leopard stamps (PD, small -> on blur), 1994 AZ stamp tiger face (PD). Rejected: tiger_b (dead tiger), Gartenlaube plate (mixed subspecies), Hirkan well/snake shots.",
+  "hook": "number-first: '1832, 1932, 1992? AZƏRBAYCANDA SON PƏLƏNG HANSI İLDƏ OVLANIB?' (frame 0), countdown beat before the reveal",
+  "fixes": "v2: dropped 'İpucu:' prefix (pill already says İPUCU), tightened beats 5–6 (37.0 -> 36.4 s)"
+ }
 }

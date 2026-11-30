@@ -75,3 +75,4 @@
 - 2026-11-30 (planned): «Əli və Nino» 1937 Vienna, 'Kurban Said', 30+ languages / 100+ editions, author disputed (Nussimbaum vs Çəmənzəminli), 89 years (13:00 static) · Caspian level DATA: 1882 −25.2 → 1977 −29.0 → 1995 −26.6 → Jan 2026 −29.1, −2.5 m in 30 yrs, 9–18 m by 2100 model (18:30 DATA backup)
 - 2026-11-30 trend (09:10 pick for 18:30, result pending → else Caspian DATA): first-ever World Team Armwrestling Championship, Baku 28–29 Nov (Elektra Events Hall, 4 men + 1 woman per team, AZ 2 teams)
 - 2026-12-01 (planned): Turan tiger GUESS — last hunt in AZ 1932 Göytəpə, 10–20/yr around Lənkəran mid-19th c., 1994 AZ stamp (13:00 static) · Qobustan Roman inscription — Domitian 83–96 AD, L. Julius Maximus, Legio XII Fulminata, easternmost known Latin inscription, ~3 000 km from Rome (18:30 animated backup)
+- 2026-12-01 13:00: Turan (Xəzər) pələngi — Azərbaycanda son ov 1932, Göytəpə (guess)

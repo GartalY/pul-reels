@@ -57,6 +57,19 @@ something different, just go with that."
 - MYTH vs FACT test (3 NEW FORMATS, to 2 Dec): Gartal left it to Claude ("you decide that") → it stays exactly as planned; myths are chosen by how widely
   they're believed and how strong the "actually…" is — no topic restriction (AZ or world, whichever myth is strongest).
 
+## GARTAL 2026-11-30 13:39 — FULL-SCREEN PHOTOS (both brands; overrides the polaroid/framed-photo look)
+"Almost all the views we get is from the 18:30 reels with the voice. But you always use a picture frame and a picture in it.
+Why are you not using the picture for the whole size of the video frame?"
+- Every real photo fills the WHOLE 1080x1920 frame (full-bleed): crop to 9:16 around the face/subject, slow Ken-Burns zoom or
+  pan (1.00→1.12 over the shot), hard cut or quick whip to the next photo. NO polaroid frames, borders, pins, cards, tilted
+  prints, chalkboards behind small photos.
+- Landscape or small photos: crop in to fill; pick the version with the largest resolution (Wikimedia "original file").
+  Only if a photo is too small to fill without heavy blur (< ~700 px on the short side), fill the frame with a blurred,
+  darkened copy of the same photo and place the sharp photo as large as possible on top — no border, no frame.
+- A soft dark gradient at the bottom keeps the subtitle bar readable; the name of the person goes on the photo as a clean
+  lower label (no box frame). Graphics (numbers, maps, charts) come between photos or as overlays, not as frames around them.
+- The photo-story pace stays: 6–10 different photos, a new one every 1.5–3 s.
+
 ## VIEWER FEEDBACK 2026-11-24 (via Gartal) — READABLE CAPTIONS, SLOWER VOICE (both brands; AZ voice especially)
 A viewer: "Put the text on one line, like subtitles, so people can read it. He talks fast and the text pops up here and
 there — I had to watch it 3 times. Make it a bit slower, not so fast." Rules:

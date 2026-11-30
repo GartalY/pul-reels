@@ -1045,3 +1045,7 @@ search_wv1129_w8.json https://commons.wikimedia.org/w/api.php?action=query&forma
 search_1201_tiger.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Caspian%20tiger
 search_1201_tiger2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Panthera%20tigris%20virgata
 search_1201_roman.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Gobustan%20Roman%20inscription
+2026-12-01_1_tiger_a.jpg https://upload.wikimedia.org/wikipedia/commons/8/87/Caspian_tiger.JPG
+2026-12-01_1_tiger_b.jpg https://upload.wikimedia.org/wikipedia/commons/8/89/Caspian_tiger%2C_north_iran.jpg
+2026-12-01_1_tiger_stamp.jpg https://upload.wikimedia.org/wikipedia/commons/7/79/Stamp_of_Azerbaijan_-_1994_-_Colnect_90469_-_Caspian_Tiger_Panthera_tigris_virgata.jpeg
+2026-12-01_2_roman_inscr.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Qobustan_inscription.jpg/1920px-Qobustan_inscription.jpg

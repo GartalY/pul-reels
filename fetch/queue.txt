@@ -1057,3 +1057,9 @@ search_r1130_shallow.json https://commons.wikimedia.org/w/api.php?action=query&f
 search_r1130_aktau.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Caspian%20Sea%20coast%20Kazakhstan
 search_r1130_dry.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Caspian%20Sea%20drying
 search_r1130_sumgait.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Caspian%20Sea%20beach%20Azerbaijan
+2026-11-30_r_vv_delta.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Volga-river-delta-terra-modis-2010-07-17-750-UTC.jpg/1920px-Volga-river-delta-terra-modis-2010-07-17-750-UTC.jpg
+2026-11-30_r_vv_volga.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Astrakhan_Volga_River_P5101027_2200.jpg/1920px-Astrakhan_Volga_River_P5101027_2200.jpg
+2026-11-30_r_vv_volga2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Astrakhan_Volga_River_P5101175_2200.jpg/1920px-Astrakhan_Volga_River_P5101175_2200.jpg
+2026-11-30_r_vv_grounded.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Grounded_in_the_Caspian_Sea.jpg/1920px-Grounded_in_the_Caspian_Sea.jpg
+2026-11-30_r_vv_beach.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Caspian_Sea_Beach%2C_Azerbaijan.jpg/1920px-Caspian_Sea_Beach%2C_Azerbaijan.jpg
+2026-11-30_r_vv_xezer.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Xezer_denizi.jpg/1920px-Xezer_denizi.jpg

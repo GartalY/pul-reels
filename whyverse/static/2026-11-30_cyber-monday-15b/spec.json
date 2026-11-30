@@ -1,0 +1,21 @@
+{
+  "hook": "$15B",
+  "hook_sub": "expected to be spent online in ONE day: Cyber Monday",
+  "beats": [
+    "Adobe expects Cyber Monday online sales to top $15 billion for the first time ever.",
+    "That's about $174,000 every second, for 24 hours straight.",
+    "And Black Friday already set a record: $13.1 billion spent online in the US."
+  ],
+  "credit": "Source: Adobe via AP, 29 Nov 2026 \u00b7 Photo: rupixen/Unsplash",
+  "cta": "Send this to the friend with a full cart",
+  "seed": 30,
+  "cy": 0.5,
+  "preview_at": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13.5
+  ]
+}

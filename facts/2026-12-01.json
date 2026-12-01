@@ -288,5 +288,33 @@
    }
   ],
   "photo_todo": "15:23: add 2–4 Baku photos from the 30 Nov visit/INMerge stage (APA/Trend/Azernews press photos allowed per REAL PHOTOS, credit, ≤ 3 s, no watermark) + Baku Convention Center (Commons) to reach 6–10."
+ },
+ "reel_1830": {
+  "topic": "Mariya Şarapova Bakıda (INMerge 2026, 30 noy–1 dek): Supergoop günəş kremi şirkətinə 5 işçisi olanda (2014) investisiya qoyub; onun sözlərinə görə şirkət 750 milyon dollardan baha satılıb (Blackstone Growth əksər payı aldı, 20 dek 2021).",
+  "format": "trend",
+  "picked_at": "14:48–15:05 Baku 1 Dec (2nd trend check, 14:47 task). No TOPIC OVERRIDE for 1 Dec; Tue = no 18:30 format override. Kept the 09:10 pick (Sharapova, tiebreak rule 2). Runner-up 1 still unconfirmed: IFA World TEAM Armwrestling Champs Baku 27–29 Nov 2026 (armsportfederation invitation) — no 2026 result article found; report.az 'Azerbaijan wins…' is dated 3 Nov 2025; armsport.sk 2026 PDF = WAF worlds in New Delhi (other event). New AZ headlines 1 Dec (apa.az): Bayramov–Rubio meeting (foreign policy → skipped, neighbour/peace-process risk), NATO rear-admiral visit, mine stats (conflict) — none beats it. Not football → no TikTok swap; not sports/space quota.",
+  "tiebreak": true,
+  "tiktok_swap": false,
+  "sources": [
+   "https://apa.az/entrepreneurship/mariya-sarapova-investisiya-etdiyim-sirket-750-milyon-dollardan-baha-satildi-1018301",
+   "https://en.apa.az/entrepreneurship/entrepreneur-company-i-invested-in-was-sold-for-more-than-750-million-539295",
+   "https://www.idman.biz/en/news/tennis/169318",
+   "https://www.trend.az/azerbaijan/4246119.html",
+   "https://www.blackstone.com/news/press/blackstone-growth-bxg-announces-majority-investment-in-supergoop-category-creator-in-spf-innovation-and-everyday-sun-protection/",
+   "https://www.prnewswire.com/news-releases/supergoop-announces-investment-partnership-with-international-tennis-sensation-and-modern-day-entrepreneur-maria-sharapova-256341341.html"
+  ],
+  "fact_check": "In Baku at INMerge: APA AZ+EN, idman.biz, trend.az. 5 employees + 'only sunscreen I used while playing' + 'sold for more than $750M': APA AZ + APA EN + idman.biz (her words → 'onun sözlərinə görə'). Deal: Blackstone press release (majority stake, Dec 2021) + PR Newswire 2014 partnership.",
+  "context_check": "$750M = her claim, majority stake not 100% → voiced as 'onun sözlərinə görə'; no '15 il'; brand name Supergoop on screen/caption only (not voiced); no praise words; 2016 ban not part of story.",
+  "hooks": [
+   "Beş işçidən yeddi yüz əlli milyona!",
+   "Yeddi yüz əlli milyon dollar — bir günəş kremindən!",
+   "Beş «Böyük Dəbilqə» qazandı, amma ən böyük qələbəsi kortda deyil.",
+   "Şarapovanın ən uğurlu «servisi»: cəmi beş işçi, sonra milyonlar.",
+   "On yeddi yaşında Uimbldon, indi Bakıda biznes dərsi."
+  ],
+  "hook_pick": "Beş işçidən yeddi yüz əlli milyona! — number contrast 5 → 750 M + emotion (exclamation), name + Bakı in sentence 2.",
+  "voice_text": "Beş işçidən yeddi yüz əlli milyona! Tennis ulduzu Mariya Şarapova bunu Bakıda danışdı. Kortda həmişə eyni günəş kremindən istifadə edirdi. Həmin kremin şirkətinə pul qoyanda, orada cəmi beş nəfər işləyirdi. Onun sözlərinə görə, şirkət yeddi yüz əlli milyon dollardan çox qiymətə satıldı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 50,
+  "voice": "pending"
  }
 }

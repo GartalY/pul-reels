@@ -1,0 +1,35 @@
+{
+ "hook": "76,7 MİLYON TAMAŞAÇI\n«BRİLYANT ƏL»İN «İSTANBULU» ƏSLİNDƏ BAKIDIR",
+ "beats": [
+  "1969-cu ildə SSRİ-də ən çox baxılan film Leonid Qaydayın «Brilyant əl» komediyası oldu — 76,7 milyon tamaşaçı.",
+  "Baş rolda Yuri Nikulin. Filmdə hadisələr xaricdə, İstanbulda keçir.",
+  "Amma o «İstanbul» küçələri əslində Bakının İçərişəhəridir. Çəkilişlər 1968-ci ilin payızında olub.",
+  "Məşhur «Çort poberi!» səhnəsi Kiçik Qala küçəsi, 8 ünvanında çəkilib. Sonra orada «Brilyant əl» kafesi açılıb.",
+  "Səhnə üçün banan tapılmayıb — onun əvəzinə qarpız qabığından istifadə olunub.",
+  "«Amfibiya adamı» (1962) filmində isə Bakı Buenos-Ayresi «oynayıb».",
+  "İki film ilk nümayişdə 140 milyondan çox tamaşaçı toplayıb. Hamı «xaricə» baxırdı — əslində Bakını görürdü."
+ ],
+ "pills": [
+  "LEONİD QAYDAY, 1969",
+  "YURİ NİKULİN",
+  "İÇƏRİŞƏHƏR",
+  "KİÇİK QALA, 8",
+  "ƏN MARAQLISI",
+  "FƏVVARƏLƏR MEYDANI",
+  "140 MİLYON+"
+ ],
+ "photo_beats": {
+  "0": "out/2026-12-02/p1_gaidai.jpg",
+  "1": "out/2026-12-02/p2_nikulin.jpg",
+  "2": "out/2026-12-02/p3_icheri.jpg",
+  "3": "out/2026-12-02/p4_kq8.jpg",
+  "4": "out/2026-12-02/p5_kq16.jpg",
+  "5": "out/2026-12-02/p6_fountains.jpg",
+  "6": "out/2026-12-02/p7_kq14.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "seed": 2,
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

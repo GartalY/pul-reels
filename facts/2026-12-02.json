@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "v4",
  "content_format": "quality_reset_2026-11-12",
  "format_log": {
@@ -155,5 +155,34 @@
     "https://en.wikipedia.org/wiki/Jalil_Mammadguluzadeh"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Brilyant əl / Bakı (static, silent, IG REEL)": 449736991
+ },
+ "tiktok": {
+  "13:00 Brilyant əl / Bakı": 449737025
+ },
+ "youtube": {
+  "13:00 Brilyant əl / Bakı": 449737117
+ },
+ "media": {
+  "13:00 Brilyant əl / Bakı": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-02_1300_brilyant_el_baku_silent.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-02_1300_brilyant_el_thumb_yt.jpg",
+ "ig_type": {
+  "13:00": "REEL (trial reels suspended)"
+ },
+ "scheduled_check": "1 Dec 20:57: getScheduledPosts 2 Dec was empty, JSON had no IDs; no pending_schedule in 20 Nov–2 Dec JSONs. IG, TikTok (with tiktokData.title) and YT (with custom thumbnail) all accepted first try.",
+ "build_1300": {
+  "spec": "out/2026-12-02/1_reel_spec.json",
+  "prep": "out/2026-12-02/prep_photos.py",
+  "thumb": "out/2026-12-02/make_thumb.py",
+  "duration_s": 35.5,
+  "fps": 30,
+  "format": "fact",
+  "audio": "silent, volumedetect max -91 dB (no remux needed)",
+  "photos": "8 frames, 8 different images, full-bleed, no reuse: Kiçik Qala street + fortress wall (Interfase CC BY-SA 3.0, hook), Leonid Gaidai 1974 (N. Gnisyuk / Glavarkhiv Moskvy CC BY 4.0), Yuri Nikulin 1960s (Glavarkhiv Moskvy CC BY 4.0), İçərişəhər street (Farxad2003 CC BY-SA 4.0), Kiçik Qala 8 with the 'Briliant əl kafesi / Чёрт побери' signs (AlixSaz CC BY-SA 4.0), Kiçik Qala 16 (Ludvig14 CC BY-SA 4.0), Fountains Square (Bernard Gagnon CC BY 4.0), Kiçik Qala 14 (Interfase CC BY-SA 4.0). Rejected: kichikgala_a / kq_wall (ruined arcade, not the film street), Gaidai 2023 postcard (postal stationery, busy), Fountains frog sculpture.",
+  "notes": "Photo check: the 'pharmacy' Commons file actually shows today's 'Briliant əl kafesi' sign + 'Чёрт побери' at No. 8 (not the film's Apoteke sign) → beat says the scene was filmed at Kiçik Qala 8 and a «Brilyant əl» cafe opened there later. Beats rewritten shorter (7 beats, ≤ 16 words) + Nikulin added as the face; v2 fixed 'yerinə yerə' → 'əvəzinə ... istifadə olunub'.",
+  "hook": "number-first: '76,7 MİLYON TAMAŞAÇI / «BRİLYANT ƏL»İN «İSTANBULU» ƏSLİNDƏ BAKIDIR' (frame 0)"
+ }
 }

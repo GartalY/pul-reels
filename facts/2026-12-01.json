@@ -315,6 +315,14 @@
   "hook_pick": "Beş işçidən yeddi yüz əlli milyona! — number contrast 5 → 750 M + emotion (exclamation), name + Bakı in sentence 2.",
   "voice_text": "Beş işçidən yeddi yüz əlli milyona! Tennis ulduzu Mariya Şarapova bunu Bakıda danışdı. Kortda həmişə eyni günəş kremindən istifadə edirdi. Həmin kremin şirkətinə pul qoyanda, orada cəmi beş nəfər işləyirdi. Onun sözlərinə görə, şirkət yeddi yüz əlli milyon dollardan çox qiymətə satıldı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 50,
-  "voice": "pending"
+  "voice": "arif",
+  "arif_mp3": "reels/arif/2026-12-01_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-01_1830_raw.mp3",
+  "arif_credits": 332,
+  "arif_duration_s": 24.29,
+  "arif_raw_duration_s": 22.32,
+  "arif_generated": "1 Dec ~15:00 Baku, first attempt, eleven_v4, voice ZQJv3hwvRAIC7fvWZ1Qr (Arif), generations_count 1; slowed atempo=0.92",
+  "elevenlabs_flow": "XNE4eVuHlfjIvr4hYnoA",
+  "elevenlabs_generation": "9A0dCaY8Q8Td5xxbZyRv"
  }
 }

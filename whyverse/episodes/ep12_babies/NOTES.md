@@ -1,6 +1,6 @@
 # Ep12 — Why Is the World Having Fewer Babies? — NOTES
 
-status: DONE — scheduled Tue 1 Dec 2026 19:00 London / 23:00 Baku (YouTube long video, Metricool 448572998); cut Short YouTube/Instagram/TikTok Wed 2 Dec
+status: DONE — PUBLISHED Tue 1 Dec 2026 19:00 London / 23:00 Baku (https://www.youtube.com/watch?v=h7-z_EqvCww, Metricool 448572998; thumbnail + .srt sent to Gartal 19:15 London); cut Short YouTube/Instagram/TikTok Wed 2 Dec
 23:00 London / Thu 3 Dec 03:00 Baku — Metricool YT 448573154 (with thumb_yt) / IG 448573318 / TT 448573335 (see ../../posts.json, PUBLISH.md)
 
 - **Timing:** the run started Mon 30 Nov 20:24 London (Tue 1 Dec 00:24 Baku; VM clock checked against the pypi.org / npm HTTP Date header). Baku "today" =

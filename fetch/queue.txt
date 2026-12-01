@@ -1152,3 +1152,12 @@ search_es1130_moncloa.json https://commons.wikimedia.org/w/api.php?action=query&
 2026-12-01_az_sunscreen.jpg https://images.unsplash.com/photo-1738721796993-5f42d9315689?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
 2026-12-01_az_baku.jpg https://images.unsplash.com/photo-1596306499300-0b7b1689b9f6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
 2026-12-01_az_sunscreen2.jpg https://images.unsplash.com/photo-1623143445418-40c192fa3d11?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+wv1201_s_bazaar.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Tehran%20Grand%20Bazaar
+wv1201_s_rial.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Iranian%20rial%20banknote
+wv1201_s_azadi.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Azadi%20Tower
+wv1201_s_exch.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=currency%20exchange%20Tehran
+wv1201_s_ferdowsi.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Ferdowsi%20street%20Tehran
+wv1201_s_milad.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Tehran%20skyline%20Milad
+wv1201_s_money.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Iran%20rial%20money
+wv1201_s_dollar.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=United%20States%20one-dollar%20bill
+wv1201_s_shop.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Tehran%20shop%20market

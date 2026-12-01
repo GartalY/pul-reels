@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-02",
+ "status": "planned",
+ "format": "v4",
+ "content_format": "quality_reset_2026-11-12",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (else facts[1] fact/animated)"
+ },
+ "planned_note": "Planned in the 2026-12-01 09:10 run. Wed 2 Dec = no format-test slot (3 NEW FORMATS table has Mon/Tue/Thu/Fri; test ends today). 13:00 static facts[0] = «Brilyant əl» (1969, 76,7 mln tamaşaçı) — the 'Istanbul' streets were Baku's İçərişəhər; with «Amfibiya adamı» (1962, 65,5 mln) = 140+ mln tickets for Baku streets. Real CC photo of the pharmacy 'CHICANUC' on Kiçik Qala. 18:30 = Arif animated trend from the 2 Dec 09:10 pick; backup facts[1] = «Molla Nəsrəddin» 1906 (8 pages, half drawings, read 'from Morocco to India', 120th year) with PD covers. Categories: cinema/culture (facts[0]) + history/press (facts[1]); both AZ; neither sports nor space. No carousels/quizzes/stories.",
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Kino / Bakı",
+   "subject": "«Бриллиантовая рука» / «Brilyant əl» (1969, dir. Leonid Gaidai, Mosfilm): 76.7 million viewers — No.1 film of 1969 in the USSR, 3rd among domestic films in first-run admissions (Wikipedia 'List of Soviet films of the year by ticket sales' via mirrors; culture.ru: 76,7 mln in its first year; Fontanka 31 Aug 2025: best-selling Soviet comedy). The 'foreign city' (Istanbul) scenes were filmed in Baku's Old City (İçərişəhər), Kiçik Qala (Malaya Krepostnaya) street along the west wall, autumn 1968 (lenta.ru 3 Aug 2021; news.ru 30 Jul 2023; azerbaijan.travel). The 'Чёрт побери!' fall is outside a pharmacy with the sign 'Apoteke Chikanuk' (news.ru: Kiçik Qala 8; Commons photo 'Pharmacy CHICANUC'); a watermelon rind replaced the banana (news.ru + lenta.ru). «Человек-амфибия» / «Amfibiya adamı» (1962) was also shot in Baku (Old City, Nizami St., Fountains Square) with Baku standing in for Buenos Aires (azerbaijan.travel, news.ru); 65.5 mln viewers in first run, top DOMESTIC film of 1962 (not No.1 overall — The Magnificent Seven had 67 mln). Sum 76.7 + 65.5 = 142.2 mln. Single-source / NOT in text: 'Gaidai chose Baku after seeing Amphibian Man' (news.ru only), origin of 'Цигель, цигель, ай-лю-лю' (two different legends), the pharmacy being a café today (lenta 2021 only).",
+   "title": "«Brilyant əl»in İstanbulu — Bakı",
+   "text": "76,7 milyon tamaşaçı: «Brilyant əl» filmindəki «İstanbul» küçələri əslində Bakının İçərişəhəridir.",
+   "reel_hook": "76,7 MİLYON TAMAŞAÇI: «BRİLYANT ƏL»İN «İSTANBULU» ƏSLİNDƏ BAKIDIR",
+   "hook_options": [
+    "76,7 MİLYON TAMAŞAÇI: «BRİLYANT ƏL»İN «İSTANBULU» ƏSLİNDƏ BAKIDIR",
+    "142 MİLYON BİLET: SSRİ-NİN ƏN MƏŞHUR «XARİCİ» ŞƏHƏRİ BAKI İDİ",
+    "«ÇORT POBERİ!» — BU SƏHNƏ BAKIDA, KİÇİK QALA KÜÇƏSİNDƏ ÇƏKİLİB",
+    "İSTANBUL DA, BUENOS-AYRES DƏ — BAKI: 2 MƏŞHUR FİLMİN SİRRİ",
+    "1969-UN 1 NÖMRƏLİ FİLMİ BAKI KÜÇƏLƏRİNDƏ ÇƏKİLİB"
+   ],
+   "hook_pick_reason": "The biggest verified number first + the film name + the surprise (Istanbul = Baku) in frame 0; the 142-million sum is the payoff.",
+   "reel_beats": [
+    "1969-cu ildə SSRİ-də ən çox baxılan film «Brilyant əl» oldu — 76,7 milyon tamaşaçı.",
+    "Filmdə hadisələr xaricdə, İstanbulda keçir. Amma o küçələr Bakının İçərişəhəridir — çəkilişlər 1968-ci ilin payızında Kiçik Qala küçəsində aparılıb.",
+    "Məşhur «Çort poberi!» səhnəsi də burada, üzərində «Apoteke Chikanuk» yazılmış aptekin qarşısında çəkilib. Banan tapılmadığı üçün qarpız qabığından istifadə olunub.",
+    "Bakı başqa bir məşhur filmdə də «xarici» şəhəri oynayıb: «Amfibiya adamı»nda (1962) Buenos-Ayres əslində Bakıdır."
+   ],
+   "payoff": "İki film birlikdə ilk nümayişdə 140 milyondan çox tamaşaçı toplayıb — yəni milyonlarla insan «xaricə» baxdığını düşünüb, əslində isə Bakını görüb.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Bu filmi sevən dostuna göndər 🎬",
+   "caption": "«Brilyant əl»in «İstanbulu» əslində Bakıdır 🎬 İçərişəhər, Kiçik Qala küçəsi\n\n1969-cu ildə SSRİ-də ən çox baxılan film Leonid Qaydayın «Brilyant əl» komediyası oldu — 76,7 milyon tamaşaçı. Filmdəki «xarici şəhər» səhnələri 1968-ci ilin payızında Bakının İçərişəhərində, Kiçik Qala küçəsində çəkilib. Məşhur «Çort poberi!» səhnəsi «Apoteke Chikanuk» yazılı aptekin qarşısındadır. «Amfibiya adamı» (1962) filmində isə Bakı Buenos-Ayresi «oynayıb».\n\n📩 Bu filmi sevən dostuna göndər 🎬\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: AlixSaz (CC BY-SA 4.0), Interfase (CC BY-SA 3.0) / Wikimedia Commons\n\n#bilirdinizmi #brilyantəl #içərişəhər #bakı #azərbaycan",
+   "first_comment": "Bu filmə neçə dəfə baxmısan? Bakını tanımışdın? 👇",
+   "youtube_title": "«Brilyant əl»in İstanbulu əslində Bakıdır — İçərişəhər, Kiçik Qala #shorts",
+   "photo": {
+    "path": "fetch/img/2026-12-02_1_pharmacy.jpg",
+    "credit": "Foto: AlixSaz / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Pharmacy_%22CHICANUC%22.jpg",
+    "size": [
+     1920,
+     1274
+    ],
+    "cy": 0.45,
+    "full": false,
+    "checked": "1 Dec 09:30: looked — İçərişəhər street, stone house with arched door, the blue 'Apoteke Chikanuk' sign on the wall; no watermark. Landscape → crop to 9:16 around door + sign.",
+    "alt": [
+     {
+      "path": "fetch/img/2026-12-02_1_kichikgala_b.jpg",
+      "credit": "Foto: Interfase / Wikimedia Commons (CC BY-SA 3.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Kichig_Gala_street_in_Ichery_Sheher.jpg",
+      "note": "Kiçik Qala street with the fortress wall — clean, good for beat 2"
+     },
+     {
+      "path": "fetch/img/2026-12-02_1_kichikgala_c.jpg",
+      "credit": "Foto: Ludvig14 / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Baku_KichikGalaStreet16_004_8174.jpg"
+     },
+     {
+      "path": "fetch/img/2026-12-02_1_icheri.jpg",
+      "credit": "Foto: A.Aida88 / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:A_street_in_Icherisheher.jpg"
+     }
+    ],
+    "rejected": "2026-12-02_1_kichikgala_a.jpg = a ruined arcade (not the film street). No film stills (Mosfilm copyright) — use streets only."
+   },
+   "context_check": "(1) 76,7 mln = first-run admissions; No.1 of 1969 ✓. (2) Amphibian Man = top DOMESTIC film of 1962, NOT No.1 overall → never say 'ən çox baxılan' for it. (3) 'Istanbul' = the film's setting per azerbaijan.travel + news.ru; the film itself never names the city on screen clearly ('a foreign city / Istanbul' — safe wording 'xaricdə, İstanbulda'). (4) Nikulin's own fall isn't shown (news.ru) — the text says 'səhnə', not 'Nikulin yıxıldı'. (5) 140+ mln is our sum of two first-run figures.",
+   "language_check": "«Brilyant əl» (AZ title in common use), Leonid Qayday, İçərişəhər, Kiçik Qala, «Çort poberi!» (Russian line in AZ transliteration, in quotes), aptek, qarpız qabığı, Buenos-Ayres. nbsp in 76,7 milyon.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Soviet_films_of_the_year_by_ticket_sales",
+    "https://culture.ru/s/vopros/samyy-populyarnyy-sovetskiy-film",
+    "https://www.fontanka.ru/2025/08/31/76006480/",
+    "https://lenta.ru/articles/2021/08/03/azerbaidzhan/",
+    "https://news.ru/cis/padal-ne-nikulin-chto-sejchas-na-meste-semok-brilliantovoj-ruki-v-baku",
+    "https://azerbaijan.travel/take-a-walking-tour-of-soviet-films-shot-in-baku"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "Tarix / Mətbuat",
+   "subject": "«Molla Nəsrəddin» satirical weekly: first issue 7 April 1906, Tiflis (Azernews 7 Apr 2026 '120 years'; Iranica; report.az 115-il piece). Editor-in-chief Cəlil Məmmədquluzadə (1906–1931). Eight pages, roughly half illustrations (Wikipedia; NYRB 18 Sep 2012). Cartoonists Oskar Şmerlinq, İosif Rotter (+ Əzim Əzimzadə). Founder's memoir (report.az): first issue 1 000 copies, about half sold in Tiflis by noon. Read 'from Morocco to India' (Wikipedia body + NYRB). Banned in Persia but smuggled in inside cloth bales (Iranica). Tiflis 1906–1917 (340 issues: Azernews, Iranica, Azernews 93757), Tabriz 1921 (8 issues), Baku from 1922; closed 1931 (Azernews, Iranica; Wikipedia lead says 1933 → avoid the end year in voice, say 'təxminən 25 il'). Total issue count disputed (≈400 vs ≈748) → NOT used. Avoid: religion/clergy satire details and the 1931 'Allahsız' rename (RUNBOOK T: skip religion).",
+   "title": "«Molla Nəsrəddin» — Mərakeşdən Hindistana",
+   "reel_hook": "8 SƏHİFƏ, 120 İL: MƏRAKEŞDƏN HİNDİSTANA OXUNAN AZƏRBAYCAN JURNALI",
+   "hook_options": [
+    "8 SƏHİFƏ, 120 İL: MƏRAKEŞDƏN HİNDİSTANA OXUNAN AZƏRBAYCAN JURNALI",
+    "1 000 NÜSXƏ — GÜNORTAYA YARISI SATILDI: «MOLLA NƏSRƏDDİN» 1906",
+    "QADAĞAN EDİLDİ, PARÇA TAYLARINDA GİZLİ APARILDI: «MOLLA NƏSRƏDDİN»",
+    "SƏHİFƏLƏRİNİN YARISI ŞƏKİL İDİ: 120 İLLİK «MOLLA NƏSRƏDDİN»",
+    "MƏRAKEŞDƏN HİNDİSTANA: 1906-NIN ƏN MƏŞHUR JURNALI TİFLİSDƏ ÇIXIRDI"
+   ],
+   "hook_pick_reason": "Two numbers + the huge reach (Morocco → India) + the name; the smuggling-in-cloth twist and 1 000 copies by noon are mid-reel retention beats.",
+   "reel_beats": [
+    "7 aprel 1906-cı il, Tiflis. Cəlil Məmmədquluzadə yeni bir jurnalın ilk sayını çıxarır: «Molla Nəsrəddin».",
+    "Cəmi 8 səhifə, yarısı karikatura. Rəssamlar Oskar Şmerlinq və İosif Rotter idi — oxuya bilməyənlər də şəkillərdən hər şeyi anlayırdı.",
+    "İlk say 1 000 nüsxə çap olundu. Redaktorun xatirəsinə görə, günortaya qədər yarısı Tiflisdə satılmışdı.",
+    "Jurnal İranda qadağan olundu, amma parça taylarının içində gizlicə aparılırdı."
+   ],
+   "payoff": "Təxminən 25 il çıxan bu jurnal Mərakeşdən Hindistana qədər oxunurdu. 2026-cı ildə «Molla Nəsrəddin»in 120 yaşı tamam oldu.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Tarixi sevən dostuna göndər 📜",
+   "caption": "«Molla Nəsrəddin»: Mərakeşdən Hindistana oxunan Azərbaycan jurnalı 📜\n\n7 aprel 1906-cı ildə Tiflisdə Cəlil Məmmədquluzadə «Molla Nəsrəddin»in ilk sayını çıxardı. Cəmi 8 səhifə idi, yarısı Oskar Şmerlinq və İosif Rotterin karikaturaları. İlk say 1 000 nüsxə çap olundu — redaktorun xatirəsinə görə, günortaya qədər yarısı satılmışdı. İranda qadağan edilsə də, parça taylarının içində gizlicə aparılırdı. Bu il jurnalın 120 yaşı tamam oldu.\n\n📩 Tarixi sevən dostuna göndər 📜\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: «Molla Nəsrəddin», 1906 və 1910 (ictimai mülkiyyət) / Wikimedia Commons\n\n#bilirdinizmi #mollanəsrəddin #cəlilməmmədquluzadə #tarix #azərbaycan",
+   "first_comment": "«Molla Nəsrəddin»dən hansı karikaturanı xatırlayırsan? 👇",
+   "youtube_title": "«Molla Nəsrəddin» 1906: Mərakeşdən Hindistana oxunan Azərbaycan jurnalı #shorts",
+   "photos": [
+    {
+     "path": "fetch/img/2026-12-02_2_mn_first.jpg",
+     "credit": "«Molla Nəsrəddin» №1, 7 aprel 1906, rəssam O. Şmerlinq / Wikimedia Commons (CC BY-SA 4.0 scan)",
+     "source": "https://commons.wikimedia.org/wiki/File:The_first_issue_of_Molla_Nasreddin_(1906).jpg",
+     "checked": "1 Dec 09:30: cover №1 with date line, clean, no watermark. Note: cover cartoon shows a molla figure → crop to the masthead + №1 + date for frame 0 (avoid making religion the visual topic)."
+    },
+    {
+     "path": "fetch/img/2026-12-02_2_mn_1906no2.jpg",
+     "credit": "«Molla Nəsrəddin» №2, 1906 (ictimai mülkiyyət) / Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Molla_Nasreddin,_1906,_No._02,_p._01.jpg"
+    },
+    {
+     "path": "fetch/img/2026-12-02_2_mn_1910no6.jpg",
+     "credit": "«Molla Nəsrəddin» №6, 7 fevral 1910 (ictimai mülkiyyət) / Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Molla_Nasreddin,_1910,_No._06,_p._01.jpg",
+     "note": "comet + Earth cartoon, colourful — great for the 'Morocco to India' map beat"
+    }
+   ],
+   "photo_todo": "15:23 task (if backup is used): add Cəlil Məmmədquluzadə portrait (PD) + Tiflis 1900s view (PD) from Commons to reach 6+ different images.",
+   "visual_ideas": [
+    "Frame 0: full-bleed 1906 №1 masthead, '8 SƏHİFƏ' and '120 İL' counters",
+    "Page-flip 1→8, every 2nd page turns into a cartoon (half = drawings)",
+    "Print press counter 0 → 1 000, then clock to 12:00 and 500 'sold' stamp",
+    "Map from Morocco to India filling with ink dots",
+    "Cloth bale opens → magazine slides out (twist)",
+    "Progress counter 0/4 in a corner"
+   ],
+   "context_check": "(1) 'Morocco to India' = reach claim in Wikipedia body + NYRB (Wikipedia lead says 'East Asia') → use India. (2) 1 000 copies / half by noon = the editor's own memoir via report.az → 'redaktorun xatirəsinə görə'. (3) End year differs (1930/1931/1933) → voice says 'təxminən 25 il'. (4) Smuggling in cloth bales = Iranica (single but authoritative) → keep, it's the twist. (5) No religion angle.",
+   "language_check": "Cəlil Məmmədquluzadə, Oskar Şmerlinq, İosif Rotter, Tiflis, nüsxə, parça tayları, karikatura. 'Mərakeşdən Hindistana qədər'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Molla_Nasraddin_(magazine)",
+    "https://www.nybooks.com/online/2012/09/18/when-satire-conquered-iran-molla-nasreddin/",
+    "https://www.iranicaonline.org/articles/molla-nasreddin-ii-political-and-social-weekly",
+    "https://www.azernews.az/culture/256708.html",
+    "https://report.az/media-xeber/molla-nesreddin-in-ilk-sayinin-capindan-115-il-otur",
+    "https://en.wikipedia.org/wiki/Jalil_Mammadguluzadeh"
+   ]
+  }
+ ]
+}

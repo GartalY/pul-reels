@@ -5,7 +5,7 @@
  "content_format": "quality_reset_2026-11-12",
  "format_log": {
   "13:00": "guess",
-  "18:30": "trend (else facts[1] fact/animated)"
+  "18:30": "trend (09:10 pick: Sharapova at INMerge Baku; else facts[1])"
  },
  "planned_note": "Planned in the 2026-11-30 09:10 run. Tue 1 Dec = 13:00 GUESS THE ANSWER (static photo, 3 NEW FORMATS test to 2 Dec): facts[0] Caspian/Turan tiger — 'son pələng hansı ildə?' 1832/1932/1992 → 1932 Göytəpə (PD Berlin Zoo c.1899 photo + AZ 1994 stamp; no voice, silent track, IG normal REEL). 18:30 = animated Arif reel: the 1 Dec 09:10 trend pick; backup facts[1] = Roman centurion's Latin inscription in Qobustan (easternmost known Latin inscription, Domitian 83–96 AD, real CC BY-SA photo). Categories: animals/nature (facts[0]) + history/mystery (facts[1]) — both AZ (MANDATE DECISION 2026-11-11); neither sports nor space. No carousels/quizzes/stories.",
  "facts": [
@@ -189,5 +189,104 @@
   "photos": "9 frames, 9 different images, no reuse: Caspian tiger Berlin zoo c.1899 (PD, 714 px tall -> sharp on its own blurred copy, hook), 1897 engraving (PD, Extantigerturanianwksciam97), Hirkan NP x2 (Elvin Samadov CC BY-SA 4.0), 1994 AZ stamp tiger+cub (PD), Cəlilabad rayonu sign (Ds02006 PD), Jalilabad District map (NordNordWest CC BY-SA 3.0 de), 2005 AZ WWF leopard stamps (PD, small -> on blur), 1994 AZ stamp tiger face (PD). Rejected: tiger_b (dead tiger), Gartenlaube plate (mixed subspecies), Hirkan well/snake shots.",
   "hook": "number-first: '1832, 1932, 1992? AZƏRBAYCANDA SON PƏLƏNG HANSI İLDƏ OVLANIB?' (frame 0), countdown beat before the reveal",
   "fixes": "v2: dropped 'İpucu:' prefix (pill already says İPUCU), tightened beats 5–6 (37.0 -> 36.4 s)"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Məşhurlar / Biznes / Bakı",
+  "picked_at": "09:15–10:30 Baku 1 Dec (1st trend check)",
+  "rule_note": "Tue 1 Dec: 18:30 = normal trend day (no format override). No big AZ sports win in the last 48 h (armwrestling team worlds result still unconfirmed). Lachin anniversary = conflict topic → excluded (AZ POLITICS RULE). Biggest fresh story with a big NAME + Azerbaijan inside it: Maria Sharapova speaking in Baku at INMerge 2026 (30 Nov–1 Dec) — tie-break rule 2 (GARTAL 2026-11-29) favours the big named event. Not football → no TikTok swap. Counts as neither sports nor space (business/celebrity), though tennis is mentioned.",
+  "tiebreak": true,
+  "subject": "Maria Sharapova (5 Grand Slam singles titles, career Grand Slam, Hall of Fame 2025) came to Baku ('Next stop Baku' post, 30 Nov) as a speaker of the INMerge Innovation Summit 2026, Baku Convention Center, 30 Nov–1 Dec, organised by PASHA Holding (annual since 2021). In her talk (APA 30 Nov 11:23 AZ / 11:36 EN): she invested in sunscreen maker Supergoop when it had 5 employees; 'It was the only sunscreen I used while playing tennis'; 'A few years ago, the company was sold to Blackstone for more than $750 million'; 'my first real and very positive investment experience'; trained 13–15 years before major-tournament courts. idman.biz 30 Nov 13:43: Nike story — after winning Wimbledon at 17 she went to Portland to renegotiate; her father: even if she didn't understand all the terms, she needed to be in that room. Independent check: PR Newswire / Tennis Now April 2014 = Sharapova's investment partnership with Supergoop announced; Blackstone Growth bought a MAJORITY stake on 20 Dec 2021 (Blackstone press release, Bloomberg, Retail Dive) — valuation reported ~$700–750 M (Bloomberg/PE Wire). Other 2026 speakers announced: Mo Gawdat (ex-Google X CBO), Joel Mokyr (Nobel economics 2025), Greg Hoffman (ex-Nike CMO); 1 300+ startup applications from 94 countries, 120 startups selected, 200+ speakers (Trend 13 Nov). Leyla Əliyeva attended (APA 30 Nov 22:11).",
+  "context_check": "(1) '$750 M' is HER words → voice 'dedi' / 'onun sözlərinə görə'; it was a MAJORITY stake (Dec 2021), not 100 % → say 'şirkətin əksər payı … satıldı' on screen, or quote her. (2) She said 'more than 15 years ago' but the documented deal is April 2014 → never say '15 il'; say '2014-cü ildə' (PR Newswire) or 'şirkətdə cəmi 5 işçi olanda'. (3) 2016 doping ban (meldonium) exists — not part of this story; no praise words of our own ('əfsanə' only as 'tennis ulduzu'). (4) 'Wimbledon at 17' ✓ (2004). (5) Venue name: Baku Convention Center (Bakı Konqres Mərkəzi in AZ press).",
+  "hook_options": [
+   "750 MİLYON DOLLAR: ŞARAPOVA BAKIDA 5 NƏFƏRLİK ŞİRKƏTİN HEKAYƏSİNİ DANIŞDI",
+   "5 GRAND SLAM, 1 KREM, 750 MİLYON: MARİYA ŞARAPOVA BAKIDA",
+   "17 YAŞDA UİMBLDON, İNDİ BİZNES: ŞARAPOVA BAKIDA NƏ DEDİ?",
+   "CƏMİ 5 İŞÇİ VARDI — SONRA 750 MİLYON DOLLAR: ŞARAPOVA BAKIDA",
+   "ŞARAPOVANIN ƏN UĞURLU 'SERVİSİ' TENNİSDƏ DEYİL"
+  ],
+  "reel_hook": "5 İŞÇİDƏN 750 MİLYON DOLLARA: MARİYA ŞARAPOVA BAKIDA",
+  "hook_pick_reason": "Number contrast (5 → 750 M) + big name + Bakı in frame 0; the 'which company? a sunscreen' reveal is the twist.",
+  "reel_beats": [
+   "Tennis ulduzu Mariya Şarapova Bakıya gəldi — INMerge innovasiya sammitində çıxış etmək üçün.",
+   "5 «Böyük Dəbilqə» titulu qazanan Şarapova səhnədə tennisdən yox, biznesdən danışdı.",
+   "Dedi: «Kortda istifadə etdiyim yeganə günəş kremi idi» — və o şirkətə cəmi 5 işçisi olanda investisiya qoydu.",
+   "2014-cü ildə tərəfdaş oldu; 2021-ci ildə şirkətin əksər payını «Blackstone» aldı."
+  ],
+  "payoff": "Şarapovanın sözlərinə görə, satış 750 milyon dollardan çox olub. Onun ən uğurlu «servisi» bəlkə də kortda yox, bir krem şüşəsində idi.",
+  "twist": "The company is a sunscreen brand (Supergoop) — the 'secret' is a cream she used on court.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "caption_draft": "Mariya Şarapova Bakıda: 5 işçidən 750 milyon dollara 🎾\n\nTennis ulduzu Mariya Şarapova INMerge 2026 innovasiya sammiti üçün Bakıya gəlib (30 noyabr–1 dekabr, Bakı Konqres Mərkəzi). Çıxışında o, ilk uğurlu investisiyasından danışıb: kortda istifadə etdiyi günəş kremi şirkəti Supergoop. Şarapova 2014-cü ildə şirkətə tərəfdaş olub — o vaxt orada cəmi 5 nəfər işləyirmiş. 2021-ci ildə şirkətin əksər payını Blackstone alıb; Şarapovanın sözlərinə görə, məbləğ 750 milyon dollardan çox olub.\n\n📩 Biznes qurmaq istəyən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\n\n#bilirdinizmi #şarapova #inmerge #bakı #azərbaycan",
+  "visual_ideas": [
+   "Frame 0: full-bleed Sharapova photo (Wikimedia CC, queued search 2026-12-02_s_sharapova.json) + '5 → 750 000 000 $' counter",
+   "Counter animates 5 workers (5 little figures) → $ odometer rolling to 750 M",
+   "Tennis ball serve whip-cut → sunscreen tube (generic drawn, brand name NOT drawn as logo)",
+   "Baku Convention Center / INMerge stage photo (press photos APA/Trend allowed per REAL PHOTOS rule, credit, ≤ 3 s)",
+   "Timeline strip: 2004 Wimbledon (17) → 2014 Supergoop → 2021 Blackstone → 2026 Bakı",
+   "Grand Slam trophies counter 0/5 in corner (progress counter)"
+  ],
+  "sources": [
+   "https://apa.az/entrepreneurship/mariya-sarapova-investisiya-etdiyim-sirket-750-milyon-dollardan-baha-satildi-1018301",
+   "https://en.apa.az/entrepreneurship/entrepreneur-company-i-invested-in-was-sold-for-more-than-750-million-539295",
+   "https://www.idman.biz/en/news/tennis/169318",
+   "https://www.idman.biz/en/news/tennis/169307",
+   "https://www.azernews.az/sports/268369.html",
+   "https://www.trend.az/azerbaijan/4246119.html",
+   "https://astanatimes.com/2026/11/sharapova-gawdat-among-speakers-at-inmerge-innovation-summit-in-baku/",
+   "https://www.blackstone.com/news/press/blackstone-growth-bxg-announces-majority-investment-in-supergoop-category-creator-in-spf-innovation-and-everyday-sun-protection/",
+   "https://www.bloomberg.com/news/articles/2021-12-20/blackstone-growth-buys-sunscreen-brand-supergoop-majority-stake",
+   "https://www.prnewswire.com/news-releases/supergoop-announces-investment-partnership-with-international-tennis-sensation-and-modern-day-entrepreneur-maria-sharapova-256341341.html"
+  ],
+  "runner_ups": [
+   {
+    "story": "First World TEAM Armwrestling Championship, Baku 28–29 Nov: if a 2026 result article (idman.biz/apasport/report.az, NOT the 3 Nov 2025 'Azərbaycan dünya çempionatının qalibi' pieces) confirms Azerbaijan won or reached the final in 2 sources, it beats Sharapova (AZ win > celebrity visit). Re-check at 15:23.",
+    "sources": [
+     "https://www.idman.biz/en/news/other/169036"
+    ]
+   },
+   {
+    "story": "Non-oil exports Jan–Oct 2026: $7.06 bn, +136.45 % (UK $3.48 bn = 49 % of total — check what it is, likely gold) — Trend 1 Dec 06:00, State Customs data. Finance/small → loses tie-break; use only if Sharapova falls through.",
+    "sources": [
+     "https://www.trend.az/azerbaijan/4252437.html"
+    ]
+   },
+   {
+    "story": "Singer Vaqif Şıxəliyev died (APA/Qafqazinfo 1 Dec 08:10–08:30). Only as a sober tribute if he proves widely known; no death-day lists. Low priority.",
+    "sources": [
+     "https://apa.az/incesenet/mugenni-vaqif-sixeliyev-vefat-edib-1018557"
+    ]
+   }
+  ],
+  "source_scan": "apa.az feed (1 Dec to 08:40), qafqazinfo.az, oxu.az (stale cache), trend.az, report.az ferdi, idman.biz, 10things global 30 Nov; searches: 'Azərbaycan xəbərlər 30 noyabr 2026', 'Azerbaijan news December 1 2026', 'Azərbaycan idmançısı çempion oldu 30 noyabr', armwrestling team worlds result (EN+AZ), 'Sharapova Baku INMerge', 'Şarapova Bakıda INMerge', 'INMerge 2026 speakers'. AZ angle inside world stories: Sharapova IS in Baku (the AZ angle is the story itself). Excluded: Lachin 6th anniversary (conflict), TRIPP talks (neighbour politics), Mexico quake, Spain election, Kim to China (no AZ angle).",
+  "photos": [
+   {
+    "path": "fetch/img/2026-12-01_T_sharapova_a.jpg",
+    "credit": "Foto: Valentina Alemanno / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:IBI14_Maria_Sharapova_(cropped).jpg",
+    "note": "press-conference close-up, 3200x4000 — frame 0"
+   },
+   {
+    "path": "fetch/img/2026-12-01_T_sharapova_b.jpg",
+    "credit": "Foto: Tourism Victoria / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Maria_Sharapova_(2016).JPG"
+   },
+   {
+    "path": "fetch/img/2026-12-01_T_sharapova_c.jpg",
+    "credit": "Foto: Misty, Sydney / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Maria_Sharapova_at_2009_Roland_Garros,_Paris,_France.jpg",
+    "note": "on court — tennis beat"
+   },
+   {
+    "path": "fetch/img/2026-12-01_T_sharapova_d.jpg",
+    "credit": "Foto: Boss Tweed / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Maria_Sharapova_at_the_2007_US_Open_(Cropped).jpg",
+    "note": "on court 2007"
+   }
+  ],
+  "photo_todo": "15:23: add 2–4 Baku photos from the 30 Nov visit/INMerge stage (APA/Trend/Azernews press photos allowed per REAL PHOTOS, credit, ≤ 3 s, no watermark) + Baku Convention Center (Commons) to reach 6–10."
  }
 }

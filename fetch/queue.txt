@@ -1123,3 +1123,6 @@ search_es1130_moncloa.json https://commons.wikimedia.org/w/api.php?action=query&
 2026-12-01_wv_s_NarvaIvangorodfortress.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Narva%20Ivangorod%20fortress
 2026-12-01_wv_s_Narvacastleriver.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Narva%20castle%20river
 2026-12-01_wv_s_Narvaborderbridge.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Narva%20border%20bridge
+2026-12-01_wv_fortresses.jpg https://upload.wikimedia.org/wikipedia/commons/3/39/Fortresses_by_Narva_river%2C_Estonia_and_Russia.jpg
+2026-12-01_wv_fortresses2.jpg https://upload.wikimedia.org/wikipedia/commons/7/7d/Narva_river_Fortresses%2C_Estonia_and_Russia.jpg
+2026-12-01_wv_bridge.jpg https://upload.wikimedia.org/wikipedia/commons/c/c2/Narva_highway_bridge.jpg

@@ -1,0 +1,40 @@
+{
+  "hook": "6 MONTHS",
+  "hook_sub": "Estonia closed its road border with Russia",
+  "first_pill": "NEW",
+  "beats": [
+    "The Narva\u2013Ivangorod crossing shut at 7 pm on 30 November.",
+    "Estonia blames Russia for a foiled arson plot at a drone factory. Moscow denies it.",
+    "Narva Castle (1200s) and Ivangorod Fortress (1492) still face each other across the river."
+  ],
+  "credit": "Sources: RFE/RL, DW (30 Nov\u20131 Dec 2026) \u00b7 Photos: Hannu (public domain), KalervoK (CC0) / Wikimedia Commons",
+  "cta": "Send this to a friend who's been to Tallinn",
+  "seed": 41,
+  "photos": [
+    {
+      "file": "bridge.jpg",
+      "from_beat": 0,
+      "cx": 0.62,
+      "cy": 0.5
+    },
+    {
+      "file": "fortresses2.jpg",
+      "from_beat": 1,
+      "cx": 0.17,
+      "cy": 0.45
+    },
+    {
+      "file": "fortresses.jpg",
+      "from_beat": 2,
+      "cx": 0.06,
+      "cx_to": 0.9,
+      "cy": 0.5
+    }
+  ],
+  "preview_at": [
+    0,
+    9.6,
+    11,
+    14.5
+  ]
+}

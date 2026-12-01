@@ -321,8 +321,9 @@
   "arif_credits": 332,
   "arif_duration_s": 24.29,
   "arif_raw_duration_s": 22.32,
-  "arif_generated": "1 Dec ~15:00 Baku, first attempt, eleven_v4, voice ZQJv3hwvRAIC7fvWZ1Qr (Arif), generations_count 1; slowed atempo=0.92",
+  "arif_generated": "1 Dec ~15:00 Baku, first attempt, eleven_v4, voice ZQJv3hwvRAIC7fvWZ1Qr (Arif), generations_count 1; slowed atempo=0.92; transcript matches voice_text exactly",
   "elevenlabs_flow": "XNE4eVuHlfjIvr4hYnoA",
-  "elevenlabs_generation": "9A0dCaY8Q8Td5xxbZyRv"
+  "elevenlabs_generation": "9A0dCaY8Q8Td5xxbZyRv",
+  "words_json": "reels/arif/2026-12-01_1830.words.json"
  }
 }

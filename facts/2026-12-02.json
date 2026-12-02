@@ -5,7 +5,7 @@
  "content_format": "quality_reset_2026-11-12",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (else facts[1] fact/animated)"
+  "18:30": "trend (09:10 pick: Aliyev–Trump White House, Section 907 restrictions lifted + Charter + carpet; else facts[1] Molla Nəsrəddin)"
  },
  "planned_note": "Planned in the 2026-12-01 09:10 run. Wed 2 Dec = no format-test slot (3 NEW FORMATS table has Mon/Tue/Thu/Fri; test ends today). 13:00 static facts[0] = «Brilyant əl» (1969, 76,7 mln tamaşaçı) — the 'Istanbul' streets were Baku's İçərişəhər; with «Amfibiya adamı» (1962, 65,5 mln) = 140+ mln tickets for Baku streets. Real CC photo of the pharmacy 'CHICANUC' on Kiçik Qala. 18:30 = Arif animated trend from the 2 Dec 09:10 pick; backup facts[1] = «Molla Nəsrəddin» 1906 (8 pages, half drawings, read 'from Morocco to India', 120th year) with PD covers. Categories: cinema/culture (facts[0]) + history/press (facts[1]); both AZ; neither sports nor space. No carousels/quizzes/stories.",
  "pending_schedule": [],
@@ -184,5 +184,73 @@
   "photos": "8 frames, 8 different images, full-bleed, no reuse: Kiçik Qala street + fortress wall (Interfase CC BY-SA 3.0, hook), Leonid Gaidai 1974 (N. Gnisyuk / Glavarkhiv Moskvy CC BY 4.0), Yuri Nikulin 1960s (Glavarkhiv Moskvy CC BY 4.0), İçərişəhər street (Farxad2003 CC BY-SA 4.0), Kiçik Qala 8 with the 'Briliant əl kafesi / Чёрт побери' signs (AlixSaz CC BY-SA 4.0), Kiçik Qala 16 (Ludvig14 CC BY-SA 4.0), Fountains Square (Bernard Gagnon CC BY 4.0), Kiçik Qala 14 (Interfase CC BY-SA 4.0). Rejected: kichikgala_a / kq_wall (ruined arcade, not the film street), Gaidai 2023 postcard (postal stationery, busy), Fountains frog sculpture.",
   "notes": "Photo check: the 'pharmacy' Commons file actually shows today's 'Briliant əl kafesi' sign + 'Чёрт побери' at No. 8 (not the film's Apoteke sign) → beat says the scene was filmed at Kiçik Qala 8 and a «Brilyant əl» cafe opened there later. Beats rewritten shorter (7 beats, ≤ 16 words) + Nikulin added as the face; v2 fixed 'yerinə yerə' → 'əvəzinə ... istifadə olunub'.",
   "hook": "number-first: '76,7 MİLYON TAMAŞAÇI / «BRİLYANT ƏL»İN «İSTANBULU» ƏSLİNDƏ BAKIDIR' (frame 0)"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Azərbaycan / Diplomatiya (AZ POLITICS RULE: positive/neutral official news)",
+  "picked_at": "09:15–09:55 Baku 2 Dec (1st trend check)",
+  "rule_note": "Wed 2 Dec. The day's biggest AZ story by far: President Ilham Aliyev at the White House with Donald Trump (1 Dec, US time) — top of apa.az / trend.az / axar.az feeds all night (25+ APA items 21:25–06:22). Positive official news → allowed by AZ POLITICS RULE. Big named event with Azerbaijan IN it → tie-break rule 2 also favours it over Buffett/Caine (no AZ angle found). Not football → no TikTok swap. Neither sports nor space. KEEP OUT: Karabakh war / Armenia conflict history, defence sales/weapons, Iran, Trump's or anyone's praise words ('great leader', 'peacemaker'), opinions. Facts only.",
+  "tiebreak": true,
+  "subject": "1 Dec 2026, White House (Cabinet Room): Trump signed a presidential determination 'permanently lifting' the restrictions on US government assistance to Azerbaijan under Section 907 of the FREEDOM Support Act (signed by G. Bush 24 Oct 1992; from 2002 presidents waived it every year, last by Trump 8 Aug 2025). The two governments signed a Comprehensive Strategic Partnership Charter (energy, critical minerals, AI, cybersecurity, transit, civil nuclear) + memoranda (Bayramov–Rubio: Alat Strategic Materials and Supply Chain Hub; AI cooperation; civil nuclear). Aliyev presented Trump a carpet with Trump's portrait; Trump: 'the magnificent masterpiece', 'probably years to create', it will be 'proudly hung on a wall someplace' — Aliyev told him it is to be hung, not walked on (axar.az 1 Dec 22:42; oc-media; APA 22:40). Aliyev on X: 'tarixi ədalətin bərpası' (Trend 2 Dec 01:34). Burgum: ~$20 bn planned commercial deals (Google, ExxonMobil, Comstock) — planned, not invested (milli.az) — NOT used (one source, Trump separately said +$50 bn → numbers conflict).",
+  "context_check": "(1) LEGAL CATCH: Section 907 is an act of Congress; the presidential determination ends the need for yearly waivers but does NOT repeal the statute itself (Euronews, OC Media). Many AZ outlets write 'ləğv edildi' — we say 'məhdudiyyətlər daimi götürüldü' / 'artıq hər il ayrıca qərar lazım deyil', never 'qanun ləğv edildi'. (2) '34 il' = Oct 1992 → Dec 2026 ✓ (Aliyev said 34; Trump 'nearly 35' — use 34). (3) Number of Aliyev's Washington visits differs (Euronews 'third since Trump returned', OC Media 'second in two years') → don't say. (4) Don't explain WHY 907 was adopted (conflict history) — 'ABŞ hökumətinin Azərbaycan hökumətinə birbaşa yardımını məhdudlaşdırırdı' is enough. (5) No defence/weapons beat. (6) Carpet maker/size unknown → don't invent ('əl ilə toxunmuş' NOT confirmed — say only 'portretli xalça').",
+  "hook_options": [
+   "34 İL, 1 İMZA: AĞ EVDƏ AZƏRBAYCAN ÜÇÜN TARİXİ GÜN",
+   "34 İL SONRA: 907-Cİ DÜZƏLİŞİN MƏHDUDİYYƏTLƏRİ GÖTÜRÜLDÜ",
+   "1992 → 2026: AĞ EVDƏ 34 İLLİK MƏHDUDİYYƏTƏ SON",
+   "TRAMP ÖZ PORTRETİNİ AZƏRBAYCAN XALÇASINDA GÖRDÜ",
+   "AĞ EVDƏ 1 GÜN: 34 İLLİK MƏHDUDİYYƏT, 1 XARTİYA, 1 XALÇA"
+  ],
+  "reel_hook": "34 İL, 1 İMZA: AĞ EVDƏ 907-Cİ DÜZƏLİŞİN MƏHDUDİYYƏTLƏRİ GÖTÜRÜLDÜ",
+  "hook_pick_reason": "Number-first (34 years vs 1 signature), the place (Ağ Ev) and the searchable name ('907-ci düzəliş', what everyone in AZ is searching) in frame 0. The carpet is saved as the twist.",
+  "reel_beats": [
+   "1 dekabrda Prezident İlham Əliyev Ağ Evdə ABŞ Prezidenti Donald Trampla görüşdü.",
+   "1992-ci ildən qüvvədə olan 907-ci düzəliş ABŞ hökumətinin Azərbaycan hökumətinə birbaşa yardımını məhdudlaşdırırdı. 2002-ci ildən bu məhdudiyyət hər il ayrıca qərarla dayandırılırdı.",
+   "İndi Tramp bu məhdudiyyətləri daimi götürən sənəd imzaladı — artıq hər il yeni qərar lazım olmayacaq.",
+   "Hərtərəfli Strateji Tərəfdaşlıq Xartiyası da imzalandı: enerji, kritik minerallar, süni intellekt və mülki nüvə enerjisi."
+  ],
+  "payoff": "Görüşün ən çox paylaşılan anı isə hədiyyə oldu: Əliyev Trampa onun portreti olan xalça bağışladı. Tramp onu «şah əsər» adlandırdı və divardan asılacağını dedi.",
+  "twist": "After 34 years of paperwork, the moment everyone shares is a carpet with Trump's own face on it.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "caption_draft": "907-ci düzəliş: 34 il sonra məhdudiyyətlər götürüldü 🇦🇿🇺🇸\n\n1 dekabrda Prezident İlham Əliyev Ağ Evdə ABŞ Prezidenti Donald Trampla görüşdü. Tramp 1992-ci ildə qəbul olunmuş «Azadlığa Dəstək Aktı»nın 907-ci düzəlişi ilə bağlı məhdudiyyətləri daimi götürən sənəd imzaladı. 2002-ci ildən bu məhdudiyyət hər il ayrıca qərarla dayandırılırdı — indi buna ehtiyac qalmır. Tərəflər Hərtərəfli Strateji Tərəfdaşlıq Xartiyasını da imzaladı: enerji, kritik minerallar, süni intellekt, mülki nüvə enerjisi. Görüşdə Əliyev Trampa onun portreti olan xalça hədiyyə etdi; Tramp onu «şah əsər» adlandırdı.\n\n📩 Bu xəbəri dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: The White House (ictimai mülkiyyət)\n\n#bilirdinizmi #907ciduzelis #ağev #azərbaycan #abş",
+  "first_comment": "Bu xəbəri harada eşitdin? 👇",
+  "youtube_title": "907-ci düzəliş: 34 il sonra məhdudiyyətlər götürüldü — Əliyev Ağ Evdə #shorts",
+  "visual_ideas": [
+   "Frame 0: big counter '34 İL' → stamp '1 İMZA', White House façade behind (full-bleed photo, PD White House / Commons)",
+   "Timeline strip with running year counter 1992 → 2002 → 2025 → 2026 (each waiver year ticks a small 'hər il imza' page = 24 pages pile up 2002–2025, then a single 'DAİMİ' stamp)",
+   "Real photos, full-bleed: Ilham Aliyev 2025 (cropped) — The White House PD (https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_2025_(cropped).jpg); 1 Dec Cabinet Room signing / carpet photos from APA/AZERTAC/president.az (official, credit, ≤ 3 s each) — the 8 Aug 2025 Oval Office trilateral photo is ALSO PD but includes Pashinyan → avoid (keeps the conflict topic out)",
+   "Charter beat: 4 icons popping in a 2×2 grid (⚡ enerji, ⛏ minerallar, 🤖 süni intellekt, ⚛ nüvə) with a 0/4 → 4/4 progress counter",
+   "Twist: whip-cut to the carpet photo (official), zoom on the portrait; on-screen quote «şah əsər»",
+   "Map flight line Bakı → Vaşinqton (~9 900 km great-circle — compute before using) as transition"
+  ],
+  "sources": [
+   "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
+   "https://oc-media.org/aliyev-and-trump-meet-in-the-white-house-sign-agreements-on-defence-ai-and-energy-cooperation/",
+   "https://en.apa.az/foreign-policy/trump-i-signed-presidential-determination-permanently-lifting-restrictions-on-azerbaijan-us-cooperation-539655",
+   "https://en.apa.az/official-news/azerbaijani-president-ilham-aliyev-presents-donald-trump-with-carpet-featuring-his-portrait-video-539678",
+   "https://en.axar.az/news/politics/1154348.html",
+   "https://az.trend.az/azerbaijan/politics/4252927.html",
+   "https://news.milli.az/politics/1353239.html"
+  ],
+  "runner_ups": [
+   {
+    "story": "Warren Buffett died at 96 (Berkshire Hathaway announced, 1 Dec US time; UPI, Bloomberg, NPR, Variety; APA 2 Dec 09:20). The biggest WORLD story of the day, but no AZ angle found ('Warren Buffett Azerbaijan' search: nothing). Death-day rules: sober tribute only (life facts: first stock at 11, etc. — verify), no lists. Use at 15:23 only if the White House story is judged too political on re-check, or if an AZ angle appears.",
+    "sources": [
+     "https://www.upi.com/Top_News/US/2026/12/01/investor-warren-buffett-dies-at-96/5431796169266",
+     "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
+    ]
+   },
+   {
+    "story": "Michael Caine died at 93 (APA 2 Dec 01:00) — verify with a 2nd source; no AZ angle checked yet (run the AZ ANGLE searches if used).",
+    "sources": [
+     "https://en.apa.az/show-business/michael-caine-celebrated-oscar-winning-actor-dies-at-93-539691"
+    ]
+   }
+  ],
+  "source_scan": "en.apa.az news feed (1 Dec 21:25 → 2 Dec 09:20, read via the 09:11 'oil price' article page), report.az/en (stale cache, no dates), azertag.az/en (stale cache 2025), az.trend.az politics, axar.az, milli.az, Euronews, OC Media; searches: 'Azerbaijan news December 2 2026', 'Azerbaijan Baku news 1 December 2026', 'Azərbaycan idmançısı qızıl medal 1 dekabr 2026', 'Azərbaycan idman çempion 1 dekabr 2026', 'Trump Aliyev White House Section 907', 'İlham Əliyev Ağ Ev Tramp 907-ci düzəliş', 'Aliyev Trump carpet portrait', 'Warren Buffett dies at 96', 'Warren Buffett Azerbaijan', 'Uorren Baffet vəfat etdi'. No big AZ sports result in the last 48 h found. apa.az / report.az / trend.az homepages could not be fetched (permission prompts unanswered) — used article pages instead.",
+  "photos_note": "Commons search saved: fetch/img/2026-12-03_s_aliyevtrump.json (White House PD photos, Aug 2025). The 1 Dec signing/carpet photos are only on official/agency sites → 15:23 task fetches them via the fetch job (president.az / APA / AZERTAC, credit, ≤ 3 s each, no watermark)."
  }
 }

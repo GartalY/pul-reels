@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-03",
+ "status": "planned",
+ "format": "v4",
+ "content_format": "quality_reset_2026-11-12",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (3 Dec 09:10 pick; else facts[1] Dədə Qorqud)"
+ },
+ "planned_note": "Planned in the 2026-12-02 09:10 run. Thu 3 Dec: the 3 NEW FORMATS test ended 2 Dec (results go to Gartal in the 2 Dec review; nothing continues until he decides) → plain fact formats. 13:00 static facts[0] = Müslüm Maqomayev: asteroid 4980 Magomaev (1974 Chernykh, named 1997) + wife's 4981 Sinyavskaya, La Skala 1964–65, Olympia 1966/1969 (contract refused by the USSR ministry), MIDEM 4.5 M, People's Artist at 31 (real PD photo, full-bleed). 18:30 = Arif animated trend from the 3 Dec 09:10 pick; backup facts[1] = «Kitabi-Dədə Qorqud» 3 manuscripts: Dresden 12 boys (Diez 1815, Təpəgöz ↔ Polyphemus), Vatican 1950 half, Gonbad 2018 → 13th boy (Qazan & the dragon), UNESCO 2018. Categories: music/famous people (facts[0]) + literature/history (facts[1]); both AZ; neither sports nor space. No carousels/quizzes/stories.",
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Musiqi / Məşhurlar / Kosmos-adı (not a space piece: a person story)",
+   "subject": "Müslüm Maqomayev (Muslim Magomayev), singer, born 17 Aug 1942 in Baku (Wikipedia; magomaev.info). Visiting artist at La Scala, Milan, 1964 and 1965. Performed at the Olympia, Paris, in 1966 and 1969; Olympia director Bruno Coquatrix offered him a contract, the USSR Ministry of Culture refused (magomaev.info biography). People's Artist of the USSR in 1973, aged 31. MIDEM Gold Disc, Cannes 1969, for >4.5 million records sold. Minor planet 4980 Magomaev (1974 SP1) discovered 19 Sep 1974 by Lyudmila Chernykh (Wikipedia 'Lyudmila Chernykh' discoveries list; mp3c.oca.eu), named for him in 1997 together with a planetoid for his wife, opera singer Tamara Sinyavskaya (magomaev.info) = 4981 Sinyavskaya, discovered 12 Nov 1974 (Chernykh list). Died 25 Oct 2008 in Moscow, buried 29 Oct in the Alley of Honour in Baku next to his grandfather, composer Müslüm Maqomayev (1885–1937). Azerbaijan 2012 stamp '70 Müslüm Maqomayev' (PD). NOT used: 'youngest People's Artist' (not confirmed), sales 'millions' beyond the 4.5 M MIDEM figure, Bolshoi refusal.",
+   "title": "Kosmosda bir bakılının adı: 4980 Maqomayev",
+   "text": "4980 nömrəli asteroid Müslüm Maqomayevin adını daşıyır; qonşusu 4981 — həyat yoldaşı Tamara Sinyavskayanın adını.",
+   "reel_hook": "4980: KOSMOSDA BİR BAKILININ ADI — MÜSLÜM MAQOMAYEV",
+   "hook_options": [
+    "4980: KOSMOSDA BİR BAKILININ ADI — MÜSLÜM MAQOMAYEV",
+    "4980 VƏ 4981: KOSMOSDA YAN-YANA OLAN 2 MÜĞƏNNİ",
+    "PARİS ONU İSTƏDİ, MOSKVA İCAZƏ VERMƏDİ: MÜSLÜM MAQOMAYEV",
+    "4,5 MİLYON PLASTİNKA, 1 ASTEROİD: BAKILI MÜĞƏNNİ",
+    "31 YAŞINDA XALQ ARTİSTİ, SONRA ASTEROİD: MAQOMAYEV"
+   ],
+   "hook_pick_reason": "A number nobody expects (an asteroid number) + 'Bakılı' + the name in frame 0 (ALWAYS NAME IT); the 4981 wife asteroid is saved as the payoff.",
+   "reel_beats": [
+    "Günəş sistemində 4980 nömrəli bir asteroid var. Onun adı Maqomayevdir.",
+    "Müslüm Maqomayev 1942-ci ildə Bakıda doğulub. 1964–1965-ci illərdə Milanın məşhur «La Skala» teatrında təcrübə keçib.",
+    "1966 və 1969-cu illərdə Parisin «Olimpiya» zalında oxuyub. Zalın direktoru ona müqavilə təklif edib, amma SSRİ Mədəniyyət Nazirliyi icazə verməyib.",
+    "1969-cu ildə Kannda 4,5 milyondan çox satılan plastinkalarına görə «Qızıl disk» alıb, 31 yaşında SSRİ xalq artisti olub."
+   ],
+   "payoff": "Asteroidi 1974-cü ildə astronom Lyudmila Çernıx kəşf edib, 1997-ci ildə ona Maqomayevin adı verilib. Ən maraqlısı: qonşu nömrəli 4981 asteroidi həyat yoldaşı, opera müğənnisi Tamara Sinyavskayanın adını daşıyır.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Maqomayevi sevən birinə göndər 🎶",
+   "caption": "Müslüm Maqomayev: kosmosda bir bakılının adı — 4980 🌌\n\nGünəş sistemində 4980 nömrəli asteroid Maqomayevin adını daşıyır. Müslüm Maqomayev 1942-ci ildə Bakıda doğulub, 1964–1965-ci illərdə Milanın «La Skala» teatrında təcrübə keçib, 1966 və 1969-cu illərdə Parisin «Olimpiya» zalında oxuyub. Zalın direktoru ona müqavilə təklif edib, amma SSRİ Mədəniyyət Nazirliyi icazə verməyib. 1969-cu ildə Kannda 4,5 milyondan çox plastinkasına görə «Qızıl disk» alıb, 1973-cü ildə — 31 yaşında — SSRİ xalq artisti olub. Asteroidi 1974-cü ildə astronom Lyudmila Çernıx kəşf edib, 1997-ci ildə ona Maqomayevin adı verilib. Qonşu nömrəli 4981 asteroidi isə həyat yoldaşı, opera müğənnisi Tamara Sinyavskayanın adını daşıyır. Maqomayev 2008-ci ildə vəfat edib və Bakıda, Fəxri xiyabanda, babası — bəstəkar Müslüm Maqomayevin yanında dəfn olunub.\n\n📩 Maqomayevi sevən birinə göndər 🎶\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Müslüm Maqomayev, 1967-dən əvvəl (ictimai mülkiyyət) / Wikimedia Commons; Azərbaycan Poçtu, 2012\n\n#bilirdinizmi #maqomayev #müslümmaqomayev #bakı #azərbaycan",
+   "first_comment": "Maqomayevin hansı mahnısını ən çox sevirsən? 👇",
+   "youtube_title": "Müslüm Maqomayev: kosmosda 4980 nömrəli asteroid onun adını daşıyır #shorts",
+   "photo": {
+    "path": "fetch/img/2026-12-03_1_magomayev.jpg",
+    "credit": "Foto: Müslüm Maqomayev, 1967-dən əvvəl (ictimai mülkiyyət) / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Muslim_Magomaev.jpg",
+    "size": [
+     774,
+     1199
+    ],
+    "cy": 0.3,
+    "full": true,
+    "checked": "2 Dec 09:40: looked — young Maqomayev singing on stage, black tuxedo + bow tie, hand forward; B/W, portrait; no watermark/logo/text. 774 px wide ≥ 700 → full-bleed crop OK (FULL-SCREEN PHOTOS), face at top third (cy 0.3).",
+    "alt": [
+     {
+      "path": "fetch/img/2026-12-03_1_stamp2012.jpg",
+      "credit": "Azərbaycan Poçtu, 2012 (ictimai mülkiyyət) / Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_2012-1047.jpg",
+      "note": "AZ stamp '70 Müslüm Maqomayev', clean colour portrait — good 2nd image / payoff"
+     },
+     {
+      "path": "fetch/img/2026-12-03_1_orbit.png",
+      "credit": "NASA/JPL (ictimai mülkiyyət)",
+      "source": "https://commons.wikimedia.org/wiki/File:004980_Magomaev_-_orbit-viewer-snapshot.png",
+      "note": "orbit of 4980 Magomaev (1974 SP1) — not yet viewed; look before use"
+     },
+     {
+      "path": "fetch/img/2026-12-03_1_shape.png",
+      "credit": "Astronomical Institute of Charles University, CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:004980-asteroid_shape_model_(4980)_Magomaev.png",
+      "note": "3D shape model of the asteroid — not yet viewed; look before use"
+     },
+     {
+      "path": "fetch/img/2026-12-03_1_grandfather.jpg",
+      "credit": "Bəstəkar Müslüm Maqomayev (1885–1937), 1920-ci illər (ictimai mülkiyyət) / Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Muslum_Magomaev.jpg",
+      "note": "looked: the GRANDFATHER (composer), clean studio portrait. Never label it as the singer."
+     }
+    ]
+   },
+   "context_check": "(1) Asteroid: discovered 1974 by L. Chernykh, NAMED 1997 — never say 'discovered for him'. (2) 'Qonşu nömrə' = 4981 Sinyavskaya, numbering only — not physically next to each other in space → say 'qonşu nömrəli', never 'yanında uçur'. (3) Olympia: performed 1966 and 1969 ✓; contract offered, ministry refused (biography site) — keep as is. (4) 'Xalq artisti 31 yaşında' ✓ 1973; NOT 'ən gənc'. (5) 4.5 M = MIDEM 1969 figure, not lifetime sales. (6) No politics.",
+   "language_check": "Müslüm Maqomayev (official AZ spelling, as on the 2012 stamp), «La Skala», «Olimpiya», Kann, plastinka, SSRİ xalq artisti, Lyudmila Çernıx, Tamara Sinyavskaya, Fəxri xiyaban. nbsp in '4,5 milyon', '1964–1965'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Muslim_Magomayev_(musician)",
+    "https://www.magomaev.info/en/articles/Biography.html",
+    "https://en.wikipedia.org/wiki/Lyudmila_Chernykh",
+    "https://mp3c.oca.eu/bodies/Magomaev"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "Ədəbiyyat / Tarix (dastan, əlyazmalar)",
+   "subject": "«Kitabi-Dədə Qorqud» manuscripts. Dresden manuscript (16th c.): 'a prose prologue and twelve narrative tales' (Columbia World Epics). H. F. von Diez published a partial German translation in 1815 from the Dresden Royal Library manuscript (Wikipedia) — the 8th tale 'Basat and Tepegöz', with a commentary linking the one-eyed Tepegöz to Homer's Polyphemus (Columbia). Vatican manuscript: discovered 1950 by Ettore Rossi in the Vatican Library (Wikipedia); shorter, 'only half of the stories' (Encyclopedia.com) = 6. Third (Gonbad) manuscript found in 2018 in a private collection in Gonbad-e Kavus, Iran (Wikipedia; Columbia: 2 tales + declamations, a previously unknown Kazan episode); copied late 18th c. (Qajar) from a Safavid-era original; first leaf missing. Dergipark (TDDED 2020): 'Until 2019, the number of Dede Qorqud Oghuznāmehs were known as 12 … In April 2019 … increased from 12 to 13'; suggested title 'Kazan Bey's killing the dragon'. UNESCO Intangible Heritage list, Nov 2018 (Wikipedia). 1300th anniversary celebrated 2000 (UNESCO/Azerbaijan). 2019 − 1815 = 204 → '200 ildən çox'. NOT used: exact page counts, which countries co-nominated, '1300 years' as a real age (it's a jubilee, not a dated fact).",
+   "title": "«Dədə Qorqud»un 13-cü boyu",
+   "reel_hook": "200 İL 12 BOY BİLİRDİK — SONRA 13-CÜ TAPILDI: «KİTABİ-DƏDƏ QORQUD»",
+   "hook_options": [
+    "200 İL 12 BOY BİLİRDİK — SONRA 13-CÜ TAPILDI: «KİTABİ-DƏDƏ QORQUD»",
+    "3 ƏLYAZMA, 3 ÖLKƏ: «DƏDƏ QORQUD»UN İTMİŞ BOYU",
+    "TƏPƏGÖZ VƏ POLİFEM: 1815-Cİ İLDƏ BİR ALMAN NƏ GÖRDÜ?",
+    "DREZDEN, VATİKAN, GÜNBƏD: «DƏDƏ QORQUD» HARADA GİZLƏNİRDİ?",
+    "12 → 13: ƏN QƏDİM DASTANIMIZA YENİ BOY"
+   ],
+   "hook_pick_reason": "Two numbers + the surprise (a NEW story in an epic everyone learnt at school) + the name in frame 0; the 3-manuscript hunt is the progress counter (1/3 → 3/3).",
+   "reel_beats": [
+    "1815-ci il. Alman alimi Henrix Fridrix fon Dits Drezden kitabxanasındakı əlyazmadan «Basatın Təpəgözü öldürməsi» boyunu tərcümə edib çap etdi — Təpəgözü Homerin təkgözlü Polifemi ilə müqayisə etdi.",
+    "Drezden əlyazmasında müqəddimə və 12 boy var. 1950-ci ildə italyan alimi Ettore Rossi Vatikan kitabxanasında ikinci əlyazmanı tapdı — orada boyların cəmi yarısı var.",
+    "2018-ci ildə İranın Günbəd şəhərində, şəxsi kitabxanada üçüncü əlyazma tapıldı. İlk vərəqi itib, adı da bilinmir.",
+    "İçində əvvəllər heç kimin bilmədiyi bir boy var — Qazan bəyin əjdahanı öldürməsi haqqında."
+   ],
+   "payoff": "Beləliklə, 200 ildən çox 12 boyunu bildiyimiz dastanın indi 13 boyu var. 2018-ci ildə isə «Dədə Qorqud» irsi UNESCO-nun qeyri-maddi irs siyahısına daxil edildi.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "caption": "«Kitabi-Dədə Qorqud»: 200 il 12 boy, sonra 13-cü 📜\n\n1815-ci ildə alman alimi Henrix Fridrix fon Dits Drezden kitabxanasındakı əlyazmadan «Basatın Təpəgözü öldürməsi» boyunu tərcümə edib çap etdi. Drezden əlyazmasında müqəddimə və 12 boy var. 1950-ci ildə Ettore Rossi Vatikan kitabxanasında ikinci əlyazmanı tapdı — orada boyların yarısı var. 2018-ci ildə İranın Günbəd şəhərində şəxsi kitabxanada üçüncü əlyazma üzə çıxdı: içində əvvəllər bilinməyən bir boy var — alimlər onu Qazan bəyin əjdahanı öldürməsi kimi adlandırırlar. 2018-ci ildə «Dədə Qorqud» irsi UNESCO-nun qeyri-maddi mədəni irs siyahısına daxil edildi.\n\n📩 Ədəbiyyat sevən dostuna göndər 📚\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: Drezden, Vatikan və Günbəd əlyazmaları, XVI–XVIII əsrlər (ictimai mülkiyyət) / Wikimedia Commons\n\n#bilirdinizmi #dədəqorqud #kitabidədəqorqud #dastan #azərbaycan",
+   "first_comment": "«Dədə Qorqud»dan ən çox hansı boyu xatırlayırsan? 👇",
+   "youtube_title": "«Kitabi-Dədə Qorqud»: 200 il 12 boy, sonra 13-cü tapıldı #shorts",
+   "visual_ideas": [
+    "Progress counter in a corner: 3 manuscript icons 0/3 → 3/3 (Drezden 1815, Vatikan 1950, Günbəd 2018) and a big boy counter 12 → 13 at the payoff",
+    "Map pins flying: Drezden → Vatikan → Günbəd (Iran), with the year stamped on each",
+    "Full-bleed real pages (Ken Burns): Dresden page with the red 'Basat … Təpəgöz' heading; Vatican page; Gonbad opening page (torn first leaf = 'adı bilinmir' beat)",
+    "Comparison split: Təpəgöz | Polifem — one big drawn eye blinks on both sides (code-drawn, simple)",
+    "Twist: a drawn dragon silhouette uncoils over the Gonbad page as '13' slams in"
+   ],
+   "photos": [
+    {
+     "path": "fetch/img/2026-12-03_2_tepegoz.jpg",
+     "credit": "Drezden əlyazması, XVI əsr (ictimai mülkiyyət) / Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Basat_kills_Tepegez_Dede_Korkut_manuscript_Dresden.jpg",
+     "size": [
+      735,
+      1101
+     ],
+     "checked": "looked: clean page, red heading of the Basat–Təpəgöz boy, page no. 108; no watermark"
+    },
+    {
+     "path": "fetch/img/2026-12-03_2_gonbad.jpg",
+     "credit": "Günbəd əlyazması, ehtimalən XVIII əsr (ictimai mülkiyyət) / Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:The_opening_page_of_the_Gonbad_Manuscript_of_the_Book_of_Dede_Korkut,_discovered_in_Iran.jpg",
+     "checked": "looked: worn opening page, gold-framed text, margin notes; no watermark"
+    },
+    {
+     "path": "fetch/img/2026-12-03_2_dresden.jpg",
+     "credit": "Drezden əlyazması (ictimai mülkiyyət) / Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Kitab-%C4%B1_Dede_Korkut_ala-lisan-i_Ta%27ife-i_O%C4%9Fuzhan,_Dresden.jpg",
+     "checked": "not yet viewed — look before use"
+    },
+    {
+     "path": "fetch/img/2026-12-03_2_vatican.png",
+     "credit": "Vatikan əlyazması (ictimai mülkiyyət) / Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Page_from_the_Vatican_manuscript_of_Kitabi-Dede_Qorqud.png",
+     "size": [
+      395,
+      478
+     ],
+     "checked": "not yet viewed; small (395 px) → blurred-copy fill per FULL-SCREEN PHOTOS"
+    }
+   ],
+   "photo_note": "Only 4 real images (manuscript pages) + 2018 nothing of people (no portraits exist) → fill with map/graphics, never reuse a page twice. More options in fetch/img/2026-12-03_s_qorqud*.json (Dede Korkut carpet CC BY-SA, Central Bank 1300th-anniversary coins PD, Dədə Qorqud park photos CC BY — Press Service of the President).",
+   "context_check": "(1) Gonbad manuscript: FOUND 2018, the 13th boy announced/published April 2019 → say 'tapıldı 2018', boy count '12 → 13', no month. (2) The new boy's title is a scholars' proposal (first leaf missing) → 'alimlər onu … kimi adlandırırlar'. (3) Vatican = 'yarısı' (half; usually counted as 6) — say 'yarısı'. (4) Diez translated ONE boy (partial), not the whole book. (5) '1300 il' is a jubilee (2000), never 'the epic is 1300 years old' as fact. (6) No nationalism/ownership dispute between Turkic countries — just 'dastan'.",
+   "language_check": "«Kitabi-Dədə Qorqud», boy (not 'hekayə'), Təpəgöz, Basat, Qazan bəy, Henrix Fridrix fon Dits, Ettore Rossi, Günbəd (Günbədi-Qabus), Homer, Polifem, «Odisseya», qeyri-maddi mədəni irs.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Book_of_Dede_Korkut",
+    "https://edblogs.columbia.edu/worldepics/project/the-book-of-dede-korkut",
+    "https://encyclopedia.com/arts/culture-magazines/book-dede-korkut",
+    "https://dergipark.org.tr/en/pub/tdded/issue/57444/812879"
+   ]
+  }
+ ]
+}

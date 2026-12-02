@@ -1323,3 +1323,8 @@ s1202_nikulin.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 2026-12-03_s_scala.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Teatro%20alla%20Scala%20facade
 2026-12-03_s_olympia.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Olympia%20Paris%20boulevard%20des%20Capucines
 2026-12-03_s_sinyavskaya.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Tamara%20Sinyavskaya
+2026-12-03_1_scala.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Milan_-_Scala_-_Facade.jpg/1920px-Milan_-_Scala_-_Facade.jpg
+2026-12-03_1_scala2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Front_facade_of_La_Scala%2C_Milan.jpg/1920px-Front_facade_of_La_Scala%2C_Milan.jpg
+2026-12-03_1_olympia.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Olympia%2C_28_Boulevard_des_Capucines_-_Paris_%283769633929%29.jpg/1920px-Olympia%2C_28_Boulevard_des_Capucines_-_Paris_%283769633929%29.jpg
+2026-12-03_1_olympia2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Olympia_Music_Hall%2C_Boulevard_des_Capucines%2C_Paris.jpg/1920px-Olympia_Music_Hall%2C_Boulevard_des_Capucines%2C_Paris.jpg
+2026-12-03_1_sinyavskaya.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Tamara_Sinyavskaya_2017.jpg/1920px-Tamara_Sinyavskaya_2017.jpg

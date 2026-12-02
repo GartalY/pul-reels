@@ -5,7 +5,7 @@
  "content_format": "quality_reset_2026-11-12",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (Aliyev–Trump White House, 907 restrictions lifted + carpet) — reel_1830 written 14:47 task"
+  "18:30": "trend"
  },
  "planned_note": "Planned in the 2026-12-01 09:10 run. Wed 2 Dec = no format-test slot (3 NEW FORMATS table has Mon/Tue/Thu/Fri; test ends today). 13:00 static facts[0] = «Brilyant əl» (1969, 76,7 mln tamaşaçı) — the 'Istanbul' streets were Baku's İçərişəhər; with «Amfibiya adamı» (1962, 65,5 mln) = 140+ mln tickets for Baku streets. Real CC photo of the pharmacy 'CHICANUC' on Kiçik Qala. 18:30 = Arif animated trend from the 2 Dec 09:10 pick; backup facts[1] = «Molla Nəsrəddin» 1906 (8 pages, half drawings, read 'from Morocco to India', 120th year) with PD covers. Categories: cinema/culture (facts[0]) + history/press (facts[1]); both AZ; neither sports nor space. No carousels/quizzes/stories.",
  "pending_schedule": [],
@@ -267,7 +267,9 @@
    "https://news.milli.az/politics/1353239.html",
    "https://au.news.yahoo.com/trump-aliyev-sign-strategic-charter-205703737.html",
    "https://qazinform.com/news/trump-aliyev-sign-partnership-pact-with-a-portrait-carpet-on-display-9b4be3",
-   "https://tafs.uz/en/2026/12/02/ilham-aliyev-gifted-donald-trump-a-carpet-featuring-his-portrait"
+   "https://tafs.uz/en/2026/12/02/ilham-aliyev-gifted-donald-trump-a-carpet-featuring-his-portrait",
+   "https://president.az/en/articles/view/74890",
+   "https://president.az/en/articles/view/74889"
   ],
   "hooks": [
    "34 İL, 1 İMZA: AĞ EVDƏ AZƏRBAYCAN ÜÇÜN TARİXİ GÜN",
@@ -288,6 +290,54 @@
    "result": "failed: quota 10000 used up — 154 credits remaining, 334 required",
    "resets": "13 Dec"
   },
-  "voice_note": "Free ElevenLabs credits used up → 18:30 reel ships with subtitle captions only (never Banu). Caption: drop 'Səs: elevenlabs.io'. Gartal told once."
+  "voice_note": "Free ElevenLabs credits used up → 18:30 reel ships with subtitle captions only (never Banu). Caption: drop 'Səs: elevenlabs.io'. Gartal told once.",
+  "subtitle_text": [
+   "34 il, 1 imza.",
+   "1 dekabrda İlham Əliyev",
+   "Ağ Evdə Donald Trampla görüşdü.",
+   "Tramp 907-ci düzəlişin",
+   "məhdudiyyətlərini daimi götürdü.",
+   "Əvvəl onu hər il ayrıca dayandırırdılar.",
+   "Hədiyyə də maraqlı idi:",
+   "Əliyev Trampa onun portreti",
+   "olan xalça bağışladı.",
+   "Tramp soruşdu: «Üstündə gəzmək olar?»",
+   "Cavab: «Yox, onu divardan asırlar.»",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "subtitle_note": "No voice → on-screen text refined for reading: digits (34, 1, 907-ci), shorter 'Əvvəl onu hər il ayrıca dayandırırdılar.', twist added from the president.az transcript (Trump: 'can you walk on it?' … 'you really shouldn't … you hang it').",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "first_comment": "Bu xalçanı divardan asardın, yoxsa yerə sərərdin? 👇",
+  "youtube_title": "Əliyev Ağ Evdə: 34 il, 1 imza — 907-ci düzəliş və portretli xalça #shorts",
+  "status": "scheduled 15:58 Baku",
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-02_1830_aliyev_tramp_907.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-02_1830_aliyev_tramp_907_thumb.jpg",
+  "metricool": {
+   "instagram": 450868981,
+   "tiktok": 450869012,
+   "youtube": 450869067
+  },
+  "built": {
+   "source": "reels/2026-12-02_1830/",
+   "duration_s": 27.0,
+   "fps": 60,
+   "size_mb": 6.8,
+   "lufs": -14.7,
+   "voice": "none (ElevenLabs credits used up) — subtitle bar carries the text",
+   "sfx_db": -9,
+   "music": "none",
+   "look": "FULL-SCREEN photo story (13 photos, 10 of them president.az 1 Dec 2026) + 1992→2026 year counter + document strike, fixed subtitle bar",
+   "critique": "3 rounds, all ≥8 (reels/2026-12-02_1830/docs/critique.md)",
+   "photos": [
+    "president.az 1 Dec 2026 ×10 (Press Service of the President of Azerbaijan, CC BY 4.0)",
+    "Trump official portrait 2025 (Daniel Torok / White House, PD)",
+    "Bush–Aliyev Oval Office 2006 (Paul Morse / White House, PD)",
+    "Ilham Aliyev 2014 (Claude Truong-Ngoc, CC BY-SA 3.0)"
+   ],
+   "agency_photos": []
+  },
+  "caption": "see Metricool 450868981 (IG); TikTok/YouTube short versions; no \"Səs: elevenlabs.io\" (no voice)"
  }
 }

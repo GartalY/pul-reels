@@ -1194,3 +1194,12 @@ s1202_nikulin.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 2026-12-03_s_qorqud.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Dede%20Korkut
 2026-12-03_s_qorqud2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Dede%20Qorqud
 2026-12-03_s_aliyevtrump.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Ilham%20Aliyev%20Donald%20Trump
+2026-12-03_1_magomayev.jpg https://upload.wikimedia.org/wikipedia/commons/6/69/Muslim_Magomaev.jpg
+2026-12-03_1_stamp2012.jpg https://upload.wikimedia.org/wikipedia/commons/2/2b/Stamps_of_Azerbaijan%2C_2012-1047.jpg
+2026-12-03_1_grandfather.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Muslum_Magomaev.jpg/1920px-Muslum_Magomaev.jpg
+2026-12-03_1_orbit.png https://upload.wikimedia.org/wikipedia/commons/b/b9/004980_Magomaev_-_orbit-viewer-snapshot.png
+2026-12-03_1_shape.png https://upload.wikimedia.org/wikipedia/commons/7/78/004980-asteroid_shape_model_%284980%29_Magomaev.png
+2026-12-03_2_tepegoz.jpg https://upload.wikimedia.org/wikipedia/commons/1/1f/Basat_kills_Tepegez_Dede_Korkut_manuscript_Dresden.jpg
+2026-12-03_2_dresden.jpg https://upload.wikimedia.org/wikipedia/commons/f/fb/Kitab-%C4%B1_Dede_Korkut_ala-lisan-i_Ta%27ife-i_O%C4%9Fuzhan%2C_Dresden.jpg
+2026-12-03_2_vatican.png https://upload.wikimedia.org/wikipedia/commons/4/47/Page_from_the_Vatican_manuscript_of_Kitabi-Dede_Qorqud.png
+2026-12-03_2_gonbad.jpg https://upload.wikimedia.org/wikipedia/commons/a/ab/The_opening_page_of_the_Gonbad_Manuscript_of_the_Book_of_Dede_Korkut%2C_discovered_in_Iran.jpg

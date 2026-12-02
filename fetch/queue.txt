@@ -1320,3 +1320,6 @@ s1202_nikulin.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 2026-12-03_1_singer.jpg https://upload.wikimedia.org/wikipedia/commons/b/bb/Muslim_Magomayev%2C_Azerbaijani_singer.jpg
 2026-12-03_1_street.jpg https://upload.wikimedia.org/wikipedia/commons/c/c9/Muslim_Magomayev_Street.jpg
 2026-12-03_1_postmark.jpg https://upload.wikimedia.org/wikipedia/commons/4/42/Muslim_Magomayev_postmark.jpg
+2026-12-03_s_scala.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Teatro%20alla%20Scala%20facade
+2026-12-03_s_olympia.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Olympia%20Paris%20boulevard%20des%20Capucines
+2026-12-03_s_sinyavskaya.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Tamara%20Sinyavskaya

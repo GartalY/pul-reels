@@ -279,7 +279,8 @@
   "hook_pick": "34 İL, 1 İMZA: AĞ EVDƏ 907-Cİ DÜZƏLİŞİN MƏHDUDİYYƏTLƏRİ GÖTÜRÜLDÜ",
   "hook_pick_reason": "Number-first (34 years vs 1 signature), the place (Ağ Ev) and the searchable name ('907-ci düzəliş', what everyone in AZ is searching) in frame 0. The carpet is saved as the twist.",
   "context_check": "Kept the morning catches: say 'məhdudiyyətlərini daimi götürdü' (presidential determination), never 'qanun ləğv edildi'; 34 il = 1992→2026; waivers yearly from 2002; no conflict history, no defence, no praise words, carpet only 'portretli xalça' (maker/handmade unconfirmed), no $ deal numbers.",
-  "voice_text": "Otuz dörd il, bir imza. Birinci dekabrda İlham Əliyev Ağ Evdə Donald Trampla görüşdü. Tramp doqquz yüz yeddinci düzəlişin məhdudiyyətlərini daimi götürdü. İki min ikinci ildən bu məhdudiyyət hər il yeni qərarla dayandırılırdı. Görüşdə hədiyyə də maraqlı idi: Əliyev Trampa onun portreti olan xalça bağışladı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-  "voice": "pending"
+  "voice_text": "Otuz dörd il, bir imza. Birinci dekabrda İlham Əliyev Ağ Evdə Donald Trampla görüşdü. Tramp doqquz yüz yeddinci düzəlişin məhdudiyyətlərini daimi götürdü. Əvvəl bu məhdudiyyəti hər il ayrıca qərarla dayandırırdılar. Hədiyyə də maraqlı idi: Əliyev Trampa onun portreti olan xalça bağışladı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice": "pending",
+  "language_check": "Section L: short sentences (≤ 11 words), everyday words, Trampla/Trampa cases, ə/ı spellings checked; numbers written out."
  }
 }

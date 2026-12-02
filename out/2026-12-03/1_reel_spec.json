@@ -1,0 +1,38 @@
+{
+ "hook": "4980: KOSMOSDA\nBİR BAKILININ ADI —\nMÜSLÜM MAQOMAYEV",
+ "beats": [
+  "Günəş sistemində 4980 nömrəli asteroid var. Onun adı Maqomayevdir.",
+  "Müslüm Maqomayev 1942-ci ildə Bakıda doğulub.",
+  "1964–1965-ci illərdə Milanın məşhur «La Skala» teatrında təcrübə keçib.",
+  "1966 və 1969-cu illərdə Parisin «Olimpiya» zalında oxuyub.",
+  "Zalın direktoru ona müqavilə təklif edib. Amma SSRİ Mədəniyyət Nazirliyi icazə verməyib.",
+  "1969-cu ildə Kannda 4,5 milyondan çox plastinkasına görə «Qızıl disk» alıb.",
+  "Asteroidi 1974-cü ildə Lyudmila Çernıx kəşf edib. 1997-ci ildə ona Maqomayevin adı verilib.",
+  "Ən maraqlısı: qonşu nömrəli 4981 asteroidi həyat yoldaşı Tamara Sinyavskayanın adını daşıyır."
+ ],
+ "pills": [
+  "ASTEROİD 4980",
+  "BAKI, 1942",
+  "MİLAN, «LA SKALA»",
+  "PARİS, «OLİMPİYA»",
+  "SSRİ: İCAZƏ YOXDUR",
+  "KANN, 1969",
+  "1974 → 1997",
+  "ƏN MARAQLISI"
+ ],
+ "photo_beats": {
+  "0": "out/2026-12-03/p1_orbit.jpg",
+  "1": "out/2026-12-03/p2_portrait.jpg",
+  "2": "out/2026-12-03/p3_scala.jpg",
+  "3": "out/2026-12-03/p4_olympia.jpg",
+  "4": "out/2026-12-03/p5_jubilee.jpg",
+  "5": "out/2026-12-03/p6_stamp.jpg",
+  "6": "out/2026-12-03/p7_shape.jpg",
+  "7": "out/2026-12-03/p8_sinyavskaya.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "seed": 3,
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 2.6
+}

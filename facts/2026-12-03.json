@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "v4",
  "content_format": "quality_reset_2026-11-12",
  "format_log": {
@@ -87,7 +87,8 @@
     "https://www.magomaev.info/en/articles/Biography.html",
     "https://en.wikipedia.org/wiki/Lyudmila_Chernykh",
     "https://mp3c.oca.eu/bodies/Magomaev"
-   ]
+   ],
+   "caption_final": "Müslüm Maqomayev: kosmosda bir bakılının adı — 4980 🌌\n\nGünəş sistemində 4980 nömrəli asteroid Maqomayevin adını daşıyır. Müslüm Maqomayev 1942-ci ildə Bakıda doğulub, 1964–1965-ci illərdə Milanın «La Skala» teatrında təcrübə keçib, 1966 və 1969-cu illərdə Parisin «Olimpiya» zalında oxuyub. Zalın direktoru ona müqavilə təklif edib, amma SSRİ Mədəniyyət Nazirliyi icazə verməyib. 1969-cu ildə Kannda 4,5 milyondan çox plastinkasına görə «Qızıl disk» alıb, 1973-cü ildə — 31 yaşında — SSRİ xalq artisti olub. Asteroidi 1974-cü ildə astronom Lyudmila Çernıx kəşf edib, 1997-ci ildə ona Maqomayevin adı verilib. Qonşu nömrəli 4981 asteroidi isə həyat yoldaşı, opera müğənnisi Tamara Sinyavskayanın adını daşıyır. Maqomayev 2008-ci ildə vəfat edib və Bakıda, Fəxri xiyabanda, babası — bəstəkar Müslüm Maqomayevin yanında dəfn olunub.\n\n📩 Maqomayevi sevən birinə göndər 🎶\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Müslüm Maqomayev, 1967-dən əvvəl (ictimai mülkiyyət); Azərmarka 2012 (ictimai mülkiyyət); NASA/JPL; Charles Universiteti Astronomiya İnstitutu (CC BY 4.0); Daniel Case (CC BY-SA 3.0); Britchi Mirela (CC BY-SA 3.0); لاله171 (CC BY-SA 4.0); Dmitry Rozhkov (CC BY-SA 4.0) / Wikimedia Commons\n\n#bilirdinizmi #maqomayev #müslümmaqomayev #bakı #azərbaycan"
   },
   {
    "n": 2,
@@ -171,5 +172,34 @@
     "https://dergipark.org.tr/en/pub/tdded/issue/57444/812879"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Maqomayev / asteroid 4980 (static, silent, IG REEL)": 451302335
+ },
+ "tiktok": {
+  "13:00 Maqomayev / asteroid 4980": 451302785
+ },
+ "youtube": {
+  "13:00 Maqomayev / asteroid 4980": 451302827
+ },
+ "media": {
+  "13:00 Maqomayev / asteroid 4980": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-03_1300_maqomayev_4980_silent.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-03_1300_maqomayev_thumb_yt.jpg",
+ "ig_type": {
+  "13:00": "REEL (trial reels suspended)"
+ },
+ "scheduled_check": "2 Dec 20:52: getScheduledPosts 3 Dec was empty, JSON had no IDs; no pending_schedule in 30 Nov–3 Dec JSONs. IG, TikTok (tiktokData.title) and YT (custom thumbnail) all accepted first try.",
+ "build_1300": {
+  "spec": "out/2026-12-03/1_reel_spec.json",
+  "prep": "out/2026-12-03/prep_photos.py",
+  "thumb": "out/2026-12-03/make_thumb.py",
+  "duration_s": 33.0,
+  "fps": 30,
+  "format": "fact",
+  "audio": "silent, volumedetect max -91 dB (no remux needed)",
+  "photos": "9 different images, no reuse: Maqomayev on stage (PD, hook, sharp over blurred copy so the face sits below the hook text), 4980 orbit (NASA/JPL PD), portrait (Azermarka 2012 PD, 517 px -> blur fill), Teatro alla Scala (Daniel Case CC BY-SA 3.0), Olympia sign (Britchi Mirela CC BY-SA 3.0), Baku 2017 jubilee concert screen (لاله171 CC BY-SA 4.0), AZ stamp 2012 (PD), 4980 shape model (Charles Univ. CC BY 4.0), Tamara Sinyavskaya 2017 (Dmitry Rozhkov CC BY-SA 4.0). Rejected: Maqomayev street (generic alley), Russian 2017 postcard (Cyrillic, busy), grandfather portrait (wrong person for these beats).",
+  "notes": "v2 after the phone sheet: jubilee screen moved above the text box (was cut + pill over '75'), stamp moved down (handle overlapped 'AZƏRBAYCAN'). Beats 8, ≤ 15 words; 'xalq artisti' kept in the caption only (time). nbsp in '4,5 milyon'. Last on-screen line = CTA pill.",
+  "hook": "number-first: '4980: KOSMOSDA BİR BAKILININ ADI — MÜSLÜM MAQOMAYEV' (frame 0)"
+ }
 }

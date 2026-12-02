@@ -1315,3 +1315,8 @@ s1202_nikulin.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 2026-12-02_w_omaha25.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Omaha_Skyline_viewed_from_13th_and_Howard%2C_November_2025.jpg/1920px-Omaha_Skyline_viewed_from_13th_and_Howard%2C_November_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 2026-12-02_w_oldomaha.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Omaha_skyline%2C_Omaha%2C_Nebraska_%2866660%29.jpg/1920px-Omaha_skyline%2C_Omaha%2C_Nebraska_%2866660%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 2026-12-02_w_s7.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Buffett%20house%20Farnam%20Street%20Omaha
+2026-12-03_1_maq_a.jpg https://upload.wikimedia.org/wikipedia/commons/4/46/Muslim_Maqomayev.jpg
+2026-12-03_1_maq_b.jpg https://upload.wikimedia.org/wikipedia/commons/2/2e/Muslum_Maqomayev.jpg
+2026-12-03_1_singer.jpg https://upload.wikimedia.org/wikipedia/commons/b/bb/Muslim_Magomayev%2C_Azerbaijani_singer.jpg
+2026-12-03_1_street.jpg https://upload.wikimedia.org/wikipedia/commons/c/c9/Muslim_Magomayev_Street.jpg
+2026-12-03_1_postmark.jpg https://upload.wikimedia.org/wikipedia/commons/4/42/Muslim_Magomayev_postmark.jpg

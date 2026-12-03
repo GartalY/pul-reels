@@ -5,7 +5,7 @@
  "content_format": "quality_reset_2026-11-12",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (3 Dec 09:10 pick; else facts[1] Dədə Qorqud)"
+  "18:30": "trend (3 Dec 09:10 pick: Alexander the Great tomb claim + Nizami «İskəndərnamə» Bərdə twist; else facts[1] Dədə Qorqud)"
  },
  "planned_note": "Planned in the 2026-12-02 09:10 run. Thu 3 Dec: the 3 NEW FORMATS test ended 2 Dec (results go to Gartal in the 2 Dec review; nothing continues until he decides) → plain fact formats. 13:00 static facts[0] = Müslüm Maqomayev: asteroid 4980 Magomaev (1974 Chernykh, named 1997) + wife's 4981 Sinyavskaya, La Skala 1964–65, Olympia 1966/1969 (contract refused by the USSR ministry), MIDEM 4.5 M, People's Artist at 31 (real PD photo, full-bleed). 18:30 = Arif animated trend from the 3 Dec 09:10 pick; backup facts[1] = «Kitabi-Dədə Qorqud» 3 manuscripts: Dresden 12 boys (Diez 1815, Təpəgöz ↔ Polyphemus), Vatican 1950 half, Gonbad 2018 → 13th boy (Qazan & the dragon), UNESCO 2018. Categories: music/famous people (facts[0]) + literature/history (facts[1]); both AZ; neither sports nor space. No carousels/quizzes/stories.",
  "pending_schedule": [],
@@ -201,5 +201,65 @@
   "photos": "9 different images, no reuse: Maqomayev on stage (PD, hook, sharp over blurred copy so the face sits below the hook text), 4980 orbit (NASA/JPL PD), portrait (Azermarka 2012 PD, 517 px -> blur fill), Teatro alla Scala (Daniel Case CC BY-SA 3.0), Olympia sign (Britchi Mirela CC BY-SA 3.0), Baku 2017 jubilee concert screen (لاله171 CC BY-SA 4.0), AZ stamp 2012 (PD), 4980 shape model (Charles Univ. CC BY 4.0), Tamara Sinyavskaya 2017 (Dmitry Rozhkov CC BY-SA 4.0). Rejected: Maqomayev street (generic alley), Russian 2017 postcard (Cyrillic, busy), grandfather portrait (wrong person for these beats).",
   "notes": "v2 after the phone sheet: jubilee screen moved above the text box (was cut + pill over '75'), stamp moved down (handle overlapped 'AZƏRBAYCAN'). Beats 8, ≤ 15 words; 'xalq artisti' kept in the caption only (time). nbsp in '4,5 milyon'. Last on-screen line = CTA pill.",
   "hook": "number-first: '4980: KOSMOSDA BİR BAKILININ ADI — MÜSLÜM MAQOMAYEV' (frame 0)"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Tarix / Arxeologiya / Ədəbiyyat (Nizami)",
+  "picked_at": "09:15–10:40 Baku 3 Dec (1st trend check)",
+  "rule_note": "Thu 3 Dec. Yesterday's huge AZ story (Aliyev–Trump, Section 907) was already the 2 Dec reel; nothing new of that size broke overnight in AZ (scan below). The freshest big story in AZ feeds: a Greek archaeologist says she has found Alexander the Great's tomb complex (the Soma/Sema) under Shallalat Gardens, Alexandria (reported 2 Dec; lent.az 2 Dec 20:15 'Makedoniyalı İskəndərin məzarı tapıldı'). AZ angle INSIDE the story (AZ ANGLE rule): Alexander is the hero of Nizami Gəncəvi's «İskəndərnamə» (finished c. 1194), where İskəndər comes to Bərdə to Queen Nüşabə — Bərdə, Azerbaijan. Big named world event + AZ part → tie-break rule 2 favours it. Not sports, not space, not football → no TikTok swap. CLAIM, not confirmed: say 'tapdığını iddia edir' / 'ola bilər', never 'tapıldı' as a fact.",
+  "tiebreak": true,
+  "subject": "Greek archaeologist Kalliopi (Calliope) Limneos-Papakosta (Hellenic Research Institute of Alexandrian Civilization) says she has found the monumental complex that held Alexander the Great's tomb (the Soma/Sema) beneath Shallalat Gardens, a public park in central Alexandria (ancient Royal Quarter). Digging since 2007 (~20 years). About 10 m down: sandstone/limestone foundations ~41 × 37 m (slightly larger than the Mausoleum at Halicarnassus, a Wonder of the Ancient World), walls up to 6 m thick with iron clamps sealed with molten lead, an isolated central chamber with double walls (she: royal burial chamber), ~30 m tunnel. Pottery/coins/foundation deposit → late 3rd c. BC, Ptolemy IV Philopator (Zenobius credits him with building Alexander's tomb). 2009: a marble statue her team believes shows Alexander. Egypt's Ministry of Tourism and Antiquities formed a committee: structures 'may be part of a royal tomb', 'further research and excavations are needed'; no human remains found. Self-published (Academia.edu), not peer-reviewed. Andrew Chugg not convinced it's the mausoleum; Robert Bianchi: 'very strong case'. Background: Alexander died 323 BC in Babylon aged 32; body to Memphis, then Alexandria; Caesar visited 48 BC, Septimius Severus sealed it 199 AD, Caracalla last documented visit 215 AD; by ~400 AD nobody knew where it was (John Chrysostom). AZ part: Nizami's «İskəndərnamə» (Şərəfnamə + İqbalnamə), finished c. 1194 (Iranica), 5 poems of the Xəmsə; İskəndər visits Queen Nüşabə of Bərdə (near Nizami's Gəncə) and her court of women; later the Rus capture Bərdə and Nüşabə, İskəndər frees her (Iranica).",
+  "context_check": "(1) CLAIM, not a confirmed discovery: no remains, no inscription, no sarcophagus; not peer-reviewed; Egypt's committee calls it a possible royal tomb and does not name Alexander (Daily Galaxy). Say 'iddia edir', 'ola bilər'. (2) Many sites have been proposed before; none confirmed. (3) 2025 project report dated layers to mid-3rd c. BC, possibly before Ptolemy IV → don't say 'proved by coins'. (4) 'Lost for ~1 600 years' = since c. 400 AD ✓; 2 349 years since his death (323 BC → 2026) — use '2 300 ildən çox'. (5) Nizami's Nüşabə is a literary figure (role of Candace in the legend) — say 'Nizaminin poemasında', never as real history. (6) Don't say Alexander visited Azerbaijan historically.",
+  "hook_options": [
+   "1 600 İL İTKİN: MAKEDONİYALI İSKƏNDƏRİN MƏZARI PARKIN ALTINDA?",
+   "10 METR DƏRİNLİKDƏ: İSKƏNDƏRİN MƏZARINI TAPDIĞINI İDDİA EDİR",
+   "20 İL QAZINTI, 1 PARK: İSKƏNDƏRİN İTKİN MƏZARI?",
+   "41×37 METR: DÜNYANIN ƏN MƏŞHUR İTKİN MƏZARI TAPILIB?",
+   "İSKƏNDƏRİN MƏZARI TAPILIBMI? NİZAMİ ONU BƏRDƏYƏ GƏTİRMİŞDİ"
+  ],
+  "reel_hook": "1 600 İL İTKİN: MAKEDONİYALI İSKƏNDƏRİN MƏZARI PARKIN ALTINDA?",
+  "hook_pick_reason": "Number-first (1 600 years lost), the NAME in frame 0 (ALWAYS NAME IT), mystery + question mark keeps it honest (claim). Nizami/Bərdə saved as the twist.",
+  "reel_beats": [
+   "Makedoniyalı İskəndər eramızdan əvvəl 323-cü ildə, 32 yaşında Babildə öldü. Məzarı Misirin İsgəndəriyyə şəhərində idi, amma təxminən 1 600 il əvvəl izi itdi.",
+   "Yunan arxeoloq Kalliopi Limneos-Papakosta 20 ilə yaxındır İsgəndəriyyədəki Şallalat parkında qazıntı aparır. İndi deyir ki, İskəndərin məzar kompleksini tapıb.",
+   "10 metr dərinlikdə 41-ə 37 metrlik nəhəng bina çıxıb: divarları 6 metr qalınlığında, ortada ikiqat divarla əhatələnmiş otaq.",
+   "Amma hələ sübut yoxdur: insan qalığı tapılmayıb, iş elmi jurnalda yoxlanmayıb. Misir Turizm və Antik Əsərlər Nazirliyi tapıntıları öyrənmək üçün komissiya yaradıb."
+  ],
+  "payoff": "Bizim üçün maraqlı tərəfi: Nizami Gəncəvi «İskəndərnamə»də İskəndəri Bərdəyə — hökmdar Nüşabənin sarayına gətirir. Məzar hələ sirrdir, Nizaminin İskəndəri isə 800 ildən çoxdur bizimlədir.",
+  "twist": "The world is looking for Alexander's grave in Egypt — Nizami already brought him to Bərdə 830 years ago (poem finished c. 1194).",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words_note": "beats + payoff ≈ 120 words — too long for 40–50 words/25–30 s (VIEWER FEEDBACK 3). 15:23 task: trim to ~50 spoken words (e.g. hook line, 'Yunan arxeoloq 20 il qazdı…', '10 metr altında 41×37 metr bina, amma qalıq yoxdur', Nizami twist, CTA); keep the full text for on-screen/caption.",
+  "caption_draft": "Makedoniyalı İskəndərin məzarı: 1 600 il itkin, indi parkın altında? 🏛️\n\nYunan arxeoloq Kalliopi Limneos-Papakosta 2007-ci ildən Misirin İsgəndəriyyə şəhərindəki Şallalat parkında qazıntı aparır. O, 10 metr dərinlikdə tapılan 41×37 metrlik binanın Makedoniyalı İskəndərin məzar kompleksi olduğunu iddia edir: divarlar 6 metr qalınlığında, ortada ikiqat divarlı otaq, tikinti eramızdan əvvəl III əsrə aiddir. Amma insan qalığı tapılmayıb və iş hələ elmi yoxlamadan keçməyib; Misir Turizm və Antik Əsərlər Nazirliyi komissiya yaradıb. İskəndər e.ə. 323-cü ildə ölüb, məzarının izi təxminən eramızın 400-cü ilindən itib.\n\nNizami Gəncəvi isə «İskəndərnamə»də (təxm. 1194) İskəndəri Bərdəyə, hökmdar Nüşabənin sarayına gətirir.\n\n📩 Tarixi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <credits>\n\n#bilirdinizmi #makedoniyalıiskəndər #iskəndərnamə #nizami #arxeologiya",
+  "youtube_title": "Makedoniyalı İskəndərin məzarı tapılıb? 1 600 il itkin məzar və Nizaminin Bərdəsi #shorts",
+  "visual_ideas": [
+   "Frame 0: big '1 600 İL' counter over a dark full-bleed photo of Alexander (Alexander Mosaic, Naples — PD, Wikimedia) + name label 'MAKEDONİYALI İSKƏNDƏR'.",
+   "Map line Babil → Memfis → İsgəndəriyyə (animated route, 323 BC dates ticking).",
+   "Full-bleed: Alexandria today / Shallalat Gardens (Wikimedia), depth gauge animating 0 → 10 m going underground.",
+   "Blueprint build of the 41×37 m square plan drawing itself, walls thickening to '6 m', central chamber pulsing; size comparison with the Mausoleum at Halicarnassus.",
+   "Checklist stamps: 'insan qalığı ✗', 'elmi yoxlama ✗', 'komissiya ✓' (honest status).",
+   "Twist: Nizami portrait/statue (Nizami monument Baku or Gəncə mausoleum, Wikimedia) → miniature from İskəndərnamə manuscript (PD, e.g. 'Iskandar and Nushaba' miniatures exist on Commons) → map pin 'BƏRDƏ'.",
+   "Progress counter 1/5…5/5 corner; subtitle bar per VIEWER FEEDBACK; CTA end card; loop back to '1 600 İL'.",
+   "Photos of the excavation/archaeologist: agency/news photos only per REAL PHOTOS rule (credit, ≤2–3 s, log agency_photos); prefer Commons first."
+  ],
+  "sources": [
+   "https://www.geo.tv/latest/693556-alexander-the-greats-2200-year-old-tomb-found-beneath-public-park-in-egypt",
+   "https://www.israelhayom.com/2026/12/02/alexander-the-great-tomb-claim-alexandria/",
+   "https://dailygalaxy.com/2026/12/archaeologist-found-alexander-the-great-burial-site/",
+   "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims",
+   "https://iranicaonline.org/articles/eskandar-nama-of-nezami",
+   "https://en.wikipedia.org/wiki/Iskandarnameh_(Nizami)",
+   "https://lent.az/ (2 Dec 20:15 headline)"
+  ],
+  "source_scan": "09:15–10:40: news.az (2 Dec: 907 follow-ups, SOCAR award, SOCAR repaid $9.35 bn 2021–25, Lithuanian defence delegation; 3 Dec: Nepal-China flood toll update — an Aug 2026 disaster, not new), lent.az (2 Dec: Alexander tomb 20:15, Iranian ship sinks in Caspian 15 missing 19:31 — tragedy, skip; Liverpool player retires; polar-night city), jam-news / oc-media digests (nothing newer than 1 Dec for AZ), apa.az search results (no big AZ item), report.az sports search (year-end AZ athletes ranking, Əhməd Yusifov 1st — date unclear), Netanyahu-visit search (only old/unconfirmed items → not used). report.az / apa.az homepages could not be opened from here (fetch permission timed out). AZ-angle searches for the Alexander story: 'Makedoniyalı İskəndərin məzarı tapıldı' (lent.az), 'Nizami İskəndərnamə Bərdə Nüşabə' (Iranica, Wikipedia).",
+  "runner_ups": [
+   "Azerbaijani athletes' year-end ranking — Əhməd Yusifov 1st (report.az 'ferdi' section) — RE-CHECK date at 15:23; sport → quota/TikTok rules.",
+   "Any new Azerbaijan–US follow-up from the 1 Dec White House meeting (e.g. Bayramov: 'strateji tərəfdaşlıq yeni mərhələ'; Alat hub details) — only if a fresh concrete fact appears; 907 itself was the 2 Dec reel.",
+   "If something bigger breaks in AZ by 15:23 (sport result, AZ first/record), it wins (NEVER LOCK A TOPIC)."
+  ],
+  "status": "picked"
  }
 }

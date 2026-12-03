@@ -301,3 +301,15 @@ def build(spec_path, out_path, previews=None):
 
 if __name__ == "__main__":
     print(build(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None))
+
+def quiet_music(path, seconds, seed=1):
+    """2026-12-03 Gartal approved: quiet ORIGINAL background music on 13:00 static reels ("Sample is great … if we have to
+    change our music every time, do it"). Uses music() (own synth, no copyright; tempo/key/chords vary by seed) mastered to
+    -30 LUFS / -6 dBTP with fades. Pass a different seed per reel. Watch for AZ mutes (RUNBOOK)."""
+    import subprocess, tempfile, os
+    tmp = tempfile.mktemp(suffix=".wav")
+    music(tmp, seconds, seed)
+    fo = max(0.0, seconds - 1.2)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af",
+                    f"loudnorm=I=-30:TP=-6:LRA=7,afade=t=in:d=0.5,afade=t=out:st={fo:.2f}:d=1.2", "-ar", "44100", path], check=True)
+    os.remove(tmp)

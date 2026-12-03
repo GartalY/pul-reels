@@ -1333,3 +1333,17 @@ s1202_nikulin.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 2026-12-04_s_flagpole.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Baku%20flagpole
 2026-12-04_s_manarov.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Musa%20Manarov
 2026-12-04_s_mir.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Mir%20space%20station%201988
+2026-12-04_1_flagpole2026.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Baku_Flagpole%2C_Azerbaijan_%282026%29.jpg/1920px-Baku_Flagpole%2C_Azerbaijan_%282026%29.jpg
+2026-12-04_1_newpole2024.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/New_Baku_Flagpole_Sept_2024.jpg/1920px-New_Baku_Flagpole_Sept_2024.jpg
+2026-12-04_2_mirstamp1988.jpg https://upload.wikimedia.org/wikipedia/commons/a/ac/The_Soviet_Union_1988_CPA_5931_stamp_%28Cosmonautics_Day._%27MIR%27_%28space_station%29-%27Kvant-1%27_%28module%29-%27Soyuz-TM%27_%28crew_transport%29_space_complex%2C_%27Progress%27_expendable_cargo_spacecraft%2C_and_Earth%29.jpg
+2026-12-04_1_flagpole_cc0.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Baku_Flag_Pole.jpg/1920px-Baku_Flag_Pole.jpg
+2026-12-04_1_flagpole_night.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Baku_flag_pole_night.jpg/1920px-Baku_flag_pole_night.jpg
+2026-12-04_1_flagpole_xiyaban.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sehidler_xiyaban_view_baku_flag_pole.jpg/1920px-Sehidler_xiyaban_view_baku_flag_pole.jpg
+2026-12-04_1_square2012.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Square_of_State_Flag_in_Baku_%282012%29.jpg/1920px-Square_of_State_Flag_in_Baku_%282012%29.jpg
+2026-12-04_2_tm11crew.jpg https://upload.wikimedia.org/wikipedia/commons/8/88/Soyuz_TM-11_Crew_Portrait.jpg
+2026-12-04_2_manarov_small.jpg https://upload.wikimedia.org/wikipedia/commons/0/0e/U2mir_musa_manarov.jpg
+2026-12-04_1_flagclose.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/The_national_flag_of_Azerbaijan.jpg/1920px-The_national_flag_of_Azerbaijan.jpg
+2026-12-04_s_mirnasa.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Mir%20space%20station%20STS%20NASA
+2026-12-03_T_s_mosaic.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Alexander%20Mosaic%20Naples
+2026-12-03_T_s_nushaba.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Iskandar%20Nushaba%20Nizami%20miniature
+2026-12-03_T_s_alexandria.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Shallalat%20Gardens%20Alexandria

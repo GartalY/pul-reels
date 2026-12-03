@@ -57,6 +57,12 @@ something different, just go with that."
 - MYTH vs FACT test (3 NEW FORMATS, to 2 Dec): Gartal left it to Claude ("you decide that") → it stays exactly as planned; myths are chosen by how widely
   they're believed and how strong the "actually…" is — no topic restriction (AZ or world, whichever myth is strongest).
 
+## GARTAL 2026-12-03 13:22 — BACKGROUND SOUND ON 13:00 STATIC REELS (replaces "silent track" from 15 NOV FIXES)
+"You always put the background sound for the reels you share at 13:00. Why not today?" Static reels get the new
+reelgen.ambience(): warm low room-tone (no hiss, nothing above ~900 Hz), a soft clock tick every second, a gentle whoosh
+at the start; non-melodic (AZ music muting); mastered to about -20…-24 LUFS so it is clearly audible at normal volume.
+Check with ebur128: integrated between -26 and -18 LUFS. Never silence, never a near-silent hiss.
+
 ## GARTAL 2026-11-30 13:39 — FULL-SCREEN PHOTOS (both brands; overrides the polaroid/framed-photo look)
 "Almost all the views we get is from the 18:30 reels with the voice. But you always use a picture frame and a picture in it.
 Why are you not using the picture for the whole size of the video frame?"

@@ -189,20 +189,42 @@ def render_frame(spec, t, total):
 
 # ---------------- non-melodic ambience (2026-11-10) ----------------
 def ambience(path, seconds, seed=1):
-    """Soft filtered noise, no notes, no rhythm. Meta has NO music licences in Azerbaijan, so any reel its systems
-    treat as containing music gets muted there (10 Nov: Sabail 1/2 muted in AZ, Belarus, Iran, China ... — the same
-    country list as the 29 Oct horse-tram block). No melody = nothing to match."""
-    import wave
-    sr = 44100; n = int(sr * seconds); rng = np.random.default_rng(seed)
-    x = rng.standard_normal(n); y = np.zeros(n); a = 0.004; acc = 0.0
-    for i in range(n):              # very dark brown-ish noise
-        acc += a * (x[i] - acc); y[i] = acc
-    y = y / (np.abs(y).max() + 1e-9) * 0.05
-    y = y * 0.0   # 2026-11-15 Gartal: the noise bed sounded like a painful hiss/rumble when the volume was turned up -> pure silence
-    fade = np.minimum(1, np.minimum(np.arange(n) / sr / 0.6, (seconds - np.arange(n) / sr) / 0.8))
-    y = (y * fade * 32767).astype(np.int16)
-    with wave.open(path, "wb") as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(y.tobytes())
+    """Background SOUND for static reels (2026-12-03 Gartal: "you always put the background sound … why not today?").
+    Non-melodic on purpose (Meta has no music licences in AZ, melodic beds get muted): a warm low room-tone (no hiss:
+    everything above ~900 Hz removed), a soft clock tick every second, and a gentle whoosh at the start.
+    Mastered to about -20 LUFS so it is clearly audible at normal volume — never a near-silent hiss (15 Nov problem)."""
+    import wave, subprocess, tempfile, os
+    sr = 44100; n = int(sr * seconds); rng = np.random.default_rng(seed); t = np.arange(n) / sr
+    # warm room tone: brown noise, then a gentle one-pole low-pass twice (removes hiss)
+    x = rng.standard_normal(n); b = np.cumsum(x); b -= np.convolve(b, np.ones(4410) / 4410, mode="same")
+    for _ in range(2):
+        y = np.empty(n); acc = 0.0; a = 0.12
+        for i in range(n):
+            acc += a * (b[i] - acc); y[i] = acc
+        b = y
+    room = b / (np.abs(b).max() + 1e-9) * 0.35
+    room *= 0.85 + 0.15 * np.sin(2 * np.pi * 0.07 * t)          # slow breathing, not static
+    # soft clock tick every second (short damped 1.6 kHz blip, quiet)
+    tick = np.zeros(n); L = int(0.03 * sr); env = np.exp(-np.arange(L) / (0.004 * sr))
+    blip = np.sin(2 * np.pi * 1600 * np.arange(L) / sr) * env * 0.22
+    for k in range(1, int(seconds)):
+        i0 = int(k * sr)
+        if i0 + L < n: tick[i0:i0 + L] += blip * (0.8 if k % 2 else 1.0)
+    # gentle whoosh at the start (filtered noise swell 0-0.9 s)
+    w = np.zeros(n); W = int(0.9 * sr); wn = rng.standard_normal(W)
+    acc = 0.0; ww = np.empty(W)
+    for i in range(W):
+        acc += 0.05 * (wn[i] - acc); ww[i] = acc
+    ww = ww / (np.abs(ww).max() + 1e-9) * np.sin(np.pi * np.arange(W) / W) ** 2 * 0.5
+    w[:W] = ww
+    y = room + tick + w
+    fade = np.minimum(1, np.minimum(t / 0.4, (seconds - t) / 0.8))
+    y = np.clip(y * fade, -1, 1)
+    tmp = tempfile.mktemp(suffix=".wav")
+    with wave.open(tmp, "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((y * 32767 * 0.9).astype(np.int16).tobytes())
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", "loudnorm=I=-20:TP=-2:LRA=7", "-ar", "44100", "-ac", "1", path], check=True)
+    os.remove(tmp)
 
 # ---------------- original background music (NOT for bilirdinizmi reels since 2026-11-10) ----------------
 def music(path, seconds, seed=1):

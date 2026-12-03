@@ -294,13 +294,68 @@
   "voice_text": "Min altı yüz il itkin qalan məzar parkın altında ola bilər. Yunan arxeoloq deyir ki, bu, Makedoniyalı İskəndərin məzarıdır. Misirin İsgəndəriyyə şəhərində, on metr dərinlikdə nəhəng bina tapılıb. Amma insan qalığı tapılmayıb, sübut hələ yoxdur. Maraqlısı budur: Nizami «İskəndərnamə»də İskəndəri Bərdəyə gətirib. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 51,
   "language_check": "Section L: 6 sentences, all ≤ 10 words, everyday words, numbers written out, no Turkish/Russian forms; 'İsgəndəriyyə' (city) vs 'İskəndər' (person) as in AZ media; comma after 'bu,'.",
-  "subtitle_note": "Frame 0 = trend.reel_hook '1 600 İL İTKİN: MAKEDONİYALI İSKƏNDƏRİN MƏZARI PARKIN ALTINDA?'; subtitles = voice_text chunks.",
+  "subtitle_note": "No voice → text refined for reading: digits (1 600, 10), chunks 3–6 words, ≥0.38 s/word.",
   "voice": "none",
   "arif_credits": {
    "attempt": "14:50 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); this voice_text is 357 characters → cannot be generated. generate_speech NOT called (would fail on quota like 2 Dec).",
    "resets": "13 Dec 2026"
   },
   "voice_note": "Free ElevenLabs credits used up (since 2 Dec) → 18:30 reel with subtitle captions only, never Banu. Drop 'Səs: elevenlabs.io' from the caption. Gartal was already told once on 2 Dec → no new message.",
-  "status": "script_ready"
+  "status": "scheduled 15:44 Baku",
+  "arif_mp3": null,
+  "subtitle_text": [
+   "1 600 il itkin qalan məzar",
+   "parkın altında ola bilər.",
+   "Yunan arxeoloq deyir ki,",
+   "bu, Makedoniyalı İskəndərin məzarıdır.",
+   "Misirin İsgəndəriyyə şəhərində,",
+   "10 metr dərinlikdə",
+   "nəhəng bina tapılıb.",
+   "Amma insan qalığı tapılmayıb,",
+   "sübut hələ yoxdur.",
+   "Maraqlısı budur:",
+   "Nizami «İskəndərnamə»də",
+   "İskəndəri Bərdəyə gətirib.",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "first_comment": "Sənin fikrincə, bu, doğrudan İskəndərin məzarıdır? 👇",
+  "youtube_title": "Makedoniyalı İskəndərin məzarı parkın altında? 1 600 il itkin #shorts",
+  "send_line": "📩 Bərdəli dostuna göndər",
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-03_1830_iskender_mezari.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-03_1830_iskender_mezari_thumb.jpg",
+  "metricool": {
+   "instagram": 452416967,
+   "tiktok": 452416996,
+   "youtube": 452417020
+  },
+  "agency_photos": [],
+  "built": {
+   "source": "reels/2026-12-03_1830/",
+   "duration_s": 27.5,
+   "fps": 60,
+   "size_mb": 17.3,
+   "lufs": -14.6,
+   "voice": "none (ElevenLabs free credits used up, reset 13 Dec) — subtitle bar carries the text",
+   "sfx_db": -9,
+   "music": "none",
+   "look": "FULL-SCREEN photo story (13 different photos) + depth cross-section (0→10 m counter, 41×37 m outline), İDDİA / QALIQ YOXDUR / SÜBUT YOXDUR stamps, fixed subtitle bar",
+   "critique": "3 rounds, all ≥8 (reels/2026-12-03_1830/docs/critique.md)",
+   "photos": [
+    "Alexander Mosaic detail — TyB (CC BY 2.0)",
+    "Shallalat Garden — Abdelrhman 1990 (CC BY-SA 4.0)",
+    "Shallalat waterfall — Mohamed gamal12 (CC BY-SA 4.0)",
+    "Marble bust of Alexander — Gary Todd (CC0)",
+    "Alexander Mosaic detail (Darius side) — Carole Raddato (CC BY-SA 2.0)",
+    "Alexandria Corniche at Dusk — Slyronit (CC BY-SA 4.0)",
+    "Shallalat gardens 2 — TheEgyptian (CC BY-SA 4.0)",
+    "Alexander Mosaic — Hibernian (CC0)",
+    "Shallalat statue at night — Marsupium (CC BY 4.0)",
+    "Statue Nizami Ganjavi — Ilkin Məmmədzadə (CC BY-SA 4.0)",
+    "Iskandar's Encounter with Nushaba — public domain",
+    "Barda Tower Mausoleum — Ludvig14 (CC BY-SA 4.0)",
+    "Nizami mausoleum, Ganja — Wertuose (CC BY-SA 3.0)"
+   ]
+  }
  }
 }

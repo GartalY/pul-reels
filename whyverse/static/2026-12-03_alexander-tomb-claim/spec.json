@@ -1,0 +1,19 @@
+{
+  "hook": "20 YEARS",
+  "hook_sub": "of digging, and she says she found Alexander the Great's tomb",
+  "first_pill": "CLAIM",
+  "beats": [
+    "Archaeologist Kalliopi Limneos-Papakosta points to Shallalat Gardens, Alexandria.",
+    "A 41 × 37 m building, walls 6 m thick, and an empty central room.",
+    "Egypt's experts: \"an early hypothesis\", maybe Ptolemy IV's tomb. No body found."
+  ],
+  "credit": "Sources: Daily Galaxy, Archaeology Mag (25 Nov–2 Dec 2026) · Photos: TyB (CC BY 2.0), TheEgyptian (CC BY-SA 4.0), Hibernian (CC0) / Wikimedia Commons",
+  "cta": "Send this to your history-buff friend",
+  "seed": 53,
+  "photos": [
+    {"file": "face.jpg", "from_beat": 0, "cx": 0.5, "cy": 0.3},
+    {"file": "shallalat.jpg", "from_beat": 1, "cx": 0.1, "cx_to": 0.75, "cy": 0.5},
+    {"file": "mosaic.jpg", "from_beat": 2, "cx": 0.5, "cy": 0.45}
+  ],
+  "preview_at": [0, 2.0, 5.5, 9.5, 13.4]
+}

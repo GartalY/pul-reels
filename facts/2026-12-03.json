@@ -265,5 +265,42 @@
    "commons_searches": "fetch/img/2026-12-03_T_s_mosaic.json (Alexander Mosaic, Naples: 'Detail of Alexander from the Alexander Mosaic - 42316191564.jpg' 3036×4048 CC BY 2.0 portrait — best frame-0; 'Alexander and Bucephalus - Battle of Issus mosaic' PD), fetch/img/2026-12-03_T_s_nushaba.json ('Iskandar’s Encounter with Nushaba, the Queen of Barda.jpg' 1505×888 PD miniature — the twist photo). Shallalat Gardens search failed (Wikimedia error) → 15:23 task re-queues 'Shallalat Alexandria' / 'Alexandria Royal Quarter'; excavation photos only via news/agency per REAL PHOTOS rule.",
    "note": "Not downloaded yet — 15:23 task queues the thumburls, looks at each, and logs credits."
   }
+ },
+ "reel_1830": {
+  "topic": "Makedoniyalı İskəndərin məzarı: yunan arxeoloq Kalliopi Limneos-Papakosta İsgəndəriyyədəki Şallalat parkının altında (≈10 m) 41×37 m-lik binanın İskəndərin məzar kompleksi olduğunu İDDİA EDİR (qalıq yoxdur, rəy yoxlanmayıb, Misir komissiya yaradıb) + twist: Nizaminin «İskəndərnamə»sində İskəndər Bərdəyə gəlir.",
+  "format": "trend",
+  "picked_at": "14:49–15:05 Baku 3 Dec (2nd trend check, 14:47 task). No TOPIC OVERRIDE for 3 Dec; Thu = no 18:30 format day (3 NEW FORMATS test ended 2 Dec). Re-scan apa.az/report.az/lent.az/azertag + world: new AZ items are incidents (Istanbul ship rescue, St Petersburg–Baku flight bomb threat → incident rules, skip), Turkey import stats, Belarus military delegation, Azərsun awards — none bigger. Kept the 09:10 pick (tiebreak rule 2: big named world story + AZ part). Not sports/space/football → no quota issue, no TikTok swap.",
+  "tiebreak": true,
+  "tiktok_swap": false,
+  "sources": [
+   "https://www.geo.tv/latest/693556-alexander-the-greats-2200-year-old-tomb-found-beneath-public-park-in-egypt",
+   "https://www.israelhayom.com/2026/12/02/alexander-the-great-tomb-claim-alexandria/",
+   "https://dailygalaxy.com/2026/12/archaeologist-found-alexander-the-great-burial-site/",
+   "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims",
+   "https://iranicaonline.org/articles/eskandar-nama-of-nezami",
+   "https://en.wikipedia.org/wiki/Iskandarnameh_(Nizami)",
+   "https://lent.az/ (2 Dec 20:15 headline)"
+  ],
+  "fact_check": "Claim + 10 m depth + 41×37 m building + no remains/not peer-reviewed + Egypt committee: livescience.com + dailygalaxy.com + geo.tv + israelhayom.com (+ greekreporter.com 24 Nov). Lost since c. 400 AD (≈1 600 years): Wikipedia 'Tomb of Alexander the Great' + livescience. İskəndər in Bərdə (Nüşabə) in Nizami's «İskəndərnamə»: iranicaonline.org + Wikipedia.",
+  "context_check": "CLAIM only ('deyir ki', 'ola bilər', 'sübut hələ yoxdur'); no remains/inscription; Bərdə visit is literary (Nizami's poem), not history; 'bina tapılıb' = the building only (true), never 'məzar tapıldı'.",
+  "hooks": [
+   "Min altı yüz il itkin qalan məzar parkın altında ola bilər.",
+   "On metr dərinlikdə dünyanın ən məşhur itkin məzarı?",
+   "İyirmi il qazıntı: İskəndərin məzarı tapılıbmı?",
+   "Qırx bir metrlik sirr: tarixin ən böyük itkin məzarı?",
+   "Dünya İskəndəri Misirdə axtarır, Nizami isə onu Bərdəyə gətirmişdi."
+  ],
+  "hook_pick": "#1 — biggest number (1 600 years) + mystery, honest (ola bilər); subject named in sentence 2; Nizami/Bərdə kept as the twist.",
+  "voice_text": "Min altı yüz il itkin qalan məzar parkın altında ola bilər. Yunan arxeoloq deyir ki, bu, Makedoniyalı İskəndərin məzarıdır. Misirin İsgəndəriyyə şəhərində, on metr dərinlikdə nəhəng bina tapılıb. Amma insan qalığı tapılmayıb, sübut hələ yoxdur. Maraqlısı budur: Nizami «İskəndərnamə»də İskəndəri Bərdəyə gətirib. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 51,
+  "language_check": "Section L: 6 sentences, all ≤ 10 words, everyday words, numbers written out, no Turkish/Russian forms; 'İsgəndəriyyə' (city) vs 'İskəndər' (person) as in AZ media; comma after 'bu,'.",
+  "subtitle_note": "Frame 0 = trend.reel_hook '1 600 İL İTKİN: MAKEDONİYALI İSKƏNDƏRİN MƏZARI PARKIN ALTINDA?'; subtitles = voice_text chunks.",
+  "voice": "none",
+  "arif_credits": {
+   "attempt": "14:50 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); this voice_text is 357 characters → cannot be generated. generate_speech NOT called (would fail on quota like 2 Dec).",
+   "resets": "13 Dec 2026"
+  },
+  "voice_note": "Free ElevenLabs credits used up (since 2 Dec) → 18:30 reel with subtitle captions only, never Banu. Drop 'Səs: elevenlabs.io' from the caption. Gartal was already told once on 2 Dec → no new message.",
+  "status": "script_ready"
  }
 }

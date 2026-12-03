@@ -260,6 +260,10 @@
    "Any new Azerbaijan–US follow-up from the 1 Dec White House meeting (e.g. Bayramov: 'strateji tərəfdaşlıq yeni mərhələ'; Alat hub details) — only if a fresh concrete fact appears; 907 itself was the 2 Dec reel.",
    "If something bigger breaks in AZ by 15:23 (sport result, AZ first/record), it wins (NEVER LOCK A TOPIC)."
   ],
-  "status": "picked"
+  "status": "picked",
+  "photo_leads": {
+   "commons_searches": "fetch/img/2026-12-03_T_s_mosaic.json (Alexander Mosaic, Naples: 'Detail of Alexander from the Alexander Mosaic - 42316191564.jpg' 3036×4048 CC BY 2.0 portrait — best frame-0; 'Alexander and Bucephalus - Battle of Issus mosaic' PD), fetch/img/2026-12-03_T_s_nushaba.json ('Iskandar’s Encounter with Nushaba, the Queen of Barda.jpg' 1505×888 PD miniature — the twist photo). Shallalat Gardens search failed (Wikimedia error) → 15:23 task re-queues 'Shallalat Alexandria' / 'Alexandria Royal Quarter'; excavation photos only via news/agency per REAL PHOTOS rule.",
+   "note": "Not downloaded yet — 15:23 task queues the thumburls, looks at each, and logs credits."
+  }
  }
 }

@@ -1,0 +1,28 @@
+{
+ "hook": "40×80 METR:\nDÜNYANIN ƏN BÖYÜK\nDALĞALANAN BAYRAĞI\nBAKIDADIR",
+ "beats": [
+  "Bakıdakı Dövlət Bayrağı Meydanında bayraq 40×80 metrdir. Ginnesə görə dünyanın ən böyük dalğalanan bayrağıdır.",
+  "Meydan 2010-cu ildə açılanda 162 metrlik dirək dünyanın ən hündürü idi.",
+  "Cəmi bir il sonra, 2011-ci ildə, Düşənbədəki 165 metrlik dirək bu rekordu aldı.",
+  "2017-ci ildə meydan təmirə bağlandı. 2024-cü ildə yeni dirək ucaldıldı.",
+  "Yeni dirək bünövrəsindən 195 metrdir. Ginnesə görə dünyada ikinci ən hündür dirəkdir.",
+  "2024-cü ilin noyabrında 36×72 metrlik bayraq Ginnes rekordu qırdı.",
+  "2025-ci ilin noyabrında Bakı öz rekordunu özü yenilədi: 40×80 metr.",
+  "Ən maraqlısı: bu bayraq təxminən yarım futbol meydanı boydadır."
+ ],
+ "pills": ["BAYRAQ MEYDANI, BAKI", "2010: 162 METR", "2011: DÜŞƏNBƏ, 165 METR", "2017 → 2024", "195 METR", "2024: 36×72", "2025: 40×80", "ƏN MARAQLISI"],
+ "photo_beats": {
+  "0": "out/2026-12-04/p1_view.jpg",
+  "1": "out/2026-12-04/p2_old.jpg",
+  "2": "out/2026-12-04/p3_dushanbe.jpg",
+  "3": "out/2026-12-04/p4_sign.jpg",
+  "4": "out/2026-12-04/p5_newpole.jpg",
+  "5": "out/2026-12-04/p6_night.jpg",
+  "6": "out/2026-12-04/p7_low.jpg",
+  "7": "out/2026-12-04/p8_whole.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 2.8
+}

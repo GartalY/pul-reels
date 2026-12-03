@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "v4",
  "content_format": "quality_reset_2026-11-12",
  "format_log": {
@@ -186,5 +186,34 @@
     "https://www.upi.com/Archives/1987/12/29/Space-endurance-record-holder-Yuri-Romanenko-who-orbited-in/6682567752400/"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 State Flag Square / 40×80 flag (static, music, IG REEL)": 452872725
+ },
+ "tiktok": {
+  "13:00 State Flag Square / 40×80 flag": 452873132
+ },
+ "youtube": {
+  "13:00 State Flag Square / 40×80 flag": 452873222
+ },
+ "media": {
+  "13:00 State Flag Square / 40×80 flag": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-04_1300_flagsquare_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-04_1300_flagsquare_thumb_yt.jpg",
+ "ig_type": {
+  "13:00": "REEL (trial reels suspended)"
+ },
+ "music_seed": 69414,
+ "scheduled_check": "3 Dec 20:56: getScheduledPosts 4 Dec was empty, JSON had no IDs; no pending_schedule in 27 Nov–4 Dec JSONs. IG, TikTok and YT (custom thumbnail) accepted first try.",
+ "build_1300": {
+  "spec": "out/2026-12-04/1_reel_spec.json",
+  "prep": "out/2026-12-04/prep_photos.py",
+  "duration_s": 35.6,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 69414 (crc32 of out path); ebur128 integrated -30.1 LUFS",
+  "photos": "9 full-bleed frames, 8 different photos: new pole 2026 (Petar Milošević CC BY-SA 4.0, hook + payoff loop), boulevard view (Viceskeeni2 CC0), old 162 m pole (Moonsun1981 CC BY-SA 3.0), Dushanbe flagpole (Adam Harangozó CC BY-SA 4.0), square sign 2017 (Stefanopitz CC BY-SA 4.0, worker cropped out), new pole Sept 2024 (ZahidKerim747 CC0), night + Ferris wheel (Viceskeeni2 CC0), low angle (Viceskeeni2 CC0). Not used: square2012, flagclose (not the square's flag).",
+  "notes": "Beats rewritten to 8 short beats (≤ 16 words) with pills; v2 after the phone sheet: sign photo moved up (pill covered MEYDANI). Last on-screen line = CTA pill. No voice, no Banu.",
+  "hook": "40×80 METR: DÜNYANIN ƏN BÖYÜK DALĞALANAN BAYRAĞI BAKIDADIR (frame 0)"
+ }
 }

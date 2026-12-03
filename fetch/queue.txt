@@ -1394,3 +1394,6 @@ wv1203_crowd.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/DSC_62
 wv1203_djo.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Joe_Keery_by_Gage_Skidmore.jpg/1920px-Joe_Keery_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 wv1203_sanjuan.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/USA-2016-Puerto_Rico-San_Juan-Castillo_San_Felipe_del_Morro_07.jpg/1920px-USA-2016-Puerto_Rico-San_Juan-Castillo_San_Felipe_del_Morro_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 wv1203_drake2010.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Drake_2010.jpg/1920px-Drake_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+2026-12-04_1_square2017.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Baku_National_Flag_Square_2017.jpg/1920px-Baku_National_Flag_Square_2017.jpg
+2026-12-04_1_ecitizen.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/National_Flag_Square_e-citizen.jpg/1920px-National_Flag_Square_e-citizen.jpg
+2026-12-04_s_dushanbe.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Dushanbe%20flagpole

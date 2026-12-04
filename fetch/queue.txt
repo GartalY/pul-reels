@@ -1424,3 +1424,8 @@ wv1204_hongkong.jpg https://images.unsplash.com/photo-1793791760359-d70ddd266100
 2026-12-04_T_loom.jpg https://images.unsplash.com/photo-1767390552768-6703f91c2518?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 2026-12-04_T_spools.jpg https://images.unsplash.com/photo-1573680156791-0b85133632b4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 2026-12-04_T_loom2.jpg https://images.unsplash.com/photo-1707978932202-751b08324daf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-04_T_qubacity.jpg https://upload.wikimedia.org/wikipedia/commons/0/01/Quba_City.jpg
+2026-12-04_T_qubaxalca.jpg https://upload.wikimedia.org/wikipedia/commons/f/f2/Q%C9%99dim_Quba_Xal%C3%A7a%C3%A7%C4%B1l%C4%B1q.jpg
+2026-12-04_T_qubacarpet2.jpg https://upload.wikimedia.org/wikipedia/commons/4/4d/Azerbaijani_carpet_in_Quba_02.jpg
+2026-12-04_T_kilim.jpg https://upload.wikimedia.org/wikipedia/commons/6/62/Weaving_Kilim_in_Azerbaijan.JPG
+2026-12-04_T_axgoranboy07.jpg https://upload.wikimedia.org/wikipedia/commons/9/99/Ilham_Aliyev_visited_Goranboy_branch_of_%E2%80%9CAzerkhalcha%E2%80%9D_OJSC_07.jpg

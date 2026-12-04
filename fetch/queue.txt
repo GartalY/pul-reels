@@ -1448,3 +1448,12 @@ btc_1204_wm4.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Google
 btc_1204_wm5.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg/1920px-Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 btc_1204_wm6.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Plaza_on_the_Microsoft_Redmond_campus.jpg/1920px-Plaza_on_the_Microsoft_Redmond_campus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 
+2026-12-05_1_menshov_alentova.jpg https://upload.wikimedia.org/wikipedia/commons/2/28/Menshov_Alentova.jpg
+2026-12-05_1_menshov2018wide.jpg https://upload.wikimedia.org/wikipedia/commons/c/c7/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9C%D0%B5%D0%BD%D1%8C%D1%88%D0%BE%D0%B2_2018.jpg
+2026-12-05_1_menshov_headshot.jpg https://upload.wikimedia.org/wikipedia/commons/5/50/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9C%D0%B5%D0%BD%D1%8C%D1%88%D0%BE%D0%B2_2018_%28headshot%29.jpg
+2026-12-05_1_menshov_redcarpet.jpg https://upload.wikimedia.org/wikipedia/commons/9/90/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9C%D0%B5%D0%BD%D1%8C%D1%88%D0%BE%D0%B2_%D0%BD%D0%B0_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B9_%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BA%D0%B5.jpg
+2026-12-05_s_mdnbit.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Moscow%20Does%20Not%20Believe%20in%20Tears
+2026-12-05_s_dcp.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Dorothy%20Chandler%20Pavilion
+2026-12-05_s_baku1930.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Baku%201930s
+2026-12-05_s_mosfilm.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Mosfilm%20studio
+2026-12-05_s_oscars1981.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=53rd%20Academy%20Awards

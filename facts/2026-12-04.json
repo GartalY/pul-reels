@@ -326,6 +326,60 @@
   "language_check": "Section L: short sentences (≤7 words), 'X-a hədiyyə olunan', 'üzünü toxuyub', 'xəbərə düzəliş etdi', 'fars üslublu' (not Turkish 'Fars stili'); numbers written out; ı/i ə/e checked.",
   "voice": "none",
   "arif_credits": 0,
-  "voice_note": "15:1x Baku: one creative_generate_speech call (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take, flow 3VMFZ2exgQEW5KJwjtNe) failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 313 credits are required.' Free monthly credits used up (reset 13 Dec) → no retry, ship with subtitles only (never Banu). Gartal told once."
+  "voice_note": "15:1x Baku: one creative_generate_speech call (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take, flow 3VMFZ2exgQEW5KJwjtNe) failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 313 credits are required.' Free monthly credits used up (reset 13 Dec) → no retry, ship with subtitles only (never Banu). Gartal told once.",
+  "subtitle_text": [
+   "826 851 ilmə!",
+   "Trampa hədiyyə olunan xalça",
+   "Qubada toxunub.",
+   "4 usta 3 aydan çox işləyib.",
+   "Onlardan biri",
+   "yalnız Trampın üzünü toxuyub.",
+   "İplərin 48 faizi ipəkdir.",
+   "Naxışı Qarabağın",
+   "«Əjdahalı» xalçasına əsaslanır.",
+   "CNN əvvəl onu",
+   "«fars üslublu xalça» adlandırdı.",
+   "Sonra xəbərə düzəliş etdi.",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "subtitle_note": "No voice → subtitle text written for reading (digits, «» quotes), 50 words, 14 chunks of 2–6 words, ≥0.40 s/word. Added the «Əjdahalı» design line (09:10 trend file) in place of nothing — voice_text kept as the source.",
+  "caption": "Trampa hədiyyə olunan portret xalça Qubada toxunub — 826 851 ilmə 🧶\n\n1 dekabrda Prezident İlham Əliyev Ağ Evdə Donald Trampa onun portreti olan xalça bağışladı. Xalça «Azərxalça»nın Quba emalatxanasında toxunub: 826 851 ilmə, ölçüsü 150 × 220 sm, iplərin 48 faizi ipəkdir. 4 usta onu 5 iyundan 15 sentyabra qədər toxuyub, onlardan biri yalnız Trampın üzü üzərində işləyib. Naxış Qarabağ xalçaçılıq məktəbinin «Əjdahalı» kompozisiyasının müasir yozumudur. CNN əvvəlcə xalçanı «fars üslublu» adlandırmışdı, sonra xəbərə düzəliş edib onu «böyük xalça» adlandırdı.\n\n📩 Qubalı dostuna göndər 🧶\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: trend.az, 1news.az, APA, News.az\nFoto: Azərbaycan Prezidentinin Mətbuat Xidməti / president.az (CC BY 4.0); Daniel Torok / Ağ Ev (ictimai mülkiyyət); لاله171, Interfase (CC BY-SA 4.0), Francisco Anzola (CC BY 3.0) / Wikimedia Commons; Yasin Onus, mohammad hassan taheri, Benigno Hoyuela / Unsplash\n\n#bilirdinizmi #azərbaycanxalçası #quba #xalça #azərbaycan",
+  "first_comment": "Sizin evdə Quba xalçası var? 👇",
+  "youtube_title": "Trampa hədiyyə xalça Qubada toxunub: 826 851 ilmə #shorts",
+  "send_line": "📩 Qubalı dostuna göndər",
+  "agency_photos": [],
+  "built": {
+   "source": "reels/2026-12-04_1830/",
+   "fps": 60,
+   "voice": "none (ElevenLabs free credits used up, reset 13 Dec) — subtitle bar carries the text",
+   "sfx_db": -9,
+   "music": "none",
+   "look": "FULL-SCREEN photo story (12 different photos): hook card 826 851 İLMƏ on the gift photo, QUBA stamp, 4 USTA + 5 iyun→15 sentyabr 102-day bar, YALNIZ ÜZ stamp, 48% silk ring, «Əjdahalı» label, CNN «FARS ÜSLUBLU» struck through → DÜZƏLİŞ, end card",
+   "critique": "3 rounds (reels/2026-12-04_1830/docs/critique.md)",
+   "photos": [
+    "president.az 1 Dec 2026 ×4 (gift table ×2, Oval Office, White House arrival; Press Service of the President of Azerbaijan, CC BY 4.0)",
+    "Trump official portrait 2025 (Daniel Torok / White House, PD)",
+    "Quba City gate — لاله171 (CC BY-SA 4.0)",
+    "Azerbaijani carpet Ajdahaly from Karabakh — Interfase (CC BY-SA 4.0)",
+    "Carpet Museum Looks Like A Carpet — Francisco Anzola (CC BY 3.0)",
+    "loom — Yasin Onus / Unsplash",
+    "weaving loom — mohammad hassan taheri / Unsplash",
+    "thread spools — Benigno Hoyuela / Unsplash",
+    "Oval Office 1 Dec (end card) — president.az"
+   ],
+   "duration_s": 27.6,
+   "size_mb": 9.4,
+   "lufs": -14.8
+  },
+  "metricool": {
+   "instagram": 453978668,
+   "tiktok": 453978970,
+   "youtube": 453978778
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-04_1830_quba_xalca.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-04_1830_quba_xalca_thumb.jpg",
+  "status": "scheduled 15:44 Baku",
+  "tiktok_title": "Trampa hədiyyə xalça Qubada toxunub: 826 851 ilmə"
  }
 }

@@ -215,5 +215,84 @@
   "photos": "9 full-bleed frames, 8 different photos: new pole 2026 (Petar Milošević CC BY-SA 4.0, hook + payoff loop), boulevard view (Viceskeeni2 CC0), old 162 m pole (Moonsun1981 CC BY-SA 3.0), Dushanbe flagpole (Adam Harangozó CC BY-SA 4.0), square sign 2017 (Stefanopitz CC BY-SA 4.0, worker cropped out), new pole Sept 2024 (ZahidKerim747 CC0), night + Ferris wheel (Viceskeeni2 CC0), low angle (Viceskeeni2 CC0). Not used: square2012, flagclose (not the square's flag).",
   "notes": "Beats rewritten to 8 short beats (≤ 16 words) with pills; v2 after the phone sheet: sign photo moved up (pill covered MEYDANI). Last on-screen line = CTA pill. No voice, no Banu.",
   "hook": "40×80 METR: DÜNYANIN ƏN BÖYÜK DALĞALANAN BAYRAĞI BAKIDADIR (frame 0)"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Mədəniyyət / Xalçaçılıq (AZ POLITICS RULE: positive/neutral official news)",
+  "picked_at": "09:12–10:10 Baku 4 Dec (1st trend check)",
+  "rule_note": "Fri 4 Dec. The story all over AZ feeds 2–4 Dec: the portrait carpet Aliyev gave Trump on 1 Dec — Azerkhalcha published the making-of (Guba workshop, 826 851 knots, 48% silk, 4 weavers, one of them only on the face) and CNN corrected its 'Persian-style rug' wording after AZ objections (APA 3 Dec 09:08, News.az 09:24, Azernews 10:14, Trend, axar, todaypress, bakupost…). It is a NEW angle on the 2 Dec reel (that reel was about Section 907 and only mentioned the carpet; maker/size were unknown then) → this reel is about the CARPET and Azerbaijani carpet art, NOT 907/politics. Big named event (White House/Trump/CNN) + AZ craft inside → fits tie-break rule 2. Not sport → no TikTok swap. Friday is not a GUESS day any more (3 NEW FORMATS test ended 2 Dec). Excluded: La Quzu restaurant fire in İçərişəhər 3 Dec (tragedy, sober mode — skip), Customs gold-smuggling arrest (negative), OSCE/Iran/US diplomacy (politics, no fact angle).",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "subject": "Portrait carpet presented by President Ilham Aliyev to Donald Trump on 1 Dec 2026, White House Cabinet Room (signing of the Charter on Comprehensive Strategic Partnership). Made at the Guba workshop of Azerkhalcha OJSC. Idea/design developed over ~2 years by Azerkhalcha's creative team (3D design first); weaving 5 June → 15 September (≈3.5 months), 4 master weavers: 3 on the side/border parts, 1 only on the portrait's face. Wool + silk, silk 48 %, natural dyes. 150 × 220 cm (3,30 m²). Density 50 × 50, 826 851 knots in total (check: 50×50 per dm² = 2 500/dm² × 330 dm² ≈ 825 000 ✓). Design: modern take on the Karabakh school 'Əjdahalı' (Dragon) composition (dragon = strength, protection), Trump portrait in the centre, stylised US flag + White House in the background. Trump: 'magnificent masterpiece', 'probably years to create', to be hung on a wall (Aliyev: hang it, don't walk on it) — from the 2 Dec file. CNN's 2 Dec report (pool report) called it a 'Persian-style rug'; after objections from Azerbaijan CNN changed it to 'large rug' and added a note that an earlier version incorrectly described it (APA, News.az; the CNN-syndicated KESQ page title now reads 'Trump was gifted a large rug with his face on it…' while its URL slug still says 'persian-rug'). Background: 'Traditional art of Azerbaijani carpet weaving' on UNESCO's Representative List since 2010.",
+  "context_check": "(1) Not a politics reel: no 907, no Iran/US diplomacy lines; the gift is neutral official news (AZ POLITICS RULE). (2) CNN: say 'düzəliş etdi' (corrected) — both sources agree; don't claim an apology, don't call it 'qərəz' (bias) — that is opinion. Don't show the CNN logo/screenshot; type the two words ('Persian-style' → 'large rug') as our own graphic. (3) '2 il' = the design/idea work, NOT the weaving; weaving = 5 Jun–15 Sep (~3,5 months). Say it exactly like that. (4) Weavers' names not published → don't invent. (5) Knot count 826 851 is Azerkhalcha's figure (Trend, 1news, wisevoter) and matches the size × density. (6) 'Əjdahalı' = traditional Karabakh-school composition; don't claim the carpet is 'Karabakh-made' — it was woven in Guba. (7) UNESCO 2010 = carpet-weaving ART, not this carpet.",
+  "hook_options": [
+   "826 851 İLMƏ: TRAMPA HƏDİYYƏ OLUNAN XALÇA QUBADA TOXUNUB",
+   "4 USTA, 3,5 AY: QUBADAN AĞ EVƏ GEDƏN XALÇA",
+   "CNN «FARS XALÇASI» DEDİ, SONRA DÜZƏLTDİ: BU, AZƏRBAYCAN XALÇASIDIR",
+   "48% İPƏK, 826 851 İLMƏ: TRAMPIN PORTRETİ QUBADA",
+   "1 USTA YALNIZ ÜZÜ TOXUDU: TRAMPIN XALÇASININ SİRRİ"
+  ],
+  "reel_hook": "826 851 İLMƏ: TRAMPA HƏDİYYƏ OLUNAN XALÇA QUBADA TOXUNUB",
+  "hook_pick_reason": "Number-first (826 851 — big, exact, countable on screen), names Trump + Quba in frame 0 (ALWAYS NAME IT, searchable). The CNN correction is saved as the twist, UNESCO as the payoff.",
+  "reel_beats": [
+   "1 dekabrda Prezident İlham Əliyev Ağ Evdə Donald Trampa onun portreti olan xalça bağışladı. Bu xalça Qubada, «Azərxalça»nın emalatxanasında toxunub.",
+   "Ölçüsü 150-yə 220 santimetrdir. İçində 826 851 ilmə var. İplərin 48 faizi ipəkdir, rənglər təbii boyalarla alınıb.",
+   "Toxuma 5 iyundan 15 sentyabra qədər çəkib. 4 usta işləyib: üçü kənarları toxuyub, biri isə yalnız Trampın üzünü.",
+   "Naxış Qarabağ xalça məktəbinin «Əjdahalı» kompozisiyasından gəlir. Arxa fonda ABŞ bayrağı və Ağ Ev var."
+  ],
+  "twist": "CNN onu əvvəl «fars üslublu xalça» adlandırdı. Azərbaycandan gələn etirazlardan sonra CNN xəbərə düzəliş etdi.",
+  "payoff": "Azərbaycan xalçaçılıq sənəti 2010-cu ildən UNESCO-nun siyahısındadır — indi onun bir nümunəsi Ağ Evin divarından asılacaq.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "826 min 851 ilmə. Trampa hədiyyə olunan xalça Qubada toxunub. Ölçüsü 150-yə 220 santimetrdir, iplərin 48 faizi ipəkdir. 4 usta üç yarım ay toxuyub — biri yalnız Trampın üzünü. Naxış Qarabağ məktəbinin «Əjdahalı» kompozisiyasındandır. CNN onu əvvəl «fars xalçası» adlandırdı, sonra düzəliş etdi. Azərbaycan xalçası 2010-cu ildən UNESCO siyahısındadır. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_note": "~60 words incl. CTA → trim to 45–50 at build (VIEWER FEEDBACK 3). Numbers written out for Arif at build ('səkkiz yüz iyirmi altı min səkkiz yüz əlli bir').",
+  "send_line": "📩 Xalçanı sevən dostuna göndər 🇦🇿",
+  "caption": "Trampa hədiyyə olunan xalça Qubada toxunub: 826 851 ilmə 🇦🇿\n\n1 dekabrda Prezident İlham Əliyevin Ağ Evdə Donald Trampa bağışladığı portretli xalça «Azərxalça»nın Quba emalatxanasında toxunub. Ölçüsü 150×220 sm, içində 826 851 ilmə var, iplərin 48 faizi ipəkdir, rənglər təbii boyalarla alınıb. Toxuma 5 iyundan 15 sentyabra qədər çəkib: 4 usta işləyib, onlardan biri yalnız portretin üzünü toxuyub. Kompozisiya Qarabağ xalça məktəbinin «Əjdahalı» naxışından gəlir. CNN əvvəlcə onu «fars üslublu xalça» adlandırmışdı, sonra xəbərə düzəliş etdi. Azərbaycan xalçaçılıq sənəti 2010-cu ildən UNESCO-nun Qeyri-maddi Mədəni İrs siyahısındadır.\n\n📩 Xalçanı sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: president.az / APA\n\n#bilirdinizmi #azərbaycanxalçası #quba #xalça #ağev",
+  "first_comment": "Evinizdə Azərbaycan xalçası var? Hansı bölgənin? 👇",
+  "youtube_title": "826 851 ilmə: Trampa hədiyyə olunan Azərbaycan xalçası Qubada toxunub",
+  "visual_ideas": [
+   "Frame 0: full-bleed official photo of the carpet in the Cabinet Room (president.az / APA, credit, ≤ 3 s), huge counter '826 851' + 'İLMƏ', name label 'Quba → Ağ Ev'.",
+   "Running KNOT COUNTER (progress element) in a corner the whole reel, ticking up 0 → 826 851; finishes exactly on the payoff.",
+   "Size scene: 150×220 cm outline drawn next to a 1,75 m human silhouette; then a 48 % silk ring filling (wool vs silk).",
+   "Making-of stills from the AzTV/APA 'Qubadan Ağ Evə' video (weaver hands, loom) full-bleed, Ken-Burns, credited — 1 shot per 1,5–2 s.",
+   "Calendar flip 5 İYUN → 15 SENTYABR; 4 weaver icons: 3 on the border, 1 glowing on the face area.",
+   "Dragon (Əjdahalı) motif: code-drawn line pattern that traces itself over the photo, then a cross-fade to the real carpet border.",
+   "Twist: our own typed graphic «Persian-style rug» with a red strike → «large rug» (no CNN logo/screenshot).",
+   "Payoff: UNESCO 2010 stamp graphic, then back to the carpet photo, loop line flows to the hook.",
+   "6–10 different photos (PHOTO STORY): carpet in Cabinet Room, Aliyev+Trump with carpet (official), Guba workshop, loom close-ups, Baku Carpet Museum exterior (Commons), Quba landscape (Commons/Unsplash)."
+  ],
+  "photo_sources": [
+   "https://en.apa.az/official-news/azerbaijani-president-ilham-aliyev-presents-donald-trump-with-carpet-featuring-his-portrait-video-539678",
+   "https://apa.az/media/aztv-qubadan-ag-eve-geden-xalca-prezidentin-trampa-ozel-hediyyesi-bele-hazirlanib-video-1019058"
+  ],
+  "sources": [
+   "https://www.trend.az/azerbaijan/4253029.html",
+   "https://1news.az/en/news/20261202111556874-The-carpet-America-is-talking-about-the-Karabakh-story-behind-Ilham-Aliyev-s-unusual-gift-to-Trump-VIDEO",
+   "https://wisevoter.com/world/2026/12/02/aliyev-gifts-trump-portrait-carpet",
+   "https://en.apa.az/media/cnn-corrects-report-on-carpet-gifted-to-trump-by-president-ilham-aliyev-539920",
+   "https://news.az/news/cnn-amends-report-after-misidentifying-carpet-presented-by-aliyev-to-trump",
+   "https://www.azernews.az/nation/268573.html",
+   "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/02/trump-was-gifted-a-persian-rug-with-his-face-on-it/",
+   "https://ich.unesco.org/en/RL/traditional-art-of-azerbaijani-carpet-weaving-in-the-republic-of-azerbaijan-00389"
+  ],
+  "runner_ups": [
+   {
+    "story": "Baku to host the 2028 World Athletics U20 Championships (Azernews 3 Dec 10:00). 15:23: confirm on worldathletics.org + a 2nd source; first time in AZ? (check). Sport.",
+    "url": "https://www.azernews.az/sports/268576.html"
+   },
+   {
+    "story": "Azerbaijan women's 3x3 basketball team qualified for the 2027 FIBA 3x3 World Cup (Azernews 2 Dec 16:09). 15:23: confirm on fiba.basketball; sport, slightly older.",
+    "url": "https://www.azernews.az/sports/268576.html"
+   },
+   {
+    "story": "Small: Qarabağ 3-2 Sumgayit (Azerbaijan Cup last 16, 2 Dec; Musa Qurbanlı 2 goals) — only if nothing else.",
+    "url": "https://www.azernews.az/sports/268576.html"
+   }
+  ],
+  "source_scan": "apa.az homepage feed (3 Dec 13:17 → 4 Dec 09:00), lent.az feed (3–4 Dec), sonxeber.az latest (3 Dec), trend.az EN search results (3 Dec), azernews sports page; searches: 'Azerbaijan news December 3 2026', 'Azərbaycan xəbərlər 3 dekabr 2026', 'world news December 3 2026', 'CNN Azerbaijani carpet Persian error correction', 'CNN Azərbaycan xalçası fars xalçası səhv', 'Qubadan Ağ evə xalça Azərxalça', 'Aliyev Trump portrait carpet Guba Azerkhalcha knots', 'Azerbaijan sport news December 3 2026', 'azərbaycanlı idmançı qızıl medal dekabr 2026', 'Azerbaijani wins international award December 2026', 'Baku 2028 World Athletics U20', 'Azerbaijan women 3x3 2027 World Cup'. azertag.az article page failed (client error); kesq.com robots-blocked (title read from search result). Google Trends AZ not reachable from the workspace.",
+  "status": "picked"
  }
 }

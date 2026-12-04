@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-05",
+ "status": "planned",
+ "format": "v4",
+ "content_format": "quality_reset_2026-11-12",
+ "planned_note": "Planned in the 2026-12-04 09:10 run. Sat 5 Dec. 13:00 static facts[0] = Vladimir Menshov (born Baku 17 Sep 1939): «Moscow Does Not Believe in Tears» won the Oscar for Best Foreign Language Film (ceremony 1981, for 1980), ~90 million Soviet moviegoers, he was not allowed to travel to the ceremony and learned of the win from the news. 18:30 animated backup facts[1] = Richard Sorge (born Baku 4 Oct 1895): Soviet spy in Tokyo under a Frankfurter Zeitung press pass, warned Moscow in May 1941 of the German attack (Stalin ignored it), reported in autumn 1941 that Japan would go south, not attack the USSR; arrested 18 Oct 1941, hanged 7 Nov 1944, Hero of the Soviet Union 1964; Baku monument 1981 (V. Tsigal, Sorge park, Sabunçu). Categories: cinema/famous people (facts[0]) + history/spies & famous cases (facts[1]); both AZ (born in Baku). Rejected today: Alinja castle (Timur siege — fortress history is disputed between AZ and Armenian sources → comment-war risk), Sheki caravanserai (sources contradict on rooms/hotel), Azerbaijani tea (no strong number). Sports this week (30 Nov–6 Dec): armwrestling 30 Nov = 1. Space: 0 used (Manarov 4 Dec backup was not used — the 4 Dec trend is the carpet reel) → Manarov stays as a spare for a later day. No carousels/quizzes/stories.",
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Kino / Məşhurlar",
+   "subject": "Vladimir Menshov, born 17 September 1939 in Baku, Azerbaijan SSR, 'to a Russian family' (Wikipedia; NYT obituary via artdaily) — say 'Bakıda doğulan', NOT 'azərbaycanlı'. Family lived in Baku, Arkhangelsk, Astrakhan (father's work). Directed «Москва слезам не верит» / «Moscow Does Not Believe in Tears» (1980): Academy Award for Best Foreign Language Film at the 1981 ceremony (Wikipedia: 'in 1981'; Britannica/NYT: '1980' award year → say '1981-ci ildə Oskar mərasimində' or simply 'Oskar qazandı'). Beat Kurosawa's «Kagemusha» and Truffaut's «The Last Metro» (gw2ru). ~90 million moviegoers in the USSR (NYT/artdaily 'some 90 million'; gw2ru '90 million in its first year'). Not allowed to travel to the ceremony ('невыездной', 360.ru; gw2ru 'superiors did not let him attend… learned of the win from the news'). Died 5 July 2021, Moscow, aged 81. NOT used: statuette given only in 1989 (one source: 360.ru), Reagan watched it before meeting Gorbachev (one source), 'box-office record' wording (Moscow Times says broke records, number differs) → use 'təxminən 90 milyon tamaşaçı'.",
+   "title": "Oskar qazanan rejissor Bakıda doğulub: Vladimir Menşov",
+   "text": "«Moskva göz yaşlarına inanmır» filmi Oskar qazandı. Rejissoru Vladimir Menşov 1939-cu ildə Bakıda doğulub — amma mərasimə buraxılmadı.",
+   "reel_hook": "90 MİLYON TAMAŞAÇI VƏ OSKAR: REJİSSOR BAKIDA DOĞULUB",
+   "hook_options": [
+    "90 MİLYON TAMAŞAÇI VƏ OSKAR: REJİSSOR BAKIDA DOĞULUB",
+    "1 OSKAR, 0 MƏRASİM: BAKIDA DOĞULAN REJİSSOR VLADİMİR MENŞOV",
+    "«MOSKVA GÖZ YAŞLARINA İNANMIR»IN REJİSSORU BAKIDA DOĞULUB",
+    "KUROSAVA VƏ TRÜFFONU QABAQLADI: BAKIDA DOĞULAN MENŞOV",
+    "OSKAR QAZANDI, AMMA AMERİKAYA BURAXILMADI: VLADİMİR MENŞOV"
+   ],
+   "hook_pick_reason": "Number-first (90 million), the superlative prize (Oskar), place in frame 0 (Bakı). Film name in beat 1 (ALWAYS NAME IT); 'not allowed to go' is the twist; 'learned from the news' the payoff.",
+   "reel_beats": [
+    "Vladimir Menşov 1939-cu ildə Bakıda doğulub. Onun «Moskva göz yaşlarına inanmır» filmini SSRİ-də təxminən 90 milyon nəfər kinoteatrda izlədi.",
+    "1981-ci ildə film «Ən yaxşı xarici film» kateqoriyasında Oskar qazandı. Rəqibləri arasında Akira Kurosava və Fransua Trüffonun filmləri vardı.",
+    "Amma Menşov mərasimə gedə bilmədi: sovet rəhbərliyi onu xaricə buraxmadı.",
+    "Öz Oskarını qazandığını xəbərlərdən öyrəndi."
+   ],
+   "payoff": "Dünyanın ən məşhur kino mükafatını qazanan rejissor — o gecə Los-Ancelesdə yox idi. 🎬",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Bu filmi sevən dostuna göndər 🎬",
+   "caption": "Vladimir Menşov: Oskar qazanan rejissor Bakıda doğulub 🎬\n\n«Moskva göz yaşlarına inanmır» filminin rejissoru Vladimir Menşov 1939-cu ildə Bakıda doğulub. Film SSRİ-də təxminən 90 milyon tamaşaçı topladı və 1981-ci ildə «Ən yaxşı xarici film» kateqoriyasında Oskar qazandı — Akira Kurosava və Fransua Trüffonun filmlərini qabaqlayaraq. Amma Menşovu mərasimə buraxmadılar: o, qələbəsini xəbərlərdən öyrəndi.\n\n📩 Bu filmi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Svklimkin / Wikimedia Commons, CC BY-SA 4.0\n\n#bilirdinizmi #vladimirmenşov #oskar #bakı #kino",
+   "first_comment": "Bu filmə baxmısınız? Ən yaddaqalan səhnəsi hansıdır? 👇",
+   "youtube_title": "Oskar qazanan rejissor Bakıda doğulub: Vladimir Menşov",
+   "photo": {
+    "path": "fetch/img/2026-12-05_1_menshov2018.jpg",
+    "credit": "Svklimkin / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Владимир_Меньшов_2018_(cropped)_(cropped).jpg",
+    "cy": 0.4,
+    "full": true,
+    "size": "1429x2100",
+    "checked": "looked at it: clean portrait, no watermark"
+   },
+   "photo_spare": {
+    "path": "fetch/img/2026-12-05_1_menshov2014.jpg",
+    "credit": "Press Service / Wikimedia Commons, CC BY 4.0",
+    "size": "1920x1280"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vladimir_Menshov",
+    "https://artdaily.com/news/137781/Vladimir-Menshov--surprise-Russian-Oscar-winner--dies-at-81",
+    "https://www.britannica.com/biography/Vladimir-Menshov",
+    "https://gw2ru.com/arts/226175-soviet-movie-conquered-the-world",
+    "https://360.ru/tekst/obschestvo/kakoj-vklad-vnesla-rossija-v-istoriju-oskara/"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "Tarix / Casusluq (məşhur işlər)",
+   "subject": "Richard Sorge, born 4 October 1895 in Baku (Britannica; Spartacus) — Sabunçu (Wikipedia 'Monument to Richard Sorge': monument near Sabunçu). Father Gustav Sorge, German mining engineer for the Caucasian Oil Company; mother Russian; family moved to Germany in 1898 (Spartacus). German Army in WWI (wounded — Commons photo in hospital), PhD Hamburg, KPD 1919 (Britannica). Tokyo from Sept 1933 as a German journalist (Frankfurter Zeitung press pass on Commons), joined the Nazi party as cover, adviser to ambassador Eugen Ott (Britannica, nippon.com). 1941: May warning of the German attack with the date (Britannica: 12 May, 170 divisions, 20 June; Spartacus: 150 divisions, 21 June → DON'T give the division number or exact date; say 'mayda hücum xəbərini verdi'); Stalin disregarded it (Spartacus; Wikipedia). Autumn 1941 (Britannica August, nippon September → say '1941-ci ildə'): Japan will move south, not against the USSR → Soviet troops from the Far East moved west to defend Moscow (Britannica: 'freed Soviet troops'; nippon: 'Stalin shifted forces west to defend Moscow'). Arrested 18 Oct 1941 (Britannica, nippon). Hanged 7 Nov 1944 (nippon, Spartacus), Sugamo. Hero of the Soviet Union 5 Nov 1964 (Britannica 1964, Spartacus 5 Nov 1964) — 20 years after death. Baku: monument 1981, sculptor Vladimir Tsigal, bronze relief with cut-through stone eyes, now in the park named after Sorge (Wikipedia 'Monument to Richard Sorge'; sputnik8/audiala list it). Commons: Baku memorial plaque photo, USSR stamp 1965, USSR envelope 1975, Russia stamp 2025. NOT used: Ian Fleming / le Carré quotes (not found in our sources), Pearl Harbor claims, division numbers, private life.",
+   "title": "Bakıda doğulan casus: Rixard Zorge",
+   "reel_hook": "1941: BAKIDA DOĞULAN CASUS STALİNİ XƏBƏRDAR ETDİ — İNANMADI",
+   "hook_options": [
+    "1941: BAKIDA DOĞULAN CASUS STALİNİ XƏBƏRDAR ETDİ — İNANMADI",
+    "3 YAŞINA QƏDƏR BAKIDA: TARİXİN ƏN MƏŞHUR CASUSLARINDAN BİRİ",
+    "20 İL SONRA QƏHRƏMAN: BAKIDA DOĞULAN CASUS RİXARD ZORGE",
+    "JURNALİST VƏSİQƏSİ, 2 XƏBƏRDARLIQ: RİXARD ZORGENİN SİRRİ",
+    "TOKİODA ALMAN JURNALİSTİ, ƏSLİNDƏ SOVET CASUSU: BAKILI ZORGE"
+   ],
+   "hook_pick_reason": "Number-first (1941), place + 'spy' + emotion (warned → not believed) in frame 0; the name in beat 1 (ALWAYS NAME IT). Twist = his second warning DID change the war (Moscow); payoff = Hero 20 years after his death + the Baku monument with stone eyes.",
+   "reel_beats": [
+    "Rixard Zorge 1895-ci ildə Bakıda, Sabunçuda doğulub. Atası alman neft mühəndisi idi. 3 yaşında ailəsi Almaniyaya köçdü.",
+    "1933-cü ildə Tokioya alman jurnalisti kimi gəldi. Əslində isə Sovet İttifaqı üçün casusluq edirdi.",
+    "1941-ci ilin mayında Moskvaya xəbər verdi: Almaniya SSRİ-yə hücum edəcək. Stalin inanmadı. İyunun 22-də hücum başladı.",
+    "Elə həmin il ikinci xəbəri göndərdi: Yaponiya SSRİ-yə hücum etməyəcək. Bundan sonra Uzaq Şərqdəki qoşunlar Moskvanı qorumağa göndərildi."
+   ],
+   "twist": "Birinci xəbərinə inanmadılar, ikincisi isə Moskvanın müdafiəsinə kömək etdi.",
+   "payoff": "Zorge 1941-ci ilin oktyabrında Tokioda tutuldu, 1944-cü ildə edam edildi. 20 il sonra ona Sovet İttifaqı Qəhrəmanı adı verildi. Bakıda isə 1981-ci ildən abidəsi var — gözləri daşdan oyulub.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "1941. Bakıda doğulan casus Stalini xəbərdar etdi — amma Stalin inanmadı. Rixard Zorge Sabunçuda doğulub. Tokioda alman jurnalisti kimi yaşayırdı, əslində Moskva üçün işləyirdi. Mayda hücum xəbərini verdi — inanmadılar. Payızda yazdı: Yaponiya hücum etməyəcək. Qoşunlar Moskvaya göndərildi. 1944-də edam edildi, 20 il sonra Qəhrəman adı aldı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_note": "~55 words incl. CTA → trim to 45–50 at build. Death told plainly, no gore (TOPICS 4).",
+   "send_line": "📩 Tarixi sevən dostuna göndər",
+   "caption": "Rixard Zorge: Bakıda doğulan casus 🕵️\n\nRixard Zorge 1895-ci ildə Bakıda doğulub; atası alman neft mühəndisi idi. 1933-cü ildən Tokioda alman jurnalisti kimi yaşadı, əslində isə Sovet İttifaqı üçün işləyirdi. 1941-ci ilin mayında Almaniyanın hücumu barədə xəbər verdi — Stalin inanmadı. Elə həmin il Yaponiyanın SSRİ-yə hücum etməyəcəyini xəbər verdi və Uzaq Şərqdəki qoşunlar Moskvanın müdafiəsinə göndərildi. 1941-ci ilin oktyabrında tutuldu, 1944-cü ildə edam edildi; 1964-cü ildə ona Sovet İttifaqı Qəhrəmanı adı verildi. Bakıda 1981-ci ildən abidəsi var.\n\n📩 Tarixi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: Bundesarchiv (CC BY-SA 3.0 de), Wikimedia Commons (ictimai mülkiyyət), Interfase / CC BY-SA 4.0\n\n#bilirdinizmi #rixardzorge #bakı #tarix #casus",
+   "first_comment": "Sabunçuda Zorge parkını görmüsünüz? 👇",
+   "youtube_title": "Bakıda doğulan casus Rixard Zorge: Stalini xəbərdar etdi, inanmadı",
+   "photos": [
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_bundesarchiv.jpg",
+     "credit": "Bundesarchiv Bild 183-1985-1003-020 / CC BY-SA 3.0 de",
+     "size": "542x651",
+     "use": "hook/first portrait (blurred-fill: small)"
+    },
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_presspass.jpg",
+     "credit": "Japanese Cabinet Information Bureau, public domain",
+     "size": "975x722",
+     "use": "beat 2: Frankfurter Zeitung press pass (zoom on name)"
+    },
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_ww1.jpg",
+     "credit": "Eva Tilden / CC BY-SA 4.0",
+     "size": "968x544",
+     "use": "beat 1: WWI hospital, young Sorge"
+    },
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_mod1.jpg",
+     "credit": "Ministry of Defence of the Russian Federation / CC BY 4.0",
+     "size": "550x773",
+     "use": "beat 3"
+    },
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_pd.jpg",
+     "credit": "USSR Post 1965 stamp, public domain",
+     "size": "366x512",
+     "use": "payoff: Hero of the Soviet Union stamp"
+    },
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_envelope1975.jpg",
+     "credit": "USSR Post 1975, public domain",
+     "size": "1920x1377",
+     "use": "transition"
+    },
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_stamp2025.jpg",
+     "credit": "Russian Post 2025 (designer S. Ulyanovsky), public domain",
+     "size": "709x993",
+     "use": "loop/end"
+    },
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_plaque_baku_orig.jpg",
+     "credit": "Interfase / Wikimedia Commons, CC BY-SA 4.0",
+     "size": "1668x2242",
+     "use": "payoff: Baku monument (queued 4 Dec ~09:40; if missing, re-queue)"
+    }
+   ],
+   "photo_note": "All photos looked at (contact sheet): clean, no watermarks. Most are small (< 700 px short side) → blurred-fill rule (FULL-SCREEN PHOTOS). 8 different images → PHOTO STORY OK. Visual ideas: map pin Bakı → Tokio (red line), 'TOKİO 1933' typewriter text over the press pass, two telegram cards '1 ✗ İNANMADILAR' / '2 ✓ MOSKVA', calendar 22 İYUN 1941, counter 1895 → 1964.",
+   "sources": [
+    "https://www.britannica.com/biography/Richard-Sorge",
+    "https://spartacus-educational.com/GERsorge.htm",
+    "https://www.nippon.com/en/nipponblog/m00143/tokyo-espionage-legendary-soviet-spy-richard-sorge.html",
+    "https://en.wikipedia.org/wiki/Monument_to_Richard_Sorge",
+    "https://www.sputnik8.com/ru/baku/sights/pamyatnik-rikhardu-zorge/info"
+   ]
+  }
+ ]
+}

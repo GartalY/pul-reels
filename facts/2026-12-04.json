@@ -294,5 +294,36 @@
   ],
   "source_scan": "apa.az homepage feed (3 Dec 13:17 → 4 Dec 09:00), lent.az feed (3–4 Dec), sonxeber.az latest (3 Dec), trend.az EN search results (3 Dec), azernews sports page; searches: 'Azerbaijan news December 3 2026', 'Azərbaycan xəbərlər 3 dekabr 2026', 'world news December 3 2026', 'CNN Azerbaijani carpet Persian error correction', 'CNN Azərbaycan xalçası fars xalçası səhv', 'Qubadan Ağ evə xalça Azərxalça', 'Aliyev Trump portrait carpet Guba Azerkhalcha knots', 'Azerbaijan sport news December 3 2026', 'azərbaycanlı idmançı qızıl medal dekabr 2026', 'Azerbaijani wins international award December 2026', 'Baku 2028 World Athletics U20', 'Azerbaijan women 3x3 2027 World Cup'. azertag.az article page failed (client error); kesq.com robots-blocked (title read from search result). Google Trends AZ not reachable from the workspace.",
   "status": "picked"
+ },
+ "reel_1830": {
+  "topic": "Prezident İlham Əliyevin 1 dekabrda Ağ Evdə Donald Trampa bağışladığı portretli xalça «Azərxalça»nın Quba emalatxanasında toxunub: 826 851 ilmə, 48% ipək, 4 usta (biri yalnız üzü), toxuma 5 iyun–15 sentyabr; CNN «Persian-style rug» ifadəsini düzəltdi.",
+  "format": "trend",
+  "picked_at": "14:55–15:10 Baku 4 Dec (2nd trend check, 14:47 task). No TOPIC OVERRIDE for 4 Dec; Friday GUESS format test ended 2 Dec. Kept the 09:10 pick. 2nd check (azertag/apa/trend/report searches): new items = Sumqayıt tea-house fire (incident, skip), 4 wanted people extradited from Russia (crime, skip), Aliyev on AZ–Armenia normalization (politics/neighbours, skip), currency rates. Nothing bigger with an AZ angle. Not football → no TikTok swap; not space/sports.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "sources": [
+   "https://www.trend.az/azerbaijan/4253029.html",
+   "https://1news.az/en/news/20261202111556874-The-carpet-America-is-talking-about-the-Karabakh-story-behind-Ilham-Aliyev-s-unusual-gift-to-Trump-VIDEO",
+   "https://wisevoter.com/world/2026/12/02/aliyev-gifts-trump-portrait-carpet",
+   "https://en.apa.az/media/cnn-corrects-report-on-carpet-gifted-to-trump-by-president-ilham-aliyev-539920",
+   "https://news.az/news/cnn-amends-report-after-misidentifying-carpet-presented-by-aliyev-to-trump",
+   "https://www.azernews.az/nation/268573.html",
+   "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/02/trump-was-gifted-a-persian-rug-with-his-face-on-it/",
+   "https://ich.unesco.org/en/RL/traditional-art-of-azerbaijani-carpet-weaving-in-the-republic-of-azerbaijan-00389"
+  ],
+  "fact_check": "Knots 826 851, 48% silk, 4 weavers (1 face only), 5 Jun–15 Sep, Guba/Azerkhalcha: trend.az + 1news.az + wisevoter. CNN correction: APA EN + News.az (+ KESQ slug). Weaving = 3 months 10 days → voiced 'üç aydan çox' (not 'üç ay yarım').",
+  "context_check": "Neutral official gift (AZ POLITICS RULE), no 907/diplomacy lines. CNN 'düzəliş etdi' only — no apology/bias claims. '826 min'-dən çox (exact 826 851 on screen). No weaver names.",
+  "hooks": [
+   "Səkkiz yüz iyirmi altı mindən çox ilmə!",
+   "Bir usta yalnız Trampın üzünü toxudu!",
+   "Dörd usta, üç ay: Qubadan Ağ Evə gedən xalça!",
+   "CNN «fars xalçası» dedi — amma bu xalça Qubada toxunub!",
+   "Qırx səkkiz faiz ipək: Trampın ən bahalı portreti Qubadan!"
+  ],
+  "hook_pick": "Səkkiz yüz iyirmi altı mindən çox ilmə! — biggest exact number, matches frame-0 counter '826 851 İLMƏ'; Trump + Quba named in sentence 2. (Hook 5 dropped: 'ən bahalı' unverifiable.)",
+  "voice_text": "Səkkiz yüz iyirmi altı mindən çox ilmə! Trampa hədiyyə olunan xalça Qubada toxunub. Dörd usta üç aydan çox işləyib. Onlardan biri yalnız Trampın üzünü toxuyub. İplərin qırx səkkiz faizi ipəkdir. CNN əvvəl onu «fars üslublu xalça» adlandırdı. Sonra xəbərə düzəliş etdi. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 50,
+  "language_check": "Section L: short sentences (≤7 words), 'X-a hədiyyə olunan', 'üzünü toxuyub', 'xəbərə düzəliş etdi', 'fars üslublu' (not Turkish 'Fars stili'); numbers written out; ı/i ə/e checked.",
+  "voice": "pending"
  }
 }

@@ -1,0 +1,41 @@
+{
+  "hook": "160,000",
+  "hook_sub": "winning bets in ONE lottery draw. Why?",
+  "first_pill": "HONG KONG, 3 DEC",
+  "beats": [
+    "Mark Six numbers drawn: 1 · 2 · 3 · 6 · 10 · 17.",
+    "All six are 31 or under: dates. Many players pick birthdays.",
+    "HK$37M paid out, HK$1.65M more than the prize pool. Reserves covered it."
+  ],
+  "credit": "Sources: The Standard, Dimsum Daily (4 Dec 2026) · Photos: Stephen Olmo, Nathan Dumlao, Zoshua Colah / Unsplash",
+  "cta": "Send this to your birthday-numbers friend",
+  "seed": 54,
+  "photos": [
+    {
+      "file": "balls.jpg",
+      "from_beat": 0,
+      "cx": 0.5,
+      "cy": 0.45
+    },
+    {
+      "file": "calendar.jpg",
+      "from_beat": 1,
+      "cx": 0.5,
+      "cy": 0.5
+    },
+    {
+      "file": "hongkong.jpg",
+      "from_beat": 2,
+      "cx": 0.3,
+      "cx_to": 0.7,
+      "cy": 0.5
+    }
+  ],
+  "preview_at": [
+    0,
+    2.0,
+    5.0,
+    8.5,
+    12.6
+  ]
+}

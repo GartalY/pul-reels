@@ -1447,3 +1447,4 @@ btc_1204_wm3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Google
 btc_1204_wm4.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Googleplex_building_43.jpg/1920px-Googleplex_building_43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 btc_1204_wm5.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg/1920px-Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 btc_1204_wm6.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Plaza_on_the_Microsoft_Redmond_campus.jpg/1920px-Plaza_on_the_Microsoft_Redmond_campus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+

@@ -142,7 +142,7 @@
      "path": "fetch/img/2026-12-05_2_sorge_plaque_baku_orig.jpg",
      "credit": "Interfase / Wikimedia Commons, CC BY-SA 4.0",
      "size": "1668x2242",
-     "use": "payoff: Baku monument (queued 4 Dec ~09:40; if missing, re-queue)"
+     "use": "payoff: Baku monument — FETCH FAILED 4 Dec 09:31 (workflow error on the original file). 15:23/20:45: retry with the 1440px thumb or the 'Monument to Richard Sorge' page file; if it still fails, use the other 7 photos (still within 6–10)."
     }
    ],
    "photo_note": "All photos looked at (contact sheet): clean, no watermarks. Most are small (< 700 px short side) → blurred-fill rule (FULL-SCREEN PHOTOS). 8 different images → PHOTO STORY OK. Visual ideas: map pin Bakı → Tokio (red line), 'TOKİO 1933' typewriter text over the press pass, two telegram cards '1 ✗ İNANMADILAR' / '2 ✓ MOSKVA', calendar 22 İYUN 1941, counter 1895 → 1964.",

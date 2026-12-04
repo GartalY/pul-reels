@@ -1,0 +1,28 @@
+{
+ "hook": "90 MİLYON TAMAŞAÇI\nVƏ OSKAR:\nREJİSSOR BAKIDA\nDOĞULUB",
+ "beats": [
+  "Vladimir Menşov 1939-cu ildə Bakıda doğulub.",
+  "Onun ən məşhur filmi: «Moskva göz yaşlarına inanmır» (1980).",
+  "SSRİ-də bu filmi təxminən 90 milyon nəfər kinoteatrda izlədi.",
+  "Baş rolu Menşovun həyat yoldaşı Vera Alentova oynadı.",
+  "1981-ci ildə film Los-Ancelesdə Oskar qazandı: «Ən yaxşı xarici film».",
+  "Rəqibləri arasında Akira Kurosava və Fransua Trüffonun filmləri vardı.",
+  "Amma Menşov mərasimə gedə bilmədi: sovet rəhbərliyi onu xaricə buraxmadı.",
+  "Ən maraqlısı: o, öz Oskarını qazandığını xəbərlərdən öyrəndi."
+ ],
+ "pills": ["BAKI, 1939", "FİLMİN ADI", "90 MİLYON", "VERA ALENTOVA", "OSKAR, 1981", "KUROSAVA, TRÜFFO", "BURAXMADILAR", "ƏN MARAQLISI"],
+ "photo_beats": {
+  "0": "out/2026-12-05/p1_baku.jpg",
+  "1": "out/2026-12-05/p2_filming.jpg",
+  "2": "out/2026-12-05/p3_still.jpg",
+  "3": "out/2026-12-05/p4_alentova.jpg",
+  "4": "out/2026-12-05/p5_dcp.jpg",
+  "5": "out/2026-12-05/p6_2014.jpg",
+  "6": "out/2026-12-05/p7_2018.jpg",
+  "7": "out/2026-12-05/p8_poster.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 2.8
+}

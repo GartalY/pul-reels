@@ -1,7 +1,9 @@
 {
  "date": "2026-12-05",
- "status": "planned",
- "format": "v4",
+ "status": "scheduled_1300",
+ "format": {
+  "13:00": "fact"
+ },
  "content_format": "quality_reset_2026-11-12",
  "planned_note": "Planned in the 2026-12-04 09:10 run. Sat 5 Dec. 13:00 static facts[0] = Vladimir Menshov (born Baku 17 Sep 1939): «Moscow Does Not Believe in Tears» won the Oscar for Best Foreign Language Film (ceremony 1981, for 1980), ~90 million Soviet moviegoers, he was not allowed to travel to the ceremony and learned of the win from the news. 18:30 animated backup facts[1] = Richard Sorge (born Baku 4 Oct 1895): Soviet spy in Tokyo under a Frankfurter Zeitung press pass, warned Moscow in May 1941 of the German attack (Stalin ignored it), reported in autumn 1941 that Japan would go south, not attack the USSR; arrested 18 Oct 1941, hanged 7 Nov 1944, Hero of the Soviet Union 1964; Baku monument 1981 (V. Tsigal, Sorge park, Sabunçu). Categories: cinema/famous people (facts[0]) + history/spies & famous cases (facts[1]); both AZ (born in Baku). Rejected today: Alinja castle (Timur siege — fortress history is disputed between AZ and Armenian sources → comment-war risk), Sheki caravanserai (sources contradict on rooms/hotel), Azerbaijani tea (no strong number). Sports this week (30 Nov–6 Dec): armwrestling 30 Nov = 1. Space: 0 used (Manarov 4 Dec backup was not used — the 4 Dec trend is the carpet reel) → Manarov stays as a spare for a later day. No carousels/quizzes/stories.",
  "pending_schedule": [],
@@ -58,7 +60,9 @@
     "https://www.britannica.com/biography/Vladimir-Menshov",
     "https://gw2ru.com/arts/226175-soviet-movie-conquered-the-world",
     "https://360.ru/tekst/obschestvo/kakoj-vklad-vnesla-rossija-v-istoriju-oskara/"
-   ]
+   ],
+   "caption_final": "Vladimir Menşov: Oskar qazanan rejissor Bakıda doğulub 🎬\n\n«Moskva göz yaşlarına inanmır» filminin rejissoru Vladimir Menşov 1939-cu ildə Bakıda doğulub. Film SSRİ-də təxminən 90 milyon tamaşaçı topladı və 1981-ci ildə «Ən yaxşı xarici film» kateqoriyasında Oskar qazandı — Akira Kurosava və Fransua Trüffonun filmlərini qabaqlayaraq. Baş rolu onun həyat yoldaşı Vera Alentova oynadı. Amma Menşovu mərasimə buraxmadılar: o, qələbəsini xəbərlərdən öyrəndi.\n\n📩 Bu filmi sevən dostuna göndər 🎬\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: mos.ru, Igor Gnevashev, Press Service (CC BY 4.0); Leo Medvedev, Svklimkin (CC BY-SA 4.0); Benoît Prieur (CC0) / Wikimedia Commons\n\n#bilirdinizmi #vladimirmenşov #oskar #bakı #kino",
+   "photo_credits_used": "mos.ru, Igor Gnevashev, Press Service (CC BY 4.0); Leo Medvedev, Svklimkin (CC BY-SA 4.0); Benoît Prieur (CC0); Baku 1930s PD"
   },
   {
    "n": 2,
@@ -154,5 +158,38 @@
     "https://www.sputnik8.com/ru/baku/sights/pamyatnik-rikhardu-zorge/info"
    ]
   }
- ]
+ ],
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (5 Dec 09:10 pick; else facts[1] Richard Sorge)"
+ },
+ "metricool": {
+  "13:00 Vladimir Menshov / Oscar (static, music, IG REEL)": 454424183
+ },
+ "tiktok": {
+  "13:00 Vladimir Menshov / Oscar": 454424206
+ },
+ "youtube": {
+  "13:00 Vladimir Menshov / Oscar": 454424236
+ },
+ "media": {
+  "13:00 Vladimir Menshov / Oscar": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-05_1300_menshov_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-05_1300_menshov_thumb_yt.jpg",
+ "ig_type": {
+  "13:00": "REEL (trial reels suspended)"
+ },
+ "music_seed": 59213,
+ "scheduled_check": "4 Dec 20:53: getScheduledPosts 5 Dec was empty, JSON had no IDs; no pending_schedule in 1–5 Dec JSONs. IG, TikTok and YT (custom thumbnail) accepted first try.",
+ "build_1300": {
+  "spec": "out/2026-12-05/1_reel_spec.json",
+  "prep": "out/2026-12-05/prep_photos.py",
+  "duration_s": 29.9,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 59213 (crc32 of out path); ebur128 integrated -30.0 LUFS",
+  "photos": "9 full-bleed frames, 8 different photos: Menshov at the French 'Moscou ne croit pas aux larmes — OSCAR' poster (mos.ru CC BY 4.0, hook + payoff loop), Baku embankment 1930s (PD, blur fill), filming in a train car (mos.ru CC BY 4.0), production still 1980 (Igor Gnevashev CC BY 4.0), Menshov + Vera Alentova 1992 (Leo Medvedev CC BY-SA 4.0), Dorothy Chandler Pavilion LA = 1981 ceremony venue (Benoît Prieur CC0), Menshov 2014 (Press Service CC BY 4.0), portrait 2018 (Svklimkin CC BY-SA 4.0).",
+  "notes": "8 short beats with pills; added beat 'Vera Alentova (his wife) played the lead'. Phone check of 10 frames: AZ letters OK, text in safe zone. No voice, no Banu.",
+  "hook": "90 MİLYON TAMAŞAÇI VƏ OSKAR: REJİSSOR BAKIDA DOĞULUB (frame 0)"
+ }
 }

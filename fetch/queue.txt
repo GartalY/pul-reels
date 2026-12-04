@@ -1411,3 +1411,6 @@ wv1203_drake2010.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Dr
 2026-12-05_2_sorge_envelope1975.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/The_Soviet_Union_1975_Illustrated_stamped_envelope_Lapkin_75-162%280379%29face%28Richard_Sorge%29.jpg/1920px-The_Soviet_Union_1975_Illustrated_stamped_envelope_Lapkin_75-162%280379%29face%28Richard_Sorge%29.jpg
 2026-12-05_2_sorge_stamp2025.jpg https://upload.wikimedia.org/wikipedia/commons/7/7a/Richard_Sorge_2025_stamp_of_Russia.jpg
 2026-12-05_2_sorge_plaque_baku_orig.jpg https://upload.wikimedia.org/wikipedia/commons/1/1c/Memorial_plaque_of_Richard_Sorge_in_Baku.jpg
+wv1204_balls.jpg https://images.unsplash.com/photo-1757689216934-8c7907b44a28?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+wv1204_calendar.jpg https://images.unsplash.com/photo-1578625155481-7bc40a6481b6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+wv1204_hongkong.jpg https://images.unsplash.com/photo-1793791760359-d70ddd266100?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000

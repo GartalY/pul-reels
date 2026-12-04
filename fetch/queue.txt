@@ -1421,3 +1421,6 @@ wv1204_hongkong.jpg https://images.unsplash.com/photo-1793791760359-d70ddd266100
 2026-12-04_T_s_loom.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=carpet+loom+weaver+knot
 2026-12-04_T_ajdahaly.jpg https://upload.wikimedia.org/wikipedia/commons/d/db/Azerbaijani_carpet_Ajdahaly_from_Karabakh.JPG
 2026-12-04_T_museum.jpg https://upload.wikimedia.org/wikipedia/commons/1/16/Carpet_Museum_Looks_Like_A_Carpet_%28221090067%29.jpeg
+2026-12-04_T_loom.jpg https://images.unsplash.com/photo-1767390552768-6703f91c2518?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-04_T_spools.jpg https://images.unsplash.com/photo-1573680156791-0b85133632b4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-04_T_loom2.jpg https://images.unsplash.com/photo-1707978932202-751b08324daf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000

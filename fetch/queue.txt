@@ -1429,3 +1429,15 @@ wv1204_hongkong.jpg https://images.unsplash.com/photo-1793791760359-d70ddd266100
 2026-12-04_T_qubacarpet2.jpg https://upload.wikimedia.org/wikipedia/commons/4/4d/Azerbaijani_carpet_in_Quba_02.jpg
 2026-12-04_T_kilim.jpg https://upload.wikimedia.org/wikipedia/commons/6/62/Weaving_Kilim_in_Azerbaijan.JPG
 2026-12-04_T_axgoranboy07.jpg https://upload.wikimedia.org/wikipedia/commons/9/99/Ilham_Aliyev_visited_Goranboy_branch_of_%E2%80%9CAzerkhalcha%E2%80%9D_OJSC_07.jpg
+btc_1204_coins.jpg https://images.unsplash.com/photo-1707075891510-960cc9ecfcd3?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+btc_1204_redchart.jpg https://images.unsplash.com/photo-1643962579745-bcaa05ffc573?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+btc_1204_phone.jpg https://images.unsplash.com/photo-1659937445438-cf03ff5a58a4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+btc_1204_padlock.jpg https://images.unsplash.com/photo-1614064641938-3bbee52942c7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+btc_1204_applepark.jpg https://images.unsplash.com/photo-1591292784843-aa35ebb7897b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2400
+btc_1204_quantum.jpg https://images.unsplash.com/photo-1681908571122-97f349e1ace0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+btc_1204_code.jpg https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2400
+btc_1204_goldbtc.jpg https://images.unsplash.com/photo-1641802914005-2a9b0f3165b0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+btc_1204_station.jpg https://images.unsplash.com/photo-1621264448270-9ef00e88a935?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+btc_1204_wm_nsa.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=10&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=National%20Security%20Agency%20headquarters%20Fort%20Meade
+btc_1204_wm_google.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=10&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Googleplex%20building
+btc_1204_wm_ms.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=10&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Microsoft%20Redmond%20campus%20building

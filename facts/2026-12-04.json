@@ -324,6 +324,8 @@
   "voice_text": "Səkkiz yüz iyirmi altı mindən çox ilmə! Trampa hədiyyə olunan xalça Qubada toxunub. Dörd usta üç aydan çox işləyib. Onlardan biri yalnız Trampın üzünü toxuyub. İplərin qırx səkkiz faizi ipəkdir. CNN əvvəl onu «fars üslublu xalça» adlandırdı. Sonra xəbərə düzəliş etdi. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "voice_words": 50,
   "language_check": "Section L: short sentences (≤7 words), 'X-a hədiyyə olunan', 'üzünü toxuyub', 'xəbərə düzəliş etdi', 'fars üslublu' (not Turkish 'Fars stili'); numbers written out; ı/i ə/e checked.",
-  "voice": "pending"
+  "voice": "none",
+  "arif_credits": 0,
+  "voice_note": "15:1x Baku: one creative_generate_speech call (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take, flow 3VMFZ2exgQEW5KJwjtNe) failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 313 credits are required.' Free monthly credits used up (reset 13 Dec) → no retry, ship with subtitles only (never Banu). Gartal told once."
  }
 }

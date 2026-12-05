@@ -289,5 +289,39 @@
     "checked": "clean"
    }
   ]
+ },
+ "reel_1830": {
+  "topic": "UNESCO (21-ci sessiya, Syamen, Çin) «Paxlava hazırlama sənəti və onunla bağlı mədəni ənənələr»i — Azərbaycan və Türkiyənin birgə müraciəti — bəşəriyyətin qeyri-maddi mədəni irs siyahısına saldı (AZ mənbələri 2 dek); Bakı paxlavası 10–12 qat, Quba paxlavası 50 qata qədər; Yunanıstanda mənşə mübahisəsi.",
+  "format": "trend",
+  "picked_at": "14:48–15:05 Baku 5 Dec (2nd trend check, 14:47 task). No TOPIC OVERRIDE for 5 Dec; 3 NEW FORMATS test ended 2 Dec (Sat is not a format day anyway). 2nd check: WebSearch AZ news (azertag/trend/1news/newsnow) — no fresher AZ-angle story with a fact angle since the 09:10 scan → kept the 09:10 pick (pakhlava UNESCO). Culture/food → no TikTok swap, space/sport quota untouched.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "sources": [
+   "https://az.trend.az/azerbaijan/culture/4253095.html",
+   "https://apa.az/culture-policy/unesco-azerbaycanin-kece-seneti-ve-paxlava-senetkarligini-irs-siyahisina-daxil-edib-1019136",
+   "https://www.azernews.az/culture/268550.html",
+   "https://report.az/en/culture/unesco-adds-azerbaijani-pakhlava-traditional-feltmaking-to-intangible-cultural-heritage-list",
+   "https://www.turkishminute.com/2026/12/03/turkey-gains-unesco-listings-for-baklava-yogurt-felt-making/",
+   "https://greekcitytimes.com/2026/12/03/unesco-lists-baklava-as-turkish-azerbaijani-heritage-reviving-the-debate-over-its-greek-roots/",
+   "https://greekreporter.com/2026/12/03/unesco-baklava-turkey-azerbaijan/",
+   "https://azertag.az/en/xeber/pakhlava___azerbaijani_delicious_sweet_pastry-2081951",
+   "https://azerbaijan.travel/pakhlava",
+   "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Azerbaijan",
+   "https://travelinbaku.com/en/blog-detailed/85",
+   "https://special.azertag.az/en/xeber/2081951"
+  ],
+  "fact_check": "Inscription + joint AZ–TR nomination: trend.az + apa.az + report.az + azernews (09:10). Layers: AZERTAG (Baku 10–12, Guba up to 50) + travelinbaku.com ('Baku baklava 10-12 layers', 'Guba baklava up to 50 layers') = 2 sources → hook '50' kept (context_check 4 satisfied). Greek claim: GreekReporter + Turkish Minute (09:10). Earlier AZ elements Novruz 2009, lavash 2016, dolma 2017, tea 2022: UNESCO/Wikipedia list.",
+  "context_check": "Joint nomination said ('Azərbaycan və Türkiyə birlikdə'); Greek view stays a claim ('özlərinin sayır'), no mocking; no total number of AZ elements; '50' tied to Quba only; no date in voice.",
+  "hooks": [
+   "Əlli qat xəmir! Paxlava UNESCO siyahısına düşdü.",
+   "İki ölkə, bir şirniyyat: paxlava UNESCO-da!",
+   "Bir həftədə iki irs: paxlava və keçə UNESCO-da!",
+   "Səkkiz ölkə, bir sənət: keçə də UNESCO-da!",
+   "Yunanlar «bizimdir» deyir, amma paxlava UNESCO-ya Azərbaycan və Türkiyə ilə düşdü!"
+  ],
+  "hook_pick": "Əlli qat xəmir! — biggest, most visual number (layer counter 0→50), now double-sourced; paxlava + UNESCO named in sentence 2 (ALWAYS NAME IT).",
+  "voice_text": "Əlli qat xəmir! Paxlava UNESCO-nun irs siyahısına düşdü. Müraciəti Azərbaycan və Türkiyə birlikdə verib. Bakı paxlavası on-on iki qat olur. Qubada isə qatlar əlliyə çatır. Bəzi yunan siyasətçilər paxlavanı özlərinin sayır. Amma UNESCO sahib seçmir. Novruz, lavaş, dolma, çay — indi də paxlava. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 50,
+  "language_check": "Section L: 9 short sentences (≤7 words), 'siyahısına düşdü', 'müraciəti … verib', 'qatlar əlliyə çatır', 'özlərinin sayır', 'sahib seçmir'; numbers written out (əlli, on-on iki); no Turkish forms; ı/i ə/e checked."
  }
 }

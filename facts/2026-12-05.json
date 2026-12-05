@@ -322,6 +322,9 @@
   "hook_pick": "Əlli qat xəmir! — biggest, most visual number (layer counter 0→50), now double-sourced; paxlava + UNESCO named in sentence 2 (ALWAYS NAME IT).",
   "voice_text": "Əlli qat xəmir! Paxlava UNESCO-nun irs siyahısına düşdü. Müraciəti Azərbaycan və Türkiyə birlikdə verib. Bakı paxlavası on-on iki qat olur. Qubada isə qatlar əlliyə çatır. Bəzi yunan siyasətçilər paxlavanı özlərinin sayır. Amma UNESCO sahib seçmir. Novruz, lavaş, dolma, çay — indi də paxlava. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "voice_words": 50,
-  "language_check": "Section L: 9 short sentences (≤7 words), 'siyahısına düşdü', 'müraciəti … verib', 'qatlar əlliyə çatır', 'özlərinin sayır', 'sahib seçmir'; numbers written out (əlli, on-on iki); no Turkish forms; ı/i ə/e checked."
+  "language_check": "Section L: 9 short sentences (≤7 words), 'siyahısına düşdü', 'müraciəti … verib', 'qatlar əlliyə çatır', 'özlərinin sayır', 'sahib seçmir'; numbers written out (əlli, on-on iki); no Turkish forms; ı/i ə/e checked.",
+  "voice": "none",
+  "arif_credits": 0,
+  "voice_note": "~15:05 Baku: one creative_generate_speech call (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take, flow fxHLWwFj0cgsPILCNQSD) failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 338 credits are required.' Free monthly credits used up (reset 13 Dec) → no retry, ship with subtitles only (never Banu). Gartal told once."
  }
 }

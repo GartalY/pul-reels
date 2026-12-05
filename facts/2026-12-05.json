@@ -2,7 +2,8 @@
  "date": "2026-12-05",
  "status": "scheduled_1300",
  "format": {
-  "13:00": "fact"
+  "13:00": "fact",
+  "18:30": "trend"
  },
  "content_format": "quality_reset_2026-11-12",
  "planned_note": "Planned in the 2026-12-04 09:10 run. Sat 5 Dec. 13:00 static facts[0] = Vladimir Menshov (born Baku 17 Sep 1939): «Moscow Does Not Believe in Tears» won the Oscar for Best Foreign Language Film (ceremony 1981, for 1980), ~90 million Soviet moviegoers, he was not allowed to travel to the ceremony and learned of the win from the news. 18:30 animated backup facts[1] = Richard Sorge (born Baku 4 Oct 1895): Soviet spy in Tokyo under a Frankfurter Zeitung press pass, warned Moscow in May 1941 of the German attack (Stalin ignored it), reported in autumn 1941 that Japan would go south, not attack the USSR; arrested 18 Oct 1941, hanged 7 Nov 1944, Hero of the Soviet Union 1964; Baku monument 1981 (V. Tsigal, Sorge park, Sabunçu). Categories: cinema/famous people (facts[0]) + history/spies & famous cases (facts[1]); both AZ (born in Baku). Rejected today: Alinja castle (Timur siege — fortress history is disputed between AZ and Armenian sources → comment-war risk), Sheki caravanserai (sources contradict on rooms/hotel), Azerbaijani tea (no strong number). Sports this week (30 Nov–6 Dec): armwrestling 30 Nov = 1. Space: 0 used (Manarov 4 Dec backup was not used — the 4 Dec trend is the carpet reel) → Manarov stays as a spare for a later day. No carousels/quizzes/stories.",
@@ -325,6 +326,66 @@
   "language_check": "Section L: 9 short sentences (≤7 words), 'siyahısına düşdü', 'müraciəti … verib', 'qatlar əlliyə çatır', 'özlərinin sayır', 'sahib seçmir'; numbers written out (əlli, on-on iki); no Turkish forms; ı/i ə/e checked.",
   "voice": "none",
   "arif_credits": 0,
-  "voice_note": "~15:05 Baku: one creative_generate_speech call (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take, flow fxHLWwFj0cgsPILCNQSD) failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 338 credits are required.' Free monthly credits used up (reset 13 Dec) → no retry, ship with subtitles only (never Banu). Gartal told once."
+  "voice_note": "~15:05 Baku: one creative_generate_speech call (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take, flow fxHLWwFj0cgsPILCNQSD) failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 338 credits are required.' Free monthly credits used up (reset 13 Dec) → no retry, ship with subtitles only (never Banu). Gartal told once.",
+  "subtitle_text": [
+   "50 qat xəmir!",
+   "Paxlava UNESCO-nun",
+   "irs siyahısına düşdü.",
+   "Müraciəti Azərbaycan və Türkiyə",
+   "birlikdə verib.",
+   "Bakı paxlavası 10–12 qat olur.",
+   "Qubada isə qatlar 50-yə çatır!",
+   "Bəzi yunanlar isə",
+   "paxlavanı özlərininki sayır.",
+   "Amma UNESCO sahib seçmir.",
+   "Novruz, lavaş, dolma, çay.",
+   "İndi də paxlava!",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "subtitle_note": "No voice → subtitle text written for reading (digits), 14 chunks of 2–5 words, ≥0.50 s/word.",
+  "language_fix": "'Bəzi yunan siyasətçilər paxlavanı özlərinin sayır' → 'Bəzi yunanlar isə paxlavanı özlərininki sayır' (sources speak of Greeks/Greek media disputing it, not specifically politicians; 'özlərininki' is the correct possessive).",
+  "caption": "Paxlava UNESCO-nun irs siyahısında — Qubada 50 qat xəmir! 🍯\n\nUNESCO-nun Çinin Syamen şəhərində keçirilən 21-ci sessiyasında «Paxlava hazırlama sənəti və onunla bağlı mədəni ənənələr» bəşəriyyətin qeyri-maddi mədəni irs siyahısına daxil edildi. Müraciəti Azərbaycan və Türkiyə birlikdə veriblər. Bakı paxlavası adətən 10–12 qat olur, Quba paxlavasında isə qatların sayı 50-yə çatır. Yunanıstanda bəziləri paxlavanı öz şirniyyatları sayır, amma UNESCO siyahısı sahib seçmir — ənənəni tanıyır. Bu siyahıda Azərbaycanın Novruz (2009), lavaş (2016), dolma (2017) və çay (2022) ənənələri də var.\n\n📩 Şirniyyat sevən dostuna göndər 🍯\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: trend.az, APA, Report.az, AZERTAG, GreekReporter\nFoto: Sedef94, Valentina Dyptan, G.Fargana (CC BY-SA 4.0); MrArifnajafov, Popolon, Interfase (CC BY-SA 3.0); alkhamiry (CC BY 3.0); Fred Romero, Guilhem Vellut (CC BY 2.0); Sarah Stierch (CC BY 4.0); Jebulon (CC0) / Wikimedia Commons; engin akyurt, Benjamin Chambon, Panos Katsigiannis, Zeki Okur / Unsplash\n\n#bilirdinizmi #paxlava #unesco #qubapaxlavası #azərbaycanmətbəxi",
+  "caption_tiktok": "Paxlava UNESCO-nun irs siyahısında — Qubada 50 qat xəmir! 🍯\n\nUNESCO paxlavanı qeyri-maddi mədəni irs siyahısına saldı — müraciəti Azərbaycan və Türkiyə birlikdə veriblər. Bakı paxlavası 10–12 qat olur, Quba paxlavasında isə qatlar 50-yə çatır.\n\nSiz hansını sevirsiniz — Bakı, yoxsa Quba paxlavası? 👇\n\n📩 Şirniyyat sevən dostuna göndər 🍯\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons, Unsplash (müəlliflər Instagram-da)\n\n#bilirdinizmi #paxlava #unesco #qubapaxlavası #azərbaycanmətbəxi",
+  "caption_youtube": "UNESCO-nun Çinin Syamen şəhərində keçirilən 21-ci sessiyasında «Paxlava hazırlama sənəti və onunla bağlı mədəni ənənələr» bəşəriyyətin qeyri-maddi mədəni irs siyahısına daxil edildi. Müraciəti Azərbaycan və Türkiyə birlikdə veriblər. Bakı paxlavası adətən 10–12 qat olur, Quba paxlavasında isə qatların sayı 50-yə çatır. Yunanıstanda bəziləri paxlavanı öz şirniyyatları sayır, amma UNESCO siyahısı sahib seçmir — ənənəni tanıyır. Bu siyahıda Azərbaycanın Novruz (2009), lavaş (2016), dolma (2017) və çay (2022) ənənələri də var.\n\n📩 Şirniyyat sevən dostuna göndər 🍯\n\n👉 Bəyən və abunə ol — hər gün bilmədiyin bir fakt!\n\nMənbə: trend.az, APA, Report.az, AZERTAG, GreekReporter\nFoto: Sedef94, Valentina Dyptan, G.Fargana (CC BY-SA 4.0); MrArifnajafov, Popolon, Interfase (CC BY-SA 3.0); alkhamiry (CC BY 3.0); Fred Romero, Guilhem Vellut (CC BY 2.0); Sarah Stierch (CC BY 4.0); Jebulon (CC0) / Wikimedia Commons; engin akyurt, Benjamin Chambon, Panos Katsigiannis, Zeki Okur / Unsplash\n\n#bilirdinizmi #paxlava #unesco #qubapaxlavası #shorts",
+  "first_comment": "Siz hansını sevirsiniz — Bakı paxlavası, yoxsa Quba paxlavası? 👇",
+  "youtube_title": "Paxlava UNESCO-da: Qubada 50 qat xəmir! #shorts",
+  "tiktok_title": "Paxlava UNESCO-da: Qubada 50 qat xəmir!",
+  "send_line": "📩 Şirniyyat sevən dostuna göndər",
+  "agency_photos": [],
+  "built": {
+   "source": "reels/2026-12-05_1830/",
+   "fps": 60,
+   "voice": "none (ElevenLabs free credits used up, reset 13 Dec) — subtitle bar carries the text",
+   "sfx_db": -9,
+   "music": "none",
+   "look": "FULL-SCREEN photo story (17 different photos): hook card 50 QAT XƏMİR + layer strip on Azerbaijani pakhlava, UNESCO 21st session (Xiamen) label, İRS SİYAHISI stamp, AZƏRBAYCAN → AZƏRBAYCAN + TÜRKİYƏ stamps, Baku layer counter 10–12, QUBA stamp, Quba counter 0→50, YUNANISTAN label, «BİZİMDİR!» stamp, SAHİB SEÇMİR stamp, list 1/5→5/5 Novruz 2009 / lavaş 2016 / dolma 2017 / çay 2022 / paxlava 2026, end card",
+   "critique": "3 rounds (reels/2026-12-05_1830/docs/critique.md)",
+   "photos": [
+    "Azərbaycan paxlavasi — Sedef94 (CC BY-SA 4.0)",
+    "Xiamen night skyline — Popolon (CC BY-SA 3.0)",
+    "Paris UNESCO flags — Fred Romero (CC BY 2.0)",
+    "UNESCO @ Paris — Guilhem Vellut (CC BY 2.0)",
+    "Azərbaycan paxlavası + Aserbaidschanische Süßigkeiten — MrArifnajafov (CC BY-SA 3.0)",
+    "Baklava. Azerbaijan — Valentina Dyptan (CC BY-SA 4.0)",
+    "Samahi, Quba — alkhamiry (CC BY 3.0)",
+    "Vouli from Lycabettus — Jebulon (CC0)",
+    "Nowruz bonfire + Lavash cooking — G.Fargana (CC BY-SA 4.0), cropped to fire/saj only (no faces)",
+    "Azerbaijani traditional dolma 1 — Interfase (CC BY-SA 3.0)",
+    "Marin Greek Festival — Sarah Stierch (CC BY 4.0)",
+    "Unsplash: engin akyurt (trays), Benjamin Chambon (pistachio baklava), Panos Katsigiannis (Greek baklava), Zeki Okur (tea)"
+   ],
+   "duration_s": 27.8,
+   "size_mb": 13.1,
+   "lufs": -14.5
+  },
+  "metricool": {
+   "instagram": 455308049,
+   "tiktok": 455308260,
+   "youtube": 455308279
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-05_1830_paxlava_unesco.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-05_1830_paxlava_unesco_thumb.jpg",
+  "status": "scheduled 15:44 Baku"
  }
 }

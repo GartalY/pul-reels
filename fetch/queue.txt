@@ -1550,3 +1550,11 @@ search_viper_rover.json https://commons.wikimedia.org/w/api.php?action=query&for
 2026-12-05_U_three.jpg https://images.unsplash.com/photo-1560088939-ddaf4d3e0d0b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
 2026-12-05_U_lanes.jpg https://images.unsplash.com/photo-1730244548329-4ae2f4fcaa7c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
 2026-12-05_U_blocks.jpg https://images.unsplash.com/photo-1772519275437-3029ac1d3941?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+2026-12-06_1_ateshgah_gv6.jpg https://upload.wikimedia.org/wikipedia/commons/e/ec/General_view_of_Surakhani_Ateshgah6.jpg
+2026-12-06_1_ateshgah_court.jpg https://upload.wikimedia.org/wikipedia/commons/f/f5/Surakhani_Ateshgah_Temple_courtyard.jpg
+2026-12-06_1_caucase_title.jpg https://upload.wikimedia.org/wikipedia/commons/f/f6/Dumas_-_Le_Caucase%2C_1859_page_001.jpg
+2026-12-06_1_natavan_pd.jpg https://upload.wikimedia.org/wikipedia/commons/7/74/Natavan.jpg
+2026-12-06_s2_moynet.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Moynet%20Bakou
+2026-12-06_s2_baku19.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Baku%201870s%20photograph
+2026-12-06_s2_oldbaku.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Baku%20old%20city%20gate%20Shamakhi
+2026-12-06_s2_oilsea.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Caspian%20Sea%20Baku%20bay%20sunset

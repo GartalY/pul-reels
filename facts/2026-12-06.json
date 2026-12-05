@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-06",
+ "status": "planned",
+ "format": {
+  "13:00": "fact"
+ },
+ "content_format": "quality_reset_2026-11-12",
+ "planned_note": "Planned in the 2026-12-05 09:10 run. Sun 6 Dec. 13:00 static facts[0] = Alexandre Dumas in Baku 1858: sea set on fire ('like a vast bowl of punch'), Ateshgah 'greater than Vesuvius', Natavan chess legend, «Le Caucase» Paris 1859. 18:30 animated backup facts[1] = Musa Manarov (born Baku 1951) — the verified 4 Dec spare, 365 days on Mir 21 Dec 1987 → 21 Dec 1988, 541 days total. Categories: literature/travel history (facts[0]) + space/famous people (facts[1]); both AZ. Week 30 Nov–6 Dec quotas: sport 1 (armwrestling 30 Nov), space 0 → Manarov OK. Rejected today (already used): Rostropovich, Lotfi Zadeh, Bəhramov, Göygöl 1139, Zoroaster tanker, Baku–Batumi pipeline, Caspian seal, Hirkan, Bazardüzü. Ideas left for later: James Bond «The World Is Not Enough» Baku (1999), Yesenin in Mərdəkan 1924–25, Shukhov's first pipeline 1878. No carousels/quizzes/stories.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (6 Dec 09:10 pick; else facts[1] Musa Manarov)"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Ədəbiyyat / Səyahət tarixi (Bakı)",
+   "subject": "Alexandre Dumas père (1802–1870, «Les Trois Mousquetaires», «Le Comte de Monte-Cristo») travelled through Russia and the Caucasus in 1858–59 with the painter Jean-Pierre Moynet; route in Azerbaijan Derbent → Quba → Baku → Shamakhi → Nukha/Sheki (portasapientia JALES article). Reached Baku in 1858 (IRS-Heritage magazine irs-az.com 2015/11: 'atteignit Bakou en 1858'; azer.com: 1858 journey, book published in Paris the following year). Book «Le Caucase», Paris 1859 (Hachette; JALES). BURNING SEA: on a boat trip sailors lit torches and oil on the water — Dumas: «La mer prit feu comme un vaste bol de punch» (IRS quote); Moynet's own account in Le Tour du monde (wikisource) lists 'les feux de terre et de mer' among Baku's sights. ATESHGAH (Suraxanı, ~26 km from Baku per Dumas): 'greater than Vesuvius because it burns eternally', 'great tongues of flame … from hundreds of tiny round fissures' (Azerbaijan International / azer.com; JALES p.142 'əbədi yanan məşəl'). Entered the Old City through the narrow North Gate — troika horses unhitched to pass one by one (IRS). NATAVAN: met the poet Xurşidbanu Natəvan and her husband Xasay xan Usmiyev (place: Shamakhi per most sources, some say Baku — DON'T name the place); played chess; 'legend says she won' (JALES) → say 'rəvayətə görə'; gifts: Natavan gave him an embroidered purse/pouch (IRS + JALES); he gave a chess set (JALES; IRS says ivory set at the Nizami Museum) — use only the pouch (both agree).",
+   "title": "«Üç muşketyor»un müəllifi Bakıda dənizin yandığını gördü",
+   "text": "1858-ci ildə Aleksandr Düma Bakıya gəldi. Dənizçilər suyun üstündəki nefti yandırdılar. Düma yazdı: «Dəniz nəhəng bir punş qabı kimi alovlandı».",
+   "hook_options": [
+    "1858-Cİ İL: «ÜÇ MUŞKETYOR»UN MÜƏLLİFİ BAKIDA DƏNİZİN YANDIĞINI GÖRDÜ",
+    "VEZUVİDƏN BÖYÜK: ALEKSANDR DÜMA BAKIDAKI ATƏŞGAH HAQQINDA",
+    "1 SƏFƏR, 1 KİTAB: ALEKSANDR DÜMA BAKIDA",
+    "DƏNİZ ALOVLANDI: 1858-DƏ BAKIYA GƏLƏN ALEKSANDR DÜMA",
+    "ŞAHMATDA UDUZDU? ALEKSANDR DÜMA VƏ NATƏVAN"
+   ],
+   "reel_hook": "1858-Cİ İL: «ÜÇ MUŞKETYOR»UN MÜƏLLİFİ BAKIDA DƏNİZİN YANDIĞINI GÖRDÜ",
+   "hook_pick_reason": "Year-number first, the world-famous book title as the name everyone knows, BAKI on frame 0, and an impossible-sounding image (the sea on fire). Dumas named in beat 1. Atəşgah = middle, Natəvan chess legend = twist, book = payoff.",
+   "reel_beats": [
+    "1858-ci ildə «Üç muşketyor» və «Monte-Kristo qrafı» romanlarının müəllifi Aleksandr Düma Qafqaza səyahət etdi və Bakıya gəldi.",
+    "Bakıda dənizçilər suyun üstünə neft töküb od vurdular. Düma yazdı: «Dəniz nəhəng bir punş qabı kimi alovlandı».",
+    "Suraxanıdakı Atəşgahı Neapolun Vezuvi vulkanı ilə müqayisə etdi: «Vezuvidən böyükdür, çünki həmişə yanır».",
+    "Şairə Xurşidbanu Natəvanla tanış oldu. Rəvayətə görə, onunla şahmat oynadı və uduzdu."
+   ],
+   "payoff": "Natəvan ona öz əli ilə tikdiyi kisə bağışladı. Bu səfər haqqında kitabı — «Qafqaz» — 1859-cu ildə Parisdə çıxdı. 📖",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Kitab sevən dostuna göndər 📖",
+   "caption": "Aleksandr Düma Bakıda: «Dəniz punş qabı kimi alovlandı» 🔥\n\n«Üç muşketyor» və «Monte-Kristo qrafı»nın müəllifi Aleksandr Düma 1858-ci ildə Qafqaza səyahət etdi və Bakıya gəldi. Burada dənizçilər suyun üstündəki nefti yandırdılar — Düma bunu «nəhəng bir punş qabının alovlanmasına» bənzətdi. Suraxanıdakı Atəşgahı isə Vezuvi vulkanından da böyük adlandırdı, çünki «həmişə yanır». Rəvayətə görə, şairə Xurşidbanu Natəvanla şahmat oynayıb uduzub. Səfər haqqında kitabı «Qafqaz» 1859-cu ildə Parisdə çıxdı.\n\n📩 Kitab sevən dostuna göndər 📖\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Nadar (ictimai mülkiyyət); Diego Delso (CC BY-SA 4.0); Lexood (CC BY-SA 4.0); J.-P. Moynet (ictimai mülkiyyət) / Wikimedia Commons\n\n#bilirdinizmi #aleksandrdüma #bakı #atəşgah #natəvan",
+   "first_comment": "Sizcə Natəvan Dümanı şahmatda doğrudan udubmu? ♟️ 👇",
+   "youtube_title": "Aleksandr Düma Bakıda: dəniz alovlandı (1858)",
+   "photo": {
+    "path": "fetch/img/2026-12-06_1_dumas_nadar.jpg",
+    "credit": "Nadar (ictimai mülkiyyət) / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_Dumas_p%C3%A8re_par_Nadar_-_Google_Art_Project.jpg",
+    "cy": 0.38,
+    "full": true,
+    "size": "3000x3953 original (1920 thumb)",
+    "checked": "looked at it 5 Dec 09:58: Nadar studio portrait, clean, no watermark, face at ~0.35 height"
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-06_1_ateshgah_delso.jpg",
+     "credit": "Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Templo_de_fuego,_Baku,_Azerbaiy%C3%A1n,_2016-09-27,_DD_33.jpg",
+     "checked": "looked at it 5 Dec: clean, no watermark"
+    },
+    {
+     "path": "fetch/img/2026-12-06_1_natavan_lexood.jpg",
+     "credit": "Lexood / Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Xur%C5%9Fudbanu_Nat%C9%99van.jpg",
+     "note": "it is a white STATUE of Natəvan in a park (Lexood, CC BY-SA 4.0) — label as 'Natəvanın heykəli'; a PD portrait (Natavan.jpg 530×722, blurred-fill rule) is an option",
+     "checked": "looked at it 5 Dec: clean, no watermark"
+    },
+    {
+     "path": "fetch/img/2026-12-06_1_caucase_poster.jpg",
+     "credit": "Jean-Pierre Moynet, «Le Caucase» afişası (ictimai mülkiyyət) / Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Le_Caucase_par_Alexandre_Dumas_affiche,_Jean-Pierre_Moynet.jpg",
+     "checked": "looked at it 5 Dec: clean, no watermark"
+    }
+   ],
+   "context_check": "(1) Chess win is a LEGEND → 'rəvayətə görə' everywhere; never as fact. (2) Meeting place disputed (Shamakhi vs Baku) → not named. (3) Burning sea: the sailors lit oil on the water (natural seeps + oil they threw) — 'dənizçilər suyun üstünə neft töküb od vurdular' matches IRS ('torches and cans of oil'); Moynet confirms 'feux de mer'. (4) Ateshgah quote is Dumas's comparison, quoted, not our claim. (5) Don't say he 'lived' in Baku or give a month (sources don't agree). (6) Dumas's ancestry etc. not needed.",
+   "language_check": "Short sentences ≤15 words; 'od vurdular', 'alovlandı', 'müqayisə etdi', 'uduzdu' — everyday Baku words. 'punş' — a drink word; keep it as Dumas's image in quotes (it's his words); the 20:45 build may simplify to 'nəhəng bir içki qabı kimi' if it reads odd.",
+   "sources": [
+    "https://irs-az.com/new/pdf/201511/1448440884782302403.pdf",
+    "https://portasapientia.com/index.php/JALES/article/download/55/62/125",
+    "https://azer.com/aiweb/categories/magazine/ai112_folder/112_articles/112_atashgah.html",
+    "https://fr.wikisource.org/wiki/Voyage_%C3%A0_la_mer_Caspienne_et_%C3%A0_la_mer_Noire/01",
+    "https://archive.org/download/lecaucasejournal00duma/lecaucasejournal00duma.pdf"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "Kosmos / Məşhurlar",
+   "subject": "Musa Manarov, born 22 March 1951 in Baku (Azerbaijan SSR); Lak by ethnicity (Wikipedia) — so say 'Bakıda doğulan', NOT 'azərbaycanlı'. Moscow Aviation Institute 1974; cosmonaut from 1 Dec 1978. Flight 1: Soyuz TM-4 launch 21 Dec 1987 11:18 UTC with Vladimir Titov, Mir EO-3, landed on Soyuz TM-6 21 Dec 1988 09:56 UTC: 365 days 22 h 38 min 38 s, 5 790 orbits (spacefacts.de); 3 EVAs (26 Feb 1988 4 h 25 min solar array; 30 Jun 1988 5 h 10 min unrehearsed X-ray telescope repair; 20 Oct 1988 4 h 12 min detector replaced) (spacefacts.de). Wikipedia: 'held the record for the longest continuous time in space' (previous record: Yuri Romanenko 326 days, 1987 — UPI 29 Dec 1987 headline 'Space-endurance record holder Yuri Romanenko'). Flight 2: Soyuz TM-11, Mir EO-8, 2 Dec 1990 – 26 May 1991, 175 d 1 h 50 min (with Viktor Afanasyev; Toyohiro Akiyama, Japanese journalist, flew up with them). Total 541 days 0 h 28 min (Wikipedia infobox; azertag.az headline 'Musa Manarov, former cosmonaut who spent 541 days in space'). 7 EVAs total, 34 h 32 min. Hero of the Soviet Union, Pilot-Cosmonaut of the USSR, Officer of the Légion d'honneur. Mother lives in Baku (Wikipedia). NOT used: 'first human over one year' wording beyond 'o vaxt rekord idi' (only Wikipedia states the record; safe form), Duma career (politics, Russia), ethnicity debate.",
+   "title": "365 gün kosmosda: Bakıda doğulan Musa Manarov",
+   "reel_hook": "365 GÜN KOSMOSDA: BAKIDA DOĞULAN MUSA MANAROV",
+   "hook_options": [
+    "365 GÜN KOSMOSDA: BAKIDA DOĞULAN MUSA MANAROV",
+    "541 GÜN: BAKILI KOSMONAVTIN İL YARIMI YERDƏN KƏNARDA",
+    "21 DEKABR → 21 DEKABR: KOSMOSDA DÜZ 1 İL — MUSA MANAROV",
+    "5 790 DƏFƏ YER ƏTRAFINDA: BAKIDA DOĞULAN KOSMONAVT",
+    "1 İL, 3 ÇIXIŞ, 1 REKORD: MUSA MANAROV"
+   ],
+   "hook_pick_reason": "Number-first (365), place + name in frame 0; the same-date launch/landing (21 Dec → 21 Dec) is the first beat surprise; 541 total = payoff.",
+   "reel_beats": [
+    "21 dekabr 1987-ci il. Bakıda doğulan mühəndis Musa Manarov və Vladimir Titov «Mir» stansiyasına uçdu.",
+    "Yerə düz bir il sonra — 21 dekabr 1988-ci ildə qayıtdılar: 365 gün 22 saat. O vaxt bu, kosmosda ən uzun uçuş rekordu idi.",
+    "Bu müddətdə stansiya Yer ətrafında 5 790 dəfə fırlandı. Manarov 3 dəfə açıq kosmosa çıxdı, bir dəfə də planda olmayan teleskop təmiri etdi.",
+    "1990-cı ildə ikinci uçuş: daha 175 gün."
+   ],
+   "payoff": "Cəmi 541 gün — demək olar ki, il yarım kosmosda. Açıq kosmosda 34 saatdan çox işləyib, Sovet İttifaqı Qəhrəmanı adını alıb.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "caption": "Musa Manarov: Bakıda doğulan kosmonavt kosmosda 365 gün qaldı 🚀\n\n21 dekabr 1987-ci ildə Bakıda doğulan mühəndis Musa Manarov və Vladimir Titov «Mir» orbital stansiyasına uçdu. Onlar Yerə düz bir il sonra, 21 dekabr 1988-ci ildə qayıtdılar: 365 gün 22 saat 38 dəqiqə — o vaxt kosmosda ən uzun uçuş rekordu. Stansiya bu müddətdə Yer ətrafında 5 790 dəfə fırlandı, Manarov 3 dəfə açıq kosmosa çıxdı. 1990–1991-ci illərdə ikinci uçuşda daha 175 gün qaldı. Cəmi 541 gün kosmosda, 7 dəfə açıq kosmosda — 34 saatdan çox. Sovet İttifaqı Qəhrəmanıdır.\n\n📩 Kosmosu sevən dostuna göndər 🚀\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <credits>\n\n#bilirdinizmi #musamanarov #kosmonavt #kosmos #bakı",
+   "first_comment": "Kosmosda bir il qalmağa razı olardın? 👇",
+   "youtube_title": "Musa Manarov: Bakıda doğulan kosmonavt kosmosda 365 gün qaldı #shorts",
+   "visual_ideas": [
+    "Frame 0: big '365' day counter ticking over a full-bleed space/Earth shot + name label 'MUSA MANAROV — BAKI, 1951'.",
+    "Calendar flip 21.12.1987 → 21.12.1988 (same date both sides, the surprise).",
+    "Orbit counter 0 → 5 790 with a small Mir silhouette circling a drawn Earth (code-drawn, recognisable: core module + solar panels; or the 1988 USSR Mir stamp, PD).",
+    "EVA beat: suited figure silhouette on a truss, counter 'Açıq kosmos 1/3 → 3/3', a broken-tool icon for the unrehearsed telescope repair.",
+    "Record bar race: Romanenko 326 gün vs Titov–Manarov 365 gün (only these two bars, both verified).",
+    "Payoff: total 541 days filling a 1,5-year bar; Hero star icon; CTA; loop back to '365'.",
+    "Photos (FULL-SCREEN PHOTOS rule): Soyuz TM-11 crew portrait (CC BY-SA 3.0, 1050×590 → blurred fill + sharp on top if too small), U2mir Manarov (438 px → blurred-fill rule), 1988 USSR Mir stamp (PD). Fewer than 4 photos of Manarov on Commons → fill with Mir/Earth/stamps, log in day JSON (MANY PHOTOS rule); agency photos allowed per REAL PHOTOS if needed."
+   ],
+   "photos": [
+    {
+     "path": "fetch/img/2026-12-04_2_tm11crew.jpg",
+     "credit": "Soyuz TM-11 crew portrait, Wikimedia Commons, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Soyuz_TM-11_Crew_Portrait.jpg",
+     "size": [
+      1050,
+      590
+     ],
+     "checked": "not yet looked at — 15:23 task looks before use"
+    },
+    {
+     "path": "fetch/img/2026-12-04_2_manarov_small.jpg",
+     "credit": "UR3IRS / Wikimedia Commons, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:U2mir_musa_manarov.jpg",
+     "size": [
+      438,
+      501
+     ],
+     "checked": "not yet looked at; < 700 px → blurred-fill rule"
+    },
+    {
+     "path": "fetch/img/2026-12-04_2_mirstamp1988.jpg",
+     "credit": "SSRİ Poçtu, 1988 (ictimai mülkiyyət) / Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1988_CPA_5931_stamp",
+     "size": [
+      633,
+      1327
+     ],
+     "checked": "not yet looked at"
+    }
+   ],
+   "photo_note": "Queued 3 Dec: 2026-12-04_2_tm11crew.jpg (Soyuz TM-11 crew portrait, CC BY-SA 3.0), 2026-12-04_2_manarov_small.jpg (U2mir_musa_manarov.jpg, CC BY-SA 3.0, 438×501), 2026-12-04_2_mirstamp1988.jpg (USSR 1988 Mir stamp, PD); search 2026-12-04_s_mirnasa.json queued for a NASA PD Mir photo. Only needed if 18:30 uses the backup.",
+   "context_check": "(1) Manarov is Lak, born in Baku → 'Bakıda doğulan', never 'azərbaycanlı kosmonavt'. (2) Record wording: 'o vaxt kosmosda ən uzun uçuş rekordu idi' (crew record, Titov shared it) — later beaten (Polyakov 437 days, 1994–95) → 'o vaxt' is required. (3) 365 days 22 h = 'düz bir il' OK as same calendar date. (4) Not a political figure story: skip his Russian Duma years. (5) Space quota: week 30 Nov–6 Dec has 0 space pieces → OK.",
+   "language_check": "Draft: 'açıq kosmosa çıxdı', 'orbital stansiya', 'Sovet İttifaqı Qəhrəmanı' — standard; 14:47/15:23 task re-checks the voice text (≈45–50 words after trimming).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Musa_Manarov",
+    "https://www.spacefacts.de/mir/english/mir-3.htm",
+    "https://azertag.az/en/xeber/musa_manarov_former_cosmonaut_who_spent_541_days_in_space-2054663",
+    "https://www.upi.com/Archives/1987/12/29/Space-endurance-record-holder-Yuri-Romanenko-who-orbited-in/6682567752400/"
+   ],
+   "reused_from": "2026-12-04 facts[1] (unused spare, verified 3 Dec). NOTE: launch anniversary is 21 Dec — if 18:30 on 6 Dec takes a trend, keep this spare for 21 Dec."
+  }
+ ]
+}

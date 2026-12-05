@@ -268,6 +268,26 @@
     ]
    }
   ],
-  "status": "picked_0910 — 15:23 re-checks freshness (see rule_note)"
+  "status": "picked_0910 — 15:23 re-checks freshness (see rule_note)",
+  "photos": [
+   {
+    "path": "fetch/img/2026-12-05_T_paxlava_sedef.jpg",
+    "credit": "Sedef94 / Wikimedia Commons, CC BY-SA 4.0",
+    "note": "round tray, diamond cut, nut on each — portrait, best frame-0 photo",
+    "checked": "clean"
+   },
+   {
+    "path": "fetch/img/2026-12-05_T_paxlava_dyptan.jpg",
+    "credit": "Valentina Dyptan / Wikimedia Commons, CC BY-SA 4.0",
+    "note": "tray in a pan, diamond cut",
+    "checked": "clean"
+   },
+   {
+    "path": "fetch/img/2026-12-05_T_paxlava_arif.jpg",
+    "credit": "MrArifnajafov / Wikimedia Commons, CC BY-SA 3.0",
+    "note": "single piece close-up with walnut — layers visible",
+    "checked": "clean"
+   }
+  ]
  }
 }

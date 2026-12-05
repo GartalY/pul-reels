@@ -1479,3 +1479,7 @@ btc_1204_wm6.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Plaza_
 2026-12-05_T_paxlava_sedef.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Az%C9%99rbaycan_paxlavasi.jpg/1920px-Az%C9%99rbaycan_paxlavasi.jpg
 2026-12-05_T_paxlava_arif.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Az%C9%99rbaycan_paxlavas%C4%B1.jpg/1920px-Az%C9%99rbaycan_paxlavas%C4%B1.jpg
 2026-12-05_T_paxlava_dyptan.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Baklava._Azerbaijan.jpg/1920px-Baklava._Azerbaijan.jpg
+2026-12-05_W_rover_canite.jpg https://images.unsplash.com/photo-1791106701678-d5001de2c1a7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2400
+2026-12-05_W_phone_deluvio.jpg https://images.unsplash.com/photo-1554672408-730436b60dde?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2400
+2026-12-05_W_moon_nasa.jpg https://images.unsplash.com/photo-1446941611757-91d2c3bd3d45?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2400
+search_viper_rover.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=VIPER%20rover%20NASA

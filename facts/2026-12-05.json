@@ -161,7 +161,7 @@
  ],
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (5 Dec 09:10 pick; else facts[1] Richard Sorge)"
+  "18:30": "trend (5 Dec 09:10 pick: UNESCO paxlava; else facts[1] Richard Sorge)"
  },
  "metricool": {
   "13:00 Vladimir Menshov / Oscar (static, music, IG REEL)": 454424183
@@ -191,5 +191,83 @@
   "photos": "9 full-bleed frames, 8 different photos: Menshov at the French 'Moscou ne croit pas aux larmes — OSCAR' poster (mos.ru CC BY 4.0, hook + payoff loop), Baku embankment 1930s (PD, blur fill), filming in a train car (mos.ru CC BY 4.0), production still 1980 (Igor Gnevashev CC BY 4.0), Menshov + Vera Alentova 1992 (Leo Medvedev CC BY-SA 4.0), Dorothy Chandler Pavilion LA = 1981 ceremony venue (Benoît Prieur CC0), Menshov 2014 (Press Service CC BY 4.0), portrait 2018 (Svklimkin CC BY-SA 4.0).",
   "notes": "8 short beats with pills; added beat 'Vera Alentova (his wife) played the lead'. Phone check of 10 frames: AZ letters OK, text in safe zone. No voice, no Banu.",
   "hook": "90 MİLYON TAMAŞAÇI VƏ OSKAR: REJİSSOR BAKIDA DOĞULUB (frame 0)"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Mətbəx / Mədəni irs (UNESCO) — AZ POLITICS RULE: positive/neutral national news",
+  "picked_at": "09:12–10:05 Baku 5 Dec (1st trend check)",
+  "rule_note": "Sat 5 Dec. UNESCO's 21st Intergovernmental Committee (Xiamen, China, 30 Nov–5 Dec) inscribed 'The art of pakhlava making and associated cultural practices' (joint Azerbaijan–Türkiye nomination) and 'Traditional felt-making' (8 countries incl. AZ, coordinated by Kyrgyzstan) on the Representative List. AZ outlets 2 Dec (Trend 12:55, APA 15:43, Azernews 17:28, report.az, 1news, kulis, todaypress…); the story kept going 3 Dec with the Greek origin debate (GreekReporter, Greek City Times, Parapolitika, Turkish Minute, thursdaytimes). FRESHNESS NOTE: the inscription is ~60 h old (just over the 48 h window); nothing fresher on 4–5 Dec has a fact angle this strong (scan below) → picked, and the 15:23 check must swap if a fresher AZ story breaks. Food/culture, not sport → no TikTok swap; space/sport quotas untouched. Big named event (UNESCO) + AZ inside.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "source_scan": "report.az/apa.az/azertag/trend.az/oxu.az via WebSearch (WebFetch to report.az/apa.az home pages was not approved in this unattended run). 4–5 Dec found: 'Right of return' conference (conflict topic → skip), ECO summit Tehran + Iranian diplomat summoned (politics/Iran → skip), Ziya Bünyadov pr. fire (incident → skip), Fitch affirms BBB- 5 Dec (finance, weak visual), Azercosmos Azconnexus Africa platform 4 Dec, women's national football team beat Saudi Arabia (friendly), strong-wind yellow alert. World: Spotify Wrapped 2026 (Bad Bunny 5th time, 2 Dec; AZ search found no AZ angle), China tunnel truck fire (tragedy → skip), Michael Waltz WH press secretary (US politics, no AZ). AZ-angle searches for Spotify: 'Spotify Wrapped 2026 Azərbaycan', 'Azerbaijan top artist' → nothing usable.",
+  "subject": "UNESCO Intergovernmental Committee for the Safeguarding of the ICH, 21st session, Xiamen (China), 30 Nov–5 Dec 2026 (Turkish Minute/GreekReporter dates; APA/kulis: session opened in Xiamen, AZ statement by Ambassador Fəxrəddin İsmayılov). Inscribed on the Representative List (AZ sources: 2 Dec; Turkish minister Ersoy announced 1 Dec — do NOT say a day, say 'bu həftə'): (1) 'Paxlava/Baklava ilə bağlı sənətkarlıq bilikləri və mədəni təcrübələr' — joint Azerbaijan + Türkiye; (2) 'Ənənəvi keçə sənəti' — 8 countries: Azerbaijan, Iran, Kazakhstan, Kyrgyzstan (coordinator), Mongolia, Tajikistan, Türkiye, Uzbekistan; adopted unanimously (Turkish Minute). 1 Dec the committee also reviewed AZ's 3rd periodic report on Çövkən (Urgent Safeguarding List since 2013). Azerbaijani pakhlava (AZERTAG): classic Baku pakhlava diamond/rhombus pieces with a nut on each, 'up to 10–12 layers' of thin dough; Guba pakhlava 'up to 50 layers', rice flour, lattice dough; Shaki cut in rectangles; Ganja topped with saffron + white poppy seeds. azerbaijan.travel: traditional Novruz dessert, Baku = most ancient classic form, diamonds 'representing stars'. Greek side (GreekReporter/Turkish Minute 3 Dec): in Jan 2025 Greek MEPs Fragkos and Alexandraki asked the EU to assert 'the Greek origins of baklava' (ancient layered sweet 'gastrin'); articles note the listing does not settle origins or give exclusive ownership. Earlier AZ elements (Wikipedia list): Mugham 2008 (first), Novruz 2009 (multinational), carpet 2010, lavash 2016, dolma 2017, tea culture 2022, tandir 2024 …",
+  "context_check": "(1) Joint nomination — always say 'Azərbaycan və Türkiyə birlikdə'; never 'only ours'. (2) Greek debate: facts only ('bəzi yunan siyasətçilər iddia edir'), no mocking, no 'we won'. Not AZ politics. (3) Do NOT give a total number of AZ UNESCO elements — sources disagree (Wikipedia says 23 and lists 24, 2025 session unknown). (4) '50 layers' is AZERTAG's figure for GUBA pakhlava ('up to 50') — say 'Quba paxlavasında 50-yə qədər qat'; Baku = '10–12 qat'. If 15:23 can't add a 2nd source for 50, use hook #1 instead and drop the number from the hook (keep it in the beat with 'deyilənə görə'?) — prefer hook #1 then. (5) Felt: '8 ölkə' includes AZ. (6) No date in voice ('bu həftə').",
+  "hook_options": [
+   "50 QAT XƏMİR: AZƏRBAYCAN PAXLAVASI UNESCO SİYAHISINDA",
+   "2 ÖLKƏ, 1 ŞİRNİYYAT: PAXLAVA UNESCO SİYAHISINA DÜŞDÜ",
+   "1 HƏFTƏDƏ 2 İRS: PAXLAVA VƏ KEÇƏ UNESCO-DA",
+   "8 ÖLKƏ, 1 SƏNƏT, 2-Cİ İRS: KEÇƏ VƏ PAXLAVA UNESCO-DA",
+   "YUNANISTAN «BİZİMDİR» DEYİR, AMMA PAXLAVA UNESCO-YA AZƏRBAYCAN VƏ TÜRKİYƏ İLƏ DÜŞDÜ"
+  ],
+  "reel_hook": "50 QAT XƏMİR: AZƏRBAYCAN PAXLAVASI UNESCO SİYAHISINDA",
+  "hook_pick_reason": "Number-first and visual (a layer counter 0→50 stacking thin dough sheets on screen), names PAXLAVA + UNESCO in frame 0 (ALWAYS NAME IT, searchable). Greek debate = twist, the Novruz-table list = payoff. Fallback hook #2 if the 50 can't be double-sourced (context_check 4).",
+  "reel_beats": [
+   "Bu həftə Çinin Syamen şəhərində UNESCO paxlavanı bəşəriyyətin qeyri-maddi irs siyahısına saldı. Müraciəti Azərbaycan və Türkiyə birlikdə vermişdi.",
+   "Elə həmin sessiyada ənənəvi keçə sənəti də siyahıya düşdü. O müraciətdə Azərbaycanla birlikdə 8 ölkə var idi.",
+   "Bizdə hər bölgənin öz paxlavası var. Bakı paxlavası 10–12 qat nazik xəmirdən olur. Quba paxlavasında isə qatların sayı 50-yə çatır.",
+   "Bakı paxlavası romb şəklində kəsilir, hər dilimin üstünə bir qoz qoyulur. Novruz süfrəsinin əsas şirniyyatıdır."
+  ],
+  "twist": "Qərar Yunanıstanda mübahisə yaratdı: bəzi yunan siyasətçilər paxlavanın kökünün qədim Yunanıstana getdiyini deyir. Amma UNESCO siyahısı şirniyyatın «sahibini» seçmir — bu ənənəni yaşadan xalqları tanıyır.",
+  "payoff": "Novruz 2009-da, lavaş 2016-da, dolma 2017-də, çay 2022-də bu siyahıya düşmüşdü. İndi Novruz süfrəsinə paxlava da qoşuldu.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Əlli qat xəmir. Azərbaycan paxlavası UNESCO siyahısındadır. Bu həftə UNESCO paxlavanı bəşəriyyətin irs siyahısına saldı. Müraciəti Azərbaycan və Türkiyə birlikdə vermişdi. Bakı paxlavası on-on iki qat olur, Quba paxlavasında isə qatlar əlliyə çatır. Bəzi yunan siyasətçilər paxlavanı özlərinin sayır. Amma siyahı sahib seçmir, ənənəni tanıyır. Novruz, lavaş, dolma, çay — indi paxlava da. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_note": "≈62 words — 14:47/15:23 trims to 45–50 (VIEWER FEEDBACK rule 3), numbers written out.",
+  "send_line": "📩 Paxlava sevən dostuna göndər 🍯",
+  "caption": "Paxlava UNESCO siyahısında: Azərbaycan və Türkiyənin birgə müraciəti qəbul olundu 🍯\n\nBu həftə Çinin Syamen şəhərində UNESCO «Paxlava hazırlama sənəti və onunla bağlı mədəni ənənələr»i bəşəriyyətin qeyri-maddi mədəni irs siyahısına saldı. Həmin sessiyada Azərbaycanın da daxil olduğu 8 ölkənin keçə sənəti də siyahıya düşdü. Bakı paxlavası 10–12 qat nazik xəmirdən olur, Quba paxlavasında isə qatların sayı 50-yə çatır. Novruz, lavaş, dolma və çaydan sonra indi paxlava da bu siyahıdadır.\n\n📩 Paxlava sevən dostuna göndər 🍯\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <credits>\n\n#bilirdinizmi #paxlava #unesco #novruz #azərbaycan",
+  "first_comment": "Sizcə ən dadlı paxlava hansı bölgənindir — Bakı, Quba, Şəki, yoxsa Gəncə? 👇",
+  "youtube_title": "Paxlava UNESCO siyahısında: 50 qat xəmir #shorts",
+  "visual_ideas": [
+   "Frame 0: full-bleed pakhlava close-up (diamond pieces, a nut on each), big '50' layer counter + 'PAXLAVA · UNESCO'.",
+   "Layer-stack animation: thin dough sheets drop one by one, counter 0→12 ('Bakı') then on to 50 ('Quba') — the hero motion of the reel.",
+   "Map pin Bakı → Syamen (China) with the UNESCO list card stamping 'Azərbaycan + Türkiyə'.",
+   "Felt beat: 8 flags pop on a map strip (AZ, Iran, Kazakhstan, Kyrgyzstan, Mongolia, Tajikistan, Türkiye, Uzbekistan) over a full-bleed felt/keçə photo.",
+   "Rhombus-cut diagram: a tray gets cut into diamonds, a walnut drops onto each piece (SFX tick).",
+   "Twist: a question card 'Kimin paxlavası?' with a neutral Greek-flag chip appearing — no mocking, then the line 'UNESCO sahib seçmir'.",
+   "Payoff: a Novruz table fills item by item with year labels — Novruz 2009, lavaş 2016, dolma 2017, çay 2022, paxlava 2026 — progress counter 5/5; CTA; loop back to '50'.",
+   "Photos (FULL-SCREEN rule): Commons search 2026-12-05_s_pakhlava.json queued; Unsplash 'baklava'/'pakhlava' (check alt text — Turkish baklava photos ≠ Baku pakhlava, prefer the diamond-with-nut shape); Novruz table, felt (keçə) photos. AZ Tourism Board/official photos with credit if needed."
+  ],
+  "sources": [
+   "https://az.trend.az/azerbaijan/culture/4253095.html",
+   "https://apa.az/culture-policy/unesco-azerbaycanin-kece-seneti-ve-paxlava-senetkarligini-irs-siyahisina-daxil-edib-1019136",
+   "https://www.azernews.az/culture/268550.html",
+   "https://report.az/en/culture/unesco-adds-azerbaijani-pakhlava-traditional-feltmaking-to-intangible-cultural-heritage-list",
+   "https://www.turkishminute.com/2026/12/03/turkey-gains-unesco-listings-for-baklava-yogurt-felt-making/",
+   "https://greekcitytimes.com/2026/12/03/unesco-lists-baklava-as-turkish-azerbaijani-heritage-reviving-the-debate-over-its-greek-roots/",
+   "https://greekreporter.com/2026/12/03/unesco-baklava-turkey-azerbaijan/",
+   "https://azertag.az/en/xeber/pakhlava___azerbaijani_delicious_sweet_pastry-2081951",
+   "https://azerbaijan.travel/pakhlava",
+   "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Azerbaijan"
+  ],
+  "runner_ups": [
+   {
+    "story": "Azercosmos launches upgraded Azconnexus platform for Africa (satellite internet; 4 Dec — Space in Africa, Advanced Television, Azernews). AZ tech/space first-ish angle; needs a number (coverage, satellites Azerspace-1/2, 10 years in Africa). Space quota: 0 used this week.",
+    "urls": [
+     "https://spaceinafrica.com/2026/12/04/azercosmos-rolls-out-upgraded-azconnexus-platform-for-the-african-market/",
+     "https://www.azernews.az/business/268683.html"
+    ]
+   },
+   {
+    "story": "Azerbaijan women's national football team beat Saudi Arabia in Baku (friendly; a 2nd match was announced for 'tomorrow' — check the 2nd result at 15:23, Sevinc Cəfərzadə press-conference moment). Sport (week count: 1 used) → would also trigger the TikTok football swap.",
+    "urls": [
+     "https://report.az/futbol-xeberleri/qadin-futbolculardan-ibaret-azerbaycan-millisi-seudiyye-erebistanina-qalib-gelib",
+     "https://azertag.az/xeber/qadin_futbolchulardan_ibaret_azerbaycan_millisinden_inamli_qelebe-4534566"
+    ]
+   }
+  ],
+  "status": "picked_0910 — 15:23 re-checks freshness (see rule_note)"
  }
 }

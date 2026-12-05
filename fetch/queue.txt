@@ -1472,3 +1472,10 @@ btc_1204_wm6.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Plaza_
 2026-12-06_s_ateshgah.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Ateshgah%20Surakhani
 2026-12-06_s_caucase.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Dumas%20Le%20Caucase%20Moynet
 2026-12-05_s_pakhlava.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=pakhlava%20baklava%20Azerbaijan
+2026-12-06_1_dumas_nadar.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Alexander_Dumas_p%C3%A8re_par_Nadar_-_Google_Art_Project.jpg/1920px-Alexander_Dumas_p%C3%A8re_par_Nadar_-_Google_Art_Project.jpg
+2026-12-06_1_caucase_poster.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Le_Caucase_par_Alexandre_Dumas_affiche%2C_Jean-Pierre_Moynet.jpg/1920px-Le_Caucase_par_Alexandre_Dumas_affiche%2C_Jean-Pierre_Moynet.jpg
+2026-12-06_1_ateshgah_delso.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Templo_de_fuego%2C_Baku%2C_Azerbaiy%C3%A1n%2C_2016-09-27%2C_DD_33.jpg/1920px-Templo_de_fuego%2C_Baku%2C_Azerbaiy%C3%A1n%2C_2016-09-27%2C_DD_33.jpg
+2026-12-06_1_natavan_lexood.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Xur%C5%9Fudbanu_Nat%C9%99van.jpg/1920px-Xur%C5%9Fudbanu_Nat%C9%99van.jpg
+2026-12-05_T_paxlava_sedef.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Az%C9%99rbaycan_paxlavasi.jpg/1920px-Az%C9%99rbaycan_paxlavasi.jpg
+2026-12-05_T_paxlava_arif.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Az%C9%99rbaycan_paxlavas%C4%B1.jpg/1920px-Az%C9%99rbaycan_paxlavas%C4%B1.jpg
+2026-12-05_T_paxlava_dyptan.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Baklava._Azerbaijan.jpg/1920px-Baklava._Azerbaijan.jpg

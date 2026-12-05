@@ -1,0 +1,41 @@
+{
+  "hook": "$40,000",
+  "hook_sub": "NASA moon-rover wheel, listed for $2,000 on Facebook Marketplace",
+  "first_pill": "NASA · VIPER ROVER",
+  "beats": [
+    "A former NASA contractor stole a wheel from NASA's VIPER moon rover.",
+    "In June 2025 it showed up on Facebook Marketplace. Price: $2,000.",
+    "A NASA employee spotted the ad. Guilty plea, 2 Dec: up to 10 years in prison."
+  ],
+  "credit": "Sources: US DOJ via Click2Houston, Gizmodo (3 Dec 2026) · Photos: NASA (VIPER, public domain); charlesdeluvio, NASA / Unsplash",
+  "cta": "Send this to your Marketplace friend",
+  "seed": 55,
+  "photos": [
+    {
+      "file": "viper.jpg",
+      "from_beat": 0,
+      "cx": 0.29,
+      "cy": 0.5
+    },
+    {
+      "file": "phone.jpg",
+      "from_beat": 1,
+      "cx": 0.5,
+      "cy": 0.45
+    },
+    {
+      "file": "moon.jpg",
+      "from_beat": 2,
+      "cx": 0.35,
+      "cx_to": 0.55,
+      "cy": 0.5
+    }
+  ],
+  "preview_at": [
+    0,
+    3.0,
+    7.0,
+    10.5,
+    13.6
+  ]
+}

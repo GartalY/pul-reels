@@ -1,0 +1,29 @@
+{
+ "hook": "1858: «ÜÇ MUŞKETYOR»UN MÜƏLLİFİ BAKIDA DƏNİZİN YANDIĞINI GÖRDÜ",
+ "beats": [
+  "Bu, Aleksandr Dümadır — «Üç muşketyor» və «Monte-Kristo qrafı» romanlarının müəllifi.",
+  "1858-ci ildə o, Qafqaza səyahət etdi və Bakıya gəldi.",
+  "Bakıda dənizçilər suyun üstünə neft töküb od vurdular.",
+  "Düma yazdı: «Dəniz nəhəng bir punş qabı kimi alovlandı».",
+  "Suraxanıdakı Atəşgahı Neapolun Vezuvi vulkanı ilə müqayisə etdi.",
+  "Onun sözləri: «Vezuvidən böyükdür, çünki həmişə yanır».",
+  "Şairə Xurşidbanu Natəvanla tanış oldu. Rəvayətə görə, onunla şahmat oynadı və uduzdu.",
+  "Natəvan ona naxışlı bir kisə bağışladı.",
+  "Bu səfər haqqında kitabı — «Qafqaz» — 1859-cu ildə Parisdə çıxdı."
+ ],
+ "pills": ["ALEKSANDR DÜMA", "1858", "BAKI", "DÜMANIN SÖZLƏRİ", "ATƏŞGAH", "VEZUVİDƏN BÖYÜK", "NATƏVAN", "HƏDİYYƏ", "«QAFQAZ», 1859"],
+ "photo_beats": {
+  "1": "out/2026-12-06/p1_poster.jpg",
+  "2": "out/2026-12-06/p2_baku.jpg",
+  "3": "out/2026-12-06/p3_sea.jpg",
+  "4": "out/2026-12-06/p4_ateshgah1858.jpg",
+  "5": "out/2026-12-06/p5_ateshgah.jpg",
+  "6": "out/2026-12-06/p6_natavan.jpg",
+  "7": "out/2026-12-06/p7_statue.jpg",
+  "8": "out/2026-12-06/p8_book.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 2.8
+}

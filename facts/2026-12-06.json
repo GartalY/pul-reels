@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": {
   "13:00": "fact"
  },
@@ -82,7 +82,8 @@
     "https://azer.com/aiweb/categories/magazine/ai112_folder/112_articles/112_atashgah.html",
     "https://fr.wikisource.org/wiki/Voyage_%C3%A0_la_mer_Caspienne_et_%C3%A0_la_mer_Noire/01",
     "https://archive.org/download/lecaucasejournal00duma/lecaucasejournal00duma.pdf"
-   ]
+   ],
+   "caption_final": "Aleksandr Düma Bakıda: «Dəniz punş qabı kimi alovlandı» 🔥\n\n«Üç muşketyor» və «Monte-Kristo qrafı»nın müəllifi Aleksandr Düma 1858-ci ildə Qafqaza səyahət etdi və Bakıya gəldi. Burada dənizçilər suyun üstündəki nefti yandırdılar — Düma bunu «nəhəng bir punş qabının alovlanmasına» bənzətdi. Suraxanıdakı Atəşgahı isə Vezuvi vulkanından da böyük adlandırdı, çünki «həmişə yanır». Rəvayətə görə, şairə Xurşidbanu Natəvanla şahmat oynayıb uduzub. Səfər haqqında kitabı «Qafqaz» 1859-cu ildə Parisdə çıxdı.\n\n📩 Kitab sevən dostuna göndər 📖\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Nadar; J.-P. Moynet (qravüralar, 1858–59); Natəvan portreti — naməlum müəllif (hamısı ictimai mülkiyyət); Diego Delso (CC BY-SA 4.0); Lexood (CC BY-SA 4.0) / Wikimedia Commons\n\n#bilirdinizmi #aleksandrdüma #bakı #atəşgah #natəvan"
   },
   {
    "n": 2,
@@ -167,5 +168,32 @@
    ],
    "reused_from": "2026-12-04 facts[1] (unused spare, verified 3 Dec). NOTE: launch anniversary is 21 Dec — if 18:30 on 6 Dec takes a trend, keep this spare for 21 Dec."
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Aleksandr Düma in Baku 1858 (static, music, IG REEL)": 455578364
+ },
+ "tiktok": {
+  "13:00 Aleksandr Düma in Baku 1858": 455578692
+ },
+ "youtube": {
+  "13:00 Aleksandr Düma in Baku 1858": 455578549
+ },
+ "media": {
+  "13:00 Aleksandr Düma in Baku 1858": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-06_1300_dumas_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-06_1300_dumas_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "music_seed": 38717,
+ "scheduled_check": "5 Dec 20:55: getScheduledPosts 6 Dec was empty, JSON had no IDs; no pending_schedule in 30 Nov–6 Dec JSONs. IG + YT (custom thumb) accepted first try; TikTok first rejected \"TikTok title is required\", accepted with tiktokData.title.",
+ "build_1300": {
+  "spec": "out/2026-12-06/1_reel_spec.json",
+  "prep": "out/2026-12-06/prep_photos.py",
+  "duration_s": 34.1,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 38717 (crc32 of out path); ebur128 integrated -30.0 LUFS",
+  "photos": "9 full-bleed frames, 8 different images: Dumas by Nadar (PD, hook + beat 1), «Le Caucase» poster by Moynet (PD), Moynet engraving View of Baku from Le Tour du monde 1860 (PD, 2 crops: city / sea side), Moynet engraving of the Ateshgah fire temple with flames (PD), Ateshgah today (Diego Delso CC BY-SA 4.0), Natəvan portrait (PD, unknown author, blur fill), Natəvan statue (Lexood CC BY-SA 4.0), «Le Caucase» 1859 page (Moynet, PD).",
+  "notes": "9 beats with pills; payoff pouch worded as «naxışlı bir kisə» (sources agree on embroidered pouch, not on who sewed it); chess win only as «Rəvayətə görə»; meeting place not named. Phone check of 13 frames: AZ letters OK, text in safe zone, backing band readable on white engravings. No voice, no Banu.",
+  "hook": "1858: «ÜÇ MUŞKETYOR»UN MÜƏLLİFİ BAKIDA DƏNİZİN YANDIĞINI GÖRDÜ (frame 0)"
+ }
 }

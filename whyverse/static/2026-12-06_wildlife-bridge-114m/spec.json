@@ -1,0 +1,41 @@
+{
+  "hook": "$114M",
+  "hook_sub": "A bridge for mountain lions over one of LA's busiest freeways",
+  "first_pill": "LOS ANGELES \u00b7 OPENED 2 DEC",
+  "beats": [
+    "The world's largest wildlife crossing just opened over the 101 Freeway near Los Angeles.",
+    "About 300,000 cars pass below every day. Cars kill ~780 California mountain lions a year.",
+    "The first animal believed to cross it safely? A lone coyote."
+  ],
+  "credit": "Sources: AP, ABC News (3 Dec 2026) \u00b7 Photos: Daniel Lee, Michael Jerrard, Matt Richmond / Unsplash",
+  "cta": "Send this to your animal-lover friend",
+  "seed": 61,
+  "photos": [
+    {
+      "file": "freeway_d.jpg",
+      "from_beat": 0,
+      "cx": 0.5,
+      "cy": 0.5
+    },
+    {
+      "file": "puma_c.jpg",
+      "from_beat": 1,
+      "cx": 0.5,
+      "cy": 0.5
+    },
+    {
+      "file": "coyote.jpg",
+      "from_beat": 2,
+      "cx": 0.5,
+      "cy": 0.55
+    }
+  ],
+  "out_dur": 1.9,
+  "preview_at": [
+    0,
+    2.0,
+    5.5,
+    8.0,
+    14.0
+  ]
+}

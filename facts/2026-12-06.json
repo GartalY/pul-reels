@@ -306,10 +306,14 @@
    "Bakı Avro-2020-də dörd oyun qəbul etdi — indi növbə millimizindir!"
   ],
   "hook_pick": "'Əlli dörd komanda, iyirmi dörd yer!' — matches the frame-0 counter 54→24 from the 09:10 plan; superlative + emotion carried by sentence 5 ('Avropanın ən güclülərindən'). Avro-2028 named in sentence 2, Azərbaycan in sentence 3.",
-  "voice_text": "Əlli dörd komanda, iyirmi dörd yer! Bu axşam Avro iki min iyirmi səkkizin seçmə püşkü atılır. Azərbaycan beşinci səbətdədir. Bu, beş komandalı qrup deməkdir: dörd rəqib, səkkiz oyun. Rəqiblərdən biri Avropanın ən güclülərindən olacaq. Bəlkə Fransa, bəlkə İspaniya. Cavab saat doqquzda bəlli olacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-  "voice_words": 51,
+  "voice_text": "Əlli dörd komanda, iyirmi dörd yer! Bu axşam Avro iki min iyirmi səkkizin seçmə püşkü atılır. Azərbaycan beşinci səbətdədir. Yəni dörd rəqib, səkkiz oyun. Rəqiblərdən biri Avropanın ən güclülərindən olacaq. Bəlkə Fransa, bəlkə İspaniya. Cavab saat doqquzda bəlli olacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 47,
   "language_check": "Section L: short sentences (≤ 10 words), 'səbətdədir', 'püşkü atılır', 'bəlli olacaq' — standard AZ sports wording (report.az uses the same); numbers written out; no Turkish/Russian calques.",
-  "voice": "pending",
-  "arif_mp3": null
+  "voice": "none",
+  "arif_mp3": null,
+  "arif_credits": {
+   "attempt": "14:58 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 315 characters → cannot be generated. generate_speech NOT called (would fail on quota like 2 Dec).",
+   "resets": "13 Dec 2026"
+  }
  }
 }

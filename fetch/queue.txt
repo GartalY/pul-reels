@@ -1629,3 +1629,9 @@ search_viper_rover.json https://commons.wikimedia.org/w/api.php?action=query&for
 2026-12-06_W_chalk.jpg https://images.unsplash.com/photo-1664255431351-273fd79b2c1d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
 2026-12-06_W_crack.jpg https://images.unsplash.com/photo-1561997968-aa846c2bf255?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
 2026-12-06_W_phone.jpg https://images.unsplash.com/photo-1616422403639-282145aa3e73?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+2026-12-06_W_altman.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sam_Altman_November_2022.jpg/1920px-Sam_Altman_November_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+2026-12-06_W_amodei.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Dario_Amodei_at_TechCrunch_Disrupt_2023_02.jpg/1920px-Dario_Amodei_at_TechCrunch_Disrupt_2023_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+2026-12-06_W_nsa.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/1920px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+2026-12-06_W_dc.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Data_Center_2_%28UNC%29.jpg/1920px-Data_Center_2_%28UNC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+2026-12-06_W_ibmq.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/IBM_Q_at_CES_%2839660636671%29.jpg/1920px-IBM_Q_at_CES_%2839660636671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+2026-12-06_W_rusty.jpg https://images.unsplash.com/photo-1730842413525-f058fae94c4f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600

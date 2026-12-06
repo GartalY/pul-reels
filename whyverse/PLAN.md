@@ -1,3 +1,14 @@
+## TIKTOK WARNING 2026-12-06 — BANNED TOPICS (both brands, all platforms; Gartal sent the TikTok removal screenshots)
+TikTok REMOVED the Whyverse Short "Hong Kong Mark Six lottery: 160,000 winning bets" (posted 5 Dec 03:04 Baku) for
+"Regulated Goods and Services" and gave the account its FIRST WARNING — the next violation is a STRIKE.
+TikTok treats even neutral/educational mentions of these as regulated. NEVER pick these as a topic, hook, photo or hashtag:
+- gambling of any kind: lotteries, jackpots, betting/odds, bookmakers, casinos, slot machines, poker, sports betting
+- alcohol, tobacco/vapes, drugs (incl. cannabis), weapons/ammunition/explosives
+- crypto trading tips, "get rich" money schemes, loans/forex promotions
+- prescription medicines, weight-loss products, cosmetic surgery offers
+If a trending story touches one of these, pick the next trend. Sports reels: never mention odds or betting companies.
+The daily report checks every brand's TikTok/IG/YT for removals or warnings and tells Gartal the same day.
+
 ## GARTAL 2026-11-29 ~21:40 — APPROVED (reply to the 29 Nov review; full text in RUNBOOK.md "3 APPROVED CHANGES")
 - YOUTUBE SHORTS THUMBNAIL on every Whyverse YouTube Short (03:00, 19:00, episode cuts): `thumb_yt.jpg` 1080×1920 from the hook
   frame (number + name, key text in the centre square), pushed to whyverse-media, sent as `videoThumbnailUrl` on the YouTube post only.

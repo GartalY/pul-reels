@@ -282,5 +282,34 @@
     "checked": "looked 6 Dec 09:30: shows the VIP stand with heads of state, NOT the pitch → do NOT use (politics-adjacent, no stadium view). 15:23: search Commons/Unsplash 'Baku Olympic Stadium' exterior/interior instead."
    }
   ]
+ },
+ "reel_1830": {
+  "topic": "UEFA Avro-2028 seçmə mərhələsinin püşkü: bu gün (6 dek) saat 21:00 Bakı, Belfast (ICC). 54 komanda, finalda 24 yer. Azərbaycan 5-ci səbətdə → 5 komandalı qrup (G–L): 4 rəqib, 8 oyun, rəqiblərdən biri 1-ci səbətdən.",
+  "format": "trend",
+  "picked_at": "14:49–15:00 Baku 6 Dec (2nd trend check, 14:47 task). No TOPIC OVERRIDE for 6 Dec; Sunday is not a format day. 2nd check (report.az son xəbərlər, azertag, Euro-2028 draw news): report.az still leads with 'AVRO-2028: rəqiblər bu gün bəlli olacaq'; women's team v Saudi Arabia friendly (smaller). Nothing hotter → kept the 09:10 pick. Football → TikTok swap stays as planned in `trend`.",
+  "tiebreak": true,
+  "tiktok_swap": true,
+  "sources": [
+   "https://report.az/futbol-xeberleri/avro-2028-azerbaycan-millisinin-secme-merheledeki-reqibleri-bu-gun-belli-olacaq",
+   "https://www.uefa.com/euro2028/news/02ab-222391e639b1-eada623fd7a9-1000--uefa-euro-2028-qualifying-group-stage-draw-all-you-need-to/",
+   "https://www.flashscore.com/news/soccer-euro-draw-procedure-and-details-all-you-need-to-know-about-the-euro-2028-qualifiers/AHKQDF56/",
+   "https://www.insideworldfootball.com/2026/12/01/belfast-hosts-euro-2028-qualifying-draw-as-european-nations-await-their-fate/",
+   "https://www.yardbarker.com/general_sports/articles/confirmed_uefa_euro_2028_qualifying_draw_pots/s1_17898_44587770"
+  ],
+  "fact_check": "Draw today 18:00 CET = 21:00 Baku, Belfast: UEFA.com + report.az + Irish News. 54 teams / 24 places, 12 groups (A–F of 4, G–L of 5), pot-5 teams go to 5-team groups: UEFA.com + Flashscore (09:10 verified, re-checked 14:55). Azerbaijan in pot 5: report.az + Yardbarker pots list.",
+  "context_check": "Preview only — no result invented ('saat doqquzda bəlli olacaq'). Pot-1 examples only 'bəlkə Fransa, bəlkə İspaniya' (not England = host fixed group; not Portugal = travel rule unclear). No Armenia / prohibited pairs. Pot 5 said as a fact, no 'weakest'. 'Avropanın ən güclülərindən' = pot 1 = top-ranked, true.",
+  "hooks": [
+   "Əlli dörd komanda, iyirmi dörd yer!",
+   "Bu axşam saat doqquzda millimizin taleyi bəlli olur!",
+   "Dörd rəqib, səkkiz oyun — və biri Avropanın ən güclülərindən!",
+   "Avropanın ən güclü komandalarından biri Bakıya gələ bilər!",
+   "Bakı Avro-2020-də dörd oyun qəbul etdi — indi növbə millimizindir!"
+  ],
+  "hook_pick": "'Əlli dörd komanda, iyirmi dörd yer!' — matches the frame-0 counter 54→24 from the 09:10 plan; superlative + emotion carried by sentence 5 ('Avropanın ən güclülərindən'). Avro-2028 named in sentence 2, Azərbaycan in sentence 3.",
+  "voice_text": "Əlli dörd komanda, iyirmi dörd yer! Bu axşam Avro iki min iyirmi səkkizin seçmə püşkü atılır. Azərbaycan beşinci səbətdədir. Bu, beş komandalı qrup deməkdir: dörd rəqib, səkkiz oyun. Rəqiblərdən biri Avropanın ən güclülərindən olacaq. Bəlkə Fransa, bəlkə İspaniya. Cavab saat doqquzda bəlli olacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 51,
+  "language_check": "Section L: short sentences (≤ 10 words), 'səbətdədir', 'püşkü atılır', 'bəlli olacaq' — standard AZ sports wording (report.az uses the same); numbers written out; no Turkish/Russian calques.",
+  "voice": "pending",
+  "arif_mp3": null
  }
 }

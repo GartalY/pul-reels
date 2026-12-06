@@ -1566,3 +1566,13 @@ search_viper_rover.json https://commons.wikimedia.org/w/api.php?action=query&for
 2026-12-07_s_euro2028.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=UEFA%20Euro%202028%20qualifying%20draw
 2026-12-07_s_bakustadium.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Baku%20Olympic%20Stadium%20Euro%202020
 2026-12-07_s_yesenin.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Yesenin%20Mardakan
+2026-12-07_1_vagif_mansurov.jpg https://upload.wikimedia.org/wikipedia/commons/0/01/Vaqif_Mustafazad%C9%99.jpg
+2026-12-07_1_vagif_01.jpg https://upload.wikimedia.org/wikipedia/commons/e/e8/Vagif_Mustafazade_01.jpg
+2026-12-07_1_vagif_14.jpg https://upload.wikimedia.org/wikipedia/commons/8/89/Vagif_Mustafazade_14.jpg
+2026-12-07_1_vagif_18.jpg https://upload.wikimedia.org/wikipedia/commons/0/06/Vagif_Mustafazade_18.jpg
+2026-12-07_1_vagif_28.jpg https://upload.wikimedia.org/wikipedia/commons/4/4c/Vagif_Mustafazade_28.jpg
+2026-12-07_1_vagif_30.jpg https://upload.wikimedia.org/wikipedia/commons/9/99/Vagif_Mustafazade_30.jpg
+2026-12-07_1_vagif_house.jpg https://upload.wikimedia.org/wikipedia/commons/0/02/House_of_Vagif_Mustafazadeh_in_Baku.jpg
+2026-12-07_1_aziza_2007.jpg https://upload.wikimedia.org/wikipedia/commons/c/cd/Aziza_BakuJazz2007.jpg
+2026-12-07_1_aziza_1999.jpg https://upload.wikimedia.org/wikipedia/commons/1/1d/Aziza_Mustafa_Zadeh_in_Cambridge%2C_1999.jpg
+2026-12-06_T_bakustadium_euro2020.jpg https://upload.wikimedia.org/wikipedia/commons/8/83/Baku_Olympic_Stadium_hosted_final_stage_of_European_Football_Championship_Turkey-Wales_Azerbaijani_and_Turkish_presidents_watched_the_game%2C_June_2021_05.jpg

@@ -8,7 +8,7 @@
  "planned_note": "Planned in the 2026-12-05 09:10 run. Sun 6 Dec. 13:00 static facts[0] = Alexandre Dumas in Baku 1858: sea set on fire ('like a vast bowl of punch'), Ateshgah 'greater than Vesuvius', Natavan chess legend, «Le Caucase» Paris 1859. 18:30 animated backup facts[1] = Musa Manarov (born Baku 1951) — the verified 4 Dec spare, 365 days on Mir 21 Dec 1987 → 21 Dec 1988, 541 days total. Categories: literature/travel history (facts[0]) + space/famous people (facts[1]); both AZ. Week 30 Nov–6 Dec quotas: sport 1 (armwrestling 30 Nov), space 0 → Manarov OK. Rejected today (already used): Rostropovich, Lotfi Zadeh, Bəhramov, Göygöl 1139, Zoroaster tanker, Baku–Batumi pipeline, Caspian seal, Hirkan, Bazardüzü. Ideas left for later: James Bond «The World Is Not Enough» Baku (1999), Yesenin in Mərdəkan 1924–25, Shukhov's first pipeline 1878. No carousels/quizzes/stories.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (6 Dec 09:10 pick; else facts[1] Musa Manarov)"
+  "18:30": "trend (6 Dec 09:10 pick: EURO 2028 draw preview, IG+YT; TikTok swap → facts[1] Musa Manarov)"
  },
  "pending_schedule": [],
  "facts": [
@@ -195,5 +195,92 @@
   "photos": "9 full-bleed frames, 8 different images: Dumas by Nadar (PD, hook + beat 1), «Le Caucase» poster by Moynet (PD), Moynet engraving View of Baku from Le Tour du monde 1860 (PD, 2 crops: city / sea side), Moynet engraving of the Ateshgah fire temple with flames (PD), Ateshgah today (Diego Delso CC BY-SA 4.0), Natəvan portrait (PD, unknown author, blur fill), Natəvan statue (Lexood CC BY-SA 4.0), «Le Caucase» 1859 page (Moynet, PD).",
   "notes": "9 beats with pills; payoff pouch worded as «naxışlı bir kisə» (sources agree on embroidered pouch, not on who sewed it); chess win only as «Rəvayətə görə»; meeting place not named. Phone check of 13 frames: AZ letters OK, text in safe zone, backing band readable on white engravings. No voice, no Banu.",
   "hook": "1858: «ÜÇ MUŞKETYOR»UN MÜƏLLİFİ BAKIDA DƏNİZİN YANDIĞINI GÖRDÜ (frame 0)"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "İdman / Futbol (Avro-2028 püşkü) — big named event with Azerbaijan inside",
+  "picked_at": "09:11–10:10 Baku 6 Dec (1st trend check)",
+  "rule_note": "Sun 6 Dec. TODAY 21:00 Baku (18:00 CET) the UEFA EURO 2028 qualifying group-stage draw takes place at the ICC Belfast; Azerbaijan is in Pot 5 → a five-team group. It is the day's top AZ sports headline (report.az 08:46 'bu gün bəlli olacaq', az.trend.az 4254503). FRESHNESS: event is today (0 h). The 18:30 reel goes out ~2.5 h BEFORE the draw → it is a PREVIEW that ends on the open question 'who do you want?'; the RESULT (Azerbaijan's actual group) is the obvious pick for tomorrow's (7 Dec) 09:10 trend. Tie-break (29 Nov rule 2): big named event + AZ inside beats the small AZ items found → tiebreak: true. Sport quota week 30 Nov–6 Dec: 1 used (armwrestling) → this is the 2nd, OK. FOOTBALL → TikTok swap applies (NEVER LOCK A TOPIC): TikTok 18:30 gets facts[1] Musa Manarov (animated backup) or the runner-up below, IG + YouTube get the draw reel.",
+  "tiebreak": true,
+  "tiktok_swap": true,
+  "source_scan": "WebSearch (AZ + EN) of apa.az, report.az, trend.az, azertag, oxu.az, news.az, cbcsport, affa.az; apa.az home fetched (5–6 Dec feed). 5–6 Dec AZ items: Euro-2028 draw today (picked); Hikmət Hacıyev + Alen Simonyan working visit to Ganja 5 Dec (AZ–Armenia peace agenda — touches the neighbour conflict → AZ POLITICS RULE says skip); Baku answers Iran MFA spokesman (politics/negative → skip); SOCAR completed FEED of a new refinery (4 Dec, no capacity/cost numbers); Georgia FM on strategic partnership / BTK railway (diplomacy, weak); Fikrət Cəfərli charged (crime → skip); Astara road deaths (tragedy → skip); rain/ice in Baku; women's national team v Saudi Arabia friendlies 2 + 5 Dec (score not confirmed). World: US military execution, first in 65 years (dark, no AZ angle); Iran tanker blasts in Hormuz (conflict); Chelsea beat Liverpool, Man Utd win; Le Pen 2027; F-16 crash. AZ-angle check for the draw: Azerbaijan pot/restrictions searched ('Avro-2028 Azərbaycan püşk', 'Euro 2028 draw Azerbaijan pot').",
+  "subject": "UEFA EURO 2028 qualifying group-stage draw: Sun 6 Dec 2026, 18:00 CET = 21:00 Baku, International Convention Centre, Belfast (UEFA.com 3 Dec; Flashscore). 54 teams (all UEFA members except suspended Russia) for 24 places at EURO 2028 (UK + Republic of Ireland; finals 9 Jun–9 Jul 2028, Wembley = semis + final per Flashscore). 12 groups: A–F four teams, G–L five teams; home and away. Direct: 12 group winners + 8 best runners-up = 20; up to 2 spots reserved for the best-ranked hosts not qualified; rest via play-offs 23–28 Mar 2028. Matchday 1 = 26 Mar 2027, last = 14–16 Nov 2027. Pots by 2026–27 Nations League ranking. Pot 5: Malta, AZERBAIJAN (ranked 50th per Wikipedia), Lithuania, Andorra, Gibraltar, Liechtenstein → must go into a five-team group (G–L) = 4 opponents, 8 matches, one team from each pot 1–4. Hosts: England (Group B), Wales (A), N. Ireland (D), Rep. of Ireland (E), Scotland (F) have fixed four-team groups → England/Wales/Scotland/Ireland/N.Ireland can NOT be in Azerbaijan's group. The 4 Nations League quarter-final winners go into four-team groups. Prohibited pair: Armenia–Azerbaijan (DO NOT mention — conflict topic). Travel: sources disagree (Flashscore: Portugal/Iceland can be drawn with only one of Kazakhstan or Azerbaijan; Wikipedia: AZ can't meet Iceland/Portugal) → DO NOT mention travel rules. EURO 2020 in Baku (played 2021): Baku Olympic Stadium hosted 4 matches — 3 group games (Wales–Switzerland 12 Jun, Türkiye–Wales 16 Jun, Switzerland–Türkiye 20 Jun) + quarter-final Czech Republic 1–2 Denmark (3 Jul 2021) (stadiumdb, AZERTAC, UEFA).",
+  "context_check": "(1) It's a preview — never invent the result; the reel says 'bu axşam saat 21:00-da bəlli olacaq'. If the 15:23 builder can't publish before 21:00 for any reason, switch to runner-up. (2) Do NOT list England (host, fixed Group B) or Portugal (travel rule unclear) as possible opponents; safe examples of Pot-1 sides that can land in a five-team group: 'Fransa, İspaniya, Almaniya, İtaliya' with 'ola bilər'. (3) No Armenia, no travel/prohibited-pair talk. (4) 'Pot 5' is a ranking fact, not a jab — no 'weakest' wording. (5) Azerbaijan has never played at a EURO final tournament — OK to say neutrally ('hələ final mərhələdə oynamayıb') only if needed; prefer the positive 'Bakı Avro-2020-ni artıq qəbul edib' twist. (6) Baku's 4 EURO 2020 games were played in June–July 2021 — say 'Avro-2020-də' (official name).",
+  "hook_options": [
+   "54 KOMANDA, 24 YER: AZƏRBAYCAN BU AXŞAM AVRO-2028 RƏQİBLƏRİNİ ÖYRƏNİR",
+   "BU AXŞAM 21:00: AZƏRBAYCANIN AVRO-2028 QRUPU BƏLLİ OLUR",
+   "4 RƏQİB, 8 OYUN: AZƏRBAYCANIN AVRO-2028 YOLU BU AXŞAM BAŞLAYIR",
+   "BİR NƏHƏNG BAKIYA GƏLƏCƏK: AVRO-2028 PÜŞKÜ BU AXŞAM",
+   "BAKI AVRO-2020-DƏ 4 OYUN QƏBUL ETDİ — İNDİ HƏDƏF AVRO-2028"
+  ],
+  "reel_hook": "54 KOMANDA, 24 YER: AZƏRBAYCAN BU AXŞAM AVRO-2028 RƏQİBLƏRİNİ ÖYRƏNİR",
+  "hook_pick_reason": "Number-first (54 → 24 shrinking counter is the hero animation), names AZƏRBAYCAN + AVRO-2028 on frame 0 (searchable), 'bu axşam' = urgency. 'Bir nəhəng Bakıya gələcək' = beat 3 surprise; Baku EURO 2020 = twist; open question = payoff/comments.",
+  "reel_beats": [
+   "Bu axşam saat 21:00-da Belfastda Avro-2028-in seçmə mərhələsinin püşkü atılır. 54 komanda final mərhələsindəki 24 yer uğrunda mübarizə aparacaq.",
+   "Azərbaycan 5-ci səbətdədir — Malta, Litva, Andorra, Cəbəllütariq və Lixtenşteynlə birlikdə. Bu o deməkdir ki, millimiz 5 komandalı qrupa düşəcək: 4 rəqib, 8 oyun.",
+   "Hər belə qrupda 1-ci səbətdən bir nəhəng olacaq. Fransa, İspaniya, Almaniya, yoxsa İtaliya — onlardan biri Bakıya gələ bilər.",
+   "12 qrupun qalibi və ən yaxşı 8 ikinci komanda birbaşa finala gedir. İlk oyunlar 26 mart 2027-də başlayır."
+  ],
+  "twist": "Bakı Avropa çempionatını artıq görüb: Avro-2020-də Bakı Olimpiya Stadionu 4 oyun qəbul etmişdi, o cümlədən Çexiya–Danimarka 1/4 finalını. İndi növbə millimizin özündədir.",
+  "payoff": "Sən Bakıda hansı nəhəngi görmək istəyirsən? Cavab bu axşam saat 21:00-da bəlli olacaq.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Əlli dörd komanda, iyirmi dörd yer. Bu axşam saat doqquzda Avro-2028-in seçmə püşkü atılır. Azərbaycan beşinci səbətdədir: beş komandalı qrup, dörd rəqib, səkkiz oyun. Qrupda birinci səbətdən bir nəhəng mütləq olacaq. Bakı Avro-2020-də dörd oyun qəbul etmişdi. İndi növbə millimizindir. Sən kimi istəyirsən? Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_note": "≈55 words — trim to 45–50 at 14:47/15:23 (drop 'Bakı Avro-2020…' sentence into on-screen only if needed). 'Avro-2028' read as 'Avro iki min iyirmi səkkiz'.",
+  "send_line": "📩 Futbolsevər dostuna göndər — kimi istəyirsiniz? ⚽",
+  "caption": "Avro-2028 püşkü bu axşam: Azərbaycan millisi rəqiblərini saat 21:00-da öyrənir ⚽\n\nBu axşam Belfastda Avro-2028-in seçmə mərhələsinin püşkü atılır: 54 komanda, finalda 24 yer. Azərbaycan 5-ci səbətdədir, yəni 5 komandalı qrupa düşəcək — 4 rəqib, 8 oyun, qrupda isə 1-ci səbətdən bir nəhəng. Qrup qalibləri və ən yaxşı 8 ikinci komanda birbaşa finala gedir; ilk oyunlar 26 mart 2027-də. Bakı Avro-2020-də artıq 4 oyun qəbul edib — indi hədəf millimizin özüdür.\n\n📩 Futbolsevər dostuna göndər — kimi istəyirsiniz? ⚽\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <credits>\n\n#bilirdinizmi #avro2028 #azərbaycanmillisi #futbol #uefa",
+  "first_comment": "Sizcə Azərbaycanın qrupuna 1-ci səbətdən kim düşəcək — Fransa, İspaniya, Almaniya, yoxsa İtaliya? 👇",
+  "youtube_title": "Avro-2028 püşkü: Azərbaycan bu axşam rəqiblərini öyrənir (54 komanda, 24 yer) #shorts",
+  "visual_ideas": [
+   "Frame 0: big counter '54' that collapses to '24' (balls dropping out of a grid), text 'AVRO-2028 · AZƏRBAYCAN · BU AXŞAM 21:00'.",
+   "Pot board: 5 columns (səbət 1–5) filling with flag chips; the AZ chip glows in column 5 next to Malta, Litva, Andorra, Cəbəllütariq, Lixtenşteyn.",
+   "Group card G–L: 5 empty slots, AZ drops into slot 5, slots 1–4 spin like a draw drum with '?' — counter '4 RƏQİB · 8 OYUN'.",
+   "Pot-1 giant: flag chips Fransa/İspaniya/Almaniya/İtaliya flicker in slot 1 with 'ola bilər' — never England/Portugal.",
+   "Bracket strip: 12 qalib + 8 ən yaxşı ikinci = 20 birbaşa (counter 0→20), date chip 26.03.2027.",
+   "Twist: full-bleed Baku Olympic Stadium EURO 2020 photo (Commons, Press Service of the President, CC BY 4.0 — fetched as fetch/img/2026-12-06_T_bakustadium_euro2020.jpg; check it shows the stadium, not officials), scoreboard '4 OYUN · 1/4 FİNAL ÇEXİYA–DANİMARKA'.",
+   "Payoff: a ticking clock 18:30 → 21:00, question card 'KİMİ İSTƏYİRSƏN? 👇', CTA, loop back to 54.",
+   "Photos (FULL-SCREEN rule): Baku Olympic Stadium (Commons/Unsplash 'Baku Olympic Stadium'), AFFA official photos of the national team with credit, UEFA draw ball pot (agency only if needed, ≤3 s, log agency_photos). No Armenia flags/maps."
+  ],
+  "sources": [
+   "https://az.trend.az/azerbaijan/sports/4254503.html",
+   "https://report.az/futbol-xeberleri/avro-2028-azerbaycan-millisinin-secme-merheledeki-reqibleri-bu-gun-belli-olacaq",
+   "https://www.uefa.com/euro2028/news/02ab-222391e639b1-eada623fd7a9-1000--uefa-euro-2028-qualifying-group-stage-draw-all-you-need-to/",
+   "https://www.flashscore.com/news/soccer-euro-draw-procedure-and-details-all-you-need-to-know-about-the-euro-2028-qualifiers/AHKQDF56/",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying",
+   "https://stadiumdb.com/tournaments/euro/2020/baku_olympic_stadium",
+   "https://azertag.az/en/xeber/Denmark_march_to_EURO_2020_semifinals-1822879"
+  ],
+  "runner_ups": [
+   {
+    "story": "For TikTok (football swap) or if 15:23 drops the preview: facts[1] Musa Manarov (animated backup, 365 days on Mir, 21 Dec 1987 → 21 Dec 1988) — ready and verified.",
+    "urls": [
+     "https://www.spacefacts.de/bios/cosmonauts/english/manarov_musa.htm"
+    ]
+   },
+   {
+    "story": "SOCAR completed the FEED phase of a new oil refinery (announced 4 Dec, Trend 5 Dec): 'one of the largest' refining investments, fuels + petrochemicals, 5–6 years to build; Baku refinery + STAR Izmir ≈ 10 M t/yr combined. Weak on numbers — only if something new (capacity/cost) appears.",
+    "urls": [
+     "https://www.trend.az/azerbaijan/4254361.html"
+    ]
+   },
+   {
+    "story": "15:23 must re-check: any AZ sport/culture result of 6 Dec (women's team v Saudi Arabia score, Premier League, AZ athletes abroad). Tomorrow 09:10: the DRAW RESULT (Azerbaijan's group + Pot-1 giant) is the lead candidate for 7 Dec 18:30.",
+    "urls": [
+     "https://www.uefa.com/euro2028/draws/2028/2002171/"
+    ]
+   }
+  ],
+  "status": "picked_0910 — preview; 15:23 re-checks",
+  "photos": [
+   {
+    "path": "fetch/img/2026-12-06_T_bakustadium_euro2020.jpg",
+    "credit": "Press Service of the President of Azerbaijan / Wikimedia Commons, CC BY 4.0",
+    "note": "EURO 2020 Türkiye–Wales, June 2021 — check content before use",
+    "checked": "looked 6 Dec 09:30: shows the VIP stand with heads of state, NOT the pitch → do NOT use (politics-adjacent, no stadium view). 15:23: search Commons/Unsplash 'Baku Olympic Stadium' exterior/interior instead."
+   }
+  ]
  }
 }

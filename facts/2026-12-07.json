@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-07",
+ "status": "planned",
+ "format": {
+  "13:00": "fact"
+ },
+ "content_format": "quality_reset_2026-11-12",
+ "planned_note": "Planned in the 2026-12-06 09:10 run. Mon 7 Dec. 13:00 static facts[0] = Vaqif Mustafazadə: jazz-mugham founder, 1978 Monaco first prize for «Waiting for Aziza», died 16 Dec 1979 aged 39 — 3 days before Aziza's 10th birthday; Aziza is a jazz pianist today. 18:30 animated backup facts[1] = Sergei Yesenin's «Persian Motifs»: 15 poems, never allowed to go to Persia, finished in Baku spring 1925, Mərdəkan house-museum 1975. Categories: music/famous people (facts[0]) + literature (facts[1]); both AZ. Week 7–13 Dec quotas: sport 0, space 0. LIKELY 18:30 TREND for 7 Dec: the EURO 2028 qualifying draw RESULT (draw 6 Dec 21:00 Baku) — Azerbaijan's group + which Pot-1 giant comes to Baku (TikTok football swap → facts[1]). Rejected (already used): Kasparov, Mammadbeyova, Səbail castle, pipelines, Molla Nəsrəddin; Masazır pink lake (environment dispute in sources, colour cause unsourced). Ideas left: James Bond «The World Is Not Enough» Baku (1999), Shukhov 1878, «Əkinçi» 1875. No carousels/quizzes/stories.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (7 Dec 09:10 pick — likely EURO 2028 draw result; else facts[1] Yesenin)"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Musiqi / Məşhurlar (Bakı)",
+   "subject": "Vagif Mustafazadeh (Vaqif Mustafazadə), jazz pianist & composer, born 16 Mar 1940 in Baku's Old City (İçərişəhər) (Wikipedia; azer.com); founder of jazz-mugham (caz-muğam), 1960s, fusing jazz with Azerbaijani mugham (Wikipedia; azer.com; AZERTAC). Willis Conover (Voice of America 'Jazz Hour') heard him at Tallinn 1967 and called him 'the most lyrical musician I have ever heard' (azer.com) / 'the most lyrical pianist that I have ever heard' (AZERTAC) — both = «eşitdiyim ən lirik musiqiçi». 1978: first prize / Grand Prize at the 8th International Competition of Jazz Composers in Monaco (Monte Carlo) for «Waiting for Aziza» («Azizəni gözləyərkən») (Wikipedia + azer.com; AZERTAC says 7th competition, 1979 → say only '1978-ci ildə Monakoda', no edition number). He wrote it while expecting his second daughter Aziza (azer.com). Died 16 Dec 1979 in Tashkent of a heart attack shortly after a concert, aged 39 (Wikipedia; azer.com body). Aziza Mustafa Zadeh born 19 Dec 1969 in Baku (Wikipedia; azer.com: her 10th birthday was 19 Dec 1979) → he died 3 days before her 10th birthday. Aziza: jazz pianist/singer, debut album 1991, ECHO prize for 'Always', lives in Mainz (Wikipedia). House-museum in İçərişəhər (plaque photo). NOT used: B.B. King 'I would call myself God' quote (single source, legend), 'jazz banned under Stalin', anonymous-jury detail (single source), white grand piano prize.",
+   "title": "Monakoda birinci olan bakılı: Vaqif Mustafazadə",
+   "text": "1978-ci ildə Monakoda beynəlxalq caz bəstəkarları müsabiqəsində birinci yeri bakılı Vaqif Mustafazadənin «Azizəni gözləyərkən» əsəri qazandı.",
+   "hook_options": [
+    "1978, MONAKO: BAKILI VAQİF MUSTAFAZADƏ DÜNYA CAZ MÜSABİQƏSİNDƏ BİRİNCİ OLDU",
+    "CAZ + MUĞAM = 1 YENİ JANR: VAQİF MUSTAFAZADƏ",
+    "39 İL, 1 FORTEPİANO: CAZLA MUĞAMI BİRLƏŞDİRƏN BAKILI",
+    "«AZİZƏNİ GÖZLƏYƏRKƏN»: MONAKODA BİRİNCİ OLAN MAHNININ HEKAYƏSİ",
+    "QIZININ AD GÜNÜNƏ 3 GÜN QALMIŞ: VAQİF MUSTAFAZADƏNİN HEKAYƏSİ"
+   ],
+   "reel_hook": "1978, MONAKO: BAKILI VAQİF MUSTAFAZADƏ DÜNYA CAZ MÜSABİQƏSİNDƏ BİRİNCİ OLDU",
+   "hook_pick_reason": "Year + famous place (Monako) + 'birinci' (record shape) + the name on frame 0 (ALWAYS NAME IT). Jazz-mugham = middle, the daughter behind the title = turn, 3 days before her 10th birthday = twist, Aziza today = payoff.",
+   "reel_beats": [
+    "Vaqif Mustafazadə 1940-cı ildə Bakıda, İçərişəhərdə doğulub.",
+    "1960-cı illərdə o, cazı Azərbaycan muğamı ilə birləşdirdi. Belə yarandı caz-muğam.",
+    "Amerikalı radio aparıcısı Uillis Konover onu «eşitdiyim ən lirik musiqiçi» adlandırdı.",
+    "1978-ci ildə Monakoda keçirilən beynəlxalq caz bəstəkarları müsabiqəsində birinci yeri onun «Azizəni gözləyərkən» əsəri qazandı.",
+    "Bu əsəri ikinci qızı Azizənin doğulmasını gözləyərkən yazmışdı."
+   ],
+   "twist": "16 dekabr 1979-cu ildə Daşkənddə, konsertdən sonra ürəyi dayandı. Cəmi 39 yaşı vardı — Azizənin 10 yaşına 3 gün qalmışdı.",
+   "payoff": "O qız — Azizə Mustafazadə — bu gün özü dünyada tanınan caz pianoçusudur. 🎹",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Musiqi sevən dostuna göndər 🎹",
+   "caption": "Vaqif Mustafazadə: Monakoda birinci olan bakılı caz pianoçusu 🎹\n\nVaqif Mustafazadə 1940-cı ildə Bakının İçərişəhərində doğulub və 1960-cı illərdə cazı muğamla birləşdirərək caz-muğamın əsasını qoyub. 1978-ci ildə Monakoda keçirilən beynəlxalq caz bəstəkarları müsabiqəsində birinci yeri onun «Azizəni gözləyərkən» əsəri qazandı — bu əsəri ikinci qızı Azizənin doğulmasını gözləyərkən yazmışdı. 1979-cu ilin dekabrında, cəmi 39 yaşında Daşkənddə vəfat etdi. Qızı Azizə Mustafazadə bu gün özü tanınmış caz pianoçusudur.\n\n📩 Musiqi sevən dostuna göndər 🎹\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Eldar Mansurov; Pinkfloyd1990 (CC BY-SA 4.0); Gulustan; Adil BSU (ictimai mülkiyyət) / Wikimedia Commons\n\n#bilirdinizmi #vaqifmustafazadə #cazmuğam #caz #bakı",
+   "first_comment": "Vaqif Mustafazadənin hansı əsərini sevirsən? 🎹 👇",
+   "youtube_title": "Vaqif Mustafazadə: Monakoda birinci olan bakılı (1978)",
+   "photo": {
+    "path": "fetch/img/2026-12-07_1_vagif_mansurov.jpg",
+    "credit": "Eldar Mansurov / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaqif_Mustafazad%C9%99.jpg",
+    "cy": 0.32,
+    "full": true,
+    "size": "1031x1319",
+    "checked": "looked at it 6 Dec 09:30: B/W photo of Vagif at the piano, profile, clean, no watermark/logo; face at ~0.3 height. 1031 px wide → fills 1080 with slight upscale (OK)."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-07_1_vagif_01.jpg",
+     "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "house-museum plaque 'Caz muğamının banisi … VAQİF MUSTAFA-ZADƏNİN EV MUZEYİ' (İçərişəhər) — landscape 3456x2304, crop to the plaque"
+    },
+    {
+     "path": "fetch/img/2026-12-07_1_vagif_house.jpg",
+     "credit": "Gulustan / Wikimedia Commons, public domain",
+     "note": "the house in Baku, facade"
+    },
+    {
+     "path": "fetch/img/2026-12-07_1_vagif_28.jpg",
+     "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "museum room with his upright piano + photo wall (portrait 2304x3456)"
+    },
+    {
+     "path": "fetch/img/2026-12-07_1_vagif_14.jpg",
+     "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "bronze relief + diplomas wall"
+    },
+    {
+     "path": "fetch/img/2026-12-07_1_vagif_30.jpg",
+     "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "old radio + photo album (good for the 'Konover / radio' beat)"
+    },
+    {
+     "path": "fetch/img/2026-12-07_1_aziza_2007.jpg",
+     "credit": "Adil BSU / Wikimedia Commons, public domain",
+     "note": "Aziza Mustafa Zadeh at Baku Jazz Festival 2007 — payoff frame (600x800 → blurred-fill rule)"
+    }
+   ],
+   "context_check": "(1) Monaco year: Wikipedia + azer.com = 1978 (8th competition); AZERTAC = 1979 (7th) → keep '1978', no edition number. (2) Death: 'shortly after a concert' (Wikipedia) vs 'on stage' (azer.com intro) → say 'konsertdən sonra'. (3) Conover quote wording from azer.com/AZERTAC, not the Wikipedia 1966 quote. (4) No B.B. King quote. (5) Tone on the death beat: respectful, no emoji on that frame.",
+   "language_check": "Uillis Konover (Willis Conover), Daşkənd, «Azizəni gözləyərkən», caz-muğam, İçərişəhər — checked AZ spelling; 'ürəyi dayandı' natural; numbers as digits on screen.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vagif_Mustafazadeh",
+    "https://azer.com/aiweb/categories/magazine/ai123_folder/123_articles/123_vagif_mustafazade_eng.html",
+    "https://azertag.az/en/xeber/vagif_mustafazade___world_renowned_azerbaijani_jazz_pianist_and_composer_acclaimed_for_fusing_jazz_and_traditional_azerbaijani_mugham-2058380",
+    "https://en.wikipedia.org/wiki/Aziza_Mustafa_Zadeh"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "Ədəbiyyat / Məşhurlar (Abşeron)",
+   "subject": "Sergei Yesenin (1895–1925). 'Persian Motifs' (Персидские мотивы): traditionally 15 poems (fixed in the 1926 3-vol. Collected Poems; he planned 20), written Oct 1924–1925; first poem written in Tiflis, he lived in Baku, Tiflis and Batumi on the 1924 trip; the last poems were finished during the 1925 stay in Baku at a former khan's dacha (znanierussia.ru 'Персидские мотивы'). He never reached Persia — the authorities did not let him travel abroad, citing his safety (znanierussia). Spring 1925 Baku visit 31 Mar – 25 May 1925 = when 'Persian Motifs' were written (Azernews 174219). Book 1925, publisher «Современная Россия», dedicated to Pyotr Chagin, editor of «Бакинский рабочий» and his friend (znanierussia). Mardakan: lived there 1924–1925; the Yesenin house-museum is on the Mardakan Arboretum grounds, opened 1 Apr 1975 for his 80th anniversary, under the Literature Museum since 1999, since 2008 the S.A. Yesenin Center of Russian–Azerbaijani literary relations (Wikipedia 'Mardakan Arboretum'); ~70 days in Mardakan, 50+ verses + 2 poems written in Baku, 'Goodbye Baku' (nizamimuseum.az). NOT used: Kirov/Chagin 'fake Persia garden' legend (unsourced here), Shagane Talyan (Batumi teacher; not needed), the arboretum area (12 vs 24 ha conflict).",
+   "title": "15 şeir, 0 səfər: Yesenin «Fars motivləri»ni Bakıda bitirdi",
+   "reel_hook": "15 ŞEİR, 0 SƏFƏR: YESENİN «FARS MOTİVLƏRİ»Nİ BAKIDA BİTİRDİ",
+   "hook_options": [
+    "15 ŞEİR, 0 SƏFƏR: YESENİN «FARS MOTİVLƏRİ»Nİ BAKIDA BİTİRDİ",
+    "İRANA GETMƏDƏN «FARS MOTİVLƏRİ»: YESENİNİN BAKI SİRRİ",
+    "70 GÜN MƏRDƏKANDA: SERGEY YESENİN VƏ «FARS MOTİVLƏRİ»",
+    "1 ARZU, 0 VİZA: YESENİN İRANI ABŞERONDA YAZDI",
+    "50-DƏN ÇOX ŞEİR: YESENİN BAKIDA NƏ YAZDI?"
+   ],
+   "hook_pick_reason": "Number-first contrast (15 vs 0) + the famous cycle name + BAKI on frame 0; 'never allowed to go' = turn, Mərdəkan house-museum = payoff (a place viewers can visit).",
+   "reel_beats": [
+    "Rus şairi Sergey Yesenin İranı görmək arzusunda idi. Amma ona xaricə getməyə icazə verilmədi.",
+    "1924-cü ilin payızında Tbilisidə «Fars motivləri» silsiləsinə başladı, Batumi və Bakıda davam etdi.",
+    "1925-ci ilin yazında Bakıda qaldı və son şeirləri burada tamamladı. Silsilədə 15 şeir var.",
+    "Kitab 1925-ci ildə çıxdı. Yesenin onu dostu, «Bakinski raboçi» qəzetinin redaktoru Pyotr Çaginə ithaf etmişdi."
+   ],
+   "twist": "Yəni «Fars motivləri»ndəki Şərqin bir hissəsi İranda yox, Abşeronda yazılıb.",
+   "payoff": "Mərdəkanda yaşadığı ev 1975-ci ildən Yeseninin ev-muzeyidir — Mərdəkan dendrarisinin içində.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "On beş şeir, sıfır səfər. Sergey Yesenin İranı görmək istəyirdi, amma ona xaricə getməyə icazə verilmədi. «Fars motivləri»ni Tbilisidə başladı, Batumi və Bakıda yazdı. Son şeirləri min doqquz yüz iyirmi beşin yazında Bakıda tamamladı. Yəni bu Şərqin bir hissəsi Abşeronda yazılıb. Mərdəkandakı evi bu gün muzeydir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Şeir sevən dostuna göndər 📖",
+   "caption": "Sergey Yesenin «Fars motivləri»ni İrana getmədən yazdı — sonunu Bakıda bitirdi 📖\n\nRus şairi Sergey Yesenin İranı görmək arzusunda idi, amma ona xaricə getməyə icazə verilmədi. «Fars motivləri» silsiləsinə 1924-cü ilin payızında Tbilisidə başladı, Batumi və Bakıda davam etdi, son şeirləri isə 1925-ci ilin yazında Bakıda tamamladı. Silsilədə 15 şeir var; kitab 1925-ci ildə «Bakinski raboçi»nin redaktoru Pyotr Çaginə ithafla çıxdı. Mərdəkanda yaşadığı ev 1975-ci ildən ev-muzeyidir.\n\n📩 Şeir sevən dostuna göndər 📖\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <credits>\n\n#bilirdinizmi #yesenin #farsmotivləri #mərdəkan #bakı",
+   "first_comment": "Yeseninin Bakı haqqında hansı misrasını bilirsən? 👇",
+   "youtube_title": "Yesenin «Fars motivləri»ni İrana getmədən yazdı — Bakıda bitirdi #shorts",
+   "visual_ideas": [
+    "Frame 0: '15' poem counter vs a crossed-out '0' passport stamp ('İRAN — İCAZƏ YOX'), name label 'SERGEY YESENİN'.",
+    "Map route Tbilisi → Batumi → Bakı drawn as an ink line, page counter 1/15 → 15/15 as poems 'fall' onto the route.",
+    "Calendar chip 31.03 → 25.05.1925 over a full-bleed Baku/Absheron photo; typewriter SFX on the dedication 'P. Çaginə'.",
+    "Twist: a Persian-style miniature frame that 'peels' to reveal Absheron sand/sea (code-drawn; no fake Persian photo).",
+    "Payoff: full-bleed Mardakan house-museum / arboretum photo (Commons search needed: 'Yesenin house museum Mardakan'; 'Yesenin Street in Mardakan.jpg' PD exists), CTA, loop back to '15'.",
+    "Photos (FULL-SCREEN rule): Yesenin portraits 1920s (Commons, PD in Russia/US — check), Baku 1920s, Mardakan arboretum, Yesenin Street Mardakan (PD, 1588x1337). MANY PHOTOS rule: 6–10."
+   ],
+   "photos": [
+    {
+     "path": null,
+     "credit": null,
+     "note": "15:23 queues Commons: 'Sergei Yesenin 1925', 'Yesenin museum Mardakan', 'Mardakan arboretum'; known: File:Yesenin_Street_in_Mardakan.jpg (PD, 1588x1337)"
+    }
+   ],
+   "context_check": "(1) Say 'icazə verilmədi' — reason per source: safety concern; don't add politics. (2) '15 şeir' = traditional composition (he planned 20) — fine. (3) Don't claim the whole cycle was written in Baku — it began in Tbilisi. (4) Museum opened 1975 (Wikipedia Mardakan Arboretum). (5) No Shagane/Armenia mention; no Kirov legend.",
+   "language_check": "«Fars motivləri», Mərdəkan dendrarisi, «Bakinski raboçi» (transliteration, as AZ press writes it), Pyotr Çagin, ithaf — checked.",
+   "sources": [
+    "https://znanierussia.ru/articles/%D0%9F%D0%B5%D1%80%D1%81%D0%B8%D0%B4%D1%81%D0%BA%D0%B8%D0%B5_%D0%BC%D0%BE%D1%82%D0%B8%D0%B2%D1%8B",
+    "https://www.azernews.az/culture/174219.html",
+    "https://en.wikipedia.org/wiki/Mardakan_Arboretum",
+    "https://nizamimuseum.az/en/news/1399"
+   ]
+  }
+ ]
+}

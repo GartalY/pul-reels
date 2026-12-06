@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "status": "planned",
+ "status": "scheduled",
  "format": {
   "13:00": "fact"
  },
@@ -154,5 +154,32 @@
     "https://nizamimuseum.az/en/news/1399"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Vaqif Mustafazadə (static, music, IG REEL)": 456594319
+ },
+ "tiktok": {
+  "13:00 Vaqif Mustafazadə": 456594355
+ },
+ "youtube": {
+  "13:00 Vaqif Mustafazadə": 456594399
+ },
+ "media": {
+  "13:00 Vaqif Mustafazadə": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-07_1300_vaqif_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-07_1300_vaqif_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "music_seed": 62774,
+ "scheduled_check": "6 Dec 20:50: getScheduledPosts 7 Dec was empty, JSON had no IDs; no pending_schedule in 5–7 Dec JSONs. IG, TikTok (with tiktokData.title), YT (custom thumb) all accepted first try.",
+ "build_1300": {
+  "spec": "out/2026-12-07/1_reel_spec.json",
+  "prep": "out/2026-12-07/prep_photos.py",
+  "duration_s": 34.1,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 62774 (crc32 of out path); ebur128 integrated -30.0 LUFS",
+  "photos": "8 full-bleed frames, 6 different images: Vaqif at the piano by Eldar Mansurov (CC BY-SA 4.0; hook blur-fill + full-bleed beat 0), house-museum plaque «Caz muğamının banisi», old radio + album, bronze relief + diplomas, his room with the piano (2 crops: room / photo wall) (all Pinkfloyd1990 CC BY-SA 4.0), Aziza at Baku Jazz Festival 2007 (Adil BSU, PD, blur fill). Not used: house facade (Gulustan — unsure it is his house), aziza_1999 (photo of a framed private photo), vagif_18 (no credit recorded) → Gulustan removed from caption credit.",
+  "notes": "7 beats (5 beats + twist + payoff), pills per beat; 🎹 removed from on-screen payoff (font can't draw emoji); death beat without emoji. Phone check of 10 frames: AZ letters OK, hook readable on dark band, text in safe zone, CTA last. No voice, no Banu.",
+  "hook": "1978, MONAKO: BAKILI VAQİF MUSTAFAZADƏ DÜNYA CAZ MÜSABİQƏSİNDƏ BİRİNCİ OLDU (frame 0)"
+ }
 }

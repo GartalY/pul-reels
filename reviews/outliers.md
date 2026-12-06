@@ -241,3 +241,28 @@ No static outlier (best: Butulka evi YouTube 1 015 = 1.9×, Lahıc YouTube 920 =
 | Ozone deal (ep10 cut) | evergreen explainer | 26 Nov 03:03 | IG | 6 | 0.03× | 0 | FLOP (IG stuck at first sync — may be a sync problem) |
 → Pattern (≥ 2): **"first / record / youngest-ever" + a named subject wins on Whyverse YouTube** (GTA 6 986, chess 783, Pakistan 433; Voyager last week). Same pieces are only average on IG and TikTok.
 → Platform split: the same Whyverse Short is rarely good on two platforms (Deep-sea IG 1 506 / YT 51; India IG 453 / YT 8). TikTok sits at ~120–165 for nearly everything (no TikTok outlier this week).
+
+## 2026-12-06 review (pieces 27 Nov – 3 Dec, now ≥ 72 h; medians 16 Nov – 3 Dec, swaps excluded)
+### bilirdinizmi — 18:30 ANIMATED — medians IG 1 218.5 · TikTok 213 · YouTube 1 300 (n 18 / 15 / 17)
+| Piece | Topic · hook | Posted (Baku) | Platform | Views | × median | Sends / view | Verdict |
+|---|---|---|---|---|---|---|---|
+| Şarapova 5 işçi → $750 M | foreign star at a Baku conference, business number | 1 Dec 18:30 | IG † | 146 | 0.12× | 0 | FLOP (TikTok 224 / 1 share, YT 1 261 ≈ median) |
+| İskəndərin məzarı (no voice) | world archaeology claim, thin AZ link | 3 Dec 18:30 | IG † | 143 | 0.12× | 0 | FLOP (YT 1 023) |
+| Əliyev–Tramp 907 (no voice) | AZ president in the White House, "34 il, 1 imza" | 2 Dec 18:30 | TikTok † | 462 | 2.2× | 1 / 462 | OUTLIER (IG 1 658, best IG of the week) |
+Note: IG for this slot is bimodal (≈ 1 200–1 900 or ≈ 110–200), so the median sits between the clusters. FIFA kubok YouTube 14 = stuck first sync, not counted.
+### bilirdinizmi — 13:00 STATIC — medians IG 150.5 · TikTok 151 · YouTube 770 (n 18 / 18 / 17)
+| GUESS Turan pələngi | "son pələng hansı ildə?" AZ nature guess | 1 Dec 13:00 | TikTok † | 430 | 2.8× | 18 / 430 | OUTLIER |
+Şəki YouTube 34 and «Əli və Nino» YouTube 182 look like partial syncs → not flagged.
+→ Pattern (≥ 2): IG breakouts = **Azerbaijan itself is the subject** (Xəzər duz, Azıx, FIFA trophy by AZ artists, Xəzər 2,5 m, Əliyev–Tramp); IG flops = **foreign star/place with a thin Baku link** (Şarapova, İskəndər; earlier Nvidia/Huang). Refines the 29 Nov "big named event" pattern: the name helps only when Azerbaijan is the story.
+### Whyverse — 19:00 TREND — medians IG 168.5 · TikTok 140.5 · YouTube 190 (n 18 / 18 / 17)
+| Spain PP + Vox 176 (data) | election + number | 30 Nov 19:00 | IG / YouTube | 606 / 524 | 3.6× / 2.8× | 0 | OUTLIER on both |
+| Warren Buffett dies at 96 | death of a famous name | 2 Dec 19:00 | YouTube | 507 | 2.7× | – | OUTLIER |
+| Jess Wilson first woman premier | "first" + name | 29 Nov 19:00 | TikTok | 408 | 2.9× | – | OUTLIER (first Whyverse TikTok outlier in weeks) |
+| Iran rial record low | finance "record" | 1 Dec 19:00 | YouTube | 58 | 0.31× | – | FLOP |
+| Japan $63 k baby | policy proposal | 28 Nov 19:00 | YouTube | 84 | 0.44× | – | FLOP |
+### Whyverse — 03:00 — medians IG 177 · TikTok 139 · YouTube 86 (n 17)
+| Estonia closes Russia border | geopolitics + number (static) | 2 Dec 03:00 | YouTube | 306 | 3.6× | – | OUTLIER |
+| S. Korea birth rate (ep12 cut) | "100 adults, 13 grandchildren" | 3 Dec 03:00 | YouTube | 324 | 3.8× | – | OUTLIER (IG 9.2 s avg, best) |
+| Cyber Monday $15 B (static text) | shopping record | 1 Dec 03:00 | IG / YouTube | 18 / 1 | 0.10× / 0.01× | 0 | FLOP (1.8 s avg) |
+| AI chatbot toys banned | policy | 28 Nov 03:00 | YouTube | 29 | 0.34× | – | FLOP |
+→ Pattern (≥ 2): Whyverse YouTube outliers this week = **big hard-news headlines with a named country/person** (Spain, Buffett, Estonia, Korea). "Record" finance/shopping titles flopped (Iran, Cyber Monday) → the 29 Nov "first/record" YouTube pattern did not repeat this week (E13 judges 13 Dec). Text-heavy static cards flop on IG (3rd week).

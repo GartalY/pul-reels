@@ -1560,3 +1560,9 @@ search_viper_rover.json https://commons.wikimedia.org/w/api.php?action=query&for
 2026-12-06_s2_oilsea.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Caspian%20Sea%20Baku%20bay%20sunset
 2026-12-06_1_moynet_ateshgah.jpg https://upload.wikimedia.org/wikipedia/commons/4/44/Le_Tour_du_monde-01-p125.jpg
 2026-12-06_1_moynet_baku.jpg https://upload.wikimedia.org/wikipedia/commons/f/f5/Le_Tour_du_monde-01-p128.jpg
+2026-12-07_s_vagif.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Vagif%20Mustafazadeh
+2026-12-07_s_vagif2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mustafazade%20Vagif%20museum%20Baku
+2026-12-07_s_aziza.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Aziza%20Mustafa%20Zadeh
+2026-12-07_s_euro2028.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=UEFA%20Euro%202028%20qualifying%20draw
+2026-12-07_s_bakustadium.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Baku%20Olympic%20Stadium%20Euro%202020
+2026-12-07_s_yesenin.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Yesenin%20Mardakan

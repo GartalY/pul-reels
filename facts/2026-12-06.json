@@ -1,14 +1,15 @@
 {
  "date": "2026-12-06",
- "status": "scheduled_1300",
+ "status": "scheduled_1300+1830",
  "format": {
-  "13:00": "fact"
+  "13:00": "fact",
+  "18:30": "trend"
  },
  "content_format": "quality_reset_2026-11-12",
  "planned_note": "Planned in the 2026-12-05 09:10 run. Sun 6 Dec. 13:00 static facts[0] = Alexandre Dumas in Baku 1858: sea set on fire ('like a vast bowl of punch'), Ateshgah 'greater than Vesuvius', Natavan chess legend, «Le Caucase» Paris 1859. 18:30 animated backup facts[1] = Musa Manarov (born Baku 1951) — the verified 4 Dec spare, 365 days on Mir 21 Dec 1987 → 21 Dec 1988, 541 days total. Categories: literature/travel history (facts[0]) + space/famous people (facts[1]); both AZ. Week 30 Nov–6 Dec quotas: sport 1 (armwrestling 30 Nov), space 0 → Manarov OK. Rejected today (already used): Rostropovich, Lotfi Zadeh, Bəhramov, Göygöl 1139, Zoroaster tanker, Baku–Batumi pipeline, Caspian seal, Hirkan, Bazardüzü. Ideas left for later: James Bond «The World Is Not Enough» Baku (1999), Yesenin in Mərdəkan 1924–25, Shukhov's first pipeline 1878. No carousels/quizzes/stories.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (6 Dec 09:10 pick: EURO 2028 draw preview, IG+YT; TikTok swap → facts[1] Musa Manarov)"
+  "18:30": "trend (Avro-2028 draw preview, IG+YT+TikTok same video, no voice; TikTok swap not applied — see reel_1830.tiktok_swap_note)"
  },
  "pending_schedule": [],
  "facts": [
@@ -170,16 +171,20 @@
   }
  ],
  "metricool": {
-  "13:00 Aleksandr Düma in Baku 1858 (static, music, IG REEL)": 455578364
+  "13:00 Aleksandr Düma in Baku 1858 (static, music, IG REEL)": 455578364,
+  "18:30 Avro-2028 püşkü (animated, no voice, IG REEL)": 456303234
  },
  "tiktok": {
-  "13:00 Aleksandr Düma in Baku 1858": 455578692
+  "13:00 Aleksandr Düma in Baku 1858": 455578692,
+  "18:30 Avro-2028 püşkü": 456303429
  },
  "youtube": {
-  "13:00 Aleksandr Düma in Baku 1858": 455578549
+  "13:00 Aleksandr Düma in Baku 1858": 455578549,
+  "18:30 Avro-2028 püşkü": 456303445
  },
  "media": {
-  "13:00 Aleksandr Düma in Baku 1858": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-06_1300_dumas_music.mp4"
+  "13:00 Aleksandr Düma in Baku 1858": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-06_1300_dumas_music.mp4",
+  "18:30 Avro-2028 püşkü": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-06_1830_avro2028_pusk.mp4"
  },
  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-06_1300_dumas_thumb_yt.jpg",
  "ig_type": "REEL (trial reels suspended until 200 IG followers)",
@@ -314,6 +319,53 @@
   "arif_credits": {
    "attempt": "14:58 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 315 characters → cannot be generated. generate_speech NOT called (would fail on quota like 2 Dec).",
    "resets": "13 Dec 2026"
-  }
+  },
+  "subtitle_text": "54 komanda, 24 yer! / Bu axşam Avro-2028-in / seçmə püşkü atılır. / Azərbaycan 5-ci səbətdədir. / Yəni 4 rəqib, 8 oyun. / Rəqiblərdən biri Avropanın / ən güclülərindən olacaq. / Bəlkə Fransa, / bəlkə İspaniya? / Bakı Avro-2020-də / 4 oyun qəbul etmişdi. / İndi növbə millimizindir! / Cavab saat 21:00-da bəlli olacaq. / Bəyən və izlə — / hər gün bilmədiyin bir fakt!",
+  "subtitle_note": "No voice → subtitle text written for reading (digits), 15 chunks of 2–5 words, ≥0.42 s/word; 50 words.",
+  "caption": "Avro-2028 püşkü bu axşam: Azərbaycan millisi rəqiblərini saat 21:00-da öyrənir ⚽\n\nBu axşam Belfastda Avro-2028-in seçmə mərhələsinin püşkü atılır: 54 komanda, finalda 24 yer. Azərbaycan 5-ci səbətdədir, yəni 5 komandalı qrupa düşəcək — 4 rəqib, 8 oyun, qrupda isə 1-ci səbətdən Avropanın ən güclü komandalarından biri. Qrup qalibləri və ən yaxşı 8 ikinci komanda birbaşa finala gedir; ilk oyunlar 26 mart 2027-də başlayır. Bakı Avro-2020-də artıq 4 oyun qəbul edib — indi hədəf millimizin özüdür.\n\n📩 Futbolsevər dostuna göndər — kimi istəyirsiniz? ⚽\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: UEFA.com, Report.az, Trend.az, Flashscore\nFoto: Eminn (CC BY-SA 3.0 / 4.0); EndrDny, Ilgar Jafarov, Bryan Berlin — Kilian Mbappe, Lamine Yamal (CC BY-SA 4.0); Biso — Lamine Yamal (CC BY 4.0); Kirill Venediktov, Ardfern (CC BY-SA 3.0) / Wikimedia Commons\n\n#bilirdinizmi #avro2028 #azərbaycanmillisi #futbol #uefa",
+  "caption_tiktok": "Avro-2028 püşkü bu axşam: Azərbaycan millisi rəqiblərini saat 21:00-da öyrənir ⚽\n\n54 komanda, 24 yer. Azərbaycan 5-ci səbətdədir: 4 rəqib, 8 oyun, rəqiblərdən biri 1-ci səbətdən — Fransa, İspaniya, yoxsa başqası?\n\nSizcə kim düşəcək? 👇\n\n📩 Futbolsevər dostuna göndər — kimi istəyirsiniz? ⚽\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons (müəlliflər Instagram-da)\n\n#bilirdinizmi #avro2028 #azərbaycanmillisi #futbol #uefa",
+  "caption_youtube": "Bu axşam Belfastda Avro-2028-in seçmə mərhələsinin püşkü atılır: 54 komanda, finalda 24 yer. Azərbaycan 5-ci səbətdədir, yəni 5 komandalı qrupa düşəcək — 4 rəqib, 8 oyun, qrupda isə 1-ci səbətdən Avropanın ən güclü komandalarından biri. Qrup qalibləri və ən yaxşı 8 ikinci komanda birbaşa finala gedir; ilk oyunlar 26 mart 2027-də başlayır. Bakı Avro-2020-də artıq 4 oyun qəbul edib — indi hədəf millimizin özüdür.\n\n📩 Futbolsevər dostuna göndər — kimi istəyirsiniz? ⚽\n\n👉 Bəyən və abunə ol — hər gün bilmədiyin bir fakt!\n\nMənbə: UEFA.com, Report.az, Trend.az, Flashscore\nFoto: Eminn (CC BY-SA 3.0 / 4.0); EndrDny, Ilgar Jafarov, Bryan Berlin — Kilian Mbappe, Lamine Yamal (CC BY-SA 4.0); Biso — Lamine Yamal (CC BY 4.0); Kirill Venediktov, Ardfern (CC BY-SA 3.0) / Wikimedia Commons\n\n#bilirdinizmi #avro2028 #azərbaycanmillisi #futbol #shorts",
+  "first_comment": "Sizcə Azərbaycanın qrupuna 1-ci səbətdən kim düşəcək — Fransa, İspaniya, Almaniya, yoxsa İtaliya? 👇",
+  "youtube_title": "Avro-2028 püşkü: Azərbaycan bu axşam rəqiblərini öyrənir (54 komanda, 24 yer) #shorts",
+  "tiktok_title": "Avro-2028 püşkü: Azərbaycan bu axşam rəqiblərini öyrənir",
+  "send_line": "📩 Futbolsevər dostuna göndər — kimi istəyirsiniz? ⚽",
+  "agency_photos": [],
+  "tiktok_swap_note": "NOT applied today (15:46 builder): no Arif voice for a 2nd animated reel, and facts[1] Manarov is kept for its 21 Dec launch anniversary (note in facts[1]); TikTok gets the same draw reel as IG/YT per the 18:30 task prompt ('same video'). Judge with the other football TikToks.",
+  "built": {
+   "source": "reels/2026-12-06_1830/",
+   "fps": 60,
+   "voice": "none (ElevenLabs free credits used up, reset 13 Dec) — subtitle bar carries the text",
+   "sfx_db": -9,
+   "music": "none",
+   "look": "FULL-SCREEN photo story (13 different photos): hook card AVRO-2028 PÜŞKÜ · 54 KOMANDA · 24 YER (54 dots → 24 lit) on the AZ national team, Henri Delaunay trophy label, ICC/Waterfront Belfast 'BU AXŞAM 21:00' stamp, 5-ci SƏBƏT board (AZƏRBAYCAN lights up), 5-team group card ? ? ? ? AZ → 4 RƏQİB · 8 OYUN, '1-ci SƏBƏTDƏN' stamp, FRANSA? (Mbappé) / İSPANİYA? (Lamine Yamal), Baku Olympic Stadium label + 0→4 OYUN counter, AZ v Germany 'NÖVBƏ MİLLİNİNDİR', clock 18:30→21:00, end card",
+   "critique": "3 rounds (reels/2026-12-06_1830/docs/critique.md)",
+   "photos": [
+    "Azerbaijan nationall football team.JPG — Eminn (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Azerbaijan_nationall_football_team.JPG",
+    "Coupe Henri Delaunay 2017.jpg — Кирилл Венедиктов (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Coupe_Henri_Delaunay_2017.jpg",
+    "Waterfront Hall, Belfast, April 2015 (03).JPG — Ardfern (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Waterfront_Hall,_Belfast,_April_2015_(03).JPG",
+    "Azerbaijan Nationall Football Team 2.JPG — Eminn (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Azerbaijan_Nationall_Football_Team_2.JPG",
+    "Ali Babayev in Azerbaijan national team.jpg — EndrDny (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Ali_Babayev_in_Azerbaijan_national_team.jpg",
+    "Lamine Yamal France v Spain 7.24.26-143.jpg — Bryan Berlin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-143.jpg",
+    "Kylian Mbappe France v Sweden 6.30.26-216.jpg — Bryan Berlin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Sweden_6.30.26-216.jpg",
+    "Lamine Yamal in 2025.jpg — Biso (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg",
+    "Baku Olympic Stadium.JPG — Eminn (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Baku_Olympic_Stadium.JPG",
+    "Baku Olympic Stadium panorama 1.JPG — Eminn (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Baku_Olympic_Stadium_panorama_1.JPG",
+    "Azerbaijan vs Germany football match.jpg — Ilgar Jafarov (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Azerbaijan_vs_Germany_football_match.jpg",
+    "Waterfront Hall, Belfast, March 2015 (02).JPG — Ardfern (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Waterfront_Hall,_Belfast,_March_2015_(02).JPG",
+    "Qarabağ - Simurq match in Tofiq Bahramov Stadium.JPG — Eminn (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Qaraba%C4%9F_-_Simurq_match_in_Tofiq_Bahramov_Stadium.JPG"
+   ],
+   "duration_s": 27.6,
+   "size_mb": 9.9,
+   "lufs": -14.6,
+   "crf": 22
+  },
+  "metricool": {
+   "instagram": 456303234,
+   "tiktok": 456303429,
+   "youtube": 456303445
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-06_1830_avro2028_pusk.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-06_1830_avro2028_pusk_thumb.jpg",
+  "status": "scheduled 15:46 Baku (IG/TT/YT 18:30; getScheduledPosts was empty before creating)"
  }
 }

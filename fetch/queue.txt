@@ -1644,3 +1644,5 @@ search_1208_balakhany.json https://commons.wikimedia.org/w/api.php?action=query&
 2026-12-08_1_ekinchi_n1.jpg https://upload.wikimedia.org/wikipedia/commons/5/59/%C6%8Fkin%C3%A7i_1875_N1.jpg
 2026-12-08_2_balakhany.jpg https://upload.wikimedia.org/wikipedia/commons/9/91/Balakhany_oil.jpg
 search_1208_shukhov2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Shukhov
+2026-12-08_2_shukhov1891.jpg https://upload.wikimedia.org/wikipedia/commons/0/01/Vladimir_Grigoryevich_Shukhov_1891.jpg
+2026-12-08_2_shukhov_tower1925.jpg https://upload.wikimedia.org/wikipedia/commons/3/37/Shukhov_Tower%2C_1925_photo_by_Wide_World.jpg

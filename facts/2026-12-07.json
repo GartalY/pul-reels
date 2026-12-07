@@ -181,5 +181,77 @@
   "photos": "8 full-bleed frames, 6 different images: Vaqif at the piano by Eldar Mansurov (CC BY-SA 4.0; hook blur-fill + full-bleed beat 0), house-museum plaque «Caz muğamının banisi», old radio + album, bronze relief + diplomas, his room with the piano (2 crops: room / photo wall) (all Pinkfloyd1990 CC BY-SA 4.0), Aziza at Baku Jazz Festival 2007 (Adil BSU, PD, blur fill). Not used: house facade (Gulustan — unsure it is his house), aziza_1999 (photo of a framed private photo), vagif_18 (no credit recorded) → Gulustan removed from caption credit.",
   "notes": "7 beats (5 beats + twist + payoff), pills per beat; 🎹 removed from on-screen payoff (font can't draw emoji); death beat without emoji. Phone check of 10 frames: AZ letters OK, hook readable on dark band, text in safe zone, CTA last. No voice, no Banu.",
   "hook": "1978, MONAKO: BAKILI VAQİF MUSTAFAZADƏ DÜNYA CAZ MÜSABİQƏSİNDƏ BİRİNCİ OLDU (frame 0)"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "İdman / Futbol (Avro-2028 seçmə qrupu) — big named event with Azerbaijan inside",
+  "picked_at": "09:11–09:45 Baku 7 Dec (1st trend check)",
+  "rule_note": "Mon 7 Dec. Last night (6 Dec, 21:00 Baku, ICC Belfast) the EURO 2028 qualifying draw put Azerbaijan in GROUP I with Türkiye, Slovakia, San Marino and the LOSER of the Nations League quarter-final Belgium–Germany (March 2027). Top AZ headline of the morning on apa.az, trend.az, 1news.az; Türkiye in the group = brother-nation derby, Germany/Belgium = a giant coming to Baku. FRESHNESS ~12 h. Follows yesterday's preview reel (the result it promised). Sport quota week 7–13 Dec: this is the 1st. FOOTBALL → TikTok swap (NEVER LOCK A TOPIC): TikTok 18:30 gets facts[1] Yesenin (animated backup) or a non-football runner-up; IG + YouTube get the group reel.",
+  "tiebreak": false,
+  "tiktok_swap": true,
+  "format_log": "trend",
+  "source_scan": "WebSearch AZ+EN: 'Avro-2028 püşk Azərbaycan', 'Euro 2028 qualifying draw groups Azerbaijan', 'Azerbaijan news December 6 2026', AZ athletes Dec 2026; fetched en.apa.az 540542, 1news.az 20261206221010155, trend.az 4254556 (+ 4254525 judo), uefa.com/euro2028/draws (no group list yet), Wikipedia EURO 2028 qualifying (schedule only), dfb.de Germany–Belgium NL QF. 6–7 Dec AZ items: EURO 2028 group (picked); Zelim Tckaev silver −81 kg Tokyo Grand Slam (lost final to Yuhei Ono); judo U20 team champs; President congratulates Finland (routine); MoD weekly review (military → skip). Nothing bigger.",
+  "subject": "UEFA EURO 2028 qualifying draw, Sun 6 Dec 2026, Belfast. Azerbaijan (Pot 5, head coach Aykhan Abbasov / Ayxan Abbasov) drawn in GROUP I (five teams): Türkiye (Pot 2), Slovakia, San Marino, and the LOSER of the UEFA Nations League quarter-final Belgium v Germany (two legs, 25–30 Mar 2027; Germany away first, home second — dfb.de). Five-team group = 4 opponents, 8 matches. Group winners + 8 best runners-up qualify directly; qualifiers start 26 Mar 2027 and end Nov 2027; finals 9 Jun–9 Jul 2028 in England, Scotland, Wales, Ireland (24 teams). (apa.az, 1news.az, trend.az). History: 12 Oct 2010, EURO 2012 qualifier, Baku (Tofiq Bəhramov stadium): Azerbaijan 1–0 Türkiye, goal Rəşad F. Sadıqov (captain); Türkiye coach Guus Hiddink (UEFA.com 1516026; Fox Sports). Minute differs (35' vs 38') → don't say the minute.",
+  "context_check": "(1) Germany OR Belgium — not decided until the NL quarter-final in late March 2027; say 'Belçika–Almaniya qarşılaşmasının məğlubu' / 'ya Almaniya, ya Belçika', never one of them as certain. (2) No odds/betting (TikTok warning). (3) 2010 win: do NOT call it the 'first ever' or 'only' win over Türkiye (unverified); say '2010-cu ildə Bakıda Azərbaycan Türkiyəni 1:0 məğlub etmişdi'. (4) Pot 5 is a ranking fact — no 'weakest' wording; no Armenia, no travel/prohibited-pair talk. (5) Türkiye wording: 'qardaş Türkiyə' is fine as a common phrase but no praise words of our own beyond that. (6) Don't invent fixture dates — only '26 mart 2027-də start'.",
+  "hook_options": [
+   "1 QRUP, 2 QARDAŞ: AZƏRBAYCAN AVRO-2028 SEÇMƏSİNDƏ TÜRKİYƏ İLƏ ÜZ-ÜZƏ",
+   "4 RƏQİB, 8 OYUN: AZƏRBAYCANIN AVRO-2028 QRUPU BƏLLİ OLDU",
+   "ALMANİYA, YOXSA BELÇİKA? AZƏRBAYCANIN 4-CÜ RƏQİBİ MARTDA BƏLLİ OLACAQ",
+   "16 İL ƏVVƏL 1:0 — AZƏRBAYCAN YENİDƏN TÜRKİYƏ İLƏ BİR QRUPDA",
+   "TÜRKİYƏ + ALMANİYA/BELÇİKA: AVRO-2028-DƏ BAKIYA KİMLƏR GƏLİR?"
+  ],
+  "reel_hook": "1 QRUP, 2 QARDAŞ: AZƏRBAYCAN AVRO-2028 SEÇMƏSİNDƏ TÜRKİYƏ İLƏ ÜZ-ÜZƏ",
+  "hook_pick_reason": "Number-first + emotion (qardaş derby) + the names on frame 0 (ALWAYS NAME IT). The open 'Germany or Belgium?' is the middle hook that keeps people watching; 2010 1:0 is the payoff.",
+  "reel_beats": [
+   "Dünən axşam Belfastda Avro-2028 seçmə mərhələsinin püşkü atıldı. Azərbaycan I qrupuna düşdü.",
+   "Rəqiblərimiz: Türkiyə, Slovakiya və San-Marino.",
+   "Dördüncü rəqib hələ bəlli deyil: ya Almaniya, ya Belçika. Martda Millətlər Liqasında aralarında oynayacaqlar — uduzan bizim qrupa gəlir.",
+   "Qrupda 5 komanda, bizim üçün 8 oyun. Seçmə 26 mart 2027-də başlayır, final turniri 2028-in yayında İngiltərə, Şotlandiya, Uels və İrlandiyada."
+  ],
+  "twist": "Türkiyə ilə bu, ilk görüş olmayacaq: 12 oktyabr 2010-cu ildə Bakıda Azərbaycan Hiddinkin Türkiyəsini 1:0 məğlub etmişdi — qolu kapitan Rəşad Sadıqov vurmuşdu.",
+  "payoff": "İndi sual: Bakıya Almaniya gəlsin, yoxsa Belçika? Şərhdə yaz 👇",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Bir qrup, iki qardaş! Avro-2028 seçməsində Azərbaycan Türkiyə ilə üz-üzə gələcək. Dünən Belfastda püşk atıldı: I qrupunda Türkiyə, Slovakiya, San-Marino... və dördüncü rəqib hələ bəlli deyil — ya Almaniya, ya Belçika. Beş komanda, səkkiz oyun, start iyirmi altı mart iki min iyirmi yeddidə. Bəs Türkiyə? İki min onuncu ildə Bakıda onları bir-sıfır udmuşduq. Sən kimi istəyirsən — Almaniya, yoxsa Belçika? Bəyən və izlə!",
+  "caption": "Avro-2028: Azərbaycan Türkiyə ilə eyni qrupda ⚽🇦🇿🇹🇷\n\nDünən Belfastda atılan püşkə görə Azərbaycan Avro-2028 seçmə mərhələsinin I qrupunda Türkiyə, Slovakiya, San-Marino və Belçika–Almaniya qarşılaşmasının məğlubu ilə mübarizə aparacaq. Bu 5 komandalı qrupda millimizi 8 oyun gözləyir; seçmə 26 mart 2027-də başlayır. Qrup qalibləri və ən yaxşı 8 ikinci komanda birbaşa finala yüksəlir. Yeri gəlmişkən, 2010-cu ildə Bakıda Azərbaycan Türkiyəni 1:0 hesabı ilə məğlub etmişdi.\n\n📩 Futbolsevər dostuna göndər — Almaniya, yoxsa Belçika? 👇\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <credits>\n\n#bilirdinizmi #avro2028 #azərbaycanmillisi #türkiyə #futbol",
+  "first_comment": "Bakıya kim gəlsin: Almaniya, yoxsa Belçika? 🇩🇪🇧🇪",
+  "visual_ideas": [
+   "Frame 0: two flag chips 🇦🇿 + 🇹🇷 slam together into one group card 'I QRUPU', big '1 QRUP · 2 QARDAŞ'.",
+   "Group card fills slot by slot with flag chips: Türkiyə, Slovakiya, San-Marino; slot 4 flickers between 🇩🇪 and 🇧🇪 with a '?' and 'MART 2027'.",
+   "Counter strip: '5 KOMANDA · 8 OYUN' ticking up; date chip 26.03.2027.",
+   "Map of Europe: lines fly from Bakı to Ankara/İstanbul, Bratislava, San-Marino, Berlin/Brüssel (both dashed).",
+   "Flashback (sepia): scoreboard 'AZƏRBAYCAN 1 : 0 TÜRKİYƏ · 12.10.2010 · BAKI' — real photo of Rəşad F. Sadıqov or Tofiq Bəhramov stadium if a licensable one exists (Commons), else the scoreboard alone.",
+   "Ending: split screen 🇩🇪 vs 🇧🇪 with 'SƏN KİMİ İSTƏYİRSƏN? 👇' + CTA card @bilirdinizmi_az İZLƏ.",
+   "PHOTO STORY options (Commons): Baku Olympic Stadium, Tofiq Bəhramov stadium, Belfast ICC/Belfast skyline, Aykhan Abbasov (if licensable), Türkiye fans in Baku EURO 2020 (Press Service of the President, CC BY 4.0) — 6–10 photos, full-bleed."
+  ],
+  "sources": [
+   "https://en.apa.az/football/euro-2028-qualifying-draw-held-azerbaijan-to-face-turkiye-540542",
+   "https://1news.az/en/news/20261206221010155-Euro-2028-Azerbaijan-s-national-team-opponents-in-the-qualifying-tournament-have-been-determined",
+   "https://www.trend.az/azerbaijan/4254556.html",
+   "https://www.dfb.de/news/germany-to-face-neighbours-belgium-in-nations-league-quarter-finals",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying",
+   "https://www.uefa.com/european-qualifiers/news/newsid=1516026.html",
+   "https://www.foxsports.com/stories/soccer/azerbaijan-upsets-turkey-in-qualifying"
+  ],
+  "runner_ups": [
+   {
+    "story": "TikTok football swap / if 15:23 drops football: facts[1] of today = Yesenin «Persian Motifs» (animated backup, verified).",
+    "urls": []
+   },
+   {
+    "story": "Zelim Tckaev (AZ) silver −81 kg at the Tokyo Judo Grand Slam (lost final to Yuhei Ono, JPN), 6 Dec. Sport, small — only if nothing better; non-football so TikTok-eligible.",
+    "urls": [
+     "https://www.trend.az/azerbaijan/4254525.html"
+    ]
+   },
+   {
+    "story": "15:23 must re-check AZ feeds for anything new on 7 Dec (culture/science/records, positive state news) that beats the group story for TikTok.",
+    "urls": []
+   }
+  ],
+  "status": "picked"
  }
 }

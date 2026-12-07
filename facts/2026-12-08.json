@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-08",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "fact"
+ },
+ "planned_note": "Planned in the 2026-12-07 09:10 run. Tue 8 Dec. 13:00 static facts[0] = «Əkinçi» 1875: first Azerbaijani-language newspaper, Həsən bəy Zərdabi, 300–400 copies, 56 issues, closed 29 Sep 1877, 22 July = National Press Day (150 years in 2025). 18:30 animated backup facts[1] = Shukhov's 1878 Balakhany–Black Town pipeline for the Nobels: first oil pipeline of the Russian Empire, ~10 km, transport had cost more than the oil, >5× cheaper, thousands of carters lost work and damaged the pipes → guards; Shukhov later built the 160 m Moscow tower. Categories: history/press (facts[0]) + inventions/engineering (facts[1]); both AZ. Week 7–13 Dec quotas: sport 1 (7 Dec EURO 2028 group), space 0. GUESS/MYTH Tue/Thu test ended 2 Dec → plain fact. Ideas left: James Bond «The World Is Not Enough» Baku (1999) — needs filming-location check; Tokyo GS Tckaev silver used only as runner-up. No carousels/quizzes/stories.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (8 Dec 09:10 pick) — else facts[1] Shukhov"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Tarix / Mətbuat (Bakı)",
+   "subject": "«Əkinçi» (Akinchi, 'The Cultivator') — the first Azerbaijani-language newspaper, published in Baku by Həsən bəy Zərdabi (Hasan bey Zardabi). First issue 22 July 1875, last 29 September 1877 (apa.az 150th-anniversary piece; preslib.az; Wikipedia). 56 issues in total (apa.az + preslib.az). Circulation 300–400 copies (preslib.az + Wikipedia). Arabic script (first-issue scan on Commons). Name/agricultural cover: Governor Dmitry Staroselsky supported it and proposed the name so it would look like a non-political farming paper (Wikipedia; BRI says Staroselsky agreed to be its censor) — the paper wrote on farming (butter-making, silkworms) but also education/enlightenment (BRI; apa: educating the public). 22 July = National Press Day in Azerbaijan; 150th anniversary marked in 2025 (apa.az). NOT used: frequency (weekly vs twice a month — sources disagree), reason for closure (tsarist ban vs money/readers — disputed), 600 readers figure (single source), Istanbul type (single source), Minasov typesetter.",
+   "title": "Azərbaycanın ilk qəzeti: «Əkinçi» (1875)",
+   "text": "22 iyul 1875-ci ildə Bakıda Həsən bəy Zərdabi Azərbaycan dilində ilk qəzeti — «Əkinçi»ni nəşr etdi. Cəmi 56 nömrə çıxdı.",
+   "hook_options": [
+    "56 NÖMRƏ, 300 NÜSXƏ: AZƏRBAYCANIN İLK QƏZETİ «ƏKİNÇİ»",
+    "1875, BAKI: AZƏRBAYCAN DİLİNDƏ İLK QƏZET — «ƏKİNÇİ»",
+    "CƏMİ 2 İL YAŞADI, AMMA BİR BAYRAM YARATDI: «ƏKİNÇİ»",
+    "ADI «ƏKİNÇİ» İDİ, AMMA İŞİ MAARİF İDİ: HƏSƏN BƏY ZƏRDABİ",
+    "151 İL ƏVVƏL: AZƏRBAYCAN MƏTBUATI BU QƏZETLƏ BAŞLADI"
+   ],
+   "reel_hook": "56 NÖMRƏ, 300 NÜSXƏ: AZƏRBAYCANIN İLK QƏZETİ «ƏKİNÇİ»",
+   "hook_pick_reason": "Two numbers first + 'ilk' (first/record shape) + the name on frame 0 (ALWAYS NAME IT). The small numbers make the payoff (a national day born from it) land harder.",
+   "reel_beats": [
+    "22 iyul 1875-ci ildə Bakıda Azərbaycan dilində ilk qəzet çıxdı — «Əkinçi».",
+    "Onu Həsən bəy Zərdabi nəşr edirdi.",
+    "Qəzet ərəb əlifbası ilə çap olunurdu, tirajı cəmi 300–400 nüsxə idi.",
+    "Adı «Əkinçi» idi və əkinçilikdən yazırdı, amma əsas məqsədi xalqı maarifləndirmək idi."
+   ],
+   "twist": "29 sentyabr 1877-ci ildə qəzet bağlandı. Cəmi 56 nömrə çıxmışdı.",
+   "payoff": "Amma ilk nömrənin günü — 22 iyul — bu gün Azərbaycanda Milli Mətbuat Günüdür. 2025-ci ildə mətbuatımızın 150 yaşı qeyd olundu. 📰",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Jurnalist dostuna göndər 📰",
+   "caption": "«Əkinçi» — Azərbaycan dilində ilk qəzet (1875) 📰\n\n22 iyul 1875-ci ildə Bakıda Həsən bəy Zərdabi Azərbaycan dilində ilk qəzeti — «Əkinçi»ni nəşr etdi. Ərəb əlifbası ilə çıxan qəzetin tirajı cəmi 300–400 nüsxə idi və 1877-ci ilin sentyabrına qədər yalnız 56 nömrəsi işıq üzü gördü. Adı «Əkinçi» olsa da, qəzetin əsas məqsədi xalqı maarifləndirmək idi. İlk nömrənin çıxdığı 22 iyul bu gün Milli Mətbuat Günü kimi qeyd olunur.\n\n📩 Jurnalist dostuna göndər 📰\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons (ictimai mülkiyyət)\n\n#bilirdinizmi #əkinçi #zərdabi #mətbuat #azərbaycantarixi",
+   "first_comment": "Hər gün hansı qəzet və ya xəbər saytını oxuyursan? 📰👇",
+   "youtube_title": "«Əkinçi» 1875: Azərbaycan dilində ilk qəzet — cəmi 56 nömrə",
+   "photo": {
+    "path": "fetch/img/2026-12-08_1_zardabi.jpg",
+    "credit": "Həsən bəy Zərdabi, unknown author / Wikimedia Commons, public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hasan_bey_Zardabi.jpg",
+    "cy": 0.33,
+    "full": true,
+    "note": "1280×1885 portrait, clean (no watermark, checked at full size). Face first (FACES BEAT SYMBOLS)."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-08_1_ekinchi_n1.jpg",
+     "credit": "«Əkinçi» No. 1, 1875 / Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:%C6%8Fkin%C3%A7i_1875_N1.jpg",
+     "note": "900×1217 first-issue front page; clean. Use as 2nd image if factgen allows, else for the YT thumb."
+    }
+   ],
+   "context_check": "(1) 'İlk Azərbaycan dilli qəzet' — not 'first newspaper in Azerbaijan' (Russian-language papers existed earlier) → keep 'Azərbaycan dilində ilk qəzet'. (2) Don't state why it closed (sources disagree). (3) Don't state frequency. (4) 300–400 = circulation, not readers.",
+   "language_check": "nömrə (issue), nüsxə (copy), tiraj, işıq üzü gördü, maarifləndirmək, Milli Mətbuat Günü — checked twice; numbers as digits on screen.",
+   "sources": [
+    "https://en.apa.az/media/azerbaijan-marks-150th-anniversary-of-national-press-473397",
+    "https://www.preslib.az/en/historical/page/DcjkdK4",
+    "https://en.wikipedia.org/wiki/Akinchi",
+    "https://bakuresearchinstitute.org/en/zardabis-ekinchi-and-modern-azerbaijan/"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "İxtiralar / Mühəndislik (Bakı nefti)",
+   "subject": "First oil pipeline of the Russian Empire: Balakhany oil fields → Black Town (Qara şəhər) refineries, Baku, completed 1878, designed by Vladimir Shukhov (born 1853; called a 24-year-old engineer when entrusted with it — forpost-sz.ru) for Ludvig Nobel's Branobel (Wikipedia 'Vladimir Shukhov': first in the Russian Empire, 12 km; Wikipedia 'Branobel': pioneered by Shukhov and Branobel 1878–80; branobelhistory.com: ~10 km, 100 000 roubles, paid for itself within one year, 7× cheaper; forpost: ~10 km, delivery costs fell more than fivefold — before it, carting a pood cost 20 kopecks vs 3 kopecks for the oil). Before: two-wheeled horse carts and barrels; transport cost more than the oil itself (branobelhistory + forpost). Thousands of carters lost work (~10 000 per forpost) and damaged the pipeline; guards/guardhouses (Cossack patrols per branobelhistory; guardhouses per forpost). Later: Shukhov Tower, Moscow, 160 m hyperboloid, 1922 (Wikipedia). NOT used: exact length (10 vs 12 km → 'təxminən 10 km'), '7×' (single source → '5 dəfədən çox'), the 1921 suspended death sentence story (single source), 'paid back in one year' (single source).",
+   "title": "1878, Bakı: imperiyanın ilk neft kəməri",
+   "hook_options": [
+    "10 KM BORU, MİNLƏRLƏ İŞSİZ ARABAÇI: 1878-DƏ BAKIDA İLK NEFT KƏMƏRİ",
+    "NEFTDƏN BAHA DAŞINMA: BAKININ İLK NEFT KƏMƏRİ NECƏ YARANDI",
+    "24 YAŞLI MÜHƏNDİS + NOBEL: 1878, İMPERİYANIN İLK NEFT KƏMƏRİ BAKIDA",
+    "5 DƏFƏ UCUZ: BALAXANIDAN QARA ŞƏHƏRƏ İLK NEFT KƏMƏRİ",
+    "ARABAÇILAR BORULARI SINDIRIRDI: BAKININ İLK NEFT KƏMƏRİ"
+   ],
+   "reel_hook": "10 KM BORU, MİNLƏRLƏ İŞSİZ ARABAÇI: 1878-DƏ BAKIDA İLK NEFT KƏMƏRİ",
+   "hook_pick_reason": "Number-first + conflict/emotion (people lose jobs) + 'ilk' + BAKI on frame 0. Problem (transport dearer than oil) → solution (Shukhov, Nobel) → twist (carters fight back) → payoff (same man's 160 m tower).",
+   "reel_beats": [
+    "1870-ci illərdə Balaxanı neftini Bakıya at arabaları və çəlləklər daşıyırdı. Daşınma neftin özündən baha idi.",
+    "Lüdviq Nobelin şirkəti üçün 24 yaşlı mühəndis Vladimir Şuxov Balaxanıdan Qara şəhərə təxminən 10 km-lik boru kəməri layihələndirdi.",
+    "1878-ci ildə kəmər işə düşdü — Rusiya imperiyasının ilk neft kəməri.",
+    "Neftin daşınması 5 dəfədən çox ucuzlaşdı."
+   ],
+   "twist": "Amma minlərlə arabaçı işsiz qaldı və boruları sındırmağa başladı. Kəməri qorumaq üçün yol boyu keşikçilər qoyuldu.",
+   "payoff": "O mühəndis — Vladimir Şuxov — sonra Moskvada 160 metrlik məşhur Şuxov qülləsini tikdi. Amma ilk neft kəməri Bakıda idi.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "On kilometr boru, minlərlə işsiz arabaçı. Min səkkiz yüz yetmişinci illərdə Balaxanı neftini Bakıya arabalar daşıyırdı — və daşınma neftin özündən baha idi. Nobellərin şirkəti üçün iyirmi dörd yaşlı mühəndis Vladimir Şuxov boru kəməri çəkdi. Min səkkiz yüz yetmiş səkkizdə imperiyanın ilk neft kəməri işə düşdü, daşınma beş dəfədən çox ucuzlaşdı. Arabaçılar isə boruları sındırırdı — keşikçi qoyuldu. Bəyən və izlə!",
+   "send_line": "📩 Mühəndis dostuna göndər 🛢️",
+   "caption": "Bakıda ilk neft kəməri: 1878, Balaxanı — Qara şəhər 🛢️\n\n1870-ci illərdə Balaxanı neftini Bakıya at arabaları daşıyırdı və daşınma neftin özündən baha başa gəlirdi. Nobel qardaşlarının şirkəti üçün gənc mühəndis Vladimir Şuxov Balaxanıdan Qara şəhərə təxminən 10 km-lik boru kəməri layihələndirdi; 1878-ci ildə işə düşən bu kəmər Rusiya imperiyasının ilk neft kəməri oldu və daşınmanı 5 dəfədən çox ucuzlaşdırdı. İşsiz qalan arabaçılar boruları sındırdığı üçün kəmərə keşikçilər qoyuldu. Şuxov sonralar Moskvada 160 metrlik məşhur qülləni də tikdi.\n\n📩 Mühəndis dostuna göndər 🛢️\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: Wikimedia Commons (ictimai mülkiyyət)\n\n#bilirdinizmi #balaxanı #bakıneft #şuxov #azərbaycantarixi",
+   "first_comment": "Sizcə, arabaçılar haqlı idi, yoxsa kəmər? 🛢️👇",
+   "youtube_title": "1878: Bakıda ilk neft kəməri — Şuxov və Nobel #shorts",
+   "visual_ideas": [
+    "Frame 0: a pipe draws itself across the screen with a km counter 0→10, big '10 KM BORU · 1878 · BAKI'.",
+    "Cart vs pipe price bars: cart transport bar taller than the oil-price bar ('neftdən baha'), then the pipe bar drops to <1/5.",
+    "Map: Balaxanı → Qara şəhər line growing; label 'Rusiya imperiyasının ilk neft kəməri'.",
+    "Full-bleed archive photos: Balakhany gusher (Mishon), Shukhov 1891 portrait, Black Town refineries, Shukhov Tower 1925.",
+    "Twist: rows of carts/horses icons go grey ('minlərlə işsiz arabaçı'), a pipe cracks, guard silhouettes appear along the line.",
+    "Payoff: whip to the 160 m Shukhov Tower photo with a height counter 0→160 m; end card @bilirdinizmi_az İZLƏ."
+   ],
+   "photos": [
+    {
+     "path": "fetch/img/2026-12-08_2_balakhany.jpg",
+     "credit": "Aleksandr Mishon / Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Balakhany_oil.jpg",
+     "note": "756×1011 gusher at Balakhany, clean; <1080 wide → crop-in or blurred-fill per FULL-SCREEN PHOTOS."
+    },
+    {
+     "path": "fetch/img/2026-12-08_2_shukhov1891.jpg",
+     "credit": "Vladimir Shukhov, 1891 / Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Vladimir_Grigoryevich_Shukhov_1891.jpg",
+     "note": "2527×3815 portrait, clean, checked. Main face photo."
+    },
+    {
+     "path": "fetch/img/2026-12-08_2_shukhov_tower1925.jpg",
+     "credit": "Wide World Photos, 1925 / Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Shukhov_Tower,_1925_photo_by_Wide_World.jpg",
+     "note": "1465×2460 1925 newspaper clipping: has a headline 'RUSSIA'S MOST POWERFUL BROADCASTER', a caption and a tiny 'Photo by Wide World' mark — CROP to the photo area only (no headline/caption); PD. For the payoff."
+    },
+    {
+     "path": null,
+     "credit": null,
+     "note": "More for a 6–10 photo story (15:23 queues Commons if this backup is used): 'Black Town Baku 19th century', 'Shukhov cracking unit in Baku' (PD, found), 'Nobel Baku', 'Ludvig Nobel'."
+    }
+   ],
+   "context_check": "(1) 'Rusiya imperiyasının ilk neft kəməri' — not 'world's first' (US pipelines existed from 1865). (2) Length 10 vs 12 km → 'təxminən 10 km'. (3) '5 dəfədən çox ucuz' is the conservative figure (sources: >5×, 7×). (4) Nobel = Ludvig Nobel's company (Branobel), not Alfred. (5) Shukhov's age '24 yaşlı' = when entrusted with the project (forpost); born 1853.",
+   "language_check": "Balaxanı, Qara şəhər, Lüdviq Nobel, Vladimir Şuxov, keşikçi, layihələndirdi, işə düşdü — checked twice.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vladimir_Shukhov",
+    "https://en.wikipedia.org/wiki/Branobel",
+    "https://www.branobelhistory.com/?p=702",
+    "https://forpost-sz.ru/en/a/2021-12-21/designer-russias-first-oil-pipeline-got-sentenced-suspended-death-shooting-why"
+   ]
+  }
+ ]
+}

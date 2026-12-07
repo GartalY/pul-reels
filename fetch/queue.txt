@@ -1646,3 +1646,6 @@ search_1208_balakhany.json https://commons.wikimedia.org/w/api.php?action=query&
 search_1208_shukhov2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Shukhov
 2026-12-08_2_shukhov1891.jpg https://upload.wikimedia.org/wikipedia/commons/0/01/Vladimir_Grigoryevich_Shukhov_1891.jpg
 2026-12-08_2_shukhov_tower1925.jpg https://upload.wikimedia.org/wikipedia/commons/3/37/Shukhov_Tower%2C_1925_photo_by_Wide_World.jpg
+2026-12-07_1_ocean.jpg https://images.unsplash.com/photo-1578575001775-dd22f84d58a7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-07_2_drought.jpg https://images.unsplash.com/photo-1761925160839-835532a9bc25?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-07_3_storm.jpg https://images.unsplash.com/photo-1670954208723-d297a0d9ffc3?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000

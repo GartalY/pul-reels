@@ -1724,3 +1724,8 @@ s1207b_sadygov2.json https://commons.wikimedia.org/w/api.php?action=query&format
 2026-12-08_s_ekinci.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&gsrsearch=Akinchi%20newspaper
 2026-12-08_s_zerdabi.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&gsrsearch=Z%C9%99rdabi
 2026-12-08_s_ekinchi2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&gsrsearch=%C6%8Fkin%C3%A7i
+2026-12-08_1_museum.jpg https://upload.wikimedia.org/wikipedia/commons/e/e1/First_eddition_of_Ekinchi_newspaper_in_Museum_of_the_History_of_Azerbaijan.jpg
+2026-12-08_1_permit.jpg https://upload.wikimedia.org/wikipedia/commons/6/6a/H%C9%99s%C9%99n_b%C9%99y_Z%C9%99rdabinin_Bak%C4%B1_%C5%9F%C9%99h%C9%99rind%C9%99_q%C9%99zet_n%C9%99%C5%9Fr_etm%C9%99sin%C9%99_icaz%C9%99_verilm%C9%99si_bar%C9%99d%C9%99_m%C9%99ktub.jpg
+2026-12-08_1_zardabi_shamkharov.jpg https://upload.wikimedia.org/wikipedia/commons/7/7d/Hasan_Bey_Melikov-Zardabi%2C_c._unknown.jpg
+2026-12-08_1_group.jpg https://upload.wikimedia.org/wikipedia/commons/7/78/Ismail_Gaspirali%2C_Hasan_bey_Zardabi_and_Alimardan_bey_Topchubashov.jpg
+2026-12-08_1_ekinchi_b.jpg https://upload.wikimedia.org/wikipedia/commons/5/53/%C6%8Fkin%C3%A7i.jpg

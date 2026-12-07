@@ -1,0 +1,24 @@
+{
+ "hook": "56 NÖMRƏ, 300 NÜSXƏ: AZƏRBAYCANIN İLK QƏZETİ «ƏKİNÇİ»",
+ "beats": [
+  "22 iyul 1875-ci ildə Bakıda Azərbaycan dilində ilk qəzet çıxdı — «Əkinçi».",
+  "Onu Həsən bəy Zərdabi nəşr edirdi.",
+  "Qəzet ərəb əlifbası ilə çap olunurdu. Tirajı cəmi 300–400 nüsxə idi.",
+  "Adı «Əkinçi» idi və əkinçilikdən yazırdı. Amma əsas məqsədi xalqı maarifləndirmək idi.",
+  "29 sentyabr 1877-ci ildə qəzet bağlandı. Cəmi 56 nömrə çıxmışdı.",
+  "Amma ilk nömrənin günü — 22 iyul — bu gün Milli Mətbuat Günüdür. 2025-ci ildə mətbuatımızın 150 yaşı qeyd olundu."
+ ],
+ "pills": ["«ƏKİNÇİ» · 1875", "HƏSƏN BƏY ZƏRDABİ", "300–400 NÜSXƏ", "MAARİF", "CƏMİ 56 NÖMRƏ", "MİLLİ MƏTBUAT GÜNÜ"],
+ "photo_beats": {
+  "0": "out/2026-12-08/p1_front.jpg",
+  "1": "out/2026-12-08/p2_zardabi.jpg",
+  "2": "out/2026-12-08/p3_masthead.jpg",
+  "3": "out/2026-12-08/p4_permit.jpg",
+  "4": "out/2026-12-08/p5_museum.jpg",
+  "5": "out/2026-12-08/p6_group.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 2.8
+}

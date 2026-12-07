@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "fact"
@@ -146,5 +146,32 @@
     "https://forpost-sz.ru/en/a/2021-12-21/designer-russias-first-oil-pipeline-got-sentenced-suspended-death-shooting-why"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 «Əkinçi» (static, music, IG REEL)": 458069904
+ },
+ "tiktok": {
+  "13:00 «Əkinçi»": 458070220
+ },
+ "youtube": {
+  "13:00 «Əkinçi»": 458070242
+ },
+ "media": {
+  "13:00 «Əkinçi»": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-08_1300_ekinchi_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-08_1300_ekinchi_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "music_seed": 95591,
+ "scheduled_check": "7 Dec 20:53: getScheduledPosts 8 Dec was empty, JSON had no IDs; no pending_schedule in 1–8 Dec JSONs. IG REEL (cover 300 ms), TikTok (tiktokData.title), YT Short (custom thumb) all accepted first try.",
+ "build_1300": {
+  "spec": "out/2026-12-08/1_reel_spec.json",
+  "prep": "out/2026-12-08/prep_photos.py",
+  "duration_s": 29.3,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 95591 (crc32 of out path); ebur128 integrated -30.1 LUFS",
+  "photos": "7 full-bleed frames, 6 different images: Zərdabi portrait (PD; hook blur-fill + full-bleed beat 1), «Əkinçi» No.1 front page (PD), another «Əkinçi» front page (Əkinçi.jpg, CC BY 4.0, blur-fill), 1875 letter allowing Zərdabi to publish the paper (PD), first issue in the National Museum of History (Interfase, CC BY-SA 4.0), Qaspıralı–Zərdabi–Topçubaşov group photo (Shamkharov, PD). Not used: Shamkharov portrait of Zərdabi (museum watermark across the photo).",
+  "notes": "6 beats (4 beats + twist + payoff), pills per beat; 📰 removed from on-screen payoff. Phone check of 11 frames: AZ letters OK, hook readable on dark band, text in safe zone, CTA last. No voice, no Banu.",
+  "hook": "56 NÖMRƏ, 300 NÜSXƏ: AZƏRBAYCANIN İLK QƏZETİ «ƏKİNÇİ» (frame 0)"
+ }
 }

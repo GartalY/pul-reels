@@ -29,7 +29,7 @@ Thu 10 Dec 03:00 Baku — Metricool long YT 458560067; Short YT 458560282 (with 
 - **Voice:** Kokoro v1.0 int8, `af_heart`, en-us, speed 0.95, one wav per line (53 lines, 1,330 words, 484.7 s of speech; TTS spellings in lines_say.json).
 - **Length:** 9:16 (556.1 s), 1920×1080, 60 fps. Final: film/out/ep13_quantum.mp4 (not in git; whyverse-media/ep13/ep13_quantum_long.mp4), libx264 medium
   CRF 29 + AAC 160k, +faststart.
-- **Render:** resumable 22.5 s chunks (tools/render_chunks.sh), 25 chunks, ≈ 4.4 min per chunk with 2 Chromium workers, 01:48 → 03:34 Baku (≈ 1 h 46 min). Final ffprobe: h264 1920×1080, 60/1 fps, 556.13 s, 50.0 MB.
+- **Render:** resumable 22.5 s chunks (tools/render_chunks.sh), 25 chunks, ≈ 4.4 min per chunk with 2 Chromium workers, 00:48 → 02:34 Baku (≈ 1 h 46 min). Final ffprobe: h264 1920×1080, 60/1 fps, 556.13 s, 50.0 MB.
 - **Media:** whyverse-media/ep13/ (ep13_quantum_long.mp4 50.0 MB, ep13_s1_40_quadrillion.mp4, ep13_s1_thumb_yt.jpg, ep13_thumbnail.jpg) — added as a normal commit on top of the branch (a force-push rebuild was refused by the session's safety check).
 - **verify:** picture in sync at every title stamp (±1 f); sound: title_2 ✓, title_1 +75 ms ✗ and title_3/4 unclear (the title sting's own onsets sit near the stamps), logo picture −15 f (the logo eases in before the marker). Cosmetic; not re-rendered (≈ 2 h).
 - **Sound:** one score timeline (events.js → score.js → ch*.js + song.js), 271 named hits, each with a synth SFX. Music bed ducked + levelled −23.0 dB vs the

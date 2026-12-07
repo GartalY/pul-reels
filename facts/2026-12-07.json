@@ -1,313 +1,357 @@
 {
-  "date": "2026-12-07",
-  "status": "scheduled",
-  "format": {
-    "13:00": "fact"
-  },
-  "content_format": "quality_reset_2026-11-12",
-  "planned_note": "Planned in the 2026-12-06 09:10 run. Mon 7 Dec. 13:00 static facts[0] = Vaqif Mustafazadə: jazz-mugham founder, 1978 Monaco first prize for «Waiting for Aziza», died 16 Dec 1979 aged 39 — 3 days before Aziza's 10th birthday; Aziza is a jazz pianist today. 18:30 animated backup facts[1] = Sergei Yesenin's «Persian Motifs»: 15 poems, never allowed to go to Persia, finished in Baku spring 1925, Mərdəkan house-museum 1975. Categories: music/famous people (facts[0]) + literature (facts[1]); both AZ. Week 7–13 Dec quotas: sport 0, space 0. LIKELY 18:30 TREND for 7 Dec: the EURO 2028 qualifying draw RESULT (draw 6 Dec 21:00 Baku) — Azerbaijan's group + which Pot-1 giant comes to Baku (TikTok football swap → facts[1]). Rejected (already used): Kasparov, Mammadbeyova, Səbail castle, pipelines, Molla Nəsrəddin; Masazır pink lake (environment dispute in sources, colour cause unsourced). Ideas left: James Bond «The World Is Not Enough» Baku (1999), Shukhov 1878, «Əkinçi» 1875. No carousels/quizzes/stories.",
-  "format_log": {
-    "13:00": "fact",
-    "18:30": "trend (7 Dec 09:10 pick — likely EURO 2028 draw result; else facts[1] Yesenin)"
-  },
-  "pending_schedule": [],
-  "facts": [
+ "date": "2026-12-07",
+ "status": "scheduled",
+ "format": {
+  "13:00": "fact",
+  "18:30": "trend"
+ },
+ "content_format": "quality_reset_2026-11-12",
+ "planned_note": "Planned in the 2026-12-06 09:10 run. Mon 7 Dec. 13:00 static facts[0] = Vaqif Mustafazadə: jazz-mugham founder, 1978 Monaco first prize for «Waiting for Aziza», died 16 Dec 1979 aged 39 — 3 days before Aziza's 10th birthday; Aziza is a jazz pianist today. 18:30 animated backup facts[1] = Sergei Yesenin's «Persian Motifs»: 15 poems, never allowed to go to Persia, finished in Baku spring 1925, Mərdəkan house-museum 1975. Categories: music/famous people (facts[0]) + literature (facts[1]); both AZ. Week 7–13 Dec quotas: sport 0, space 0. LIKELY 18:30 TREND for 7 Dec: the EURO 2028 qualifying draw RESULT (draw 6 Dec 21:00 Baku) — Azerbaijan's group + which Pot-1 giant comes to Baku (TikTok football swap → facts[1]). Rejected (already used): Kasparov, Mammadbeyova, Səbail castle, pipelines, Molla Nəsrəddin; Masazır pink lake (environment dispute in sources, colour cause unsourced). Ideas left: James Bond «The World Is Not Enough» Baku (1999), Shukhov 1878, «Əkinçi» 1875. No carousels/quizzes/stories.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (7 Dec 09:10 pick — likely EURO 2028 draw result; else facts[1] Yesenin)"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Musiqi / Məşhurlar (Bakı)",
+   "subject": "Vagif Mustafazadeh (Vaqif Mustafazadə), jazz pianist & composer, born 16 Mar 1940 in Baku's Old City (İçərişəhər) (Wikipedia; azer.com); founder of jazz-mugham (caz-muğam), 1960s, fusing jazz with Azerbaijani mugham (Wikipedia; azer.com; AZERTAC). Willis Conover (Voice of America 'Jazz Hour') heard him at Tallinn 1967 and called him 'the most lyrical musician I have ever heard' (azer.com) / 'the most lyrical pianist that I have ever heard' (AZERTAC) — both = «eşitdiyim ən lirik musiqiçi». 1978: first prize / Grand Prize at the 8th International Competition of Jazz Composers in Monaco (Monte Carlo) for «Waiting for Aziza» («Azizəni gözləyərkən») (Wikipedia + azer.com; AZERTAC says 7th competition, 1979 → say only '1978-ci ildə Monakoda', no edition number). He wrote it while expecting his second daughter Aziza (azer.com). Died 16 Dec 1979 in Tashkent of a heart attack shortly after a concert, aged 39 (Wikipedia; azer.com body). Aziza Mustafa Zadeh born 19 Dec 1969 in Baku (Wikipedia; azer.com: her 10th birthday was 19 Dec 1979) → he died 3 days before her 10th birthday. Aziza: jazz pianist/singer, debut album 1991, ECHO prize for 'Always', lives in Mainz (Wikipedia). House-museum in İçərişəhər (plaque photo). NOT used: B.B. King 'I would call myself God' quote (single source, legend), 'jazz banned under Stalin', anonymous-jury detail (single source), white grand piano prize.",
+   "title": "Monakoda birinci olan bakılı: Vaqif Mustafazadə",
+   "text": "1978-ci ildə Monakoda beynəlxalq caz bəstəkarları müsabiqəsində birinci yeri bakılı Vaqif Mustafazadənin «Azizəni gözləyərkən» əsəri qazandı.",
+   "hook_options": [
+    "1978, MONAKO: BAKILI VAQİF MUSTAFAZADƏ DÜNYA CAZ MÜSABİQƏSİNDƏ BİRİNCİ OLDU",
+    "CAZ + MUĞAM = 1 YENİ JANR: VAQİF MUSTAFAZADƏ",
+    "39 İL, 1 FORTEPİANO: CAZLA MUĞAMI BİRLƏŞDİRƏN BAKILI",
+    "«AZİZƏNİ GÖZLƏYƏRKƏN»: MONAKODA BİRİNCİ OLAN MAHNININ HEKAYƏSİ",
+    "QIZININ AD GÜNÜNƏ 3 GÜN QALMIŞ: VAQİF MUSTAFAZADƏNİN HEKAYƏSİ"
+   ],
+   "reel_hook": "1978, MONAKO: BAKILI VAQİF MUSTAFAZADƏ DÜNYA CAZ MÜSABİQƏSİNDƏ BİRİNCİ OLDU",
+   "hook_pick_reason": "Year + famous place (Monako) + 'birinci' (record shape) + the name on frame 0 (ALWAYS NAME IT). Jazz-mugham = middle, the daughter behind the title = turn, 3 days before her 10th birthday = twist, Aziza today = payoff.",
+   "reel_beats": [
+    "Vaqif Mustafazadə 1940-cı ildə Bakıda, İçərişəhərdə doğulub.",
+    "1960-cı illərdə o, cazı Azərbaycan muğamı ilə birləşdirdi. Belə yarandı caz-muğam.",
+    "Amerikalı radio aparıcısı Uillis Konover onu «eşitdiyim ən lirik musiqiçi» adlandırdı.",
+    "1978-ci ildə Monakoda keçirilən beynəlxalq caz bəstəkarları müsabiqəsində birinci yeri onun «Azizəni gözləyərkən» əsəri qazandı.",
+    "Bu əsəri ikinci qızı Azizənin doğulmasını gözləyərkən yazmışdı."
+   ],
+   "twist": "16 dekabr 1979-cu ildə Daşkənddə, konsertdən sonra ürəyi dayandı. Cəmi 39 yaşı vardı — Azizənin 10 yaşına 3 gün qalmışdı.",
+   "payoff": "O qız — Azizə Mustafazadə — bu gün özü dünyada tanınan caz pianoçusudur. 🎹",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Musiqi sevən dostuna göndər 🎹",
+   "caption": "Vaqif Mustafazadə: Monakoda birinci olan bakılı caz pianoçusu 🎹\n\nVaqif Mustafazadə 1940-cı ildə Bakının İçərişəhərində doğulub və 1960-cı illərdə cazı muğamla birləşdirərək caz-muğamın əsasını qoyub. 1978-ci ildə Monakoda keçirilən beynəlxalq caz bəstəkarları müsabiqəsində birinci yeri onun «Azizəni gözləyərkən» əsəri qazandı — bu əsəri ikinci qızı Azizənin doğulmasını gözləyərkən yazmışdı. 1979-cu ilin dekabrında, cəmi 39 yaşında Daşkənddə vəfat etdi. Qızı Azizə Mustafazadə bu gün özü tanınmış caz pianoçusudur.\n\n📩 Musiqi sevən dostuna göndər 🎹\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Eldar Mansurov; Pinkfloyd1990 (CC BY-SA 4.0); Gulustan; Adil BSU (ictimai mülkiyyət) / Wikimedia Commons\n\n#bilirdinizmi #vaqifmustafazadə #cazmuğam #caz #bakı",
+   "first_comment": "Vaqif Mustafazadənin hansı əsərini sevirsən? 🎹 👇",
+   "youtube_title": "Vaqif Mustafazadə: Monakoda birinci olan bakılı (1978)",
+   "photo": {
+    "path": "fetch/img/2026-12-07_1_vagif_mansurov.jpg",
+    "credit": "Eldar Mansurov / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaqif_Mustafazad%C9%99.jpg",
+    "cy": 0.32,
+    "full": true,
+    "size": "1031x1319",
+    "checked": "looked at it 6 Dec 09:30: B/W photo of Vagif at the piano, profile, clean, no watermark/logo; face at ~0.3 height. 1031 px wide → fills 1080 with slight upscale (OK)."
+   },
+   "photos_extra": [
     {
-      "n": 1,
-      "type": "reel",
-      "slot": "13:00",
-      "static": true,
-      "voiced": false,
-      "format": "fact",
-      "cat": "Musiqi / Məşhurlar (Bakı)",
-      "subject": "Vagif Mustafazadeh (Vaqif Mustafazadə), jazz pianist & composer, born 16 Mar 1940 in Baku's Old City (İçərişəhər) (Wikipedia; azer.com); founder of jazz-mugham (caz-muğam), 1960s, fusing jazz with Azerbaijani mugham (Wikipedia; azer.com; AZERTAC). Willis Conover (Voice of America 'Jazz Hour') heard him at Tallinn 1967 and called him 'the most lyrical musician I have ever heard' (azer.com) / 'the most lyrical pianist that I have ever heard' (AZERTAC) — both = «eşitdiyim ən lirik musiqiçi». 1978: first prize / Grand Prize at the 8th International Competition of Jazz Composers in Monaco (Monte Carlo) for «Waiting for Aziza» («Azizəni gözləyərkən») (Wikipedia + azer.com; AZERTAC says 7th competition, 1979 → say only '1978-ci ildə Monakoda', no edition number). He wrote it while expecting his second daughter Aziza (azer.com). Died 16 Dec 1979 in Tashkent of a heart attack shortly after a concert, aged 39 (Wikipedia; azer.com body). Aziza Mustafa Zadeh born 19 Dec 1969 in Baku (Wikipedia; azer.com: her 10th birthday was 19 Dec 1979) → he died 3 days before her 10th birthday. Aziza: jazz pianist/singer, debut album 1991, ECHO prize for 'Always', lives in Mainz (Wikipedia). House-museum in İçərişəhər (plaque photo). NOT used: B.B. King 'I would call myself God' quote (single source, legend), 'jazz banned under Stalin', anonymous-jury detail (single source), white grand piano prize.",
-      "title": "Monakoda birinci olan bakılı: Vaqif Mustafazadə",
-      "text": "1978-ci ildə Monakoda beynəlxalq caz bəstəkarları müsabiqəsində birinci yeri bakılı Vaqif Mustafazadənin «Azizəni gözləyərkən» əsəri qazandı.",
-      "hook_options": [
-        "1978, MONAKO: BAKILI VAQİF MUSTAFAZADƏ DÜNYA CAZ MÜSABİQƏSİNDƏ BİRİNCİ OLDU",
-        "CAZ + MUĞAM = 1 YENİ JANR: VAQİF MUSTAFAZADƏ",
-        "39 İL, 1 FORTEPİANO: CAZLA MUĞAMI BİRLƏŞDİRƏN BAKILI",
-        "«AZİZƏNİ GÖZLƏYƏRKƏN»: MONAKODA BİRİNCİ OLAN MAHNININ HEKAYƏSİ",
-        "QIZININ AD GÜNÜNƏ 3 GÜN QALMIŞ: VAQİF MUSTAFAZADƏNİN HEKAYƏSİ"
-      ],
-      "reel_hook": "1978, MONAKO: BAKILI VAQİF MUSTAFAZADƏ DÜNYA CAZ MÜSABİQƏSİNDƏ BİRİNCİ OLDU",
-      "hook_pick_reason": "Year + famous place (Monako) + 'birinci' (record shape) + the name on frame 0 (ALWAYS NAME IT). Jazz-mugham = middle, the daughter behind the title = turn, 3 days before her 10th birthday = twist, Aziza today = payoff.",
-      "reel_beats": [
-        "Vaqif Mustafazadə 1940-cı ildə Bakıda, İçərişəhərdə doğulub.",
-        "1960-cı illərdə o, cazı Azərbaycan muğamı ilə birləşdirdi. Belə yarandı caz-muğam.",
-        "Amerikalı radio aparıcısı Uillis Konover onu «eşitdiyim ən lirik musiqiçi» adlandırdı.",
-        "1978-ci ildə Monakoda keçirilən beynəlxalq caz bəstəkarları müsabiqəsində birinci yeri onun «Azizəni gözləyərkən» əsəri qazandı.",
-        "Bu əsəri ikinci qızı Azizənin doğulmasını gözləyərkən yazmışdı."
-      ],
-      "twist": "16 dekabr 1979-cu ildə Daşkənddə, konsertdən sonra ürəyi dayandı. Cəmi 39 yaşı vardı — Azizənin 10 yaşına 3 gün qalmışdı.",
-      "payoff": "O qız — Azizə Mustafazadə — bu gün özü dünyada tanınan caz pianoçusudur. 🎹",
-      "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-      "send_line": "📩 Musiqi sevən dostuna göndər 🎹",
-      "caption": "Vaqif Mustafazadə: Monakoda birinci olan bakılı caz pianoçusu 🎹\n\nVaqif Mustafazadə 1940-cı ildə Bakının İçərişəhərində doğulub və 1960-cı illərdə cazı muğamla birləşdirərək caz-muğamın əsasını qoyub. 1978-ci ildə Monakoda keçirilən beynəlxalq caz bəstəkarları müsabiqəsində birinci yeri onun «Azizəni gözləyərkən» əsəri qazandı — bu əsəri ikinci qızı Azizənin doğulmasını gözləyərkən yazmışdı. 1979-cu ilin dekabrında, cəmi 39 yaşında Daşkənddə vəfat etdi. Qızı Azizə Mustafazadə bu gün özü tanınmış caz pianoçusudur.\n\n📩 Musiqi sevən dostuna göndər 🎹\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Eldar Mansurov; Pinkfloyd1990 (CC BY-SA 4.0); Gulustan; Adil BSU (ictimai mülkiyyət) / Wikimedia Commons\n\n#bilirdinizmi #vaqifmustafazadə #cazmuğam #caz #bakı",
-      "first_comment": "Vaqif Mustafazadənin hansı əsərini sevirsən? 🎹 👇",
-      "youtube_title": "Vaqif Mustafazadə: Monakoda birinci olan bakılı (1978)",
-      "photo": {
-        "path": "fetch/img/2026-12-07_1_vagif_mansurov.jpg",
-        "credit": "Eldar Mansurov / Wikimedia Commons, CC BY-SA 4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Vaqif_Mustafazad%C9%99.jpg",
-        "cy": 0.32,
-        "full": true,
-        "size": "1031x1319",
-        "checked": "looked at it 6 Dec 09:30: B/W photo of Vagif at the piano, profile, clean, no watermark/logo; face at ~0.3 height. 1031 px wide → fills 1080 with slight upscale (OK)."
-      },
-      "photos_extra": [
-        {
-          "path": "fetch/img/2026-12-07_1_vagif_01.jpg",
-          "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
-          "note": "house-museum plaque 'Caz muğamının banisi … VAQİF MUSTAFA-ZADƏNİN EV MUZEYİ' (İçərişəhər) — landscape 3456x2304, crop to the plaque"
-        },
-        {
-          "path": "fetch/img/2026-12-07_1_vagif_house.jpg",
-          "credit": "Gulustan / Wikimedia Commons, public domain",
-          "note": "the house in Baku, facade"
-        },
-        {
-          "path": "fetch/img/2026-12-07_1_vagif_28.jpg",
-          "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
-          "note": "museum room with his upright piano + photo wall (portrait 2304x3456)"
-        },
-        {
-          "path": "fetch/img/2026-12-07_1_vagif_14.jpg",
-          "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
-          "note": "bronze relief + diplomas wall"
-        },
-        {
-          "path": "fetch/img/2026-12-07_1_vagif_30.jpg",
-          "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
-          "note": "old radio + photo album (good for the 'Konover / radio' beat)"
-        },
-        {
-          "path": "fetch/img/2026-12-07_1_aziza_2007.jpg",
-          "credit": "Adil BSU / Wikimedia Commons, public domain",
-          "note": "Aziza Mustafa Zadeh at Baku Jazz Festival 2007 — payoff frame (600x800 → blurred-fill rule)"
-        }
-      ],
-      "context_check": "(1) Monaco year: Wikipedia + azer.com = 1978 (8th competition); AZERTAC = 1979 (7th) → keep '1978', no edition number. (2) Death: 'shortly after a concert' (Wikipedia) vs 'on stage' (azer.com intro) → say 'konsertdən sonra'. (3) Conover quote wording from azer.com/AZERTAC, not the Wikipedia 1966 quote. (4) No B.B. King quote. (5) Tone on the death beat: respectful, no emoji on that frame.",
-      "language_check": "Uillis Konover (Willis Conover), Daşkənd, «Azizəni gözləyərkən», caz-muğam, İçərişəhər — checked AZ spelling; 'ürəyi dayandı' natural; numbers as digits on screen.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Vagif_Mustafazadeh",
-        "https://azer.com/aiweb/categories/magazine/ai123_folder/123_articles/123_vagif_mustafazade_eng.html",
-        "https://azertag.az/en/xeber/vagif_mustafazade___world_renowned_azerbaijani_jazz_pianist_and_composer_acclaimed_for_fusing_jazz_and_traditional_azerbaijani_mugham-2058380",
-        "https://en.wikipedia.org/wiki/Aziza_Mustafa_Zadeh"
-      ]
+     "path": "fetch/img/2026-12-07_1_vagif_01.jpg",
+     "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "house-museum plaque 'Caz muğamının banisi … VAQİF MUSTAFA-ZADƏNİN EV MUZEYİ' (İçərişəhər) — landscape 3456x2304, crop to the plaque"
     },
     {
-      "n": 2,
-      "type": "reel",
-      "slot": "18:30 backup",
-      "motion": true,
-      "fps": 60,
-      "voiced": "Arif",
-      "format": "fact",
-      "cat": "Ədəbiyyat / Məşhurlar (Abşeron)",
-      "subject": "Sergei Yesenin (1895–1925). 'Persian Motifs' (Персидские мотивы): traditionally 15 poems (fixed in the 1926 3-vol. Collected Poems; he planned 20), written Oct 1924–1925; first poem written in Tiflis, he lived in Baku, Tiflis and Batumi on the 1924 trip; the last poems were finished during the 1925 stay in Baku at a former khan's dacha (znanierussia.ru 'Персидские мотивы'). He never reached Persia — the authorities did not let him travel abroad, citing his safety (znanierussia). Spring 1925 Baku visit 31 Mar – 25 May 1925 = when 'Persian Motifs' were written (Azernews 174219). Book 1925, publisher «Современная Россия», dedicated to Pyotr Chagin, editor of «Бакинский рабочий» and his friend (znanierussia). Mardakan: lived there 1924–1925; the Yesenin house-museum is on the Mardakan Arboretum grounds, opened 1 Apr 1975 for his 80th anniversary, under the Literature Museum since 1999, since 2008 the S.A. Yesenin Center of Russian–Azerbaijani literary relations (Wikipedia 'Mardakan Arboretum'); ~70 days in Mardakan, 50+ verses + 2 poems written in Baku, 'Goodbye Baku' (nizamimuseum.az). NOT used: Kirov/Chagin 'fake Persia garden' legend (unsourced here), Shagane Talyan (Batumi teacher; not needed), the arboretum area (12 vs 24 ha conflict).",
-      "title": "15 şeir, 0 səfər: Yesenin «Fars motivləri»ni Bakıda bitirdi",
-      "reel_hook": "15 ŞEİR, 0 SƏFƏR: YESENİN «FARS MOTİVLƏRİ»Nİ BAKIDA BİTİRDİ",
-      "hook_options": [
-        "15 ŞEİR, 0 SƏFƏR: YESENİN «FARS MOTİVLƏRİ»Nİ BAKIDA BİTİRDİ",
-        "İRANA GETMƏDƏN «FARS MOTİVLƏRİ»: YESENİNİN BAKI SİRRİ",
-        "70 GÜN MƏRDƏKANDA: SERGEY YESENİN VƏ «FARS MOTİVLƏRİ»",
-        "1 ARZU, 0 VİZA: YESENİN İRANI ABŞERONDA YAZDI",
-        "50-DƏN ÇOX ŞEİR: YESENİN BAKIDA NƏ YAZDI?"
-      ],
-      "hook_pick_reason": "Number-first contrast (15 vs 0) + the famous cycle name + BAKI on frame 0; 'never allowed to go' = turn, Mərdəkan house-museum = payoff (a place viewers can visit).",
-      "reel_beats": [
-        "Rus şairi Sergey Yesenin İranı görmək arzusunda idi. Amma ona xaricə getməyə icazə verilmədi.",
-        "1924-cü ilin payızında Tbilisidə «Fars motivləri» silsiləsinə başladı, Batumi və Bakıda davam etdi.",
-        "1925-ci ilin yazında Bakıda qaldı və son şeirləri burada tamamladı. Silsilədə 15 şeir var.",
-        "Kitab 1925-ci ildə çıxdı. Yesenin onu dostu, «Bakinski raboçi» qəzetinin redaktoru Pyotr Çaginə ithaf etmişdi."
-      ],
-      "twist": "Yəni «Fars motivləri»ndəki Şərqin bir hissəsi İranda yox, Abşeronda yazılıb.",
-      "payoff": "Mərdəkanda yaşadığı ev 1975-ci ildən Yeseninin ev-muzeyidir — Mərdəkan dendrarisinin içində.",
-      "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-      "voice_text_draft": "On beş şeir, sıfır səfər. Sergey Yesenin İranı görmək istəyirdi, amma ona xaricə getməyə icazə verilmədi. «Fars motivləri»ni Tbilisidə başladı, Batumi və Bakıda yazdı. Son şeirləri min doqquz yüz iyirmi beşin yazında Bakıda tamamladı. Yəni bu Şərqin bir hissəsi Abşeronda yazılıb. Mərdəkandakı evi bu gün muzeydir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-      "send_line": "📩 Şeir sevən dostuna göndər 📖",
-      "caption": "Sergey Yesenin «Fars motivləri»ni İrana getmədən yazdı — sonunu Bakıda bitirdi 📖\n\nRus şairi Sergey Yesenin İranı görmək arzusunda idi, amma ona xaricə getməyə icazə verilmədi. «Fars motivləri» silsiləsinə 1924-cü ilin payızında Tbilisidə başladı, Batumi və Bakıda davam etdi, son şeirləri isə 1925-ci ilin yazında Bakıda tamamladı. Silsilədə 15 şeir var; kitab 1925-ci ildə «Bakinski raboçi»nin redaktoru Pyotr Çaginə ithafla çıxdı. Mərdəkanda yaşadığı ev 1975-ci ildən ev-muzeyidir.\n\n📩 Şeir sevən dostuna göndər 📖\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <credits>\n\n#bilirdinizmi #yesenin #farsmotivləri #mərdəkan #bakı",
-      "first_comment": "Yeseninin Bakı haqqında hansı misrasını bilirsən? 👇",
-      "youtube_title": "Yesenin «Fars motivləri»ni İrana getmədən yazdı — Bakıda bitirdi #shorts",
-      "visual_ideas": [
-        "Frame 0: '15' poem counter vs a crossed-out '0' passport stamp ('İRAN — İCAZƏ YOX'), name label 'SERGEY YESENİN'.",
-        "Map route Tbilisi → Batumi → Bakı drawn as an ink line, page counter 1/15 → 15/15 as poems 'fall' onto the route.",
-        "Calendar chip 31.03 → 25.05.1925 over a full-bleed Baku/Absheron photo; typewriter SFX on the dedication 'P. Çaginə'.",
-        "Twist: a Persian-style miniature frame that 'peels' to reveal Absheron sand/sea (code-drawn; no fake Persian photo).",
-        "Payoff: full-bleed Mardakan house-museum / arboretum photo (Commons search needed: 'Yesenin house museum Mardakan'; 'Yesenin Street in Mardakan.jpg' PD exists), CTA, loop back to '15'.",
-        "Photos (FULL-SCREEN rule): Yesenin portraits 1920s (Commons, PD in Russia/US — check), Baku 1920s, Mardakan arboretum, Yesenin Street Mardakan (PD, 1588x1337). MANY PHOTOS rule: 6–10."
-      ],
-      "photos": [
-        {
-          "path": null,
-          "credit": null,
-          "note": "15:23 queues Commons: 'Sergei Yesenin 1925', 'Yesenin museum Mardakan', 'Mardakan arboretum'; known: File:Yesenin_Street_in_Mardakan.jpg (PD, 1588x1337)"
-        }
-      ],
-      "context_check": "(1) Say 'icazə verilmədi' — reason per source: safety concern; don't add politics. (2) '15 şeir' = traditional composition (he planned 20) — fine. (3) Don't claim the whole cycle was written in Baku — it began in Tbilisi. (4) Museum opened 1975 (Wikipedia Mardakan Arboretum). (5) No Shagane/Armenia mention; no Kirov legend.",
-      "language_check": "«Fars motivləri», Mərdəkan dendrarisi, «Bakinski raboçi» (transliteration, as AZ press writes it), Pyotr Çagin, ithaf — checked.",
-      "sources": [
-        "https://znanierussia.ru/articles/%D0%9F%D0%B5%D1%80%D1%81%D0%B8%D0%B4%D1%81%D0%BA%D0%B8%D0%B5_%D0%BC%D0%BE%D1%82%D0%B8%D0%B2%D1%8B",
-        "https://www.azernews.az/culture/174219.html",
-        "https://en.wikipedia.org/wiki/Mardakan_Arboretum",
-        "https://nizamimuseum.az/en/news/1399"
-      ]
+     "path": "fetch/img/2026-12-07_1_vagif_house.jpg",
+     "credit": "Gulustan / Wikimedia Commons, public domain",
+     "note": "the house in Baku, facade"
+    },
+    {
+     "path": "fetch/img/2026-12-07_1_vagif_28.jpg",
+     "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "museum room with his upright piano + photo wall (portrait 2304x3456)"
+    },
+    {
+     "path": "fetch/img/2026-12-07_1_vagif_14.jpg",
+     "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "bronze relief + diplomas wall"
+    },
+    {
+     "path": "fetch/img/2026-12-07_1_vagif_30.jpg",
+     "credit": "Pinkfloyd1990 / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "old radio + photo album (good for the 'Konover / radio' beat)"
+    },
+    {
+     "path": "fetch/img/2026-12-07_1_aziza_2007.jpg",
+     "credit": "Adil BSU / Wikimedia Commons, public domain",
+     "note": "Aziza Mustafa Zadeh at Baku Jazz Festival 2007 — payoff frame (600x800 → blurred-fill rule)"
     }
-  ],
-  "metricool": {
-    "13:00 Vaqif Mustafazadə (static, music, IG REEL)": 456594319
+   ],
+   "context_check": "(1) Monaco year: Wikipedia + azer.com = 1978 (8th competition); AZERTAC = 1979 (7th) → keep '1978', no edition number. (2) Death: 'shortly after a concert' (Wikipedia) vs 'on stage' (azer.com intro) → say 'konsertdən sonra'. (3) Conover quote wording from azer.com/AZERTAC, not the Wikipedia 1966 quote. (4) No B.B. King quote. (5) Tone on the death beat: respectful, no emoji on that frame.",
+   "language_check": "Uillis Konover (Willis Conover), Daşkənd, «Azizəni gözləyərkən», caz-muğam, İçərişəhər — checked AZ spelling; 'ürəyi dayandı' natural; numbers as digits on screen.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vagif_Mustafazadeh",
+    "https://azer.com/aiweb/categories/magazine/ai123_folder/123_articles/123_vagif_mustafazade_eng.html",
+    "https://azertag.az/en/xeber/vagif_mustafazade___world_renowned_azerbaijani_jazz_pianist_and_composer_acclaimed_for_fusing_jazz_and_traditional_azerbaijani_mugham-2058380",
+    "https://en.wikipedia.org/wiki/Aziza_Mustafa_Zadeh"
+   ]
   },
-  "tiktok": {
-    "13:00 Vaqif Mustafazadə": 456594355
-  },
-  "youtube": {
-    "13:00 Vaqif Mustafazadə": 456594399
-  },
-  "media": {
-    "13:00 Vaqif Mustafazadə": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-07_1300_vaqif_music.mp4"
-  },
-  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-07_1300_vaqif_thumb_yt.jpg",
-  "ig_type": "REEL (trial reels suspended until 200 IG followers)",
-  "music_seed": 62774,
-  "scheduled_check": "6 Dec 20:50: getScheduledPosts 7 Dec was empty, JSON had no IDs; no pending_schedule in 5–7 Dec JSONs. IG, TikTok (with tiktokData.title), YT (custom thumb) all accepted first try.",
-  "build_1300": {
-    "spec": "out/2026-12-07/1_reel_spec.json",
-    "prep": "out/2026-12-07/prep_photos.py",
-    "duration_s": 34.1,
-    "fps": 30,
-    "format": "fact",
-    "audio": "reelgen.quiet_music seed 62774 (crc32 of out path); ebur128 integrated -30.0 LUFS",
-    "photos": "8 full-bleed frames, 6 different images: Vaqif at the piano by Eldar Mansurov (CC BY-SA 4.0; hook blur-fill + full-bleed beat 0), house-museum plaque «Caz muğamının banisi», old radio + album, bronze relief + diplomas, his room with the piano (2 crops: room / photo wall) (all Pinkfloyd1990 CC BY-SA 4.0), Aziza at Baku Jazz Festival 2007 (Adil BSU, PD, blur fill). Not used: house facade (Gulustan — unsure it is his house), aziza_1999 (photo of a framed private photo), vagif_18 (no credit recorded) → Gulustan removed from caption credit.",
-    "notes": "7 beats (5 beats + twist + payoff), pills per beat; 🎹 removed from on-screen payoff (font can't draw emoji); death beat without emoji. Phone check of 10 frames: AZ letters OK, hook readable on dark band, text in safe zone, CTA last. No voice, no Banu.",
-    "hook": "1978, MONAKO: BAKILI VAQİF MUSTAFAZADƏ DÜNYA CAZ MÜSABİQƏSİNDƏ BİRİNCİ OLDU (frame 0)"
-  },
-  "trend": {
-    "n": "T",
-    "type": "reel",
-    "format": "animated_1830",
-    "content_format": "trend",
-    "post_format": "trend",
-    "cat": "İdman / Futbol (Avro-2028 seçmə qrupu) — big named event with Azerbaijan inside",
-    "picked_at": "09:11–09:45 Baku 7 Dec (1st trend check)",
-    "rule_note": "Mon 7 Dec. Last night (6 Dec, 21:00 Baku, ICC Belfast) the EURO 2028 qualifying draw put Azerbaijan in GROUP I with Türkiye, Slovakia, San Marino and the LOSER of the Nations League quarter-final Belgium–Germany (March 2027). Top AZ headline of the morning on apa.az, trend.az, 1news.az; Türkiye in the group = brother-nation derby, Germany/Belgium = a giant coming to Baku. FRESHNESS ~12 h. Follows yesterday's preview reel (the result it promised). Sport quota week 7–13 Dec: this is the 1st. FOOTBALL → TikTok swap (NEVER LOCK A TOPIC): TikTok 18:30 gets facts[1] Yesenin (animated backup) or a non-football runner-up; IG + YouTube get the group reel.",
-    "tiebreak": false,
-    "tiktok_swap": true,
-    "format_log": "trend",
-    "source_scan": "WebSearch AZ+EN: 'Avro-2028 püşk Azərbaycan', 'Euro 2028 qualifying draw groups Azerbaijan', 'Azerbaijan news December 6 2026', AZ athletes Dec 2026; fetched en.apa.az 540542, 1news.az 20261206221010155, trend.az 4254556 (+ 4254525 judo), uefa.com/euro2028/draws (no group list yet), Wikipedia EURO 2028 qualifying (schedule only), dfb.de Germany–Belgium NL QF. 6–7 Dec AZ items: EURO 2028 group (picked); Zelim Tckaev silver −81 kg Tokyo Grand Slam (lost final to Yuhei Ono); judo U20 team champs; President congratulates Finland (routine); MoD weekly review (military → skip). Nothing bigger.",
-    "subject": "UEFA EURO 2028 qualifying draw, Sun 6 Dec 2026, Belfast. Azerbaijan (Pot 5, head coach Aykhan Abbasov / Ayxan Abbasov) drawn in GROUP I (five teams): Türkiye (Pot 2), Slovakia, San Marino, and the LOSER of the UEFA Nations League quarter-final Belgium v Germany (two legs, 25–30 Mar 2027; Germany away first, home second — dfb.de). Five-team group = 4 opponents, 8 matches. Group winners + 8 best runners-up qualify directly; qualifiers start 26 Mar 2027 and end Nov 2027; finals 9 Jun–9 Jul 2028 in England, Scotland, Wales, Ireland (24 teams). (apa.az, 1news.az, trend.az). History: 12 Oct 2010, EURO 2012 qualifier, Baku (Tofiq Bəhramov stadium): Azerbaijan 1–0 Türkiye, goal Rəşad F. Sadıqov (captain); Türkiye coach Guus Hiddink (UEFA.com 1516026; Fox Sports). Minute differs (35' vs 38') → don't say the minute.",
-    "context_check": "(1) Germany OR Belgium — not decided until the NL quarter-final in late March 2027; say 'Belçika–Almaniya qarşılaşmasının məğlubu' / 'ya Almaniya, ya Belçika', never one of them as certain. (2) No odds/betting (TikTok warning). (3) 2010 win: do NOT call it the 'first ever' or 'only' win over Türkiye (unverified); say '2010-cu ildə Bakıda Azərbaycan Türkiyəni 1:0 məğlub etmişdi'. (4) Pot 5 is a ranking fact — no 'weakest' wording; no Armenia, no travel/prohibited-pair talk. (5) Türkiye wording: 'qardaş Türkiyə' is fine as a common phrase but no praise words of our own beyond that. (6) Don't invent fixture dates — only '26 mart 2027-də start'.",
-    "hook_options": [
-      "1 QRUP, 2 QARDAŞ: AZƏRBAYCAN AVRO-2028 SEÇMƏSİNDƏ TÜRKİYƏ İLƏ ÜZ-ÜZƏ",
-      "4 RƏQİB, 8 OYUN: AZƏRBAYCANIN AVRO-2028 QRUPU BƏLLİ OLDU",
-      "ALMANİYA, YOXSA BELÇİKA? AZƏRBAYCANIN 4-CÜ RƏQİBİ MARTDA BƏLLİ OLACAQ",
-      "16 İL ƏVVƏL 1:0 — AZƏRBAYCAN YENİDƏN TÜRKİYƏ İLƏ BİR QRUPDA",
-      "TÜRKİYƏ + ALMANİYA/BELÇİKA: AVRO-2028-DƏ BAKIYA KİMLƏR GƏLİR?"
-    ],
-    "reel_hook": "1 QRUP, 2 QARDAŞ: AZƏRBAYCAN AVRO-2028 SEÇMƏSİNDƏ TÜRKİYƏ İLƏ ÜZ-ÜZƏ",
-    "hook_pick_reason": "Number-first + emotion (qardaş derby) + the names on frame 0 (ALWAYS NAME IT). The open 'Germany or Belgium?' is the middle hook that keeps people watching; 2010 1:0 is the payoff.",
-    "reel_beats": [
-      "Dünən axşam Belfastda Avro-2028 seçmə mərhələsinin püşkü atıldı. Azərbaycan I qrupuna düşdü.",
-      "Rəqiblərimiz: Türkiyə, Slovakiya və San-Marino.",
-      "Dördüncü rəqib hələ bəlli deyil: ya Almaniya, ya Belçika. Martda Millətlər Liqasında aralarında oynayacaqlar — uduzan bizim qrupa gəlir.",
-      "Qrupda 5 komanda, bizim üçün 8 oyun. Seçmə 26 mart 2027-də başlayır, final turniri 2028-in yayında İngiltərə, Şotlandiya, Uels və İrlandiyada."
-    ],
-    "twist": "Türkiyə ilə bu, ilk görüş olmayacaq: 12 oktyabr 2010-cu ildə Bakıda Azərbaycan Hiddinkin Türkiyəsini 1:0 məğlub etmişdi — qolu kapitan Rəşad Sadıqov vurmuşdu.",
-    "payoff": "İndi sual: Bakıya Almaniya gəlsin, yoxsa Belçika? Şərhdə yaz 👇",
-    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-    "voice_text_draft": "Bir qrup, iki qardaş! Avro-2028 seçməsində Azərbaycan Türkiyə ilə üz-üzə gələcək. Dünən Belfastda püşk atıldı: I qrupunda Türkiyə, Slovakiya, San-Marino... və dördüncü rəqib hələ bəlli deyil — ya Almaniya, ya Belçika. Beş komanda, səkkiz oyun, start iyirmi altı mart iki min iyirmi yeddidə. Bəs Türkiyə? İki min onuncu ildə Bakıda onları bir-sıfır udmuşduq. Sən kimi istəyirsən — Almaniya, yoxsa Belçika? Bəyən və izlə!",
-    "caption": "Avro-2028: Azərbaycan Türkiyə ilə eyni qrupda ⚽🇦🇿🇹🇷\n\nDünən Belfastda atılan püşkə görə Azərbaycan Avro-2028 seçmə mərhələsinin I qrupunda Türkiyə, Slovakiya, San-Marino və Belçika–Almaniya qarşılaşmasının məğlubu ilə mübarizə aparacaq. Bu 5 komandalı qrupda millimizi 8 oyun gözləyir; seçmə 26 mart 2027-də başlayır. Qrup qalibləri və ən yaxşı 8 ikinci komanda birbaşa finala yüksəlir. Yeri gəlmişkən, 2010-cu ildə Bakıda Azərbaycan Türkiyəni 1:0 hesabı ilə məğlub etmişdi.\n\n📩 Futbolsevər dostuna göndər — Almaniya, yoxsa Belçika? 👇\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <credits>\n\n#bilirdinizmi #avro2028 #azərbaycanmillisi #türkiyə #futbol",
-    "first_comment": "Bakıya kim gəlsin: Almaniya, yoxsa Belçika? 🇩🇪🇧🇪",
-    "visual_ideas": [
-      "Frame 0: two flag chips 🇦🇿 + 🇹🇷 slam together into one group card 'I QRUPU', big '1 QRUP · 2 QARDAŞ'.",
-      "Group card fills slot by slot with flag chips: Türkiyə, Slovakiya, San-Marino; slot 4 flickers between 🇩🇪 and 🇧🇪 with a '?' and 'MART 2027'.",
-      "Counter strip: '5 KOMANDA · 8 OYUN' ticking up; date chip 26.03.2027.",
-      "Map of Europe: lines fly from Bakı to Ankara/İstanbul, Bratislava, San-Marino, Berlin/Brüssel (both dashed).",
-      "Flashback (sepia): scoreboard 'AZƏRBAYCAN 1 : 0 TÜRKİYƏ · 12.10.2010 · BAKI' — real photo of Rəşad F. Sadıqov or Tofiq Bəhramov stadium if a licensable one exists (Commons), else the scoreboard alone.",
-      "Ending: split screen 🇩🇪 vs 🇧🇪 with 'SƏN KİMİ İSTƏYİRSƏN? 👇' + CTA card @bilirdinizmi_az İZLƏ.",
-      "PHOTO STORY options (Commons): Baku Olympic Stadium, Tofiq Bəhramov stadium, Belfast ICC/Belfast skyline, Aykhan Abbasov (if licensable), Türkiye fans in Baku EURO 2020 (Press Service of the President, CC BY 4.0) — 6–10 photos, full-bleed."
-    ],
-    "sources": [
-      "https://en.apa.az/football/euro-2028-qualifying-draw-held-azerbaijan-to-face-turkiye-540542",
-      "https://1news.az/en/news/20261206221010155-Euro-2028-Azerbaijan-s-national-team-opponents-in-the-qualifying-tournament-have-been-determined",
-      "https://www.trend.az/azerbaijan/4254556.html",
-      "https://www.dfb.de/news/germany-to-face-neighbours-belgium-in-nations-league-quarter-finals",
-      "https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying",
-      "https://www.uefa.com/european-qualifiers/news/newsid=1516026.html",
-      "https://www.foxsports.com/stories/soccer/azerbaijan-upsets-turkey-in-qualifying"
-    ],
-    "runner_ups": [
-      {
-        "story": "TikTok football swap / if 15:23 drops football: facts[1] of today = Yesenin «Persian Motifs» (animated backup, verified).",
-        "urls": []
-      },
-      {
-        "story": "Zelim Tckaev (AZ) silver −81 kg at the Tokyo Judo Grand Slam (lost final to Yuhei Ono, JPN), 6 Dec. Sport, small — only if nothing better; non-football so TikTok-eligible.",
-        "urls": [
-          "https://www.trend.az/azerbaijan/4254525.html"
-        ]
-      },
-      {
-        "story": "15:23 must re-check AZ feeds for anything new on 7 Dec (culture/science/records, positive state news) that beats the group story for TikTok.",
-        "urls": []
-      }
-    ],
-    "status": "picked"
-  },
-  "reel_1830": {
-    "topic": "Avro-2028 seçmə püşkü (6 dek, Belfast): Azərbaycan I qrupunda — Türkiyə, Slovakiya, San-Marino + Belçika–Almaniya (Millətlər Liqası 1/4 final, mart 2027) qarşılaşmasının məğlubu. 5 komanda, 8 oyun, start 26 mart 2027. Flashback: 12 okt 2010, Bakı, Azərbaycan 1:0 Türkiyə (Rəşad F. Sadıqov).",
-    "format": "trend",
-    "picked_at": "14:49–15:00 Baku 7 Dec (2nd trend check, 14:47 voice task). No TOPIC OVERRIDE for 7 Dec; 3 NEW FORMATS test ended 2 Dec (Mon data day no longer forced). Re-scan (azertag, report.az, EN Euro 2028 search): nothing bigger since 09:10 → morning pick kept. Sport quota 7–13 Dec: 1st. Football → TikTok swap stays as planned in trend (facts[1] Yesenin or runner-up).",
-    "tiebreak": false,
-    "tiktok_swap": true,
-    "sources": [
-      "https://en.apa.az/football/euro-2028-qualifying-draw-held-azerbaijan-to-face-turkiye-540542",
-      "https://1news.az/en/news/20261206221010155-Euro-2028-Azerbaijan-s-national-team-opponents-in-the-qualifying-tournament-have-been-determined",
-      "https://www.trend.az/azerbaijan/4254556.html",
-      "https://www.dfb.de/news/germany-to-face-neighbours-belgium-in-nations-league-quarter-finals",
-      "https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying",
-      "https://www.uefa.com/european-qualifiers/news/newsid=1516026.html",
-      "https://www.foxsports.com/stories/soccer/azerbaijan-upsets-turkey-in-qualifying"
-    ],
-    "fact_check": "Group I line-up + Belgium/Germany loser: apa.az + 1news.az + trend.az (09:10, 3 sources); Belgium–Germany NL QF March 2027: dfb.de + Wikipedia; 2010 1:0 in Baku: UEFA.com 1516026 + Fox Sports.",
-    "context_check": "(1) Germany OR Belgium — not decided until the NL quarter-final in late March 2027; say 'Belçika–Almaniya qarşılaşmasının məğlubu' / 'ya Almaniya, ya Belçika', never one of them as certain. (2) No odds/betting (TikTok warning). (3) 2010 win: do NOT call it the 'first ever' or 'only' win over Türkiye (unverified); say '2010-cu ildə Bakıda Azərbaycan Türkiyəni 1:0 məğlub etmişdi'. (4) Pot 5 is a ranking fact — no 'weakest' wording; no Armenia, no travel/prohibited-pair talk. (5) Türkiye wording: 'qardaş Türkiyə' is fine as a common phrase but no praise words of our own beyond that. (6) Don't invent fixture dates — only '26 mart 2027-də start'. Voice says only 'ya Almaniya, ya Belçika' (not certain), 2010 win not called first/only, no minute, no odds.",
-    "hooks": [
-      "Bir qrup, iki qardaş!",
-      "Dörd rəqib, səkkiz oyun: Azərbaycanın Avro-2028 qrupu bəlli oldu!",
-      "Almaniya, yoxsa Belçika? Dördüncü rəqib martda bəlli olacaq!",
-      "On altı il əvvəl bir-sıfır: Azərbaycan yenə Türkiyə ilə bir qrupda!",
-      "Avropanın ən güclülərindən biri Bakıya gəlir: Almaniya, yoxsa Belçika?"
-    ],
-    "hook_pick": "Bir qrup, iki qardaş! — number + emotion (brother-nation derby), same as the frame-0 card '1 QRUP · 2 QARDAŞ' from the 09:10 plan; Avro-2028 + Türkiyə named in sentence 2 (ALWAYS NAME IT); Germany/Belgium = middle hook, 2010 1:0 = payoff.",
-    "voice_text": "Bir qrup, iki qardaş! Avro iki min iyirmi səkkizin seçməsində Azərbaycan Türkiyə ilə bir qrupa düşdü. Qrupda Slovakiya və San-Marino da var. Dördüncü rəqib hələ bəlli deyil. Ya Almaniya gələcək, ya Belçika. İki min onuncu ildə Azərbaycan Bakıda Türkiyəni bir-sıfır udmuşdu. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-    "voice_words": 49,
-    "language_check": "Section L: 7 short sentences (≤ 11 words), 'X ilə bir qrupa düşdü', 'bəlli deyil', 'ya … ya', 'Türkiyəni … udmuşdu' (everyday spoken); numbers written out (iki min iyirmi səkkiz, iki min onuncu, bir-sıfır); no Turkish/Russian forms; ı/i, ə/e checked. Calm, short sentences per VIEWER FEEDBACK 2026-11-24.",
-    "subtitle_text": [
-      "1 qrup, 2 qardaş!",
-      "Avro-2028 seçməsində Azərbaycan",
-      "Türkiyə ilə bir qrupa düşdü.",
-      "Qrupda Slovakiya",
-      "və San-Marino da var.",
-      "4-cü rəqib hələ bəlli deyil.",
-      "Ya Almaniya gələcək,",
-      "ya Belçika.",
-      "2010-cu ildə Azərbaycan Bakıda",
-      "Türkiyəni 1:0 udmuşdu.",
-      "Bəyən və izlə —",
-      "hər gün bilmədiyin bir fakt!"
-    ],
-    "subtitle_note": "No voice → subtitle bar carries the text (digits for reading), 12 chunks of 2–5 words; keep ≥ 0.40 s/word.",
-    "voice": "none",
-    "arif_mp3": null,
-    "words_json": null,
-    "arif_credits": {
-      "attempt": "14:50 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 318 characters → cannot be generated. generate_speech NOT called (would fail on quota and still count as an attempt).",
-      "resets": "13 Dec 2026 08:56 Baku"
-    },
-    "voice_note": "Free ElevenLabs credits used up (since 2 Dec) → 18:30 reel with subtitle captions only, never Banu. Drop 'Səs: elevenlabs.io' from the caption. Gartal was already told once on 2 Dec → no new message.",
-    "first_comment": "Bakıya kim gəlsin: Almaniya, yoxsa Belçika? 🇩🇪🇧🇪",
-    "youtube_title": "Avro-2028: Azərbaycan Türkiyə ilə eyni qrupda — 4-cü rəqib Almaniya, yoxsa Belçika? #shorts",
-    "send_line": "📩 Futbolsevər dostuna göndər — Almaniya, yoxsa Belçika? 👇",
-    "status": "script ready 14:5x Baku — for the 15:23 build"
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "Ədəbiyyat / Məşhurlar (Abşeron)",
+   "subject": "Sergei Yesenin (1895–1925). 'Persian Motifs' (Персидские мотивы): traditionally 15 poems (fixed in the 1926 3-vol. Collected Poems; he planned 20), written Oct 1924–1925; first poem written in Tiflis, he lived in Baku, Tiflis and Batumi on the 1924 trip; the last poems were finished during the 1925 stay in Baku at a former khan's dacha (znanierussia.ru 'Персидские мотивы'). He never reached Persia — the authorities did not let him travel abroad, citing his safety (znanierussia). Spring 1925 Baku visit 31 Mar – 25 May 1925 = when 'Persian Motifs' were written (Azernews 174219). Book 1925, publisher «Современная Россия», dedicated to Pyotr Chagin, editor of «Бакинский рабочий» and his friend (znanierussia). Mardakan: lived there 1924–1925; the Yesenin house-museum is on the Mardakan Arboretum grounds, opened 1 Apr 1975 for his 80th anniversary, under the Literature Museum since 1999, since 2008 the S.A. Yesenin Center of Russian–Azerbaijani literary relations (Wikipedia 'Mardakan Arboretum'); ~70 days in Mardakan, 50+ verses + 2 poems written in Baku, 'Goodbye Baku' (nizamimuseum.az). NOT used: Kirov/Chagin 'fake Persia garden' legend (unsourced here), Shagane Talyan (Batumi teacher; not needed), the arboretum area (12 vs 24 ha conflict).",
+   "title": "15 şeir, 0 səfər: Yesenin «Fars motivləri»ni Bakıda bitirdi",
+   "reel_hook": "15 ŞEİR, 0 SƏFƏR: YESENİN «FARS MOTİVLƏRİ»Nİ BAKIDA BİTİRDİ",
+   "hook_options": [
+    "15 ŞEİR, 0 SƏFƏR: YESENİN «FARS MOTİVLƏRİ»Nİ BAKIDA BİTİRDİ",
+    "İRANA GETMƏDƏN «FARS MOTİVLƏRİ»: YESENİNİN BAKI SİRRİ",
+    "70 GÜN MƏRDƏKANDA: SERGEY YESENİN VƏ «FARS MOTİVLƏRİ»",
+    "1 ARZU, 0 VİZA: YESENİN İRANI ABŞERONDA YAZDI",
+    "50-DƏN ÇOX ŞEİR: YESENİN BAKIDA NƏ YAZDI?"
+   ],
+   "hook_pick_reason": "Number-first contrast (15 vs 0) + the famous cycle name + BAKI on frame 0; 'never allowed to go' = turn, Mərdəkan house-museum = payoff (a place viewers can visit).",
+   "reel_beats": [
+    "Rus şairi Sergey Yesenin İranı görmək arzusunda idi. Amma ona xaricə getməyə icazə verilmədi.",
+    "1924-cü ilin payızında Tbilisidə «Fars motivləri» silsiləsinə başladı, Batumi və Bakıda davam etdi.",
+    "1925-ci ilin yazında Bakıda qaldı və son şeirləri burada tamamladı. Silsilədə 15 şeir var.",
+    "Kitab 1925-ci ildə çıxdı. Yesenin onu dostu, «Bakinski raboçi» qəzetinin redaktoru Pyotr Çaginə ithaf etmişdi."
+   ],
+   "twist": "Yəni «Fars motivləri»ndəki Şərqin bir hissəsi İranda yox, Abşeronda yazılıb.",
+   "payoff": "Mərdəkanda yaşadığı ev 1975-ci ildən Yeseninin ev-muzeyidir — Mərdəkan dendrarisinin içində.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "On beş şeir, sıfır səfər. Sergey Yesenin İranı görmək istəyirdi, amma ona xaricə getməyə icazə verilmədi. «Fars motivləri»ni Tbilisidə başladı, Batumi və Bakıda yazdı. Son şeirləri min doqquz yüz iyirmi beşin yazında Bakıda tamamladı. Yəni bu Şərqin bir hissəsi Abşeronda yazılıb. Mərdəkandakı evi bu gün muzeydir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Şeir sevən dostuna göndər 📖",
+   "caption": "Sergey Yesenin «Fars motivləri»ni İrana getmədən yazdı — sonunu Bakıda bitirdi 📖\n\nRus şairi Sergey Yesenin İranı görmək arzusunda idi, amma ona xaricə getməyə icazə verilmədi. «Fars motivləri» silsiləsinə 1924-cü ilin payızında Tbilisidə başladı, Batumi və Bakıda davam etdi, son şeirləri isə 1925-ci ilin yazında Bakıda tamamladı. Silsilədə 15 şeir var; kitab 1925-ci ildə «Bakinski raboçi»nin redaktoru Pyotr Çaginə ithafla çıxdı. Mərdəkanda yaşadığı ev 1975-ci ildən ev-muzeyidir.\n\n📩 Şeir sevən dostuna göndər 📖\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <credits>\n\n#bilirdinizmi #yesenin #farsmotivləri #mərdəkan #bakı",
+   "first_comment": "Yeseninin Bakı haqqında hansı misrasını bilirsən? 👇",
+   "youtube_title": "Yesenin «Fars motivləri»ni İrana getmədən yazdı — Bakıda bitirdi #shorts",
+   "visual_ideas": [
+    "Frame 0: '15' poem counter vs a crossed-out '0' passport stamp ('İRAN — İCAZƏ YOX'), name label 'SERGEY YESENİN'.",
+    "Map route Tbilisi → Batumi → Bakı drawn as an ink line, page counter 1/15 → 15/15 as poems 'fall' onto the route.",
+    "Calendar chip 31.03 → 25.05.1925 over a full-bleed Baku/Absheron photo; typewriter SFX on the dedication 'P. Çaginə'.",
+    "Twist: a Persian-style miniature frame that 'peels' to reveal Absheron sand/sea (code-drawn; no fake Persian photo).",
+    "Payoff: full-bleed Mardakan house-museum / arboretum photo (Commons search needed: 'Yesenin house museum Mardakan'; 'Yesenin Street in Mardakan.jpg' PD exists), CTA, loop back to '15'.",
+    "Photos (FULL-SCREEN rule): Yesenin portraits 1920s (Commons, PD in Russia/US — check), Baku 1920s, Mardakan arboretum, Yesenin Street Mardakan (PD, 1588x1337). MANY PHOTOS rule: 6–10."
+   ],
+   "photos": [
+    {
+     "path": null,
+     "credit": null,
+     "note": "15:23 queues Commons: 'Sergei Yesenin 1925', 'Yesenin museum Mardakan', 'Mardakan arboretum'; known: File:Yesenin_Street_in_Mardakan.jpg (PD, 1588x1337)"
+    }
+   ],
+   "context_check": "(1) Say 'icazə verilmədi' — reason per source: safety concern; don't add politics. (2) '15 şeir' = traditional composition (he planned 20) — fine. (3) Don't claim the whole cycle was written in Baku — it began in Tbilisi. (4) Museum opened 1975 (Wikipedia Mardakan Arboretum). (5) No Shagane/Armenia mention; no Kirov legend.",
+   "language_check": "«Fars motivləri», Mərdəkan dendrarisi, «Bakinski raboçi» (transliteration, as AZ press writes it), Pyotr Çagin, ithaf — checked.",
+   "sources": [
+    "https://znanierussia.ru/articles/%D0%9F%D0%B5%D1%80%D1%81%D0%B8%D0%B4%D1%81%D0%BA%D0%B8%D0%B5_%D0%BC%D0%BE%D1%82%D0%B8%D0%B2%D1%8B",
+    "https://www.azernews.az/culture/174219.html",
+    "https://en.wikipedia.org/wiki/Mardakan_Arboretum",
+    "https://nizamimuseum.az/en/news/1399"
+   ]
   }
+ ],
+ "metricool": {
+  "13:00 Vaqif Mustafazadə (static, music, IG REEL)": 456594319,
+  "18:30 Avro-2028 I qrupu (animated, IG REEL)": 457618685
+ },
+ "tiktok": {
+  "13:00 Vaqif Mustafazadə": 456594355,
+  "18:30 Avro-2028 I qrupu": 457618731
+ },
+ "youtube": {
+  "13:00 Vaqif Mustafazadə": 456594399,
+  "18:30 Avro-2028 I qrupu": 457618770
+ },
+ "media": {
+  "13:00 Vaqif Mustafazadə": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-07_1300_vaqif_music.mp4",
+  "18:30 Avro-2028 I qrupu": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-07_1830_avro2028_qrup.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-07_1300_vaqif_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "music_seed": 62774,
+ "scheduled_check": "6 Dec 20:50: getScheduledPosts 7 Dec was empty, JSON had no IDs; no pending_schedule in 5–7 Dec JSONs. IG, TikTok (with tiktokData.title), YT (custom thumb) all accepted first try.",
+ "build_1300": {
+  "spec": "out/2026-12-07/1_reel_spec.json",
+  "prep": "out/2026-12-07/prep_photos.py",
+  "duration_s": 34.1,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 62774 (crc32 of out path); ebur128 integrated -30.0 LUFS",
+  "photos": "8 full-bleed frames, 6 different images: Vaqif at the piano by Eldar Mansurov (CC BY-SA 4.0; hook blur-fill + full-bleed beat 0), house-museum plaque «Caz muğamının banisi», old radio + album, bronze relief + diplomas, his room with the piano (2 crops: room / photo wall) (all Pinkfloyd1990 CC BY-SA 4.0), Aziza at Baku Jazz Festival 2007 (Adil BSU, PD, blur fill). Not used: house facade (Gulustan — unsure it is his house), aziza_1999 (photo of a framed private photo), vagif_18 (no credit recorded) → Gulustan removed from caption credit.",
+  "notes": "7 beats (5 beats + twist + payoff), pills per beat; 🎹 removed from on-screen payoff (font can't draw emoji); death beat without emoji. Phone check of 10 frames: AZ letters OK, hook readable on dark band, text in safe zone, CTA last. No voice, no Banu.",
+  "hook": "1978, MONAKO: BAKILI VAQİF MUSTAFAZADƏ DÜNYA CAZ MÜSABİQƏSİNDƏ BİRİNCİ OLDU (frame 0)"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "İdman / Futbol (Avro-2028 seçmə qrupu) — big named event with Azerbaijan inside",
+  "picked_at": "09:11–09:45 Baku 7 Dec (1st trend check)",
+  "rule_note": "Mon 7 Dec. Last night (6 Dec, 21:00 Baku, ICC Belfast) the EURO 2028 qualifying draw put Azerbaijan in GROUP I with Türkiye, Slovakia, San Marino and the LOSER of the Nations League quarter-final Belgium–Germany (March 2027). Top AZ headline of the morning on apa.az, trend.az, 1news.az; Türkiye in the group = brother-nation derby, Germany/Belgium = a giant coming to Baku. FRESHNESS ~12 h. Follows yesterday's preview reel (the result it promised). Sport quota week 7–13 Dec: this is the 1st. FOOTBALL → TikTok swap (NEVER LOCK A TOPIC): TikTok 18:30 gets facts[1] Yesenin (animated backup) or a non-football runner-up; IG + YouTube get the group reel.",
+  "tiebreak": false,
+  "tiktok_swap": true,
+  "format_log": "trend",
+  "source_scan": "WebSearch AZ+EN: 'Avro-2028 püşk Azərbaycan', 'Euro 2028 qualifying draw groups Azerbaijan', 'Azerbaijan news December 6 2026', AZ athletes Dec 2026; fetched en.apa.az 540542, 1news.az 20261206221010155, trend.az 4254556 (+ 4254525 judo), uefa.com/euro2028/draws (no group list yet), Wikipedia EURO 2028 qualifying (schedule only), dfb.de Germany–Belgium NL QF. 6–7 Dec AZ items: EURO 2028 group (picked); Zelim Tckaev silver −81 kg Tokyo Grand Slam (lost final to Yuhei Ono); judo U20 team champs; President congratulates Finland (routine); MoD weekly review (military → skip). Nothing bigger.",
+  "subject": "UEFA EURO 2028 qualifying draw, Sun 6 Dec 2026, Belfast. Azerbaijan (Pot 5, head coach Aykhan Abbasov / Ayxan Abbasov) drawn in GROUP I (five teams): Türkiye (Pot 2), Slovakia, San Marino, and the LOSER of the UEFA Nations League quarter-final Belgium v Germany (two legs, 25–30 Mar 2027; Germany away first, home second — dfb.de). Five-team group = 4 opponents, 8 matches. Group winners + 8 best runners-up qualify directly; qualifiers start 26 Mar 2027 and end Nov 2027; finals 9 Jun–9 Jul 2028 in England, Scotland, Wales, Ireland (24 teams). (apa.az, 1news.az, trend.az). History: 12 Oct 2010, EURO 2012 qualifier, Baku (Tofiq Bəhramov stadium): Azerbaijan 1–0 Türkiye, goal Rəşad F. Sadıqov (captain); Türkiye coach Guus Hiddink (UEFA.com 1516026; Fox Sports). Minute differs (35' vs 38') → don't say the minute.",
+  "context_check": "(1) Germany OR Belgium — not decided until the NL quarter-final in late March 2027; say 'Belçika–Almaniya qarşılaşmasının məğlubu' / 'ya Almaniya, ya Belçika', never one of them as certain. (2) No odds/betting (TikTok warning). (3) 2010 win: do NOT call it the 'first ever' or 'only' win over Türkiye (unverified); say '2010-cu ildə Bakıda Azərbaycan Türkiyəni 1:0 məğlub etmişdi'. (4) Pot 5 is a ranking fact — no 'weakest' wording; no Armenia, no travel/prohibited-pair talk. (5) Türkiye wording: 'qardaş Türkiyə' is fine as a common phrase but no praise words of our own beyond that. (6) Don't invent fixture dates — only '26 mart 2027-də start'.",
+  "hook_options": [
+   "1 QRUP, 2 QARDAŞ: AZƏRBAYCAN AVRO-2028 SEÇMƏSİNDƏ TÜRKİYƏ İLƏ ÜZ-ÜZƏ",
+   "4 RƏQİB, 8 OYUN: AZƏRBAYCANIN AVRO-2028 QRUPU BƏLLİ OLDU",
+   "ALMANİYA, YOXSA BELÇİKA? AZƏRBAYCANIN 4-CÜ RƏQİBİ MARTDA BƏLLİ OLACAQ",
+   "16 İL ƏVVƏL 1:0 — AZƏRBAYCAN YENİDƏN TÜRKİYƏ İLƏ BİR QRUPDA",
+   "TÜRKİYƏ + ALMANİYA/BELÇİKA: AVRO-2028-DƏ BAKIYA KİMLƏR GƏLİR?"
+  ],
+  "reel_hook": "1 QRUP, 2 QARDAŞ: AZƏRBAYCAN AVRO-2028 SEÇMƏSİNDƏ TÜRKİYƏ İLƏ ÜZ-ÜZƏ",
+  "hook_pick_reason": "Number-first + emotion (qardaş derby) + the names on frame 0 (ALWAYS NAME IT). The open 'Germany or Belgium?' is the middle hook that keeps people watching; 2010 1:0 is the payoff.",
+  "reel_beats": [
+   "Dünən axşam Belfastda Avro-2028 seçmə mərhələsinin püşkü atıldı. Azərbaycan I qrupuna düşdü.",
+   "Rəqiblərimiz: Türkiyə, Slovakiya və San-Marino.",
+   "Dördüncü rəqib hələ bəlli deyil: ya Almaniya, ya Belçika. Martda Millətlər Liqasında aralarında oynayacaqlar — uduzan bizim qrupa gəlir.",
+   "Qrupda 5 komanda, bizim üçün 8 oyun. Seçmə 26 mart 2027-də başlayır, final turniri 2028-in yayında İngiltərə, Şotlandiya, Uels və İrlandiyada."
+  ],
+  "twist": "Türkiyə ilə bu, ilk görüş olmayacaq: 12 oktyabr 2010-cu ildə Bakıda Azərbaycan Hiddinkin Türkiyəsini 1:0 məğlub etmişdi — qolu kapitan Rəşad Sadıqov vurmuşdu.",
+  "payoff": "İndi sual: Bakıya Almaniya gəlsin, yoxsa Belçika? Şərhdə yaz 👇",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Bir qrup, iki qardaş! Avro-2028 seçməsində Azərbaycan Türkiyə ilə üz-üzə gələcək. Dünən Belfastda püşk atıldı: I qrupunda Türkiyə, Slovakiya, San-Marino... və dördüncü rəqib hələ bəlli deyil — ya Almaniya, ya Belçika. Beş komanda, səkkiz oyun, start iyirmi altı mart iki min iyirmi yeddidə. Bəs Türkiyə? İki min onuncu ildə Bakıda onları bir-sıfır udmuşduq. Sən kimi istəyirsən — Almaniya, yoxsa Belçika? Bəyən və izlə!",
+  "caption": "Avro-2028: Azərbaycan Türkiyə ilə eyni qrupda ⚽🇦🇿🇹🇷\n\nDünən Belfastda atılan püşkə görə Azərbaycan Avro-2028 seçmə mərhələsinin I qrupunda Türkiyə, Slovakiya, San-Marino və Belçika–Almaniya qarşılaşmasının məğlubu ilə mübarizə aparacaq. Bu 5 komandalı qrupda millimizi 8 oyun gözləyir; seçmə 26 mart 2027-də başlayır. Qrup qalibləri və ən yaxşı 8 ikinci komanda birbaşa finala yüksəlir. Yeri gəlmişkən, 2010-cu ildə Bakıda Azərbaycan Türkiyəni 1:0 hesabı ilə məğlub etmişdi.\n\n📩 Futbolsevər dostuna göndər — Almaniya, yoxsa Belçika? 👇\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <credits>\n\n#bilirdinizmi #avro2028 #azərbaycanmillisi #türkiyə #futbol",
+  "first_comment": "Bakıya kim gəlsin: Almaniya, yoxsa Belçika? 🇩🇪🇧🇪",
+  "visual_ideas": [
+   "Frame 0: two flag chips 🇦🇿 + 🇹🇷 slam together into one group card 'I QRUPU', big '1 QRUP · 2 QARDAŞ'.",
+   "Group card fills slot by slot with flag chips: Türkiyə, Slovakiya, San-Marino; slot 4 flickers between 🇩🇪 and 🇧🇪 with a '?' and 'MART 2027'.",
+   "Counter strip: '5 KOMANDA · 8 OYUN' ticking up; date chip 26.03.2027.",
+   "Map of Europe: lines fly from Bakı to Ankara/İstanbul, Bratislava, San-Marino, Berlin/Brüssel (both dashed).",
+   "Flashback (sepia): scoreboard 'AZƏRBAYCAN 1 : 0 TÜRKİYƏ · 12.10.2010 · BAKI' — real photo of Rəşad F. Sadıqov or Tofiq Bəhramov stadium if a licensable one exists (Commons), else the scoreboard alone.",
+   "Ending: split screen 🇩🇪 vs 🇧🇪 with 'SƏN KİMİ İSTƏYİRSƏN? 👇' + CTA card @bilirdinizmi_az İZLƏ.",
+   "PHOTO STORY options (Commons): Baku Olympic Stadium, Tofiq Bəhramov stadium, Belfast ICC/Belfast skyline, Aykhan Abbasov (if licensable), Türkiye fans in Baku EURO 2020 (Press Service of the President, CC BY 4.0) — 6–10 photos, full-bleed."
+  ],
+  "sources": [
+   "https://en.apa.az/football/euro-2028-qualifying-draw-held-azerbaijan-to-face-turkiye-540542",
+   "https://1news.az/en/news/20261206221010155-Euro-2028-Azerbaijan-s-national-team-opponents-in-the-qualifying-tournament-have-been-determined",
+   "https://www.trend.az/azerbaijan/4254556.html",
+   "https://www.dfb.de/news/germany-to-face-neighbours-belgium-in-nations-league-quarter-finals",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying",
+   "https://www.uefa.com/european-qualifiers/news/newsid=1516026.html",
+   "https://www.foxsports.com/stories/soccer/azerbaijan-upsets-turkey-in-qualifying"
+  ],
+  "runner_ups": [
+   {
+    "story": "TikTok football swap / if 15:23 drops football: facts[1] of today = Yesenin «Persian Motifs» (animated backup, verified).",
+    "urls": []
+   },
+   {
+    "story": "Zelim Tckaev (AZ) silver −81 kg at the Tokyo Judo Grand Slam (lost final to Yuhei Ono, JPN), 6 Dec. Sport, small — only if nothing better; non-football so TikTok-eligible.",
+    "urls": [
+     "https://www.trend.az/azerbaijan/4254525.html"
+    ]
+   },
+   {
+    "story": "15:23 must re-check AZ feeds for anything new on 7 Dec (culture/science/records, positive state news) that beats the group story for TikTok.",
+    "urls": []
+   }
+  ],
+  "status": "picked"
+ },
+ "reel_1830": {
+  "topic": "Avro-2028 seçmə püşkü (6 dek, Belfast): Azərbaycan I qrupunda — Türkiyə, Slovakiya, San-Marino + Belçika–Almaniya (Millətlər Liqası 1/4 final, mart 2027) qarşılaşmasının məğlubu. 5 komanda, 8 oyun, start 26 mart 2027. Flashback: 12 okt 2010, Bakı, Azərbaycan 1:0 Türkiyə (Rəşad F. Sadıqov).",
+  "format": "trend",
+  "picked_at": "14:49–15:00 Baku 7 Dec (2nd trend check, 14:47 voice task). No TOPIC OVERRIDE for 7 Dec; 3 NEW FORMATS test ended 2 Dec (Mon data day no longer forced). Re-scan (azertag, report.az, EN Euro 2028 search): nothing bigger since 09:10 → morning pick kept. Sport quota 7–13 Dec: 1st. Football → TikTok swap stays as planned in trend (facts[1] Yesenin or runner-up).",
+  "tiebreak": false,
+  "tiktok_swap": true,
+  "sources": [
+   "https://en.apa.az/football/euro-2028-qualifying-draw-held-azerbaijan-to-face-turkiye-540542",
+   "https://1news.az/en/news/20261206221010155-Euro-2028-Azerbaijan-s-national-team-opponents-in-the-qualifying-tournament-have-been-determined",
+   "https://www.trend.az/azerbaijan/4254556.html",
+   "https://www.dfb.de/news/germany-to-face-neighbours-belgium-in-nations-league-quarter-finals",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying",
+   "https://www.uefa.com/european-qualifiers/news/newsid=1516026.html",
+   "https://www.foxsports.com/stories/soccer/azerbaijan-upsets-turkey-in-qualifying"
+  ],
+  "fact_check": "Group I line-up + Belgium/Germany loser: apa.az + 1news.az + trend.az (09:10, 3 sources); Belgium–Germany NL QF March 2027: dfb.de + Wikipedia; 2010 1:0 in Baku: UEFA.com 1516026 + Fox Sports.",
+  "context_check": "(1) Germany OR Belgium — not decided until the NL quarter-final in late March 2027; say 'Belçika–Almaniya qarşılaşmasının məğlubu' / 'ya Almaniya, ya Belçika', never one of them as certain. (2) No odds/betting (TikTok warning). (3) 2010 win: do NOT call it the 'first ever' or 'only' win over Türkiye (unverified); say '2010-cu ildə Bakıda Azərbaycan Türkiyəni 1:0 məğlub etmişdi'. (4) Pot 5 is a ranking fact — no 'weakest' wording; no Armenia, no travel/prohibited-pair talk. (5) Türkiye wording: 'qardaş Türkiyə' is fine as a common phrase but no praise words of our own beyond that. (6) Don't invent fixture dates — only '26 mart 2027-də start'. Voice says only 'ya Almaniya, ya Belçika' (not certain), 2010 win not called first/only, no minute, no odds.",
+  "hooks": [
+   "Bir qrup, iki qardaş!",
+   "Dörd rəqib, səkkiz oyun: Azərbaycanın Avro-2028 qrupu bəlli oldu!",
+   "Almaniya, yoxsa Belçika? Dördüncü rəqib martda bəlli olacaq!",
+   "On altı il əvvəl bir-sıfır: Azərbaycan yenə Türkiyə ilə bir qrupda!",
+   "Avropanın ən güclülərindən biri Bakıya gəlir: Almaniya, yoxsa Belçika?"
+  ],
+  "hook_pick": "Bir qrup, iki qardaş! — number + emotion (brother-nation derby), same as the frame-0 card '1 QRUP · 2 QARDAŞ' from the 09:10 plan; Avro-2028 + Türkiyə named in sentence 2 (ALWAYS NAME IT); Germany/Belgium = middle hook, 2010 1:0 = payoff.",
+  "voice_text": "Bir qrup, iki qardaş! Avro iki min iyirmi səkkizin seçməsində Azərbaycan Türkiyə ilə bir qrupa düşdü. Qrupda Slovakiya və San-Marino da var. Dördüncü rəqib hələ bəlli deyil. Ya Almaniya gələcək, ya Belçika. İki min onuncu ildə Azərbaycan Bakıda Türkiyəni bir-sıfır udmuşdu. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 49,
+  "language_check": "Section L: 7 short sentences (≤ 11 words), 'X ilə bir qrupa düşdü', 'bəlli deyil', 'ya … ya', 'Türkiyəni … udmuşdu' (everyday spoken); numbers written out (iki min iyirmi səkkiz, iki min onuncu, bir-sıfır); no Turkish/Russian forms; ı/i, ə/e checked. Calm, short sentences per VIEWER FEEDBACK 2026-11-24.",
+  "subtitle_text": [
+   "1 qrup, 2 qardaş!",
+   "Avro-2028 seçməsində Azərbaycan",
+   "Türkiyə ilə bir qrupa düşdü.",
+   "Qrupda Slovakiya",
+   "və San-Marino da var.",
+   "4-cü rəqib hələ bəlli deyil.",
+   "Ya Almaniya gələcək,",
+   "ya Belçika.",
+   "2010-cu ildə Azərbaycan Bakıda",
+   "Türkiyəni 1:0 udmuşdu.",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "subtitle_note": "No voice → subtitle bar carries the text (digits for reading), 12 chunks of 2–5 words; keep ≥ 0.40 s/word.",
+  "voice": "none",
+  "arif_mp3": null,
+  "words_json": null,
+  "arif_credits": {
+   "attempt": "14:50 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 318 characters → cannot be generated. generate_speech NOT called (would fail on quota and still count as an attempt).",
+   "resets": "13 Dec 2026 08:56 Baku"
+  },
+  "voice_note": "Free ElevenLabs credits used up (since 2 Dec) → 18:30 reel with subtitle captions only, never Banu. Drop 'Səs: elevenlabs.io' from the caption. Gartal was already told once on 2 Dec → no new message.",
+  "first_comment": "Bakıya kim gəlsin: Almaniya, yoxsa Belçika? 🇩🇪🇧🇪",
+  "youtube_title": "Avro-2028: Azərbaycan Türkiyə ilə eyni qrupda — 4-cü rəqib Almaniya, yoxsa Belçika? #shorts",
+  "send_line": "📩 Futbolsevər dostuna göndər — Almaniya, yoxsa Belçika? 👇",
+  "status": "scheduled 18:30 Baku on IG (REEL, AI label) + TikTok (isAigc) + YouTube Short (AI, custom thumb) — built 15:25–16:02",
+  "caption": "Avro-2028 seçməsi: Azərbaycan Türkiyə ilə eyni qrupda — 1 qrup, 2 qardaş 🇦🇿🇹🇷\n\nBelfastda atılan püşkdə Azərbaycan millisi I qrupa düşdü: Türkiyə, Slovakiya, San-Marino və Belçika – Almaniya oyununun məğlubu. Dördüncü rəqib Millətlər Liqasının 1/4 finalından sonra, 2027-ci ilin martında bəlli olacaq. 5 komanda, hər komandaya 8 oyun; seçmə 26 mart 2027-də başlayır. Xatırladaq: 2010-cu ildə Bakıda Azərbaycan Türkiyəni 1:0 udmuşdu.\n\n📩 Futbolsevər dostuna göndər — Almaniya, yoxsa Belçika? 👇\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: APA, 1news.az, Trend.az, UEFA.com, DFB\nFoto (Wikimedia Commons): Eminn (CC BY-SA 3.0 / 4.0); LawEnthusiast — Arda Güler, Zajano, Lukas Raich, Ilgar Jafarov, Bryan Berlin — Jamal Musiala, Kevin De Bruyne (CC BY-SA 4.0)\n\n#bilirdinizmi #avro2028 #azərbaycanmillisi #türkiyə #futbol",
+  "caption_youtube": "Avro-2028 seçməsi: Azərbaycan Türkiyə ilə eyni qrupda — 1 qrup, 2 qardaş 🇦🇿🇹🇷\n\nBelfastda atılan püşkdə Azərbaycan millisi I qrupa düşdü: Türkiyə, Slovakiya, San-Marino və Belçika – Almaniya oyununun məğlubu. Dördüncü rəqib Millətlər Liqasının 1/4 finalından sonra, 2027-ci ilin martında bəlli olacaq. 5 komanda, hər komandaya 8 oyun; seçmə 26 mart 2027-də başlayır. Xatırladaq: 2010-cu ildə Bakıda Azərbaycan Türkiyəni 1:0 udmuşdu.\n\n📩 Futbolsevər dostuna göndər — Almaniya, yoxsa Belçika? 👇\n\n👉 Bəyən və abunə ol — hər gün bilmədiyin bir fakt!\n\nMənbə: APA, 1news.az, Trend.az, UEFA.com, DFB\nFoto (Wikimedia Commons): Eminn (CC BY-SA 3.0 / 4.0); LawEnthusiast — Arda Güler, Zajano, Lukas Raich, Ilgar Jafarov, Bryan Berlin — Jamal Musiala, Kevin De Bruyne (CC BY-SA 4.0)\n\n#bilirdinizmi #avro2028 #azərbaycanmillisi #türkiyə #futbol",
+  "caption_tiktok": "Avro-2028 seçməsi: Azərbaycan Türkiyə ilə eyni qrupda — 1 qrup, 2 qardaş 🇦🇿🇹🇷\n\nBelfastda atılan püşkdə Azərbaycan millisi I qrupa düşdü: Türkiyə, Slovakiya, San-Marino və Belçika – Almaniya oyununun məğlubu. Dördüncü rəqib Millətlər Liqasının 1/4 finalından sonra, 2027-ci ilin martında bəlli olacaq. 5 komanda, hər komandaya 8 oyun; seçmə 26 mart 2027-də başlayır. Xatırladaq: 2010-cu ildə Bakıda Azərbaycan Türkiyəni 1:0 udmuşdu.\n\n📩 Futbolsevər dostuna göndər — Almaniya, yoxsa Belçika? 👇\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: APA, 1news.az, Trend.az, UEFA.com, DFB\nFoto (Wikimedia Commons): Eminn (CC BY-SA 3.0 / 4.0); LawEnthusiast — Arda Güler, Zajano, Lukas Raich, Ilgar Jafarov, Bryan Berlin — Jamal Musiala, Kevin De Bruyne (CC BY-SA 4.0)\n\n#bilirdinizmi #avro2028 #azərbaycanmillisi #türkiyə #futbol",
+  "tiktok_title": "Avro-2028: Azərbaycan Türkiyə ilə eyni qrupda",
+  "built": {
+   "source": "reels/2026-12-07_1830/",
+   "fps": 60,
+   "duration_s": 26.0,
+   "size_mb": 10.0,
+   "crf": 22,
+   "lufs": -14.6,
+   "sfx_db": -9,
+   "music": "none",
+   "voice": "none (ElevenLabs free credits used up, reset 13 Dec) — fixed subtitle bar carries the 49 words",
+   "look": "FULL-SCREEN photo story, 11 different photos: hook card AVRO-2028 SEÇMƏSİ · 1 QRUP 2 QARDAŞ with code-drawn AZ+TR flags on frame 0; I QRUPU progress counter (AZE→TÜR→SVK→SMR→?→GER/BEL); labels TÜRKİYƏ (Arda Güler), SLOVAKİYA, SAN-MARİNO, 4-CÜ RƏQİB ? card (Belçika – Almaniya oyununun məğlubu · mart 2027), ALMANİYA? (Musiala), BELÇİKA? (De Bruyne); sepia flashback 12 OKTYABR 2010 → 1:0 scoreboard; calendar DEKABR→MART 2027; end card BƏYƏN + İZLƏ + Futbolsevər dostuna göndər",
+   "critique": "3 rounds (reels/2026-12-06_1830/docs/critique.md → reels/2026-12-07_1830/docs/critique.md); final frames pulled from the encoded mp4 and checked",
+   "photos": [
+    "Azerbaijan nationall football team.JPG — Eminn (CC BY-SA 3.0) Wikimedia Commons",
+    "Baku Olympic Stadium panorama 1.JPG — Eminn (CC BY-SA 4.0) Wikimedia Commons",
+    "Arda Güler 2025.jpg — LawEnthusiast (CC BY-SA 4.0) Wikimedia Commons",
+    "Slovakia v Russia (2016-06-15) 1.jpg — Zajano (CC BY-SA 4.0) Wikimedia Commons",
+    "Stadio Olimpico di Serravalle (inside).jpg — Lukas Raich (CC BY-SA 4.0) Wikimedia Commons",
+    "Azerbaijan vs Germany football match.jpg — Ilgar Jafarov (CC BY-SA 4.0) Wikimedia Commons",
+    "Jamal Musiala Ecuador v Germany 25 June 2026-174.jpg — Bryan Berlin (CC BY-SA 4.0) Wikimedia Commons",
+    "Kevin De Bruyne USMNT v Belgium Mar 28 2026-29.jpg — Bryan Berlin (CC BY-SA 4.0) Wikimedia Commons",
+    "Qarabağ - Simurq match in Tofiq Bahramov Stadium.JPG — Eminn (CC BY-SA 4.0) Wikimedia Commons",
+    "Azerbaijan Nationall Football Team 2.JPG — Eminn (CC BY-SA 3.0) Wikimedia Commons",
+    "Baku Olympic Stadium.JPG — Eminn (CC BY-SA 4.0) Wikimedia Commons"
+   ]
+  },
+  "agency_photos": [],
+  "tiktok_swap_note": "NOT applied (same as 6 Dec): no Arif voice for a 2nd animated reel; TikTok gets the same Avro-2028 reel per the 18:30 task prompt (\"same video\").",
+  "metricool": {
+   "instagram": 457618685,
+   "tiktok": 457618731,
+   "youtube": 457618770
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-07_1830_avro2028_qrup.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-07_1830_avro2028_qrup_thumb.jpg"
+ }
 }

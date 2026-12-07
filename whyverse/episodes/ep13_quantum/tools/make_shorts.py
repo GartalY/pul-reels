@@ -10,7 +10,7 @@ os.makedirs(OUT, exist_ok=True)
 s = open(TLF).read(); TL = json.loads(s[s.index('=') + 1:s.index(';if(')]); LINES = {l['id']: l for l in TL['lines']}
 
 SHORTS = [
-    ('ep12_s1_13_grandchildren', 'c1_4', 'c1_6', ['100 ADULTS,', 'ONLY 13', 'GRANDCHILDREN']),
+    ('ep13_s1_40_quadrillion', 'c1_4', 'c1_5', ['UNBREAKABLE FOR', '40 QUADRILLION', 'YEARS?']),
 ]
 
 def ass_for(t0, t1, path):
@@ -19,8 +19,8 @@ def ass_for(t0, t1, path):
     import re
     words = [w for l in TL['lines'] for w in l['words'] if w['t'] >= t0 - 0.05 and w['t'] < t1 - 1.45]
     # captions read better with digits: merge spelled-out numbers into one token (keeps the first word's start, the last word's end)
-    NUM = [('nineteen-sixties,', '1960s,'), ('twenty twenty-four,', '2024,'), ('twenty twenty-three,', '2023,'), ('two point two five.', '2.25.'), ('two point one', '2.1'),
-           ('zero point seven two,', '0.72,'), ('a hundred adults', '100 adults'), ('thirty-six children,', '36 children,'), ('thirteen grandchildren.', '13 grandchildren.'), ('five children.', '5 children.')]
+    NUM = [('a hundred dollars', '$100'), ('a hundred and twenty-nine digit', '129-digit'), ('forty quadrillion years.', '40 quadrillion years.'),
+           ('seventeen.', '17 years.'), ('nineteen ninety-four,', '1994,'), ('six hundred volunteers', '600 volunteers'), ('sixteen hundred computers,', '1,600 computers,')]
     i = 0; out = []
     while i < len(words):
         hit = None

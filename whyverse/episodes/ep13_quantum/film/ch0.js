@@ -29,7 +29,7 @@
       P.trace(ctx, pts, P.oc((t - 0.2) / 1.6), C.sky, 6); const dk = P.oc((t - ev.c0_tenth) / 0.5); if (dk > 0) P.trace(ctx, [pts[30], [1735, 470], [1742, 650]], dk, C.red, 8);
       if (dk > 0.9) { P.circ(ctx, 1742, 650, 10 + Math.sin(t * 8) * 2, C.red); }
       ctx.restore(); }
-    P.chip(ctx, 'THU 3 DEC 2026', 1180, 200, t, Math.min(ev.c0_thu, 0.4), { size: 30, color: C.gold, fg: C.ink });
+    P.chip(ctx, '3 DECEMBER 2026', 1180, 200, t, Math.min(ev.c0_thu, 0.4), { size: 30, color: C.gold, fg: C.ink });
     P.chip(ctx, 'MORE THAN 1/10 GONE', 1420, 560, t, ev.c0_tenth + 0.2, { size: 36, color: C.red, fg: C.wht, sub: 'IN A SINGLE DAY' });
     P.slab(ctx, 'LOWEST IN 2+ YEARS', 1400, 820, t, ev.c0_lowest, { size: 64, color: C.acc, t1: ev.c0_comp - 0.1 });
     // the reason: a machine that doesn't exist yet

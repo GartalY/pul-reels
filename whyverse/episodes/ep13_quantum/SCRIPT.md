@@ -6,7 +6,7 @@ Built per EVRIM AĞACI LESSONS: opens inside a concrete scene + paradox (Bitcoin
 
 ## Cold open
 
-- `c0_1` On Thursday, Bitcoin lost more than a tenth of its value in a single day. Its lowest price in over two years. And the reason was a computer that doesn't exist yet.
+- `c0_1` On the third of December, Bitcoin lost more than a tenth of its value in a single day. Its lowest price in over two years. And the reason was a computer that doesn't exist yet.
 - `c0_2` The night before, America's National Security Agency told the people who run its most sensitive systems to switch to new encryption, immediately. And eight tech giants, from Apple to Google to Microsoft, publicly backed the switch.
 - `c0_3` Nothing had been hacked. Officials even said there is no immediate, widespread threat. So why is the whole internet suddenly rushing to change its locks?
 - `c0_4` Because almost everything you do online, your bank, your messages, your passwords, is protected by a lock made of math. And one day, a quantum computer could pick it.

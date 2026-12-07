@@ -67,7 +67,7 @@
     const sk = P.pop(t, ev.c7_sub, 0.4); if (sk > 0) P.at(ctx, 1160, 470, sk, 0.03, () => { const done = t > ev.c7_sub + 0.6; P.blockRect(ctx, -250, -60, 500, 120, done ? C.steel : C.acc, 14, 18); P.T(ctx, done ? 'SUBSCRIBED ✓' : 'SUBSCRIBE', 0, 18, { size: 50, color: C.wht }); });
     P.chip(ctx, 'Instagram  @whyverse___', 640, 650, t, ev.c7_ig, { size: 40, color: C.pink, fg: C.ink }); P.chip(ctx, 'TikTok  @Whyverse', 1220, 650, t, ev.c7_tt, { size: 40, color: C.sky, fg: C.ink });
     const ek = P.fin(t, ev.c7_send, 0.5); if (ek > 0) { ctx.save(); ctx.globalAlpha *= ek; P.rect(ctx, 250, 790, 70, 48, 6, C.wht); ctx.strokeStyle = C.ink; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(256, 796); ctx.lineTo(285, 818); ctx.lineTo(314, 796); ctx.stroke();
-      P.big(ctx, 'Send this to the friend who keeps telling you to buy Bitcoin', 345, 828, { size: 36, align: 'left', weight: 700, color: C.wht }); ctx.restore(); }
-    Ch.kip(ctx, { x: 1760, y: 1040, s: 0.55, t, gesture: t > ev.c7_send ? 'wave' : 'cheer', mouth: P.talk(t), k: P.fin(t, ev.c7_s5 + 0.3, 0.4), dir: -1, eyes: 'happy' });
+      P.big(ctx, 'Send this to the friend who uses the same password everywhere', 345, 828, { size: 36, align: 'left', weight: 700, color: C.wht }); ctx.restore(); }
+    Ch.kip(ctx, { x: 1720, y: 1050, s: 0.85, t, gesture: t > ev.c7_send ? 'wave' : 'cheer', mouth: P.talk(t), k: P.fin(t, ev.c7_s5 + 0.3, 0.4), dir: -1, eyes: 'happy' });
   }, { in: { type: 'iris', dur: 0.8 } });
 })();

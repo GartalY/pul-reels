@@ -1,20 +1,22 @@
-// Ep12 thumbnail (1920x1080 → 1280x720): paper cutout cover — "FEWER BABIES / EVERYWHERE?" slabs, a crowd of paper dolls (8.2 BILLION)
-// against one lonely baby in a cradle, Stella the stork carrying a bundle, "0.72" tag, WHYVERSE. Run: tools/thumb.sh
+// Ep13 thumbnail (1920x1080 → 1280x720): isometric night — a giant gold padlock cracking open under violet quantum light,
+// the quantum "chandelier" fridge glowing behind it, Kip the key worried, "QUANTUM vs THE INTERNET?" slabs. Run: tools/thumb.sh
 (function () {
   const { U, G, Ch, P } = globalThis; const C = P.C;
   G.setStyle('flat', { amp: 0, textBoil: 0, post: { paper: 0, grain: 0, vignette: 0 } });
   Studio.film({
     async init() { await Studio.loadFont('PatrickHand', 'fonts/PatrickHand-Regular.ttf', '400'); },
     draw(ctx) {
-      const t = 3; P.bgCut(ctx, t, { scheme: 'mus' });
-      for (let i = 0; i < 30; i++) { const r = Math.floor(i / 10), c = i % 10; P.doll(ctx, 90 + c * 74 + (r % 2) * 30, 900 + r * 80, 0.5, t, { kind: ['adult', 'woman', 'elder', 'adult'][i % 4], seed: i + 30 }); }
-      P.slab(ctx, '8.2 BILLION PEOPLE', 470, 690, t, -5, { size: 56, color: C.teal, rot: -0.02 });
-      P.slab(ctx, 'FEWER BABIES', 620, 200, t, -5, { size: 150, color: C.acc, rot: -0.03 });
-      P.slab(ctx, 'EVERYWHERE?', 600, 410, t, -5, { size: 130, color: C.ink, rot: 0.02 });
-      P.cradle(ctx, 1430, 1050, 1.3, { k: 1, t }); P.baby(ctx, 1430, 930, 1.1, t, { seed: 1 });
-      Ch.stork(ctx, { x: 1560, y: 820, s: 0.85, t: 1.2, gesture: 'point', bundle: false, mouth: 0.6, eyes: 'wide', dir: -1 });
-      P.ptag(ctx, '0.72', 1660, 170, t, -5, { size: 100, color: C.wht, fg: C.acc, sub: 'SOUTH KOREA', rot: 0.06, fam: 'Bungee' });
-      P.paperPost(ctx, 1);
+      const t = 3; P.bgIso(ctx, t, { scheme: 'night' });
+      P.glow(ctx, 1380, 520, 700, C.violet, 0.9);
+      P.fridge(ctx, 1560, 330, 1.25, t, { k: 1, frost: 0.4, chip: true });
+      P.glow(ctx, 1260, 640, 380, C.gold, 0.7);
+      P.lock(ctx, 1240, 640, 1.55, t, { color: C.gold, k: 1, crack: 1, open: 0.35, label: 'RSA', lsize: 76, glow: 0.6 });
+      Ch.kip(ctx, { x: 1700, y: 1040, s: 1.0, t: 1.3, gesture: 'worry', mouth: 0.7, eyes: 'wide', dir: -1 });
+      P.slab(ctx, 'QUANTUM', 470, 200, t, -5, { size: 140, color: C.violet, rot: -0.03 });
+      P.slab(ctx, 'vs THE', 380, 410, t, -5, { size: 110, color: C.wht, fg: C.ink, rot: 0.02 });
+      P.slab(ctx, 'INTERNET?', 520, 610, t, -5, { size: 150, color: C.acc, rot: -0.02 });
+      P.chip(ctx, 'NEEDED: UNDER 1 MILLION QUBITS', 520, 860, t, -5, { size: 44, color: C.gold, fg: C.ink });
+      P.isoPost(ctx);
     },
     post: { paper: 0, vignette: 0, grain: 0 }, fadeOut: 0,
   });

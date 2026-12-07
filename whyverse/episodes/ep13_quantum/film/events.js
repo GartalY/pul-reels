@@ -7,7 +7,7 @@
     const Q = (id, w, n = 0) => Wt(id, w, n); // a silent word time (picture only)
     // ===== c0 cold open =====
     ev.c0_s1 = 0; hit(0.15, 'swell', 0.35);
-    ev.c0_thu = H('c0_1', 'thursday', 'flip', 0.5); ev.c0_btc = H('c0_1', 'bitcoin', 'coin', 0.6); ev.c0_tenth = H('c0_1', 'tenth', 'drop', 0.55); ev.c0_day = H('c0_1', 'single', 'tick', 0.45);
+    ev.c0_thu = H('c0_1', 'december', 'flip', 0.5); ev.c0_btc = H('c0_1', 'bitcoin', 'coin', 0.6); ev.c0_tenth = H('c0_1', 'tenth', 'drop', 0.55); ev.c0_day = H('c0_1', 'single', 'tick', 0.45);
     ev.c0_lowest = H('c0_1', 'lowest', 'stamp', 0.6); ev.c0_reason = H('c0_1', 'reason', 'whoosh', 0.45); ev.c0_comp = H('c0_1', 'computer', 'shimmer', 0.5); ev.c0_exist = H('c0_1', 'exist', 'pop', 0.55);
     ev.c0_s2 = S('c0_2');
     ev.c0_nsa = H('c0_2', 'national', 'alarm', 0.4); ev.c0_systems = H('c0_2', 'sensitive', 'blip', 0.45); ev.c0_imm = H('c0_2', 'immediately', 'stamp', 0.6);

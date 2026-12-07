@@ -1718,3 +1718,5 @@ s1207b_sadygov2.json https://commons.wikimedia.org/w/api.php?action=query&format
 2026-12-07_W_biden.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Biden_greets_Chuck_Schumer_at_White_House%2C_2021_%2851440838298%29.jpg/1920px-Biden_greets_Chuck_Schumer_at_White_House%2C_2021_%2851440838298%29.jpg
 2026-12-07_W_y2026.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Chuck_Schumer_at_Stop_the_SAVE_Act_rally_Washington_DC_2026-03-18_11-22-23_1.jpg/1920px-Chuck_Schumer_at_Stop_the_SAVE_Act_rally_Washington_DC_2026-03-18_11-22-23_1.jpg
 2026-12-07_W_brooklyn.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Aerial_view_of_Brooklyn_%26_Lower_Manhattan_01_%289454037081%29.jpg/1920px-Aerial_view_of_Brooklyn_%26_Lower_Manhattan_01_%289454037081%29.jpg
+2026-12-07_W_burns.jpg https://upload.wikimedia.org/wikipedia/commons/8/82/Ambassador_Nicholas_Burns_and_Majority_Leader_Chuck_Schumer_meeting_in_DC.jpg
+2026-12-07_W_presser.jpg https://upload.wikimedia.org/wikipedia/commons/f/f4/042821_Schumer_Markey_Heinrich_King_MethaneCRAPresser_46_%2851145309184%29_%28cropped%29.png

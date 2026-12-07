@@ -1709,3 +1709,12 @@ s1207b_sadygov2.json https://commons.wikimedia.org/w/api.php?action=query&format
 2026-12-07_W_s_schumer4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Schumer%20congressman%201980s
 2026-12-07_W_s_assembly.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=New%20York%20State%20Assembly%20chamber
 2026-12-07_W_s_brooklyn.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Brooklyn%20skyline%20aerial
+2026-12-07_W_official.jpg https://upload.wikimedia.org/wikipedia/commons/8/8b/Chuck_Schumer_official_photo_%28cropped_2%29.jpg
+2026-12-07_W_assembly.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/New_York_State_Assembly_Chamber.jpg/1920px-New_York_State_Assembly_Chamber.jpg
+2026-12-07_W_timessq.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Chuck_Schumer_in_Times_Square.jpg/1920px-Chuck_Schumer_in_Times_Square.jpg
+2026-12-07_W_c1981.jpg https://upload.wikimedia.org/wikipedia/commons/6/62/Chuck_Schumer%2C_official_97th_Congress_photo.png
+2026-12-07_W_p2002.jpg https://upload.wikimedia.org/wikipedia/commons/d/d6/Charles_Schumer_official_portrait.jpg
+2026-12-07_W_jan2016.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Chuck_Schumer_January_2016.jpg/1920px-Chuck_Schumer_January_2016.jpg
+2026-12-07_W_biden.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Biden_greets_Chuck_Schumer_at_White_House%2C_2021_%2851440838298%29.jpg/1920px-Biden_greets_Chuck_Schumer_at_White_House%2C_2021_%2851440838298%29.jpg
+2026-12-07_W_y2026.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Chuck_Schumer_at_Stop_the_SAVE_Act_rally_Washington_DC_2026-03-18_11-22-23_1.jpg/1920px-Chuck_Schumer_at_Stop_the_SAVE_Act_rally_Washington_DC_2026-03-18_11-22-23_1.jpg
+2026-12-07_W_brooklyn.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Aerial_view_of_Brooklyn_%26_Lower_Manhattan_01_%289454037081%29.jpg/1920px-Aerial_view_of_Brooklyn_%26_Lower_Manhattan_01_%289454037081%29.jpg

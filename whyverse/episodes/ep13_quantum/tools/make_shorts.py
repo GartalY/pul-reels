@@ -19,7 +19,7 @@ def ass_for(t0, t1, path):
     import re
     words = [w for l in TL['lines'] for w in l['words'] if w['t'] >= t0 - 0.05 and w['t'] < t1 - 1.45]
     # captions read better with digits: merge spelled-out numbers into one token (keeps the first word's start, the last word's end)
-    NUM = [('a hundred dollars', '$100'), ('a hundred and twenty-nine digit', '129-digit'), ('forty quadrillion years.', '40 quadrillion years.'),
+    NUM = [('a hundred dollars', '$100'), ('a hundred and twenty-nine digit', 'a 129-digit'), ('forty quadrillion years.', '40 quadrillion years.'),
            ('seventeen.', '17 years.'), ('nineteen ninety-four,', '1994,'), ('six hundred volunteers', '600 volunteers'), ('sixteen hundred computers,', '1,600 computers,')]
     i = 0; out = []
     while i < len(words):

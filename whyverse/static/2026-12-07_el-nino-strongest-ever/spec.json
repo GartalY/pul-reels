@@ -1,0 +1,41 @@
+{
+  "hook": "~4°C",
+  "hook_sub": "Almost 4°C above normal. The strongest El Niño on record",
+  "first_pill": "PACIFIC OCEAN · PEAKING NOW",
+  "beats": [
+    "The UN weather agency says this El Niño is the strongest since 1950 records.",
+    "Pacific water: ~3.8°C above normal in January. Below the surface: over 8°C.",
+    "Before factories: once in ~2,000 years. Now? About once in 300."
+  ],
+  "credit": "Sources: WMO (3 Dec 2026), Univ. of Melbourne study via Euronews (7 Dec) · Photos: Wes Hicks, Daniil Silantev, Bernd Dittrich / Unsplash",
+  "cta": "Send this to your weather-obsessed friend",
+  "seed": 77,
+  "photos": [
+    {
+      "file": "ocean.jpg",
+      "from_beat": 0,
+      "cx": 0.5,
+      "cy": 0.5
+    },
+    {
+      "file": "storm.jpg",
+      "from_beat": 1,
+      "cx": 0.5,
+      "cy": 0.45
+    },
+    {
+      "file": "drought_d.jpg",
+      "from_beat": 2,
+      "cx": 0.5,
+      "cy": 0.5
+    }
+  ],
+  "out_dur": 1.9,
+  "preview_at": [
+    0,
+    2.0,
+    5.5,
+    9.0,
+    12.5
+  ]
+}

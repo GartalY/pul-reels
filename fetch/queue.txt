@@ -1699,3 +1699,7 @@ s1207b_sadygov2.json https://commons.wikimedia.org/w/api.php?action=query&format
 2026-12-07_U_arda.jpg https://upload.wikimedia.org/wikipedia/commons/9/9f/Arda_G%C3%BCler_2025.jpg
 2026-12-07_U_turfans.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/UEFA_EURO_2024_Fan_Zone_Hamburg_Public_Viewing_Niederlande_-_T%C3%BCrkei_01.jpg/1920px-UEFA_EURO_2024_Fan_Zone_Hamburg_Public_Viewing_Niederlande_-_T%C3%BCrkei_01.jpg
 2026-12-07_U_arda2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Arda_G%C3%BCler_Fenerbah%C3%A7e_Formas%C4%B1_%C4%B0le_lig_kupas%C4%B1_ma%C3%A7%C4%B1nda.jpg/1920px-Arda_G%C3%BCler_Fenerbah%C3%A7e_Formas%C4%B1_%C4%B0le_lig_kupas%C4%B1_ma%C3%A7%C4%B1nda.jpg
+2026-12-07_V_arda.jpg https://upload.wikimedia.org/wikipedia/commons/9/9f/Arda_G%C3%BCler_2025.jpg
+2026-12-07_V_turfans.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/UEFA_EURO_2024_Fan_Zone_Hamburg_Public_Viewing_Niederlande_-_T%C3%BCrkei_01.jpg/1920px-UEFA_EURO_2024_Fan_Zone_Hamburg_Public_Viewing_Niederlande_-_T%C3%BCrkei_01.jpg
+2026-12-07_V_arda2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Arda_G%C3%BCler_Fenerbah%C3%A7e_Formas%C4%B1_%C4%B0le_lig_kupas%C4%B1_ma%C3%A7%C4%B1nda.jpg/1920px-Arda_G%C3%BCler_Fenerbah%C3%A7e_Formas%C4%B1_%C4%B0le_lig_kupas%C4%B1_ma%C3%A7%C4%B1nda.jpg
+2026-12-07_V_svk0.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Slovakia_v_Russia_%282016-06-15%29_1.jpg/1920px-Slovakia_v_Russia_%282016-06-15%29_1.jpg

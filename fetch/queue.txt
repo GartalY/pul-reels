@@ -1750,3 +1750,16 @@ search_1208_iwojima.json https://commons.wikimedia.org/w/api.php?action=query&fo
 2026-12-08_S_first29.jpg https://upload.wikimedia.org/wikipedia/commons/b/b4/First_29_Navajo_U.S._Marine_Corps_code-talker_recruits_being_sworn_in_at_Fort_Wingate%2C_NM._-_NARA_-_295175.jpg
 2026-12-08_S_ct1.jpg https://upload.wikimedia.org/wikipedia/commons/c/cf/Navajo_code_talkers_%284373317805%29.jpg
 2026-12-08_S_ct2.jpg https://upload.wikimedia.org/wikipedia/commons/0/0b/Navajo_code_talkers_%284374070382%29.jpg
+
+2026-12-08_T_sabah0.jpg https://upload.wikimedia.org/wikipedia/commons/c/c4/Borussia_Dortmund_fans_in_Baku%2C_Azerbaijan_before_the_UCL_match_against_Sabah_FK_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-12-08_T_sabah1.jpg https://upload.wikimedia.org/wikipedia/commons/8/82/Borussia_Dortmund_fans_in_Baku%2C_Azerbaijan_before_the_UCL_match_against_Sabah_FK_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-12-08_T_sabah2.jpg https://upload.wikimedia.org/wikipedia/commons/6/6a/Borussia_Dortmund_fans_in_Baku%2C_Azerbaijan_before_the_UCL_match_against_Sabah_FK_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-12-08_T_sabah3.jpg https://upload.wikimedia.org/wikipedia/commons/9/9f/Sky_Sports_Germany_camera_in_Baku%2C_Azerbaijan%2C_after_the_UCL_match_against_Sabah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-12-08_T_ceramica0.jpg https://upload.wikimedia.org/wikipedia/commons/2/2e/El_Madrigal_Stadium_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-12-08_T_ceramica1.jpg https://upload.wikimedia.org/wikipedia/commons/6/63/Villarreal_CF_vs._SK_Rapid_Wien_%28Europa_League_2015-16%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+search_1208_el2021.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Villarreal%20Europa%20League%202021
+search_1208_gdansk.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Stadion%20Energa%20Gda%C5%84sk
+search_1208_vilrel.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Villarreal%20CF%20celebration%20trophy
+search_1208_moreno.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Gerard%20Moreno%20Villarreal
+search_1208_rulli.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Ger%C3%B3nimo%20Rulli
+search_1208_sabahfk.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Sabah%20FK%20football

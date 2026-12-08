@@ -1,6 +1,6 @@
 # Ep13 — Can a Quantum Computer Break the Internet? — NOTES
 
-status: DONE — rendered + scheduled (long video YouTube Tue 8 Dec 2026 19:00 London / 23:00 Baku; cut Short YouTube/Instagram/TikTok Wed 9 Dec 23:00 London /
+status: DONE — PUBLISHED Tue 8 Dec 2026 19:00 London / 23:00 Baku (https://www.youtube.com/watch?v=y8yYadvYXgQ; thumbnail + .srt sent to Gartal 19:15 London); cut Short YouTube/Instagram/TikTok Wed 9 Dec 23:00 London /
 Thu 10 Dec 03:00 Baku — Metricool long YT 458560067; Short YT 458560282 (with thumb_yt) / IG 458560301 / TT 458560324; see ../../posts.json, PUBLISH.md)
 
 - **History:** the Sat 5 Dec night run researched, scripted, storyboarded and coded all 8 chapters (ISOMETRIC look) but did not finish (no voice/render,

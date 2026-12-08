@@ -281,5 +281,62 @@
    }
   ],
   "status": "picked"
+ },
+ "reel_1830": {
+  "topic": "UEFA Çempionlar Liqası, liqa mərhələsi 6-cı tur: Vilyarreal – Sabah, bu axşam 21:45 Bakı vaxtı (Estadio de la Cerámica). Sabah (2017) ilk ÇL mövsümündə, 5 oyunda 3 xal; Vilyarreal (1923), ~50 minlik şəhər, 2021 Avropa Liqası qalibi (Man Yunayted, penaltilər 11:10).",
+  "format": "trend",
+  "picked_at": "14:49–15:00 Baku 8 Dec (2nd trend check, 14:47 voice task). No TOPIC OVERRIDE for 8 Dec; Tue = no 18:30 format day (3 NEW FORMATS test ended 2 Dec). Re-scan (azertag AZ, EN 'Azerbaijan news December 8 2026', match search): nothing bigger since 09:10; uefa.com match centre + sportscafe confirm kick-off tonight → morning pick kept. Sport quota 7–13 Dec: 2nd (last).",
+  "tiebreak": false,
+  "tiktok_swap": true,
+  "sources": [
+   "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+   "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html",
+   "https://www.myfootballfacts.com/match/uefa-champions-league-2026-27-villarreal-vs-sabah-2026-12-08/",
+   "https://operativmm.az/en/post/uefa-releases-stats-ahead-of-villarreal-sabah-champions-league-match/90655",
+   "https://www.trend.az/azerbaijan/society/4234451.html",
+   "https://en.wikipedia.org/wiki/Sabah_FK_(Azerbaijan)",
+   "https://en.wikipedia.org/wiki/Villarreal_CF",
+   "https://www.uefa.com/uefaeuropaleague/news/022c-0e94258d1a98-0fcf6610067b-1000--ten-claims-to-fame-villarreal",
+   "https://www.espn.com/football/report/_/gameId/602343"
+  ],
+  "fact_check": "9 yaş: Sabah founded 8 Sep 2017 (Wikipedia + UEFA club page). 103 yaş: Villarreal 1923 (Wikipedia + UEFA 'Ten claims to fame'). 1st UCL season + 5 games 3 pts: operativmm.az (UEFA stats) + sportsmole + myfootballfacts. ~50 000 town: UEFA (51 850) + Wikipedia. 2021 EL final 1-1, 11-10 pens v Man United: ESPN + uefa.com. Tonight 21:45 Baku: uefa.com match centre + sportscafe.in 08.12.2026.",
+  "context_check": "(1) It's a PREVIEW — result unknown at 18:30; never predict, no odds/betting (TikTok warning) — previews online are betting sites, don't cite them. (2) Don't say Sabah is 'out' or 'can still qualify' — math open, keep neutral: '3 oyun qalıb'. (3) Position differs 32nd/33rd between sources → don't state it. (4) Town population: 'təxminən 50 min' (UEFA 51 850, older figure). (5) Rulli 'saved' De Gea: say only 'De Xea vura bilmədi'. (6) No Qarabağ 2020 story. (7) 'İlk mövsüm' = first Champions League (league-phase) season for Sabah, not first European season (4th in Europe). Voice: no prediction, no odds, no position, no 'out/can qualify'.",
+  "hooks": [
+   "Doqquz yaşlı Sabah yüz üç yaşlı Vilyarreala qarşı!",
+   "Beş oyun, üç xal: Sabah bu axşam Vilyarrealda!",
+   "Əlli minlik şəhər, iyirmi üç minlik stadion: Sabahın bu axşamkı rəqibi!",
+   "On bir — on: Mançester Yunaytedi yıxan komanda bu axşam Sabahın rəqibidir!",
+   "Şəhərin yarısı stadiona sığır: Sabah bu axşam «Sarı sualtı qayığ»ın evində!"
+  ],
+  "hook_pick": "Doqquz yaşlı Sabah yüz üç yaşlı Vilyarreala qarşı! — two numbers + David-vs-Goliath emotion + both NAMES in sentence 1 (ALWAYS NAME IT); matches the 09:10 frame-0 card '9 YAŞLI SABAH 103 YAŞLI VİLYARREALA QARŞI — BU AXŞAM 21:45'. 11:10 shoot-out = payoff.",
+  "voice_text": "Doqquz yaşlı Sabah yüz üç yaşlı Vilyarreala qarşı! Bu axşam Çempionlar Liqasında Sabah İspaniyada Vilyarrealın qonağıdır. Bu, Sabahın ilk Çempionlar Liqası mövsümüdür. Beş oyunda üç xal toplayıb. Vilyarreal cəmi əlli minlik şəhərin komandasıdır. Amma iki min iyirmi birdə Mançester Yunaytedi penaltilərlə on bir — on udub, Avropa Liqasını qazanıb. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 56,
+  "language_check": "Section L: 7 short sentences (≤ 11 words), 'X-a qarşı', 'X-ın qonağıdır', 'xal toplayıb', 'penaltilərlə on bir — on udub' (everyday spoken); numbers written out; no Turkish/Russian forms; ı/i, ə/e, q/k checked twice. Calm short sentences per VIEWER FEEDBACK 2026-11-24.",
+  "subtitle_text": [
+   "9 yaşlı Sabah",
+   "103 yaşlı Vilyarreala qarşı!",
+   "Bu axşam Çempionlar Liqasında",
+   "Sabah İspaniyada Vilyarrealın qonağıdır.",
+   "Bu, Sabahın ilk",
+   "Çempionlar Liqası mövsümüdür.",
+   "5 oyunda 3 xal toplayıb.",
+   "Vilyarreal cəmi 50 minlik",
+   "şəhərin komandasıdır.",
+   "Amma 2021-də Mançester Yunaytedi",
+   "penaltilərlə 11:10 udub,",
+   "Avropa Liqasını qazanıb.",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "subtitle_note": "No voice → subtitle bar carries the text (digits for reading), 14 chunks of 2–5 words; keep ≥ 0.40 s/word.",
+  "voice": "none",
+  "arif_mp3": null,
+  "words_json": null,
+  "arif_credits": {
+   "attempt": "14:50 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 392 characters → cannot be generated. generate_speech NOT called (would fail on quota and still count as an attempt).",
+   "resets": "13 Dec 2026 08:56 Baku"
+  },
+  "voice_note": "Free ElevenLabs credits used up (since 2 Dec) → 18:30 reel with subtitle captions only, never Banu. Drop 'Səs: elevenlabs.io' from the caption. Gartal was already told once on 2 Dec → no new message.",
+  "tiktok_swap_note": "No Arif voice for a 2nd animated reel either (same as 6–7 Dec); 15:23 build decides TikTok per its prompt."
  }
 }

@@ -1,0 +1,41 @@
+{
+  "hook": "400",
+  "hook_sub": "Navajo Marines. A code nobody ever broke.",
+  "first_pill": "NAVAJO CODE TALKERS · WORLD WAR II",
+  "beats": [
+    "WWII: some 400 Navajo Marines sent messages in their own language. Never broken.",
+    "Iwo Jima, 1945: 800 messages sent and received in the first 48 hours.",
+    "Thomas Begay died Sunday, aged 101. His family says just 1 is left."
+  ],
+  "credit": "Sources: CBS News, Military Times (7 Dec 2026) · Photos: NARA; USMC; US Dept. of Veterans Affairs (public domain, Wikimedia Commons)",
+  "cta": "Send this to your friend who loves WWII history",
+  "seed": 81,
+  "photos": [
+    {
+      "file": "first29.jpg",
+      "from_beat": 0,
+      "cx": 0.62,
+      "cy": 0.5
+    },
+    {
+      "file": "ct2.jpg",
+      "from_beat": 1,
+      "cx": 0.45,
+      "cy": 0.4
+    },
+    {
+      "file": "begay_d.jpg",
+      "from_beat": 2,
+      "cx": 0.8,
+      "cy": 0.4
+    }
+  ],
+  "out_dur": 1.9,
+  "preview_at": [
+    0,
+    2.0,
+    5.5,
+    9.0,
+    14.0
+  ]
+}

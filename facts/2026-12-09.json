@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-09",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "fact"
+ },
+ "planned_note": "Planned in the 2026-12-08 09:10 run. Wed 9 Dec. 13:00 static facts[0] = Mirzə Fətəli Axundov (born Nukha/Şəki 1812): 6 comedies in 1850–1855 = the first comedies in Azerbaijani literature / first Azerbaijani plays; a German magazine called him 'the Azerbaijani Molière'; Persian translations 1874 → modern Iranian theatre; 1863 took his alphabet reform to Istanbul — rejected; the Latin alphabet came to Azerbaijan in the 1920s, after his death. 18:30 animated backup facts[1] = «Arşın mal alan» 1945 film (Rəşid Behbudov as Əsgər; Üzeyir Hacıbəyov's 1913 operetta): shown in 136 countries, 86 languages; Behbudov Stalin Prize 1946; colorized in Los Angeles 2012–13; Behbudov born 14 Dec 1915 (birthday in 5 days). Categories: literature/theatre (facts[0]) + music/cinema (facts[1]); both AZ. Week 7–13 Dec quotas: sport 2 (7 Dec EURO 2028 group, 8 Dec Sabah–Villarreal) → NO more sport this week unless it's the day's biggest story; space 0. No carousels/quizzes/stories.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (9 Dec 09:10 pick) — else facts[1] Arşın mal alan"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Ədəbiyyat / Teatr (Şəki)",
+   "subject": "Mirzə Fətəli Axundov (Akhundov / Akhundzadeh), born 12 July 1812 in Nukha (today Şəki) (Wikipedia; Iranica: 1812, other documents 1811/1814), died March 1878 in Tiflis (Iranica: 10 March; Wikipedia: 9 March → don't give the day). Wrote SIX satirical comedies between 1850 and 1855 (Iranica + Wikipedia; Britannica says 'seven comedies' → use 6, never 7). Wikipedia: 'the first comedies in Azerbaijani literature as well as the first samples of the national dramaturgy'; Britannica: 'author of the first Azerbaijani plays'. Germany: a German Magazine of Foreign Literature called him 'the Azerbaijani Molière' (Wikipedia); his plays noticed in Germany as early as 1852 (Iranica). Persian translation printed 1874 (Britannica) → role in the birth of modern Iranian theatre (Wikipedia; Iranica: led to translations into western languages). Alphabet: treatise 1863, travelled to Istanbul July 1863 to present it to the Ottoman Scientific Society — rejected (Iranica); advocated a modified Latin alphabet (Wikipedia); Latin script used in Azerbaijan from the 1920s (Wikipedia: 1922–1939). Plays named: «Hekayəti Molla İbrahimxəlil kimyagər», «Müsyö Jordan və dərviş Məstəli şah», «Lənkəran xanının vəziri» (Wikipedia).",
+   "title": "Mirzə Fətəli Axundov — «Azərbaycan Molyeri»",
+   "text": "1850–1855-ci illərdə Şəkidə doğulan Mirzə Fətəli Axundov 6 komediya yazdı — Azərbaycan ədəbiyyatında ilk komediyalar. Almaniyada onu «Azərbaycan Molyeri» adlandırdılar.",
+   "hook_options": [
+    "6 KOMEDİYA, 5 İL: «AZƏRBAYCAN MOLYERİ» MİRZƏ FƏTƏLİ AXUNDOV",
+    "ŞƏKİDƏN ALMANİYAYA: «AZƏRBAYCAN MOLYERİ» KİM İDİ?",
+    "İLK AZƏRBAYCAN PYESLƏRİ: 1850-Cİ İLLƏR, MİRZƏ FƏTƏLİ AXUNDOV",
+    "1863, İSTANBUL: ƏLİFBASINI RƏDD ETDİLƏR — AMMA O, HAQLI ÇIXDI",
+    "176 İL ƏVVƏL: AZƏRBAYCAN TEATRI BU KOMEDİYALARLA BAŞLADI"
+   ],
+   "reel_hook": "6 KOMEDİYA, 5 İL: «AZƏRBAYCAN MOLYERİ» MİRZƏ FƏTƏLİ AXUNDOV",
+   "hook_pick_reason": "Numbers first + a famous name (Molière) as the superlative/emotion + the subject's NAME on frame 0 (ALWAYS NAME IT). The rejected alphabet is the twist; the Latin alphabet we use today is the payoff.",
+   "reel_beats": [
+    "1812-ci ildə Şəkidə Mirzə Fətəli Axundov doğuldu.",
+    "1850–1855-ci illərdə o, 6 komediya yazdı — Azərbaycan ədəbiyyatında ilk komediyalar və ilk pyeslər.",
+    "Onun pyesləri tezliklə Avropada da tanındı: bir alman jurnalı onu «Azərbaycan Molyeri» adlandırdı.",
+    "1874-cü ildə komediyaları fars dilinə çevrildi və İranda müasir teatrın yaranmasına təsir etdi."
+   ],
+   "twist": "1863-cü ildə Axundov yeni əlifba layihəsini İstanbula apardı. Layihəni rədd etdilər.",
+   "payoff": "Amma o, latın əlifbasına keçidi müdafiə edirdi — və ölümündən təxminən yarım əsr sonra, 1920-ci illərdə Azərbaycan latın qrafikasına keçdi. ✍️",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Teatrsevər dostuna göndər 🎭",
+   "caption": "Mirzə Fətəli Axundov — «Azərbaycan Molyeri» 🎭\n\n1812-ci ildə Şəkidə doğulan Mirzə Fətəli Axundov 1850–1855-ci illərdə 6 komediya yazdı — bunlar Azərbaycan ədəbiyyatında ilk komediyalar və milli dramaturgiyanın ilk nümunələri idi. Bir alman jurnalı onu «Azərbaycan Molyeri» adlandırdı, 1874-cü ildə isə pyesləri fars dilinə çevrildi. 1863-cü ildə İstanbula apardığı yeni əlifba layihəsi rədd edilsə də, onun müdafiə etdiyi latın əlifbası 1920-ci illərdə Azərbaycanda tətbiq olundu.\n\n📩 Teatrsevər dostuna göndər 🎭\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons (ictimai mülkiyyət)\n\n#bilirdinizmi #axundov #şəki #teatr #azərbaycanədəbiyyatı",
+   "first_comment": "Axundovun hansı komediyasını oxumusan və ya səhnədə görmüsən? 🎭👇",
+   "youtube_title": "Mirzə Fətəli Axundov: «Azərbaycan Molyeri» və ilk komediyalar #shorts",
+   "photo": {
+    "path": "fetch/img/2026-12-09_1_axundov2.jpg",
+    "credit": "Mirzə Fətəli Axundov, unknown author / Wikimedia Commons, public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mirz%C9%99_F%C9%99t%C9%99li_Axundov_2.jpg",
+    "cy": 0.3,
+    "full": true,
+    "note": "2298×3186 seated portrait in uniform, clean (checked at reduced size: no watermark/text). Face first."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-09_1_axundov.jpg",
+     "credit": "Mirzə Fətəli Axundov, unknown author / Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Mirz%C9%99_F%C9%99t%C9%99li_Axundov.jpg",
+     "note": "1938×2696 standing portrait in papakha, clean; 2nd image / YT thumb."
+    }
+   ],
+   "context_check": "(1) 'Azərbaycan ədəbiyyatında ilk komediyalar' (Wikipedia) / 'ilk Azərbaycan pyesləri' (Britannica) — not 'first plays in the Muslim East'. (2) Count: 6 (Iranica + Wikipedia); Britannica says 7 → never say 7. (3) 'Azərbaycan Molyeri' came from a German magazine — don't invent 'Şərqin Molyeri'. (4) Latin alphabet: don't say it was 'his' alphabet; say he advocated Latin script and AZ moved to Latin in the 1920s. (5) Avoid religion (Iranica: atheist) — skip entirely (T: skip religion). (6) Death day differs (9 vs 10 March) → no day.",
+   "language_check": "komediya, pyes, dramaturgiya, nümunə, əlifba layihəsi, rədd etdilər, latın qrafikası, fars dilinə çevrildi — checked twice; Molyer spelled 'Molyer'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fathali_Akhondzadeh",
+    "https://www.iranicaonline.org/?p=5160",
+    "https://www.britannica.com/biography/Mirza-Fath-Ali-Akhundzadeh"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "Musiqi / Kino",
+   "subject": "«Arşın mal alan» (The Cloth Peddler), Soviet-Azerbaijani musical film released 1 October 1945, directors Rza Təhmasib and Nikolay Leshchenko, script by Üzeyir Hacıbəyov from his own 1913 operetta (premiere 25 Oct 1913) (Wikipedia). Rəşid Behbudov played Əsgər (Wikipedia film + Wikipedia Behbudov); Leyla Bədirbəyli = Gülçöhrə. Shown in 136 countries and translated into 86 languages (Wikipedia + azernews.az 209115; aztc.gov.az gives 140 countries → use 136 / '130-dan çox'). Behbudov received the Stalin Prize (2nd class) in 1946 for the role (Wikipedia). Restored and colorized in Los Angeles 2012–13, colour premiere Baku Dec 2013, Hollywood screening 2015 (Wikipedia). Operetta: staged in 80 countries / ~200 theatres, 80 languages (azernews) — Wikipedia: 'over 60 countries' → use only 'onlarla ölkədə'. Behbudov born 14 Dec 1915 in Tbilisi, died 9 Jun 1989 (Wikipedia). NOT used: 16 million viewers in 6 weeks, Stalin watched 3 times, profit figures (single state-linked source, inconsistent).",
+   "hook_options": [
+    "136 ÖLKƏ, 86 DİL: «ARŞIN MAL ALAN» DÜNYANI GƏZDİ",
+    "1945-Cİ İLİN FİLMİ 2013-DƏ HOLLİVUDDA RƏNGLƏNDİ: «ARŞIN MAL ALAN»",
+    "BİR KİNO, 86 DİL: RƏŞİD BEHBUDOVUN ƏSGƏRİ",
+    "1913-ÜN OPERETTASI, 1945-İN FİLMİ, 136 ÖLKƏ: «ARŞIN MAL ALAN»",
+    "AZƏRBAYCANIN ƏN ÇOX ÖLKƏ GƏZƏN FİLMİ? 136 ÖLKƏ"
+   ],
+   "reel_hook": "136 ÖLKƏ, 86 DİL: «ARŞIN MAL ALAN» DÜNYANI GƏZDİ",
+   "hook_pick_reason": "Two big numbers + the film's NAME on frame 0. No unverified superlative ('ən çox' dropped). Colorized-in-LA twist + Behbudov birthday payoff.",
+   "reel_beats": [
+    "1913-cü ildə Üzeyir Hacıbəyov «Arşın mal alan» operettasını yazdı.",
+    "1945-ci ildə onun əsasında film çəkildi. Əsgər rolunda — Rəşid Behbudov.",
+    "Film 136 ölkədə göstərildi və 86 dilə tərcümə olundu.",
+    "Behbudov bu rola görə 1946-cı ildə Stalin mükafatı aldı."
+   ],
+   "twist": "Ağ-qara film 2012–2013-cü illərdə Los-Ancelesdə bərpa olunub rəngləndi, 2015-də isə Hollivudda göstərildi.",
+   "payoff": "Və 14 dekabr — Əsgəri oynayan Rəşid Behbudovun doğum günüdür. 1915-ci ildə doğulmuşdu. 🎬",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Yüz otuz altı ölkə, səksən altı dil! «Arşın mal alan» dünyanı gəzdi. Üzeyir Hacıbəyov operettanı min doqquz yüz on üçdə yazdı, min doqquz yüz qırx beşdə isə film çəkildi — Əsgər rolunda Rəşid Behbudov. Bu rol ona Stalin mükafatı gətirdi. Ağ-qara film sonra Los-Ancelesdə rəngləndi və Hollivudda göstərildi. On dörd dekabr isə Behbudovun doğum günüdür. Bəyən və izlə!",
+   "send_line": "📩 Kino sevən dostuna göndər 🎬",
+   "caption": "«Arşın mal alan»: 136 ölkə, 86 dil 🎬\n\nÜzeyir Hacıbəyovun 1913-cü ildə yazdığı operetta əsasında 1945-ci ildə çəkilən «Arşın mal alan» filmi 136 ölkədə nümayiş olunub və 86 dilə tərcümə edilib. Əsgər rolunu oynayan Rəşid Behbudov bu rola görə 1946-cı ildə Stalin mükafatı aldı. 2012–2013-cü illərdə film Los-Ancelesdə bərpa olunub rənglənib, 2015-də Hollivudda göstərilib. 14 dekabr Rəşid Behbudovun doğum günüdür.\n\n📩 Kino sevən dostuna göndər 🎬\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: Wikimedia Commons (ictimai mülkiyyət)\n\n#bilirdinizmi #arşınmalalan #rəşidbehbudov #hacıbəyov #azərbaycankinosu",
+   "first_comment": "Filmdən hansı mahnını hələ də zümzümə edirsən? 🎶👇",
+   "youtube_title": "«Arşın mal alan» 1945: 136 ölkə, 86 dil — Rəşid Behbudov #shorts",
+   "visual_ideas": [
+    "Frame 0: globe spinning, country dots lighting up with a counter 0→136, big '136 ÖLKƏ · 86 DİL', title «ARŞIN MAL ALAN».",
+    "Speech-bubble cascade of 'Arşın mal alan' in different scripts (Latin, Cyrillic, Arabic, Chinese…) with a 0→86 language counter (use generic text, don't invent translations' titles).",
+    "Timeline bar 1913 (operetta) → 1945 (film) → 1946 (prize) → 2013 (colour) → 2015 (Hollywood), progress counter 0/5.",
+    "Full-bleed photos: Behbudov + Bülbül (PD), 1917 film still (CC BY-SA 4.0), Paris 1924 + USA 1924 posters (PD) — small, so blurred-fill per FULL-SCREEN PHOTOS.",
+    "Twist: the black-and-white photo washes into colour (colour grade animation, not fake film frames).",
+    "Payoff: calendar page flips to '14 DEKABR' with 'Rəşid Behbudov · 1915'; end card @bilirdinizmi_az İZLƏ."
+   ],
+   "photos": [
+    {
+     "path": "fetch/img/2026-12-09_2_bulbul_behbudov.jpg",
+     "credit": "Bülbül and Rəşid Behbudov / Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Bulbul_and_Rashid_Behbudov.jpg",
+     "note": "3698×2915 photo of a framed print (Behbudov LEFT, young; Bülbül right) — crop inside the frame; label only Behbudov unless Bülbül is mentioned."
+    },
+    {
+     "path": "fetch/img/2026-12-09_2_arshin1917.jpg",
+     "credit": "Nasibli95 / Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Arshin_mal_alan_(1917).jpg",
+     "note": "2040×1294, 1917 film still (earlier version) — say '1917-ci il ekran əsəri' if labelled; not the 1945 film. Not yet viewed at full size — check before use."
+    },
+    {
+     "path": "fetch/img/2026-12-09_2_paris1924.jpg",
+     "credit": "Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Archine-Mal-Alan_(Paris,_1924).jpg",
+     "note": "542×690 poster — blurred-fill."
+    },
+    {
+     "path": "fetch/img/2026-12-09_2_usa1924.jpg",
+     "credit": "Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Poster_of_Arshin_Mal_Alan_(USA,_1924).jpg",
+     "note": "501×676 poster — blurred-fill."
+    },
+    {
+     "path": null,
+     "note": "More on fetch/img/search_1209_arshin.json and search_1209_behbudov.json (1938/1939 scenes, Meshhed 1943 poster, Behbudov 2015 stamp PD, Behbudov ship/statue CC BY-SA). Fewer than 4 photos of the 1945 film itself exist on Commons → fill with posters/places, not the same face."
+    }
+   ],
+   "context_check": "(1) 136 countries / 86 languages = film (Wikipedia + azernews); operetta numbers differ by source → don't use. (2) No 'most-watched'/'first' superlatives — unverified. (3) Stalin Prize: just a fact, no praise/politics. (4) Los Angeles 2012–13 = restoration+colorization; Hollywood 2015 = a screening. (5) Behbudov born in Tbilisi — don't say Baku.",
+   "language_check": "operetta, nümayiş olunub, tərcümə edilib, rəngləndi, bərpa olunub, Stalin mükafatı, Los-Anceles, Hollivud — checked twice.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Cloth_Peddler_(1945_film)",
+    "https://www.azernews.az/culture/209115.html",
+    "https://en.wikipedia.org/wiki/Rashid_Behbudov",
+    "https://en.wikipedia.org/wiki/Arshin_Mal_Alan_(operetta)",
+    "https://aztc.gov.az/en/posts/id:289"
+   ]
+  }
+ ]
+}

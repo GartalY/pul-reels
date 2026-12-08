@@ -8,7 +8,7 @@
  "planned_note": "Planned in the 2026-12-07 09:10 run. Tue 8 Dec. 13:00 static facts[0] = «Əkinçi» 1875: first Azerbaijani-language newspaper, Həsən bəy Zərdabi, 300–400 copies, 56 issues, closed 29 Sep 1877, 22 July = National Press Day (150 years in 2025). 18:30 animated backup facts[1] = Shukhov's 1878 Balakhany–Black Town pipeline for the Nobels: first oil pipeline of the Russian Empire, ~10 km, transport had cost more than the oil, >5× cheaper, thousands of carters lost work and damaged the pipes → guards; Shukhov later built the 160 m Moscow tower. Categories: history/press (facts[0]) + inventions/engineering (facts[1]); both AZ. Week 7–13 Dec quotas: sport 1 (7 Dec EURO 2028 group), space 0. GUESS/MYTH Tue/Thu test ended 2 Dec → plain fact. Ideas left: James Bond «The World Is Not Enough» Baku (1999) — needs filming-location check; Tokyo GS Tckaev silver used only as runner-up. No carousels/quizzes/stories.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (8 Dec 09:10 pick) — else facts[1] Shukhov"
+  "18:30": "trend (8 Dec 09:10 pick: Sabah at Villarreal, UCL MD6 tonight) — IG+YT; TikTok swap → facts[1] Shukhov"
  },
  "pending_schedule": [],
  "facts": [
@@ -173,5 +173,113 @@
   "photos": "7 full-bleed frames, 6 different images: Zərdabi portrait (PD; hook blur-fill + full-bleed beat 1), «Əkinçi» No.1 front page (PD), another «Əkinçi» front page (Əkinçi.jpg, CC BY 4.0, blur-fill), 1875 letter allowing Zərdabi to publish the paper (PD), first issue in the National Museum of History (Interfase, CC BY-SA 4.0), Qaspıralı–Zərdabi–Topçubaşov group photo (Shamkharov, PD). Not used: Shamkharov portrait of Zərdabi (museum watermark across the photo).",
   "notes": "6 beats (4 beats + twist + payoff), pills per beat; 📰 removed from on-screen payoff. Phone check of 11 frames: AZ letters OK, hook readable on dark band, text in safe zone, CTA last. No voice, no Banu.",
   "hook": "56 NÖMRƏ, 300 NÜSXƏ: AZƏRBAYCANIN İLK QƏZETİ «ƏKİNÇİ» (frame 0)"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "İdman / Futbol (Çempionlar Liqası) — big named event with Azerbaijan inside",
+  "picked_at": "09:12–10:05 Baku 8 Dec (1st trend check)",
+  "rule_note": "Tue 8 Dec. TONIGHT 21:45 Baku (18:45 CET) Villarreal v Sabah, UEFA Champions League league phase MD6, Estadio de la Cerámica. Sabah = Azerbaijani champion in its FIRST Champions League season; 1 win (2-0 Slavia Praha, 13 Oct, first win) + 4 defeats = 3 pts; still to play Villarreal tonight + 2 more matches (opponents listed on Wikipedia: Arsenal, Napoli — not yet played per form list; don't name the order). Biggest AZ-angle story of the day: a famous club + Azerbaijan inside it (tie-break rule 2). Nothing bigger in AZ feeds (Iran–AZ diplomatic row = politics/conflict → never; Alat airport FEZ crossing, Middle Corridor +17%, film pavilion London = small). FRESHNESS: today, kick-off 3 h after the reel → preview; the 9 Dec 09:10 run can do the RESULT only if it is remarkable (sport quota). Sport quota week 7–13 Dec: this is the 2nd and LAST (7 Dec EURO 2028 group). FOOTBALL → TikTok swap (NEVER LOCK A TOPIC): TikTok 18:30 gets today's facts[1] Shukhov pipeline (animated backup, verified) or a non-football runner-up; IG + YouTube get the Sabah reel.",
+  "tiebreak": false,
+  "tiktok_swap": true,
+  "format_log": "trend",
+  "source_scan": "WebSearch AZ+EN 8 Dec: 'Azerbaijan news December 7 2026', 'Azərbaycan xəbərlər 7 dekabr 2026', 'report.az idman 8 dekabr', 'apa.az 8 dekabr 2026', 'trend.az December 8 2026', 'Azerbaijani athlete wins gold December 2026', 'azərbaycanlı idmançı qızıl medal dekabr', 'Qarabağ FK December 2026', 'Azerbaijan first record Guinness December 2026', 'Azərbaycan ilk dəfə dekabr 2026', world briefs (AA Morning Briefing 7 Dec, 10things 7 Dec, news.az). Fetched: jam-news 6–11 Dec digest, news.az front, uefa.com MD6 predicted line-ups, myfootballfacts + sportsmole previews, operativmm.az UEFA pre-match stats, trend.az 4234451, Wikipedia Sabah FK / Villarreal CF, uefa.com 'Ten claims to fame: Villarreal', ESPN 2021 EL final. AZ items 7–8 Dec: Sabah–Villarreal tonight (PICKED); Iran–AZ row + Meydan TV case + Garagoyunlu (politics/negative → NEVER); AZ first national pavilion at FOCUS London 7–8 Dec (ARKA, up to 40% cash rebate); Alat airport = first border crossing inside a free economic zone; Middle Corridor freight +17% to 13.7 Mt; Babek field 400 bcm; EU–AZ 30 years concert; Yevlakh small earthquake. World: Man City guilty (958-page ruling), MH370 search resumed, Eisenkot government, Hormuz F-16 'incorrect targeting' (war → skip), Tesla–SpaceX no deal (finance). AZ-angle check for world stories: none found.",
+  "subject": "UEFA Champions League 2026/27 league phase, matchday 6: Villarreal CF v Sabah FK (Baku), Tue 8 Dec 2026, 18:45 CET = 21:45 Baku, Estadio de la Cerámica, Vila-real (uefa.com MD6 line-ups page; myfootballfacts; sportsmole). Sabah: founded 8 Sep 2017 (Wikipedia), Azerbaijan Premier League champion 2025–26 (30 Apr 2026), reached the league phase via 4 qualifying rounds (TNS, KuPS, Aarhus, Hapoel Be'er Sheva — 8 games), FIRST Champions League season (UEFA stats via operativmm.az, 6 Dec). League phase so far: 0-4 at Man United, 2-0 v Slavia Praha (13 Oct, Baku Olympic Stadium, Parris 49', Mickels 88' — first win, trend.az + beIN/goal.com), 1-2 v Dortmund, 1-4 at Viking, 1-4 v Barcelona → 3 points from 5 games (sportsmole + myfootballfacts; position 33rd per both previews — don't say the position). Sabah has never had a goalless draw in 27 UEFA matches (UEFA via operativmm). Out: Aden McCarthy (suspended). Coach Valdas Dambrauskas. Villarreal: founded 1923, 'Yellow Submarine' (El Submarino Amarillo, from the Beatles song, adopted 1968 — UEFA), town of ~51 000 people (UEFA 'Ten claims to fame': 51 850), stadium 23 008 seats (Wikipedia) → almost half of the town fits in; Europa League winners 2021 (1-1 v Man United, 11-10 pens, Gdańsk, 26 May 2021 — every outfield player scored, keeper Rulli scored, De Gea missed — ESPN + uefa.com); UCL semi-finals 2006 + 2022 (Wikipedia). League phase: 6 pts from 5 (24th). First ever meeting; Villarreal's only previous AZ opponent was Qarabağ (2020-21 EL — DON'T use: the return match was not played, sensitive 2020 context).",
+  "context_check": "(1) It's a PREVIEW — result unknown at 18:30; never predict, no odds/betting (TikTok warning) — previews online are betting sites, don't cite them. (2) Don't say Sabah is 'out' or 'can still qualify' — math open, keep neutral: '3 oyun qalıb'. (3) Position differs 32nd/33rd between sources → don't state it. (4) Town population: 'təxminən 50 min' (UEFA 51 850, older figure). (5) Rulli 'saved' De Gea: say only 'De Xea vura bilmədi'. (6) No Qarabağ 2020 story. (7) 'İlk mövsüm' = first Champions League (league-phase) season for Sabah, not first European season (4th in Europe).",
+  "hook_options": [
+   "50 MİNLİK ŞƏHƏR, 23 MİNLİK STADİON: SABAH BU AXŞAM «SARI SUALTI QAYIQ»IN EVİNDƏ",
+   "9 YAŞLI SABAH 103 YAŞLI VİLYARREALA QARŞI — ÇEMPİONLAR LİQASI, BU AXŞAM 21:45",
+   "5 OYUN, 3 XAL: SABAH ÇEMPİONLAR LİQASINDA BU AXŞAM VİLYARREALDA",
+   "11:10 PENALTİ İLƏ MAN YUNAYTEDİ YIXAN KOMANDA BU AXŞAM SABAHIN RƏQİBİDİR",
+   "ŞƏHƏRİN YARISI STADİONA SIĞIR: SABAHIN BU AXŞAMKI RƏQİBİ VİLYARREAL"
+  ],
+  "reel_hook": "9 YAŞLI SABAH 103 YAŞLI VİLYARREALA QARŞI — BU AXŞAM 21:45",
+  "hook_pick_reason": "Two numbers first + David-vs-Goliath emotion + both NAMES + kick-off time on frame 0 (ALWAYS NAME IT). The tiny town / 11:10 shoot-out is the twist that keeps people watching; the 'tonight' call is the payoff/CTA.",
+  "reel_beats": [
+   "Bu axşam saat 21:45-də Çempionlar Liqasında Sabah İspaniyada Vilyarrealın qonağıdır.",
+   "Sabah 2017-ci ildə yaranıb və bu, onun Çempionlar Liqasında ilk mövsümüdür. 5 oyunda 3 xal: Slaviyanı 2:0 udub — ilk qələbə.",
+   "Vilyarreal isə 1923-cü ildən var. Ləqəbi «Sarı sualtı qayıq»dır — Bitlz mahnısından.",
+   "Şəhərdə cəmi təxminən 50 min adam yaşayır, stadion 23 min yerlikdir — şəhərin demək olar yarısı sığır."
+  ],
+  "twist": "Bu kiçik şəhərin komandası 2021-də Avropa Liqasının finalında Mançester Yunaytedi penaltilərlə 11:10 məğlub edib kubok qaldırıb — hər iki komandanın bütün oyunçuları vurdu, axırda De Xea vura bilmədi.",
+  "payoff": "Sabahın qarşısında hələ 3 oyun var. Bu axşam hesab nə olacaq? Şərhdə yaz 👇",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Doqquz yaşlı Sabah yüz üç yaşlı Vilyarreala qarşı! Bu axşam Çempionlar Liqasında Sabah İspaniyada meydana çıxır. Bu, Sabahın ilk Çempionlar Liqası mövsümüdür: beş oyunda üç xal. Rəqib Vilyarreal — «Sarı sualtı qayıq». Şəhərdə cəmi əlli min adam yaşayır, stadiona isə iyirmi üç min nəfər sığır. Amma iki min iyirmi birdə bu kiçik şəhər Mançester Yunaytedi penaltilərlə on bir — on udub Avropa Liqasını qazandı. Bəs bu axşam? Hesabı şərhdə yaz! Bəyən və izlə!",
+  "voice_word_count_note": "~62 words → trim to 45–50 at build (VIEWER FEEDBACK 3); cut the 'Sarı sualtı qayıq' or stadium line first, keep hook + 11:10 twist + CTA.",
+  "caption": "Sabah bu axşam Vilyarrealda: Çempionlar Liqası, 21:45 ⚽🇦🇿\n\nAzərbaycan çempionu Sabah Çempionlar Liqasında ilk mövsümünü keçirir: 5 oyunda 3 xal, ilk qələbə Slaviya üzərində 2:0. Bu axşam rəqib 1923-cü ildə yaranan «Sarı sualtı qayıq» — Vilyarrealdır. Təxminən 50 min əhalisi olan bu şəhərin 23 min yerlik stadionu var, 2021-də isə komanda Avropa Liqasının finalında Mançester Yunaytedi penaltilərlə 11:10 məğlub edib kubok qazanıb.\n\n📩 Futbolsevər dostuna göndər — hesabı təxmin et 👇\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <credits>\n\n#bilirdinizmi #sabah #vilyarreal #çempionlarliqası #futbol",
+  "first_comment": "Bu axşam hesab neçə olacaq? ⚽👇",
+  "youtube_title": "Sabah – Vilyarreal: 9 yaşlı klub 103 yaşlı «Sarı sualtı qayığa» qarşı #shorts",
+  "visual_ideas": [
+   "Frame 0: two age counters side by side — SABAH '9' (2017) vs VİLYARREAL '103' (1923) — slam together, big 'BU AXŞAM 21:45'.",
+   "Scoreboard strip the whole reel: 'SABAH · 5 OYUN · 3 XAL' + a 0/3 'qalan oyunlar' progress counter.",
+   "Flashback card: 'SABAH 2:0 SLAVİYA · 13.10.2026 · İLK QƏLƏBƏ' over the Sabah v Dortmund Commons photo (Baku, Oct 2026).",
+   "Map: Bakı → Vila-real (Spain, near Valencia) flight line ~3 900 km (check at build or drop the number).",
+   "Town vs stadium: a town icon filling 50 000 dots, half of them pour into a stadium shape '23 008' (Commons: Villarreal v Mallorca / ESTADIO3 / Vila-real town).",
+   "Yellow submarine silhouette surfaces (generic yellow submarine — no Beatles artwork).",
+   "Twist: penalty counter ticking 1…11 vs 1…10, last ball misses → '11:10 · 2021 · AVROPA LİQASI KUBOKU'.",
+   "Ending: split score card 'SABAH ? : ? VİLYARREAL — SƏNİN TƏXMİNİN? 👇' + CTA card @bilirdinizmi_az İZLƏ."
+  ],
+  "photos_planned": [
+   {
+    "path": "fetch/img/2026-12-08_T_sabah_bvb.jpg",
+    "credit": "Aykhan Zayedzadeh / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sabah_FK_v_Borussia_Dortmund,_20_October_2026_images_from_match_09.jpg"
+   },
+   {
+    "path": "fetch/img/2026-12-08_T_ceramica.jpg",
+    "credit": "FotosLaLiga / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Villarreal_CF_vs_RCD_Mallorca_-_LALIGA.jpg"
+   },
+   {
+    "path": "fetch/img/2026-12-08_T_ceramica2.jpg",
+    "credit": "Frank94Rock / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ESTADIO3.jpg"
+   },
+   {
+    "path": "fetch/img/2026-12-08_T_vilareal_town.jpg",
+    "credit": "Areyes108 / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vila-real-20120613-00295.jpg"
+   },
+   {
+    "note": "More on Commons search fetch/img/search_1208_sabah.json (Dortmund fans in Baku ×7, CC BY-SA 4.0). Players: agency photos allowed per REAL PHOTOS rule if needed (log agency_photos)."
+   }
+  ],
+  "sources": [
+   "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+   "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html",
+   "https://www.myfootballfacts.com/match/uefa-champions-league-2026-27-villarreal-vs-sabah-2026-12-08/",
+   "https://operativmm.az/en/post/uefa-releases-stats-ahead-of-villarreal-sabah-champions-league-match/90655",
+   "https://www.trend.az/azerbaijan/society/4234451.html",
+   "https://en.wikipedia.org/wiki/Sabah_FK_(Azerbaijan)",
+   "https://en.wikipedia.org/wiki/Villarreal_CF",
+   "https://www.uefa.com/uefaeuropaleague/news/022c-0e94258d1a98-0fcf6610067b-1000--ten-claims-to-fame-villarreal",
+   "https://www.espn.com/football/report/_/gameId/602343"
+  ],
+  "runner_ups": [
+   {
+    "story": "TikTok football swap (and fallback if 15:23 drops football): today's facts[1] = Shukhov 1878 Balakhany–Black Town pipeline (animated backup, verified, photos fetched).",
+    "urls": []
+   },
+   {
+    "story": "Azerbaijan's FIRST national pavilion at the FOCUS international film/production exhibition, London, 7–8 Dec 2026 (Azerbaijan Cinema Agency / ARKA; promotes filming locations + up to 40% cash rebate for foreign productions). Culture, non-football → TikTok-eligible; needs a 2nd source at 15:23 (only azvision.az 4 Dec found).",
+    "urls": [
+     "https://azvision.az/news/399240/-ilk-defe--azerbaycan-london-beynelxalq-kino-bazarinda-temsil-olunacaq.html"
+    ]
+   },
+   {
+    "story": "Alat airport to become Azerbaijan's first border crossing inside a free economic zone (news.az 7 Dec 12:42); transit target 25–30 Mt/yr, Middle Corridor freight +17% to 13.7 Mt. Small/economy — only if nothing better.",
+    "urls": [
+     "https://news.az/"
+    ]
+   },
+   {
+    "story": "15:23 must re-check AZ feeds for anything new on 8 Dec (culture/science/records, positive state news) that beats Sabah for IG/YT or is a better non-football TikTok pick.",
+    "urls": []
+   }
+  ],
+  "status": "picked"
  }
 }

@@ -1734,3 +1734,13 @@ search_1209_behbudov.json https://commons.wikimedia.org/w/api.php?action=query&f
 search_1209_arshin.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Arshin%20mal%20alan
 search_1208_sabah.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Sabah%20FK%20Baku
 search_1208_ceramica.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Estadio%20de%20la%20Ceramica%20Villarreal
+2026-12-09_1_axundov.jpg https://upload.wikimedia.org/wikipedia/commons/3/34/Mirz%C9%99_F%C9%99t%C9%99li_Axundov.jpg
+2026-12-09_1_axundov2.jpg https://upload.wikimedia.org/wikipedia/commons/6/6c/Mirz%C9%99_F%C9%99t%C9%99li_Axundov_2.jpg
+2026-12-09_2_bulbul_behbudov.jpg https://upload.wikimedia.org/wikipedia/commons/6/67/Bulbul_and_Rashid_Behbudov.jpg
+2026-12-09_2_arshin1917.jpg https://upload.wikimedia.org/wikipedia/commons/f/ff/Arshin_mal_alan_%281917%29.jpg
+2026-12-09_2_paris1924.jpg https://upload.wikimedia.org/wikipedia/commons/8/84/Archine-Mal-Alan_%28Paris%2C_1924%29.jpg
+2026-12-09_2_usa1924.jpg https://upload.wikimedia.org/wikipedia/commons/3/31/Poster_of_Arshin_Mal_Alan_%28USA%2C_1924%29.jpg
+2026-12-08_T_sabah_bvb.jpg https://upload.wikimedia.org/wikipedia/commons/2/2d/Sabah_FK_v_Borussia_Dortmund%2C_20_October_2026_images_from_match_09.jpg
+2026-12-08_T_ceramica.jpg https://upload.wikimedia.org/wikipedia/commons/9/91/Villarreal_CF_vs_RCD_Mallorca_-_LALIGA.jpg
+2026-12-08_T_ceramica2.jpg https://upload.wikimedia.org/wikipedia/commons/1/13/ESTADIO3.jpg
+2026-12-08_T_vilareal_town.jpg https://upload.wikimedia.org/wikipedia/commons/9/97/Vila-real-20120613-00295.jpg

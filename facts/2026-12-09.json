@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "fact"
@@ -42,7 +42,7 @@
    "payoff": "Amma o, latın əlifbasına keçidi müdafiə edirdi — və ölümündən təxminən yarım əsr sonra, 1920-ci illərdə Azərbaycan latın qrafikasına keçdi. ✍️",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Teatrsevər dostuna göndər 🎭",
-   "caption": "Mirzə Fətəli Axundov — «Azərbaycan Molyeri» 🎭\n\n1812-ci ildə Şəkidə doğulan Mirzə Fətəli Axundov 1850–1855-ci illərdə 6 komediya yazdı — bunlar Azərbaycan ədəbiyyatında ilk komediyalar və milli dramaturgiyanın ilk nümunələri idi. Bir alman jurnalı onu «Azərbaycan Molyeri» adlandırdı, 1874-cü ildə isə pyesləri fars dilinə çevrildi. 1863-cü ildə İstanbula apardığı yeni əlifba layihəsi rədd edilsə də, onun müdafiə etdiyi latın əlifbası 1920-ci illərdə Azərbaycanda tətbiq olundu.\n\n📩 Teatrsevər dostuna göndər 🎭\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons (ictimai mülkiyyət)\n\n#bilirdinizmi #axundov #şəki #teatr #azərbaycanədəbiyyatı",
+   "caption": "Mirzə Fətəli Axundov — «Azərbaycan Molyeri» 🎭\n\n1812-ci ildə Şəkidə doğulan Mirzə Fətəli Axundov 1850–1855-ci illərdə 6 komediya yazdı — bunlar Azərbaycan ədəbiyyatında ilk komediyalar və milli dramaturgiyanın ilk nümunələri idi. Bir alman jurnalı onu «Azərbaycan Molyeri» adlandırdı, 1874-cü ildə isə pyesləri fars dilinə çevrildi. 1863-cü ildə İstanbula apardığı yeni əlifba layihəsi rədd edilsə də, onun müdafiə etdiyi latın əlifbası 1920-ci illərdə Azərbaycanda tətbiq olundu.\n\n📩 Teatrsevər dostuna göndər 🎭\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — portretlər və əlifba layihəsi (ictimai mülkiyyət); Şəkidəki ev-muzeyi: Turalhemidli (CC BY 3.0); Tiflisdəki ev-muzeyi və qələm: Interfase (CC BY-SA 4.0)\n\n#bilirdinizmi #axundov #şəki #teatr #azərbaycanədəbiyyatı",
    "first_comment": "Axundovun hansı komediyasını oxumusan və ya səhnədə görmüsən? 🎭👇",
    "youtube_title": "Mirzə Fətəli Axundov: «Azərbaycan Molyeri» və ilk komediyalar #shorts",
    "photo": {
@@ -67,7 +67,9 @@
     "https://en.wikipedia.org/wiki/Fathali_Akhondzadeh",
     "https://www.iranicaonline.org/?p=5160",
     "https://www.britannica.com/biography/Mirza-Fath-Ali-Akhundzadeh"
-   ]
+   ],
+   "caption_tiktok": "Mirzə Fətəli Axundov — «Azərbaycan Molyeri» 🎭\n\n1812-ci ildə Şəkidə doğulan Mirzə Fətəli Axundov 1850–1855-ci illərdə 6 komediya yazdı — bunlar Azərbaycan ədəbiyyatında ilk komediyalar və milli dramaturgiyanın ilk nümunələri idi. Bir alman jurnalı onu «Azərbaycan Molyeri» adlandırdı, 1874-cü ildə isə pyesləri fars dilinə çevrildi. 1863-cü ildə İstanbula apardığı yeni əlifba layihəsi rədd edilsə də, onun müdafiə etdiyi latın əlifbası 1920-ci illərdə Azərbaycanda tətbiq olundu.\n\n📩 Teatrsevər dostuna göndər 🎭\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — portretlər və əlifba layihəsi (ictimai mülkiyyət); Şəkidəki ev-muzeyi: Turalhemidli (CC BY 3.0); Tiflisdəki ev-muzeyi və qələm: Interfase (CC BY-SA 4.0)\n\nSən Şəkidə Axundovun ev-muzeyində olmusan? 👇\n\n#bilirdinizmi #axundov #şəki #teatr #azərbaycanədəbiyyatı",
+   "photos_used": "7 full-bleed frames, 7 different images: seated portrait (PD, hook), Axundov house-museum in Şəki (Turalhemidli CC BY 3.0), his pen/inkwell in the Tbilisi house-museum (Interfase CC BY-SA 4.0), 1911 Josef Rotter portrait (PD), Akhundov House Tbilisi (Interfase CC BY-SA 4.0), his alphabet project page (PD, small → blur fill), standing portrait in papakha (PD). Not used: 1888 French edition cover ('sirr collection' watermark), Temsilat.pdf page (fetch failed)."
   },
   {
    "n": 2,
@@ -150,5 +152,33 @@
     "https://aztc.gov.az/en/posts/id:289"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Axundov (static, music, IG REEL)": 459608552
+ },
+ "tiktok": {
+  "13:00 Axundov": 459608891
+ },
+ "youtube": {
+  "13:00 Axundov": 459608919
+ },
+ "media": {
+  "13:00 Axundov": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-09_1300_axundov_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-09_1300_axundov_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 4332,
+ "scheduled_check": "8 Dec 20:54: getScheduledPosts 9 Dec was empty, JSON had no IDs; pending_schedule empty in 1–9 Dec JSONs. IG REEL (cover 300 ms), TikTok, YT Short (custom thumb) all accepted first try.",
+ "build_1300": {
+  "spec": "out/2026-12-09/1_reel_spec.json",
+  "prep": "out/2026-12-09/prep_photos.py",
+  "duration_s": 27.2,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 4332 (crc32 of out path); ebur128 integrated -29.9 LUFS",
+  "photos": "7 full-bleed frames, 7 different images: seated portrait (PD, hook), Axundov house-museum in Şəki (Turalhemidli CC BY 3.0), his pen/inkwell in the Tbilisi house-museum (Interfase CC BY-SA 4.0), 1911 Josef Rotter portrait (PD), Akhundov House Tbilisi (Interfase CC BY-SA 4.0), his alphabet project page (PD, small → blur fill), standing portrait in papakha (PD). Not used: 1888 French edition cover ('sirr collection' watermark), Temsilat.pdf page (fetch failed).",
+  "notes": "Beat 3 adds 'O, Tiflisdə yaşayırdı' (Wikipedia/Iranica: lived in Tiflis from 1834). Phone check of 10 frames: AZ letters OK, hook + name on frame 0, text in safe zone, CTA last. No voice, no Banu.",
+  "hook": "6 KOMEDİYA, 5 İL: «AZƏRBAYCAN MOLYERİ» MİRZƏ FƏTƏLİ AXUNDOV (frame 0)"
+ }
 }

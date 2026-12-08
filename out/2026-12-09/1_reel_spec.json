@@ -1,0 +1,24 @@
+{
+ "hook": "6 KOMEDİYA, 5 İL: «AZƏRBAYCAN MOLYERİ» MİRZƏ FƏTƏLİ AXUNDOV",
+ "beats": [
+  "1812-ci ildə Şəkidə Mirzə Fətəli Axundov doğuldu.",
+  "1850–1855-ci illərdə o, 6 komediya yazdı. Bunlar Azərbaycan ədəbiyyatında ilk komediyalar idi.",
+  "Bir alman jurnalı onu «Azərbaycan Molyeri» adlandırdı.",
+  "O, Tiflisdə yaşayırdı. 1874-cü ildə pyesləri fars dilinə çevrildi və İranda yeni teatra təsir etdi.",
+  "1863-cü ildə o, yeni əlifba layihəsini İstanbula apardı. Layihəni rədd etdilər.",
+  "Amma o, latın əlifbasını müdafiə edirdi. 1920-ci illərdə Azərbaycan latın əlifbasına keçdi."
+ ],
+ "pills": ["ŞƏKİ · 1812", "6 KOMEDİYA", "«AZƏRBAYCAN MOLYERİ»", "TİFLİS · FARS DİLİ", "1863 · İSTANBUL", "LATIN ƏLİFBASI"],
+ "photo_beats": {
+  "0": "out/2026-12-09/p1_sheki.jpg",
+  "1": "out/2026-12-09/p2_pen.jpg",
+  "2": "out/2026-12-09/p3_rotter.jpg",
+  "3": "out/2026-12-09/p4_tbilisi.jpg",
+  "4": "out/2026-12-09/p5_reform.jpg",
+  "5": "out/2026-12-09/p6_papakha.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 2.8
+}

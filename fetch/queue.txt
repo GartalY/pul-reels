@@ -1744,3 +1744,5 @@ search_1208_ceramica.json https://commons.wikimedia.org/w/api.php?action=query&f
 2026-12-08_T_ceramica.jpg https://upload.wikimedia.org/wikipedia/commons/9/91/Villarreal_CF_vs_RCD_Mallorca_-_LALIGA.jpg
 2026-12-08_T_ceramica2.jpg https://upload.wikimedia.org/wikipedia/commons/1/13/ESTADIO3.jpg
 2026-12-08_T_vilareal_town.jpg https://upload.wikimedia.org/wikipedia/commons/9/97/Vila-real-20120613-00295.jpg
+search_1208_codetalkers.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Navajo%20code%20talkers
+search_1208_iwojima.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Iwo%20Jima%201945%20Marines%20radio

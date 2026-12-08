@@ -1746,3 +1746,7 @@ search_1208_ceramica.json https://commons.wikimedia.org/w/api.php?action=query&f
 2026-12-08_T_vilareal_town.jpg https://upload.wikimedia.org/wikipedia/commons/9/97/Vila-real-20120613-00295.jpg
 search_1208_codetalkers.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Navajo%20code%20talkers
 search_1208_iwojima.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Iwo%20Jima%201945%20Marines%20radio
+2026-12-08_S_begay.jpg https://upload.wikimedia.org/wikipedia/commons/5/5e/Navajo_code_talker_Thomas_Begay.jpg
+2026-12-08_S_first29.jpg https://upload.wikimedia.org/wikipedia/commons/b/b4/First_29_Navajo_U.S._Marine_Corps_code-talker_recruits_being_sworn_in_at_Fort_Wingate%2C_NM._-_NARA_-_295175.jpg
+2026-12-08_S_ct1.jpg https://upload.wikimedia.org/wikipedia/commons/c/cf/Navajo_code_talkers_%284373317805%29.jpg
+2026-12-08_S_ct2.jpg https://upload.wikimedia.org/wikipedia/commons/0/0b/Navajo_code_talkers_%284374070382%29.jpg

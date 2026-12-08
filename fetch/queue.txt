@@ -1804,3 +1804,4 @@ search_1209_akh6.json https://commons.wikimedia.org/w/api.php?action=query&forma
 2026-12-09_1_reform.jpg https://upload.wikimedia.org/wikipedia/commons/e/e5/Akhundov_reform.jpg
 2026-12-09_1_sheki_house.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/House_Akhundov_in_Sheki.JPG/1920px-House_Akhundov_in_Sheki.JPG
 2026-12-09_1_rotter1911.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Portrait_of_Mirza_Fathali_Akhundov_%281911%29.jpg/1920px-Portrait_of_Mirza_Fathali_Akhundov_%281911%29.jpg
+2026-12-09_1_temsilat500.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Temsilat.pdf/page1-500px-Temsilat.pdf.jpg

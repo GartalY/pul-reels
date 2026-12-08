@@ -148,13 +148,16 @@
   }
  ],
  "metricool": {
-  "13:00 «Əkinçi» (static, music, IG REEL)": 458069904
+  "13:00 «Əkinçi» (static, music, IG REEL)": 458069904,
+  "18:30 Sabah–Vilyarreal (animated, IG REEL)": 459188641
  },
  "tiktok": {
-  "13:00 «Əkinçi»": 458070220
+  "13:00 «Əkinçi»": 458070220,
+  "18:30 Sabah–Vilyarreal": 459189204
  },
  "youtube": {
-  "13:00 «Əkinçi»": 458070242
+  "13:00 «Əkinçi»": 458070242,
+  "18:30 Sabah–Vilyarreal": 459189033
  },
  "media": {
   "13:00 «Əkinçi»": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-08_1300_ekinchi_music.mp4"
@@ -336,6 +339,32 @@
    "resets": "13 Dec 2026 08:56 Baku"
   },
   "voice_note": "Free ElevenLabs credits used up (since 2 Dec) → 18:30 reel with subtitle captions only, never Banu. Drop 'Səs: elevenlabs.io' from the caption. Gartal was already told once on 2 Dec → no new message.",
-  "tiktok_swap_note": "No Arif voice for a 2nd animated reel either (same as 6–7 Dec); 15:23 build decides TikTok per its prompt."
+  "tiktok_swap_note": "NOT applied (same as 6–7 Dec): no Arif voice for a 2nd animated reel; TikTok gets the same Sabah reel per the 18:30 task prompt (\"same video\").",
+  "status": "scheduled 18:30 IG + TikTok + YouTube (same video, no voice)",
+  "metricool": {
+   "instagram": 459188641,
+   "tiktok": 459189204,
+   "youtube": 459189033
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-08_1830_sabah_villarreal.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-08_1830_sabah_villarreal_thumb_yt.jpg",
+  "build": "15:25–15:44 Baku: Motion Reel 60 fps, 9x16, 26.0 s, 12 different Wikimedia photos full-bleed, fixed subtitle bar (14 chunks, 0.40–0.77 s/word), soft SFX only (sfx -9 dB), master -14 LUFS, CRF 22 = 10.6 MB. Source reels/2026-12-08_1830/. Added subtitle line \"Oyun saat 21:45-də başlayır.\" (no voice). Hook/thumbnail = 9 YAŞ SABAH vs 103 YAŞ VİLYARREAL.",
+  "photos": {
+   "hook": "Aykhan Zayedzadeh — File:Sabah FK v Hapoel Beer Sheva, 25 August 2026 (12960).jpg (CC BY-SA 4.0)",
+   "stad": "Frank94Rock — File:ESTADIO3.jpg (CC BY-SA 4.0)",
+   "match": "Millars — File:Villarreal CF vs. SK Rapid Wien (Europa League 2015-16).jpg (CC BY-SA 4.0)",
+   "baku": "Aykhan Zayedzadeh — File:Sabah FK v Barcelona, 25 November 2026 (8).jpg (CC BY-SA 4.0)",
+   "ucl": "Aykhan Zayedzadeh — File:Sabah FK v Borussia Dortmund, 20 October 2026 images from match 09.jpg (CC BY-SA 4.0)",
+   "pts": "Aykhan Zayedzadeh — File:Sabah FK v Barcelona, 25 November 2026 (22).jpg (CC BY-SA 4.0)",
+   "town": "Areyes108 — File:Vila-real-20120613-00295.jpg (CC BY-SA 4.0)",
+   "gdansk": "Thomas Woodtli from Zürich, Switzerland — File:Gdańsk Stadium, 2021 (50995913141).jpg (CC BY-SA 2.0)",
+   "rulli": "Bryan Berlin — File:Geronimo Rulli Argentina v Spain 19 July 2026-267 (cropped).jpg (CC BY-SA 4.0)",
+   "el": "Emilio Leiras — File:El Madrigal Stadium 01.jpg (CC BY 2.0)",
+   "kick": "Aykhan Zayedzadeh — File:Sabah FK v Borussia Dortmund, 20 October 2026 photos from match 22.jpg (CC BY-SA 4.0)",
+   "end": "Aykhan Zayedzadeh — File:Borussia Dortmund fans in Baku, Azerbaijan before the UCL match against Sabah FK 07.jpg (CC BY-SA 4.0)"
+  },
+  "agency_photos": [],
+  "first_comment": "Bu axşam hesab neçə olacaq? ⚽👇",
+  "youtube_title": "Sabah – Vilyarreal: 9 yaşlı klub 103 yaşlı «Sarı sualtı qayığa» qarşı #shorts"
  }
 }

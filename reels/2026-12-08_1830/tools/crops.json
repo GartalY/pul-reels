@@ -1,0 +1,1 @@
+{"hook": {"crop": [220, 0, 760, 1350]}, "stad": {"fx": 0.5}, "match": {"fx": 0.5}, "baku": {"small": true, "cy": 660, "bright": 0.45}, "ucl": {"fx": 0.5}, "pts": {"small": true, "cy": 640, "bright": 0.4}, "town": {"fx": 0.5}, "gdansk": {"crop": [600, 900, 1176, 2091]}, "rulli": {"crop": [860, 0, 1294, 2300]}, "el": {"fx": 0.5}, "kick": {"fx": 0.5}, "end": {"fx": 0.5}}

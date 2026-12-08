@@ -1797,3 +1797,10 @@ search_1209_akh3.json https://commons.wikimedia.org/w/api.php?action=query&forma
 search_1209_akh4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Mirza%20Fatali
 search_1209_akh5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Axundov%20Shaki%20museum
 search_1209_akh6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Akhundov%20monument
+2026-12-09_1_deux_comedies.jpg https://upload.wikimedia.org/wikipedia/commons/9/98/Deux_com%C3%A9dies_turques_de_Mirza_F%C3%A8th-Ali_Akhond-Zad%C3%A8_%281888%29.jpg
+2026-12-09_1_temsilat.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Temsilat.pdf/page1-816px-Temsilat.pdf.jpg
+2026-12-09_1_tbilisi_house.jpg https://upload.wikimedia.org/wikipedia/commons/3/34/Akhundov_House_-_Museum_of_Azerbaijani_Culture_in_Tbilisi.jpg
+2026-12-09_1_pen.jpg https://upload.wikimedia.org/wikipedia/commons/9/9d/Akhundov_House_-_Museum_of_Azerbaijani_Culture_in_Tbilisi_-_original_pen.jpg
+2026-12-09_1_reform.jpg https://upload.wikimedia.org/wikipedia/commons/e/e5/Akhundov_reform.jpg
+2026-12-09_1_sheki_house.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/House_Akhundov_in_Sheki.JPG/1920px-House_Akhundov_in_Sheki.JPG
+2026-12-09_1_rotter1911.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Portrait_of_Mirza_Fathali_Akhundov_%281911%29.jpg/1920px-Portrait_of_Mirza_Fathali_Akhundov_%281911%29.jpg

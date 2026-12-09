@@ -292,6 +292,56 @@
    "attempt": "14:50 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 318 characters → cannot be generated. generate_speech NOT called (would fail on quota, as on 2 and 4–5 Dec).",
    "resets": "13 Dec 2026 08:56 Baku"
   },
-  "voice_note": "Free ElevenLabs credits used up (since 2 Dec) → 18:30 reel with subtitle captions only, never Banu. Drop 'Səs: elevenlabs.io' from the caption. Gartal was already told once on 2 Dec → no new message."
+  "voice_note": "Free ElevenLabs credits used up (since 2 Dec) → 18:30 reel with subtitle captions only, never Banu. Drop 'Səs: elevenlabs.io' from the caption. Gartal was already told once on 2 Dec → no new message.",
+  "subtitle_text": [
+   "55 santimetr qar!",
+   "Bu səhər Zaqatalanın",
+   "Əlibəy kəndində",
+   "qar yarım metri keçdi.",
+   "Qaxda isə qar",
+   "50 santimetrə çatıb.",
+   "Dünən güclü külək",
+   "Naxçıvana uçan təyyarəni",
+   "geri qaytardı.",
+   "Bəs Bakı?",
+   "Paytaxtın son onilliklərin",
+   "ən güclü qarı",
+   "2002-ci ildə yağıb:",
+   "50 santimetr!",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "subtitle_note": "No voice → subtitle bar carries the text (digits for reading), 16 chunks of 2–5 words, 0.40–0.86 s/word.",
+  "status": "scheduled 18:30 IG + TikTok + YouTube (same video, no voice)",
+  "metricool": {
+   "instagram": 460708884,
+   "tiktok": 460708913,
+   "youtube": 460708935
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-09_1830_qar_zaqatala.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-09_1830_qar_zaqatala_thumb_yt.jpg",
+  "build": "15:26–15:49 Baku: Motion Reel 60 fps, 9x16, 26.0 s, 12 different images full-bleed (4 İlisu/Qax winter Commons, NASA MODIS map with region pins, 2 AZAL Commons, 1 Commons + 4 Unsplash Baku snow), fixed subtitle bar, ruler 0→55 sm, bars 55/50, Bakı→Naxçıvan U-turn, 2002 payoff, soft SFX only (sfx -9 dB), -14.6 LUFS / -1.2 dBTP, CRF 22 = 18.0 MB. 3 critique rounds (reels/2026-12-09_1830/docs/critique.md). No snowy photo of Zaqatala/Əlibəy itself exists on Commons/Unsplash → Zaqatala shown on the map; snow photos labelled only as Qax (İlisu).",
+  "photos": {
+   "agcay": "Namikilisu — Ağçay dərəsi. İlisu Dövlət Təbiət Qoruğu.jpg (CC BY-SA 4.0)",
+   "ilisu_fizuli": "Namikilisu — Ilisu. Fizuli bağı qışda.jpg (CC BY-SA 4.0)",
+   "ilisu_hamam": "Namikilisu — İlisu. Hamamçay qışda.jpg (CC BY-SA 4.0)",
+   "xazna": "Namikilisu — Xazna dağı. İlisu Dövlət Təbiət Qoruğu.jpg (CC BY-SA 4.0)",
+   "modis2": "NASA GSFC MODIS Land Rapid Response Team — Azerbaijan and the Greater Caucasus (MODIS 2020-04-20).jpg (Public domain)",
+   "azal05": "UzeyirMikayil — 4K-AZ05 GAZAKH - Airbus A319-111 - Azerbaijan Airlines Taking Off.jpg (CC BY 4.0)",
+   "azal80": "UzeyirMikayil — 4K-AZ80 SHIRVAN - Airbus A320-214 - Azerbaijan Airlines.jpg (CC BY 4.0)",
+   "bakusnow1": "Bright estrellas — СНЕГ В БАКУ.jpg (CC0)",
+   "us_cars": "Jamal Yaliyev — unsplash v3K6jxe9uCQ (Unsplash License)",
+   "us_street": "Jamal Yaliyev — unsplash jd9iUBxeam4 (Unsplash License)",
+   "us_flame": "August Togbor — unsplash s8KudpMcs2w (Unsplash License)",
+   "us_pine": "Allahverdi Israfilli — unsplash tXcVo5PAsLA (Unsplash License)"
+  },
+  "agency_photos": [],
+  "first_comment": "Sizdə bu gün qar neçə santimetrdir? Şəhərini yaz ❄️👇",
+  "youtube_title": "Zaqatalada 55 sm qar! Bəs Bakının 2002-ci il qarı? #shorts",
+  "captions": {
+   "ig": "Zaqatalanın Əlibəy kəndində 55 sm qar: qış Azərbaycana birdən gəldi ❄️\n\nBu səhər saat 10:00-da Milli Hidrometeorologiya Xidmətinin məlumatına görə, Zaqatalanın Əlibəy kəndində qarın hündürlüyü 55 sm, Qaxın Sarıbaş kəndində 50 sm olub. Dünən, 8 dekabrda güclü külək üzündən AZAL-ın Bakı–Naxçıvan reysi geri qayıdıb. Bəs paytaxt? Bakının son onilliklərin ən güclü qarı 11 dekabr 2002-ci ildə yağıb — 50 sm.\n\nSizdə qar yağdı? Neçə santimetrdir? 👇\n\n📩 Zaqatalalı, qaxlı dostuna göndər ❄️\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Milli Hidrometeorologiya Xidməti (APA, Axar.az, Publika.az), Report.az, Trend.az, Redaktor.az\nFoto: Namikilisu — İlisu, Qax (CC BY-SA 4.0), UzeyirMikayil — AZAL Airbus (CC BY 4.0), Bright estrellas (CC0) / Wikimedia Commons; NASA MODIS (ictimai mülkiyyət); Jamal Yaliyev, August Togbor, Allahverdi Israfilli / Unsplash\n\n#bilirdinizmi #qar #zaqatala #qax #azərbaycanhava",
+   "tt": "Zaqatalanın Əlibəy kəndində 55 sm qar: qış Azərbaycana birdən gəldi ❄️\n\nƏlibəy (Zaqatala) 55 sm, Sarıbaş (Qax) 50 sm. Bakının 2002-ci il qarı isə 50 sm idi.\n\nSizdə qar yağdı? 👇\n\n📩 Zaqatalalı, qaxlı dostuna göndər ❄️\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Milli Hidrometeorologiya Xidməti (APA, Axar.az, Publika.az), Report.az, Trend.az, Redaktor.az\nFoto: Wikimedia Commons, NASA, Unsplash (müəlliflər Instagram-da)\n\n#bilirdinizmi #qar #zaqatala #qax #azərbaycanhava",
+   "yt": "Zaqatalanın Əlibəy kəndində 55 sm qar: qış Azərbaycana birdən gəldi ❄️\n\nBu səhər saat 10:00-da Milli Hidrometeorologiya Xidmətinin məlumatına görə, Zaqatalanın Əlibəy kəndində qarın hündürlüyü 55 sm, Qaxın Sarıbaş kəndində 50 sm olub. Dünən, 8 dekabrda güclü külək üzündən AZAL-ın Bakı–Naxçıvan reysi geri qayıdıb. Bəs paytaxt? Bakının son onilliklərin ən güclü qarı 11 dekabr 2002-ci ildə yağıb — 50 sm.\n\n📩 Zaqatalalı, qaxlı dostuna göndər ❄️\n\n👉 Bəyən və abunə ol — hər gün bilmədiyin bir fakt!\n\nMənbə: Milli Hidrometeorologiya Xidməti (APA, Axar.az, Publika.az), Report.az, Trend.az, Redaktor.az\nFoto: Namikilisu — İlisu, Qax (CC BY-SA 4.0), UzeyirMikayil — AZAL Airbus (CC BY 4.0), Bright estrellas (CC0) / Wikimedia Commons; NASA MODIS (ictimai mülkiyyət); Jamal Yaliyev, August Togbor, Allahverdi Israfilli / Unsplash\n\n#bilirdinizmi #qar #zaqatala #qax #shorts"
+  }
  }
 }

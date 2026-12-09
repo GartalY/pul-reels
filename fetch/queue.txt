@@ -1845,3 +1845,7 @@ search_1209c_lahij_winter.json https://commons.wikimedia.org/w/api.php?action=qu
 search_1209c_gusar_snow.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Qusar%20winter
 search_1209c_az_village_snow.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Azerbaijan%20village%20snow
 search_1209c_baku_snowfall.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Baku%20snowfall
+2026-12-09_r_us_flame.jpg https://images.unsplash.com/photo-1781954173885-1722e507d6f1?fm=jpg&q=85&w=1600
+2026-12-09_r_us_cars.jpg https://images.unsplash.com/photo-1674040953674-8d45af3a7af1?fm=jpg&q=85&w=1920
+2026-12-09_r_us_pine.jpg https://images.unsplash.com/photo-1705705713132-5eafe9609716?fm=jpg&q=85&w=1600
+2026-12-09_r_us_street.jpg https://images.unsplash.com/photo-1674040953824-ab30c331607f?fm=jpg&q=85&w=1920

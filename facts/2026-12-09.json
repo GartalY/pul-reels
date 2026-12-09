@@ -258,5 +258,40 @@
     "story": "Re-check at 15:23: any AZ result/record from today's events, a big named world event with an AZ part, or if the snow story escalates (then sober mode)."
    }
   ]
+ },
+ "reel_1830": {
+  "topic": "Qış fırtınası Azərbaycanda, 7–9 dekabr 2026: 9 dekabr 10:00 (MHX) Əlibəy (Zaqatala) 55 sm, Sarıbaş (Qax) 50 sm qar; 8 dekabr AZAL Bakı–Naxçıvan reysi güclü külək üzündən geri qayıtdı; twist: Bakının son onilliklərin ən güclü qarı 11 dekabr 2002 — 50 sm.",
+  "format": "trend",
+  "picked_at": "14:48–15:00 Baku 9 Dec (2nd trend check, 14:47 voice task). No TOPIC OVERRIDE for 9 Dec; Wed = no format day (3 NEW FORMATS test ended 2 Dec). Re-scan (azertag, 'Azərbaycan xəbərlər 9 dekabr 2026', weather updates): nothing bigger; the storm is still the story. NEWER FACTS: MHX 10:00 reading raised Əlibəy 48→55 sm and Sarıbaş 40→50 sm (apa.az 10:33, axar.az 10:43, publika.az 11:08) → hook updated to 55. Qəbələ 3-villages road item dropped from the voice: only apa.az had it, no 2nd source found (and it keeps the script ≤ 50 words). Not football → no TikTok swap.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "sources": [
+   "https://apa.az/weather-forecast/bezi-erazilere-qar-yagir-faktiki-hava-1020969",
+   "https://axar.az/news/toplum/1156645.html",
+   "https://publika.az/news/ekologiya2/652241.html",
+   "https://report.az/infrastruktur/azal-in-baki-naxcivan-reysi-guclu-kulek-sebebinden-geri-qayidib",
+   "https://publika.az/news/neqliyyat/652158.html",
+   "https://az.trend.az/azerbaijan/society/2845815.html",
+   "https://redaktor.az/news/country/271469-hansi-illerde-bakiya-guclu-qar-yagib"
+  ],
+  "fact_check": "55 sm Əlibəy + 50 sm Sarıbaş, 9 Dec 10:00 MHX: apa.az + axar.az + publika.az. Flight returned 8 Dec (wind): report.az + publika.az (morning check). Baku 11 Dec 2002 50 sm, 'strongest in recent decades/20 years': trend.az 2845815 + redaktor.az 271469.",
+  "context_check": "Numbers tied to time ('bu səhər' = 9 Dec 10:00 reading; 'dünən' = 8 Dec flight). Baku 2002 = 'son onilliklərin ən güclü qarı' (not 'ever'). 55 sm is a mountain-village reading, Baku 2002 is the capital — compared only as 'Bəs Bakı?', no claim that this storm is bigger. No accidents, injuries or blame. Re-check at 15:23 if anything turns tragic.",
+  "hooks": [
+   "Əlli beş santimetr qar! Zaqatalada qar yarım metri keçdi.",
+   "Yarım metrdən çox qar: Azərbaycana qış birdən gəldi!",
+   "Ən dərin qar bu səhər Zaqatalada: əlli beş santimetr!",
+   "Təyyarə geri döndü, dağlar qarda: üç gündə qış!",
+   "Əlli santimetr — Bakının iki min ikinci il qarı. Bu dəfə nə qədər yağdı?"
+  ],
+  "hook_pick": "Əlli beş santimetr qar! — biggest fresh verified number first, superlative carried by 'yarım metri keçdi', Zaqatala named in sentence 2; Baku 2002 saved for the payoff.",
+  "voice_text": "Əlli beş santimetr qar! Bu səhər Zaqatalanın Əlibəy kəndində qar yarım metri keçdi. Qaxda isə qar əlli santimetrə çatıb. Dünən güclü külək Naxçıvana uçan təyyarəni geri qaytardı. Bəs Bakı? Paytaxtın son onilliklərin ən güclü qarı iki min ikinci ildə yağıb — əlli santimetr. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 50,
+  "language_check": "Section L: short sentences (≤ 11 words), numbers written out, 'iki min ikinci ildə' (2002-ci ildə), 'santimetrə çatıb', 'geri qaytardı' — no Turkish/Russian calques; read aloud once more.",
+  "voice": "none",
+  "arif_credits": {
+   "attempt": "14:50 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 318 characters → cannot be generated. generate_speech NOT called (would fail on quota, as on 2 and 4–5 Dec).",
+   "resets": "13 Dec 2026 08:56 Baku"
+  },
+  "voice_note": "Free ElevenLabs credits used up (since 2 Dec) → 18:30 reel with subtitle captions only, never Banu. Drop 'Səs: elevenlabs.io' from the caption. Gartal was already told once on 2 Dec → no new message."
  }
 }

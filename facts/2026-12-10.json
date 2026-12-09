@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "fact"
@@ -31,14 +31,17 @@
    "hook_pick_reason": "Year + superlative ('ilk') + the place NAMED on frame 0; the Moscow-1929 comparison and the 100th-year payoff stay for later beats.",
    "reel_beats": [
     "6 iyul 1926-cı ildə Bakı–Sabunçu–Suraxanı xəttində elektrik qatarı işə düşdü.",
-    "Bu, SSRİ-də ilk elektrikləşdirilmiş dəmir yolu idi: təxminən 20 km, 1200 volt.",
-    "Moskvada ilk elektrik qatarı yalnız 3 il sonra — 1929-cu ildə işə düşdü.",
-    "Qatarlar üçün 1926-cı ildə Sabunçu vağzalı tikildi — bu gün də Bakının mərkəzində dayanır."
+    "Bu, SSRİ-də ilk elektrikləşdirilmiş dəmir yolu idi — təxminən 20 km.",
+    "Bakı Moskvanı 3 il qabaqladı: orada elektrik qatarı 1929-cu ildə işə düşdü.",
+    "İlk 5 ildə bu xətt 10 milyon sərnişin daşıdı.",
+    "Qatarlar üçün Sabunçu vağzalı tikildi. Bina bu gün də Bakının mərkəzində dayanır.",
+    "Xəttin özü isə 1880-ci ildə açılmışdı — Abşeron neftini daşımaq üçün.",
+    "Bu il Bakının elektrik qatarının 100 yaşı tamam oldu."
    ],
    "twist": "Xəttin özü isə hələ 1880-ci ildə açılmışdı — Abşeron neftini Bakı limanına daşımaq üçün.",
    "payoff": "2026-cı il — Bakı elektrik qatarının 100 yaşıdır. 🚆",
-   "send_line": "📩 Qatar sevən dostuna göndər 🚆",
-   "caption": "1926: SSRİ-nin ilk elektrik qatarı Bakıda yola çıxdı 🚆\n\n6 iyul 1926-cı ildə Bakı–Sabunçu–Suraxanı xəttində elektrik qatarları işləməyə başladı. Azərbaycan Dəmir Yollarına görə, bu, SSRİ-də ilk elektrikləşdirilmiş dəmir yolu idi — təxminən 20 km, 1200 volt. Moskvada ilk elektrik qatarı 1929-cu ildə işə düşdü. Qatarlar üçün tikilən Sabunçu vağzalı bu gün də Bakının mərkəzindədir, xəttin özü isə 1880-ci ildə Abşeron neftini daşımaq üçün açılmışdı. Bu il Bakı elektrik qatarının 100 yaşı tamam oldu.\n\n📩 Qatar sevən dostuna göndər 🚆\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — Sabunçu vağzalı 1930 (ictimai mülkiyyət); Sabunçu vağzalı bu gün (CC BY-SA 4.0); Dəmir Yolu Muzeyi (CC0)\n\n#bilirdinizmi #bakı #sabunçu #elektrikqatarı #azərbaycantarixi",
+   "send_line": "📩 Sabunçuda yaşayan dostuna göndər 🚆",
+   "caption": "(final text = Metricool 461165808)",
    "first_comment": "Sabunçu vağzalının yanından keçmisən? Binanın tarixini bilirdin? 🚆👇",
    "youtube_title": "1926: SSRİ-nin ilk elektrik qatarı Bakıda — Sabunçu vağzalı #shorts",
    "photo": {
@@ -86,8 +89,17 @@
     "https://en.wikipedia.org/wiki/Railway_electrification_in_the_Soviet_Union",
     "https://caliber.az/en/post/commuter-trains-return-to-baku-s-suburbs",
     "https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan",
-    "https://en.wikipedia.org/wiki/Baku_railway_station"
-   ]
+    "https://en.wikipedia.org/wiki/Baku_railway_station",
+    "https://corp.ady.az/en/145-years/historical-heritage",
+    "https://www.preslib.az/en/historical/page/hgdTjlc"
+   ],
+   "reel_beats_planned": [
+    "6 iyul 1926-cı ildə Bakı–Sabunçu–Suraxanı xəttində elektrik qatarı işə düşdü.",
+    "Bu, SSRİ-də ilk elektrikləşdirilmiş dəmir yolu idi: təxminən 20 km, 1200 volt.",
+    "Moskvada ilk elektrik qatarı yalnız 3 il sonra — 1929-cu ildə işə düşdü.",
+    "Qatarlar üçün 1926-cı ildə Sabunçu vağzalı tikildi — bu gün də Bakının mərkəzində dayanır."
+   ],
+   "language_fix": "Caption/beats: dropped '1200 volt' (dull, Wikipedia only); added 10 mln passengers 1926–1931 and 20 km / 20 Jan 1880 (ADY historical-heritage page + preslib.az); send line -> 'Sabunçuda yaşayan dostuna göndər'."
   },
   {
    "n": 2,
@@ -159,5 +171,32 @@
     "https://azer.com/aiweb/categories/magazine/42_folder/42_articles/42_javan.html"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Bakı–Sabunçu elektrik qatarı (static, music, IG REEL)": 461165808
+ },
+ "tiktok": {
+  "13:00 Bakı–Sabunçu elektrik qatarı": 461165836
+ },
+ "youtube": {
+  "13:00 Bakı–Sabunçu elektrik qatarı": 461165864
+ },
+ "media": {
+  "13:00 Bakı–Sabunçu elektrik qatarı": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-10_1300_elektrik_qatari_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-10_1300_elektrik_qatari_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 10592,
+ "scheduled_check": "9 Dec 21:00: getScheduledPosts 10 Dec was empty, JSON had no IDs; no pending_schedule in Nov–Dec JSONs. IG, TikTok, YT (custom thumb) accepted first try. Note: YouTube published both 9 Dec Shorts but refused the custom thumbnail (known, E14).",
+ "build_1300": {
+  "spec": "out/2026-12-10/1_reel_spec.json",
+  "prep": "out/2026-12-10/prep_photos.py",
+  "duration_s": 30.8,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 10592 (crc32 of out path); ebur128 integrated -30.1 LUFS",
+  "photos": "8 different full-bleed images: Bsemu2.jpg electric train 1930 (PD, hook), Vokzal_Baku_1930 (PD), tower (Interfase CC BY-SA 4.0), building today (Ludvig14 CC BY-SA 4.0), Sabunçu station (Interfase CC BY-SA 4.0), facade with 1926 (Simplellali CC0), USSR in Construction 7/1938 train + derricks (via Artem Svetlov CC BY 2.0), Stadler ES2-020 (shankar s. CC BY 2.0)",
+  "notes": "Frames checked: AZ letters, safe zone, CTA last. No voice."
+ }
 }

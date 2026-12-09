@@ -1,0 +1,19 @@
+{
+ "hook": "1926: SSRİ-NİN İLK ELEKTRİK QATARI BAKIDA YOLA ÇIXDI",
+ "beats": [
+  "6 iyul 1926-cı ildə Bakı–Sabunçu–Suraxanı xəttində elektrik qatarı işə düşdü.",
+  "Bu, SSRİ-də ilk elektrikləşdirilmiş dəmir yolu idi — təxminən 20 km.",
+  "Bakı Moskvanı 3 il qabaqladı: orada elektrik qatarı 1929-cu ildə işə düşdü.",
+  "İlk 5 ildə bu xətt 10 milyon sərnişin daşıdı.",
+  "Qatarlar üçün Sabunçu vağzalı tikildi. Bina bu gün də Bakının mərkəzində dayanır.",
+  "Xəttin özü isə 1880-ci ildə açılmışdı — Abşeron neftini daşımaq üçün.",
+  "Bu il Bakının elektrik qatarının 100 yaşı tamam oldu."
+ ],
+ "pills": ["BAKI · 1926", "SSRİ-DƏ İLK", "BAKI 1926 · MOSKVA 1929", "10 MİLYON", "SABUNÇU VAĞZALI", "NEFT YOLU · 1880", "100 YAŞ"],
+ "photo_beats": {
+  "0": "out/2026-12-10/p1_1930.jpg", "1": "out/2026-12-10/p2_tower.jpg", "2": "out/2026-12-10/p3_wide.jpg",
+  "3": "out/2026-12-10/p4_sabunchu.jpg", "4": "out/2026-12-10/p5_1926.jpg", "5": "out/2026-12-10/p6_oil.jpg", "6": "out/2026-12-10/p7_today.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true, "hook_bg": true, "hook_s": 2.8
+}

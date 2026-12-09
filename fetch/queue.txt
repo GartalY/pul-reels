@@ -1849,3 +1849,9 @@ search_1209c_baku_snowfall.json https://commons.wikimedia.org/w/api.php?action=q
 2026-12-09_r_us_cars.jpg https://images.unsplash.com/photo-1674040953674-8d45af3a7af1?fm=jpg&q=85&w=1920
 2026-12-09_r_us_pine.jpg https://images.unsplash.com/photo-1705705713132-5eafe9609716?fm=jpg&q=85&w=1600
 2026-12-09_r_us_street.jpg https://images.unsplash.com/photo-1674040953824-ab30c331607f?fm=jpg&q=85&w=1920
+2026-12-09_r_agcay.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/A%C4%9F%C3%A7ay_d%C9%99r%C9%99si._%C4%B0lisu_D%C3%B6vl%C9%99t_T%C9%99bi%C9%99t_Qoru%C4%9Fu.jpg/1920px-A%C4%9F%C3%A7ay_d%C9%99r%C9%99si._%C4%B0lisu_D%C3%B6vl%C9%99t_T%C9%99bi%C9%99t_Qoru%C4%9Fu.jpg
+2026-12-09_r_ilisu_fizuli.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ilisu._Fizuli_ba%C4%9F%C4%B1_q%C4%B1%C5%9Fda.jpg/1920px-Ilisu._Fizuli_ba%C4%9F%C4%B1_q%C4%B1%C5%9Fda.jpg
+2026-12-09_r_xazna.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Xazna_da%C4%9F%C4%B1._%C4%B0lisu_D%C3%B6vl%C9%99t_T%C9%99bi%C9%99t_Qoru%C4%9Fu.jpg/1920px-Xazna_da%C4%9F%C4%B1._%C4%B0lisu_D%C3%B6vl%C9%99t_T%C9%99bi%C9%99t_Qoru%C4%9Fu.jpg
+2026-12-09_r_ilisu_hamam.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%C4%B0lisu._Hamam%C3%A7ay_q%C4%B1%C5%9Fda.jpg/1920px-%C4%B0lisu._Hamam%C3%A7ay_q%C4%B1%C5%9Fda.jpg
+2026-12-09_r_zaqcity.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Azerbaijan-Zagatala.jpg/1920px-Azerbaijan-Zagatala.jpg
+2026-12-09_r_zaqqoruq.jpg https://upload.wikimedia.org/wikipedia/commons/0/0f/Zaqatala_D%C3%B6vl%C9%99t_T%C9%99bi%C9%99t_Qoru%C4%9Fu.jpg

@@ -8,7 +8,7 @@
  "planned_note": "Planned in the 2026-12-08 09:10 run. Wed 9 Dec. 13:00 static facts[0] = Mirzə Fətəli Axundov (born Nukha/Şəki 1812): 6 comedies in 1850–1855 = the first comedies in Azerbaijani literature / first Azerbaijani plays; a German magazine called him 'the Azerbaijani Molière'; Persian translations 1874 → modern Iranian theatre; 1863 took his alphabet reform to Istanbul — rejected; the Latin alphabet came to Azerbaijan in the 1920s, after his death. 18:30 animated backup facts[1] = «Arşın mal alan» 1945 film (Rəşid Behbudov as Əsgər; Üzeyir Hacıbəyov's 1913 operetta): shown in 136 countries, 86 languages; Behbudov Stalin Prize 1946; colorized in Los Angeles 2012–13; Behbudov born 14 Dec 1915 (birthday in 5 days). Categories: literature/theatre (facts[0]) + music/cinema (facts[1]); both AZ. Week 7–13 Dec quotas: sport 2 (7 Dec EURO 2028 group, 8 Dec Sabah–Villarreal) → NO more sport this week unless it's the day's biggest story; space 0. No carousels/quizzes/stories.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (9 Dec 09:10 pick) — else facts[1] Arşın mal alan"
+  "18:30": "trend (9 Dec 09:10 pick: winter storm 48 cm / Baku 2002 50 cm) — else facts[1] Arşın mal alan"
  },
  "pending_schedule": [],
  "facts": [
@@ -180,5 +180,83 @@
   "photos": "7 full-bleed frames, 7 different images: seated portrait (PD, hook), Axundov house-museum in Şəki (Turalhemidli CC BY 3.0), his pen/inkwell in the Tbilisi house-museum (Interfase CC BY-SA 4.0), 1911 Josef Rotter portrait (PD), Akhundov House Tbilisi (Interfase CC BY-SA 4.0), his alphabet project page (PD, small → blur fill), standing portrait in papakha (PD). Not used: 1888 French edition cover ('sirr collection' watermark), Temsilat.pdf page (fetch failed).",
   "notes": "Beat 3 adds 'O, Tiflisdə yaşayırdı' (Wikipedia/Iranica: lived in Tiflis from 1834). Phone check of 10 frames: AZ letters OK, hook + name on frame 0, text in safe zone, CTA last. No voice, no Banu.",
   "hook": "6 KOMEDİYA, 5 İL: «AZƏRBAYCAN MOLYERİ» MİRZƏ FƏTƏLİ AXUNDOV (frame 0)"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Təbiət / Hava (Azərbaycan) — the week's weather everyone in AZ is living through",
+  "picked_at": "09:12–10:10 Baku 9 Dec (1st trend check)",
+  "rule_note": "Wed 9 Dec. No big named event with an AZ part in the last 24–48 h. Sabah lost 4-2 at Villarreal (8 Dec) = not remarkable + sport quota 7–13 Dec is used (EURO draw, Sabah preview) → no football. Iran–AZ diplomatic row, NGO law, arrests, court cases = politics/negative → NEVER. The story people in AZ are actually talking about: the winter storm 7–9 Dec — up to 48 cm of snow in the north-west, a month's-worth of rain in Baku, strong wind turning back a Baku–Nakhchivan flight, and this morning Qəbələ villages cut off by snow. Sober tone (nobody hurt in these items; no accident/victim stories, no blame on services). Not football → no TikTok swap; all 3 platforms get this reel.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch AZ+EN 9 Dec: 'Azerbaijan news December 8 2026', 'Azərbaycan xəbərlər 9 dekabr 2026', 'report.az 9 dekabr 2026', 'Azərbaycan ilk dəfə rekord dekabr 2026', 'azərbaycanlı idmançı qızıl medal 8 dekabr 2026', 'azərbaycanlı dünyada ilk dekabr 2026', 'Villarreal Sabah result', Google Year in Search AZ, Spotify Wrapped AZ, Forbes Most Powerful Women 2026 AZ, Golden Globe 2027 'Qızıl qlobus' azərbaycanlı, Time POY 2026 (not yet). Fetched: jam-news 6–11 Dec digest, news.az, apa.az feed (9 Dec 08:50 back to 8 Dec 18:19), milli.az, 10things 8 Dec, trend.az 4255312 (2nd Forum of AZ Scientists Abroad, 9 Dec, ~70 scientists, ~20 countries), trend.az 4255272 (architects' awards, Union of Architects 90th anniversary), publika 650873 (metro wheelchair lift), weather: lent.az/todaypress 7 Dec, trend.az 4255083 8 Dec, apa.az 1020928 9 Dec, report.az + publika Baku–Nakhchivan flight, trend.az 2845815 (2018, Baku snow history), redaktor.az 271469. World stories (Forbes list, Golden Globes, Spotify Wrapped, Bitcoin, Iran war, AfD Saxony-Anhalt) — AZ-angle searches found none; crypto/war → skip anyway.",
+  "subject": "Winter storm in Azerbaijan, 7–9 Dec 2026 (National Hydrometeorology Service = Milli Hidrometeorologiya Xidməti via lent.az + todaypress.tv 7 Dec 12:00; trend.az 8 Dec 11:00; apa.az 9 Dec 09:01; report.az + publika.az 8 Dec). 7 Dec 12:00: snow depth Əlibəy (Zaqatala) 48 cm, Sarıbaş (Qax) 40 cm, Gədəbəy 15, Daşkəsən 11, Kişçay (Şəki) 10, Kəlbəcər 10, Xınalıq 8, Şahdağ 7, Şuşa 2; Baku + Absheron 20 mm of rain = 68 % of the monthly norm in about a day (MHX). 2 Dec: Baku + Absheron had already received 59 mm ≈ twice the monthly norm (trend.az 4253013, MHX). 8 Dec: AZAL Baku–Nakhchivan flight could not land in Nakhchivan because of strong wind and returned to Baku (report.az, publika.az 652158, lent.az). Police on reinforced duty in several districts because of snow (apa.az 8 Dec 22:56). 9 Dec morning: heavy snow since the night in Qəbələ, mountain areas 35–50 cm, road link to 3 villages — Laza, Qəmərvan, Duruca — cut (apa.az 1020928); Ağsu pass being cleared (apa.az 07:05). TWIST (history): Baku's own snow record of recent decades — 11 Dec 2002, 50 cm of snow in the capital (Asif Verdiyev, chief hydrologist of the Ecology Ministry's forecast bureau, via trend.az 2845815, 2018; redaktor.az 271469: 'the strongest in 20 years'); 8 Jan 2008 = 44 cm. 11 Dec 2026 = 24 years to the day — 2 days after this reel.",
+  "context_check": "(1) Numbers change hourly — every figure is tied to its time ('7 dekabrda', 'bu səhər'); don't add them up across days. (2) 50 cm Baku 2002 = 'son onilliklərin ən güclü qarı' / 'son 20 ilin rekordu' (as sources say) — NOT 'ever' (no all-time record source). (3) The 59 mm (2 Dec) and 20 mm (7 Dec) are separate readings — don't sum to 'X times the norm'. (4) No accidents, injuries, deaths or blame of road services; no photos of crashes. (5) 'Kəndlərlə əlaqə kəsilib' = road link cut, not 'people trapped/in danger'. (6) Re-check at 15:23: if Qəbələ/villages story turns bad (casualties) → sober mode or switch to runner-up.",
+  "hook_options": [
+   "48 SM QAR, 3 KƏNDİN YOLU BAĞLANDI: AZƏRBAYCANA QIŞ BİRDƏN GƏLDİ",
+   "BİR GÜNDƏ AYIN 68%-İ: BAKIYA YAĞIŞ, ZAQATALAYA 48 SM QAR",
+   "50 SM — BAKININ 2002 QARI. BU DƏFƏ NƏ QƏDƏR YAĞDI?",
+   "TƏYYARƏ GERİ DÖNDÜ, 3 KƏND QARDA: 3 GÜNDƏ QIŞ",
+   "YARIM METR QAR: QƏBƏLƏ, ZAQATALA, QAX AĞ ÖRTÜK ALTINDA"
+  ],
+  "reel_hook": "48 SM QAR, 3 KƏNDİN YOLU BAĞLANDI: AZƏRBAYCANA QIŞ BİRDƏN GƏLDİ",
+  "hook_pick_reason": "Biggest verified number first (48 cm), a concrete human consequence (3 villages), the subject named (Azərbaycan/qış) — the 2002 Baku 50 cm is saved for the payoff.",
+  "reel_beats": [
+   "7 dekabrda Zaqatalanın Əlibəy kəndində qarın hündürlüyü 48 santimetrə çatdı, Qaxın Sarıbaş kəndində 40 santimetrə.",
+   "Elə həmin gün Bakıya 20 millimetr yağış yağdı — bu, bütün dekabr ayı üçün normanın 68 faizidir.",
+   "8 dekabrda güclü külək üzündən Bakıdan Naxçıvana uçan AZAL təyyarəsi eniş edə bilmədi və geri qayıtdı.",
+   "Bu səhər Qəbələnin dağlıq kəndlərində qar 35–50 santimetrə çatıb; Laza, Qəmərvan və Duruca kəndlərinə yol bağlanıb."
+  ],
+  "twist": "Bəs Bakı? Paytaxtın son onilliklərin ən güclü qarı 11 dekabr 2002-ci ildə yağıb — düz 50 santimetr.",
+  "payoff": "İki gün sonra, 11 dekabrda, o qarın 24 ili tamam olur. Sən o qarı xatırlayırsan? ❄️",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Qırx səkkiz santimetr qar! Yeddi dekabrda Zaqatalanın Əlibəy kəndində qar yarım metrə yaxınlaşdı. Həmin gün Bakıya ayın normasının altmış səkkiz faizi qədər yağış yağdı. Səkkiz dekabrda isə güclü külək Naxçıvana uçan təyyarəni geri qaytardı. Bu səhər Qəbələdə üç kəndin yolu bağlanıb. Bəs Bakı? Paytaxtın son onilliklərin ən güclü qarı iki min ikidə yağıb — əlli santimetr. Bəyən və izlə!",
+  "send_line": "📩 Qarı sevən (ya da sevməyən 😄) dostuna göndər ❄️",
+  "caption": "48 sm qar, 3 kəndin yolu bağlandı: Azərbaycana qış birdən gəldi ❄️\n\n7 dekabrda Zaqatalanın Əlibəy kəndində qarın hündürlüyü 48 sm-ə, Qaxın Sarıbaş kəndində 40 sm-ə çatdı. Həmin gün Bakı və Abşeronda 20 mm yağış yağdı — dekabr normasının 68 faizi. 8 dekabrda güclü külək səbəbindən Bakı–Naxçıvan reysi eniş edə bilmədi və geri qayıtdı, bu səhər isə Qəbələdə qar 35–50 sm-ə çatıb, Laza, Qəmərvan və Duruca kəndlərinə yol bağlanıb. Bakının son onilliklərin ən güclü qarı isə 11 dekabr 2002-ci ildə yağıb — 50 sm.\n\n📩 Qarı sevən (ya da sevməyən 😄) dostuna göndər ❄️\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Milli Hidrometeorologiya Xidməti, APA, Report\nSəs: elevenlabs.io\n\n#bilirdinizmi #qar #qəbələ #zaqatala #bakı",
+  "first_comment": "Sizdə qar neçə santimetrdir? Şəhər/rayon yazın ❄️👇",
+  "youtube_title": "48 sm qar, 3 kənd yolsuz: Azərbaycana qış gəldi ❄️ #shorts",
+  "visual_ideas": [
+   "Frame 0: big '48 SM' on a snowy full-bleed photo (Zaqatala/Qəbələ mountain village) + falling-snow particles at 60 fps.",
+   "Persistent snow-depth ruler on the right edge (0–50 cm) that fills per beat: Sarıbaş 40 → Əlibəy 48 → Qəbələ 50 → final marker 'BAKI 2002: 50' — the counter that holds people to the end.",
+   "Map of Azerbaijan (code-drawn outline) with pins popping: Zaqatala 48, Qax 40, Qəbələ 35–50, Bakı 20 mm.",
+   "Baku beat: a rain gauge filling to 68 % of a 'DEKABR NORMASI' line.",
+   "Flight beat: plane icon heads to Naxçıvan pin, wind gusts, U-turn back to Bakı.",
+   "Villages beat: three village names stamped on the map with a snow 'road closed' bar (no people).",
+   "Twist: date flip 2026 → 2002, ruler jumps to 50 cm with 'BAKI' label; payoff counter '11 DEKABR: 24 İL'.",
+   "Real photos (6–10, full-bleed): APA Qəbələ 9 Dec photos (agency rule, credit 'Foto: APA', ≤ 2–3 s), Commons/Unsplash snowy Qəbələ/Zaqatala/Şahdağ, Baku in snow (Commons), AZAL aircraft (Commons). No crash/accident photos.",
+   "SFX: soft wind whoosh, snow crunch on pin pops, light tick on the ruler — no music."
+  ],
+  "sources": [
+   "https://lent.az/xeber/sosial/zaqatalaya-48-santimetr-qar-yagib-faktiki-hava-40699431",
+   "https://todaypress.tv/az/sosial/azerbaycana-yarim-metr-qar-yagdi-faktiki-hava",
+   "https://az.trend.az/azerbaijan/society/4255083.html",
+   "https://az.trend.az/azerbaijan/society/4253013.html",
+   "https://apa.az/social/qebelenin-dagliq-erazilerinde-qarin-qalinligi-35-50-santimetre-catib-1020928",
+   "https://report.az/infrastruktur/azal-in-baki-naxcivan-reysi-guclu-kulek-sebebinden-geri-qayidib",
+   "https://publika.az/news/neqliyyat/652158.html",
+   "https://az.trend.az/azerbaijan/society/2845815.html",
+   "https://redaktor.az/news/country/271469-hansi-illerde-bakiya-guclu-qar-yagib"
+  ],
+  "runner_ups": [
+   {
+    "story": "2nd Forum of Azerbaijani Scientists Living Abroad, Baku 9–10 Dec — up to ~70 scientists from ~20 countries (trend.az 4255312). Positive/neutral state news. Angle for 15:23 if the forum names a star scientist: 'world-class AZ scientist X came home' + evergreen tie (note: tomorrow's facts[1] is Ali Javan — don't double up on the same day).",
+    "sources": [
+     "https://www.trend.az/azerbaijan/4255312.html"
+    ]
+   },
+   {
+    "story": "Union of Architects of Azerbaijan — 90th anniversary; presidential decree 8 Dec awarding 13 architects (trend.az 4255272). Angle: 90 years of Baku landmarks (needs a 2nd source + founding date check).",
+    "sources": [
+     "https://www.trend.az/azerbaijan/4255272.html"
+    ]
+   },
+   {
+    "story": "Re-check at 15:23: any AZ result/record from today's events, a big named world event with an AZ part, or if the snow story escalates (then sober mode)."
+   }
+  ]
  }
 }

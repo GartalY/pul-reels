@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-10",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "fact"
+ },
+ "planned_note": "Planned in the 2026-12-09 09:10 run. Thu 10 Dec. 13:00 static facts[0] = Baku–Sabunçu–Suraxanı electric railway, 6 July 1926: the first electrified railway of the USSR (Azerbaijan Railways via APA; Wikipedia 'Railway electrification in the Soviet Union': Baku 1926, 19 km, 1 200 V DC — Moscow–Mytishchi only in 1929); the line itself opened in 1880 for Absheron oil; Moorish-Revival Sabunçu station built 1926 for it; 2026 = its 100th year. 18:30 animated backup facts[1] = Əli Cavan (Ali Javan), born Tehran 26 Dec 1926 to Azerbaijani parents from Tabriz: first gas (helium-neon) laser = first continuous laser, Bell Labs 12 Dec 1960; next day 13 Dec 1960 the first telephone call carried by a laser beam; principle behind supermarket bar-code scanners; Inventors Hall of Fame 2006; 100th birthday on 26 Dec 2026. Categories: transport/history (facts[0]) + science/invention (facts[1]); both AZ. Week 7–13 Dec quotas: sport 2/2 used, space 0. No carousels/quizzes/stories. (Thursday was MYTH day in the 19 Nov–2 Dec test; test ended → plain 'fact'.)",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (10 Dec 09:10 pick) — else facts[1] Əli Cavan"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "format": "fact",
+   "cat": "Nəqliyyat / Tarix (Bakı)",
+   "subject": "Baku–Sabunçu–Suraxanı electric railway. Electric trains started 6 July 1926 (Azerbaijan Railways CJSC via en.apa.az 514605, 100th anniversary; caliber.az 2 Feb 2025). ADY: 'the first electrified railway in Azerbaijan and the former USSR'. Wikipedia 'Railway electrification in the Soviet Union': 1926 — 19 km section from Baku electrified at 1 200 V DC for commuter motor-car trains; 1929 — Moscow–Mytishchi 18 km (1 500 V). The steam line Baku–Sabunçu–Suraxanı opened in January 1880 (caliber.az: ~20 km, mainly to carry Absheron oil to Baku port; Wikipedia Rail transport in AZ: laid 1878, opened 1880). Sabunçu station built 1926 for the electrified line, Moorish Revival (Wikipedia 'Baku railway station'). Later: Baku–Buzovna electrified 1939, Buzovna–Mərdəkan–Qala 1949 (caliber).",
+   "context_check": "'First in the USSR' = Azerbaijan Railways' official wording + Wikipedia chronology (Baku 1926 before Moscow 1929); Wikipedia's 'first electrically operated railway of the Soviet Union' sentence has 'citation needed' → say 'SSRİ-də ilk elektrikləşdirilmiş dəmir yolu' attributed lightly ('Azərbaycan Dəmir Yollarına görə' in the caption). Length: 19 km (Wikipedia) vs ~20 km (caliber) → say 'təxminən 20 km'. Don't claim it still runs as in 1926 (the suburban network was rebuilt/relaunched since 2015/2019).",
+   "hook_options": [
+    "1926: SSRİ-NİN İLK ELEKTRİK QATARI BAKIDA YOLA ÇIXDI",
+    "100 YAŞ: BAKININ ELEKTRİK QATARI MOSKVADAN 3 İL ƏVVƏL",
+    "20 KM, 1200 VOLT: SSRİ-NİN İLK ELEKTRİK QATARI — BAKI–SABUNÇU",
+    "MOSKVA 1929, BAKI 1926: İLK ELEKTRİK QATARI KİMDƏ İDİ?",
+    "SABUNÇU VAĞZALI: 100 İL ƏVVƏL İLK ELEKTRİK QATARI BURADAN"
+   ],
+   "reel_hook": "1926: SSRİ-NİN İLK ELEKTRİK QATARI BAKIDA YOLA ÇIXDI",
+   "hook_pick_reason": "Year + superlative ('ilk') + the place NAMED on frame 0; the Moscow-1929 comparison and the 100th-year payoff stay for later beats.",
+   "reel_beats": [
+    "6 iyul 1926-cı ildə Bakı–Sabunçu–Suraxanı xəttində elektrik qatarı işə düşdü.",
+    "Bu, SSRİ-də ilk elektrikləşdirilmiş dəmir yolu idi: təxminən 20 km, 1200 volt.",
+    "Moskvada ilk elektrik qatarı yalnız 3 il sonra — 1929-cu ildə işə düşdü.",
+    "Qatarlar üçün 1926-cı ildə Sabunçu vağzalı tikildi — bu gün də Bakının mərkəzində dayanır."
+   ],
+   "twist": "Xəttin özü isə hələ 1880-ci ildə açılmışdı — Abşeron neftini Bakı limanına daşımaq üçün.",
+   "payoff": "2026-cı il — Bakı elektrik qatarının 100 yaşıdır. 🚆",
+   "send_line": "📩 Qatar sevən dostuna göndər 🚆",
+   "caption": "1926: SSRİ-nin ilk elektrik qatarı Bakıda yola çıxdı 🚆\n\n6 iyul 1926-cı ildə Bakı–Sabunçu–Suraxanı xəttində elektrik qatarları işləməyə başladı. Azərbaycan Dəmir Yollarına görə, bu, SSRİ-də ilk elektrikləşdirilmiş dəmir yolu idi — təxminən 20 km, 1200 volt. Moskvada ilk elektrik qatarı 1929-cu ildə işə düşdü. Qatarlar üçün tikilən Sabunçu vağzalı bu gün də Bakının mərkəzindədir, xəttin özü isə 1880-ci ildə Abşeron neftini daşımaq üçün açılmışdı. Bu il Bakı elektrik qatarının 100 yaşı tamam oldu.\n\n📩 Qatar sevən dostuna göndər 🚆\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — Sabunçu vağzalı 1930 (ictimai mülkiyyət); Sabunçu vağzalı bu gün (CC BY-SA 4.0); Dəmir Yolu Muzeyi (CC0)\n\n#bilirdinizmi #bakı #sabunçu #elektrikqatarı #azərbaycantarixi",
+   "first_comment": "Sabunçu vağzalının yanından keçmisən? Binanın tarixini bilirdin? 🚆👇",
+   "youtube_title": "1926: SSRİ-nin ilk elektrik qatarı Bakıda — Sabunçu vağzalı #shorts",
+   "photo": {
+    "path": "fetch/img/2026-12-10_1_vokzal1930.jpg",
+    "credit": "Sabunçu vağzalı, Bakı, c. 1930 — unknown author / Wikimedia Commons, public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Vokzal_Baku_1930.jpg",
+    "cy": 0.45,
+    "full": false,
+    "note": "508×680 historic photo of the 1926 station with the tower; clean, no watermark. Small → blurred same-photo fill + sharp photo large on top (FULL-SCREEN PHOTOS rule). Hook frame."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-10_1_station_wide.jpg",
+     "credit": "Baku ElectricalRailwaySstation — Wikimedia Commons, CC BY-SA 4.0 (author per file page)",
+     "source": "https://commons.wikimedia.org/wiki/File:Baku_ElectricalRailwaySstation_004_1846.jpg",
+     "note": "today, wide 1920 px, crop to the tower",
+     "cy": 0.4,
+     "full": true
+    },
+    {
+     "path": "fetch/img/2026-12-10_1_station2.jpg",
+     "credit": "Baku electrical railway station 2 — Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Baku_electrical_railway_station_2.jpg",
+     "note": "portrait 1832×3264 clock tower — ideal 9:16",
+     "cy": 0.4,
+     "full": true
+    },
+    {
+     "path": "fetch/img/2026-12-10_1_sabunchu_st.jpg",
+     "credit": "Building of train station in Sabunchu settlement of Baku — Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Building_of_train_station_in_Sabunchu_settlement_of_Baku.jpg",
+     "note": "Sabunçu settlement end of the line — LOOK at it before use",
+     "full": true
+    },
+    {
+     "path": "fetch/img/2026-12-10_1_museum.jpg",
+     "credit": "Railway Museum in Baku — Wikimedia Commons, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Railway_Museum_in_Baku.jpg",
+     "note": "LOOK at it before use",
+     "full": true
+    }
+   ],
+   "sources": [
+    "https://en.apa.az/infrastructure/azerbaijan-marks-100th-anniversary-of-its-first-electrified-railway-line-video-514605",
+    "https://en.wikipedia.org/wiki/Railway_electrification_in_the_Soviet_Union",
+    "https://caliber.az/en/post/commuter-trains-return-to-baku-s-suburbs",
+    "https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan",
+    "https://en.wikipedia.org/wiki/Baku_railway_station"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "Elm / İxtira",
+   "subject": "Ali Javan (Əli Cavan), physicist. Born 26 Dec 1926 in Tehran (Wikipedia; Lemelson-MIT: 'of Azerbaijani heritage'); both parents born in Tabriz, 'of Azerbaijani parentage' (Azerbaijan International 4.2, 1996, interview). Proposed the gas laser 1959 (Physical Review Letters); at Bell Telephone Laboratories with W. R. Bennett Jr. and D. R. Herriott his helium-neon laser produced the first continuous laser beam on 12 Dec 1960 — the first gas laser and the first continuous-wave laser (MIT News 2016; Lemelson-MIT). On 13 Dec 1960 the team used the beam to transmit a telephone call — the first time a laser carried a telephone conversation (MIT News; Lemelson; Wikipedia). Uses: telecom, bar-code scanners, welding (Lemelson); Javan: the He-Ne principle underlies supermarket red bar-code scanners (AI 1996). MIT professor from 1961; Albert Einstein World Award of Science 1993; National Inventors Hall of Fame 2006; died 12 Sep 2016, Los Angeles, aged 89 (MIT News).",
+   "context_check": "(1) He did NOT invent 'the first laser': Maiman's ruby laser (May 1960) came ~6 months earlier (AI 1996) → say 'ilk QAZ lazeri' / 'ilk fasiləsiz lazer' and use Maiman as the honest twist. (2) Origin wording: 'Təbrizli azərbaycanlı ailədə, Tehranda doğulub' — no politics, nothing about Iran today. (3) Don't say 'every barcode scanner uses his laser' — 'barkod skanerlərində də istifadə olunub'. (4) Spelling: Əli Cavan (Ali Javan) — show both on screen once.",
+   "hook_options": [
+    "66 İL ƏVVƏL: AZƏRBAYCANLI ALİM DÜNYANIN İLK QAZ LAZERİNİ YANDIRDI",
+    "1 GÜN, 1 ZƏNG: TARİXDƏ İLK DƏFƏ LAZERLƏ TELEFON DANIŞIĞI — ƏLİ CAVAN",
+    "12 DEKABR 1960: ƏLİ CAVANIN LAZERİ YANDI, ERTƏSİ GÜN TELEFON ZƏNGİ ÖTÜRDÜ",
+    "SUPERMARKETDƏKİ QIRMIZI ŞÜA: AZƏRBAYCANLI ALİMİN 1960 İXTİRASI",
+    "100 YAŞ: ƏLİ CAVAN VƏ DÜNYANIN İLK FASİLƏSİZ LAZERİ"
+   ],
+   "reel_hook": "66 İL ƏVVƏL: AZƏRBAYCANLI ALİM DÜNYANIN İLK QAZ LAZERİNİ YANDIRDI",
+   "hook_pick_reason": "Number + superlative ('ilk') + AZ pride; the phone-call-next-day and the barcode surprise carry the middle; Maiman honesty twist + 100th birthday payoff at the end. Peg: 12 Dec anniversary is 2 days after the post.",
+   "reel_beats": [
+    "Əli Cavan 1926-cı ildə Tehranda, Təbrizdən olan azərbaycanlı ailədə doğuldu.",
+    "12 dekabr 1960-cı ildə ABŞ-ın Bell Laboratoriyasında onun helium-neon lazeri ilk dəfə fasiləsiz şüa verdi — dünyanın ilk qaz lazeri.",
+    "Ertəsi gün, 13 dekabrda, bu şüa ilə tarixdə ilk dəfə telefon danışığı ötürüldü.",
+    "Bu qırmızı lazerin prinsipi sonra supermarketlərdə barkod oxuyan skanerlərdə də istifadə olundu."
+   ],
+   "twist": "Maraqlıdır ki, ilk lazer onun deyildi: Teodor Meymanın yaqut lazeri 6 ay əvvəl işə düşmüşdü. Amma o, işıq çaxırdı — Cavanınkı isə fasiləsiz yanan ilk lazer oldu.",
+   "payoff": "2006-cı ildə adı ABŞ-ın Milli İxtiraçılar Şöhrət Zalına yazıldı. 26 dekabr 2026 isə Əli Cavanın 100 illiyidir. 🔴",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Altmış altı il əvvəl azərbaycanlı alim dünyanın ilk qaz lazerini yandırdı! Əli Cavan Tehranda, təbrizli bir ailədə doğulmuşdu. On iki dekabr min doqquz yüz altmışda onun helium-neon lazeri ilk dəfə fasiləsiz şüa verdi. Ertəsi gün bu şüa ilə tarixdə ilk telefon danışığı ötürüldü. İlk lazer onun deyildi, amma fasiləsiz yanan ilk lazer məhz onunku idi. İyirmi altı dekabrda Əli Cavanın yüz yaşı tamam olur. Bəyən və izlə!",
+   "send_line": "📩 Fizikanı sevən dostuna göndər 🔴",
+   "caption": "Əli Cavan: dünyanın ilk qaz lazeri — 1960 🔴\n\nTəbrizli azərbaycanlı ailədə, 1926-cı ildə Tehranda doğulan Əli Cavan (Ali Javan) 12 dekabr 1960-cı ildə ABŞ-ın Bell Laboratoriyasında helium-neon lazerini işə saldı — bu, dünyanın ilk qaz lazeri və fasiləsiz şüa verən ilk lazer idi. Ertəsi gün, 13 dekabrda, bu şüa ilə tarixdə ilk dəfə telefon danışığı ötürüldü. Bu lazerin prinsipi sonralar barkod skanerlərində də istifadə olundu. 2006-cı ildə ABŞ Milli İxtiraçılar Şöhrət Zalına daxil edildi; 26 dekabr 2026 onun 100 illiyidir.\n\n📩 Fizikanı sevən dostuna göndər 🔴\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: Wikimedia Commons — Ali Javan (ictimai mülkiyyət); He-Ne lazer (CC0)\n\n#bilirdinizmi #əlicavan #lazer #ixtira #azərbaycanlıalim",
+   "first_comment": "Barkod skanerindəki qırmızı şüanın tarixini bilirdin? 🔴👇",
+   "youtube_title": "Əli Cavan: dünyanın ilk qaz lazeri (1960) — azərbaycanlı alim #shorts",
+   "visual_ideas": [
+    "Frame 0: '66 İL' + 'İLK QAZ LAZERİ' with a red laser beam drawing across the frame (60 fps glow).",
+    "Portrait of Javan (293×394 → blurred fill + sharp on top), name label 'Əli Cavan (Ali Javan)'.",
+    "Calendar flip 12 → 13 DEKABR 1960; a phone handset with sound waves riding along the laser beam.",
+    "Barcode scanner beat: red line sweeping a barcode (code-drawn, generic, no brand).",
+    "Twist split screen: 'YAQUT LAZERİ — MAY 1960, ÇAXIR' (pulsing) vs 'HE-NE — DEKABR 1960, FASİLƏSİZ' (steady beam).",
+    "Progress counter 1/4 → 4/4 'İLK'lər; payoff '100' counter rolling to 26.12.2026."
+   ],
+   "photo": {
+    "path": "fetch/img/2026-12-10_2_javan.jpg",
+    "credit": "Ali Javan — Wikimedia Commons, public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Javan_ali.jpg",
+    "full": false,
+    "note": "293×394 b/w portrait, clean; small → blurred fill + sharp on top. Fewer than 4 photos of him exist on Commons — fill with laser photos/graphics, not the same face twice."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-10_2_henelaser.jpg",
+     "credit": "Helium-Neon (He-Ne) laser — Wikimedia Commons, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Helium-Neon_(He-Ne)_laser.jpg",
+     "note": "LOOK before use"
+    },
+    {
+     "path": "fetch/img/2026-12-10_2_henelaser5.jpg",
+     "credit": "Helium-Neon (He-Ne) laser view 05 — Wikimedia Commons, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Helium-Neon_(He-Ne)_laser_view_05.jpg",
+     "note": "LOOK before use"
+    }
+   ],
+   "sources": [
+    "https://news.mit.edu/2016/physics-professor-emeritus-ali-javan-dies-0929",
+    "https://lemelson.mit.edu/resources/ali-javan",
+    "https://en.wikipedia.org/wiki/Ali_Javan",
+    "https://azer.com/aiweb/categories/magazine/42_folder/42_articles/42_javan.html"
+   ]
+  }
+ ]
+}

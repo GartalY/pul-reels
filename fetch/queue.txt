@@ -1938,3 +1938,12 @@ search_1211_astara_school.json https://commons.wikimedia.org/w/api.php?action=qu
 2026-12-10_r_bal_minare.jpg https://upload.wikimedia.org/wikipedia/commons/b/bd/Balak%C9%99n%2C_%C5%9F%C9%99h%C9%99r_m%C9%99scidinin_minar%C9%99si.jpg
 2026-12-10_r_bluemarble.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Land_ocean_ice_2048.jpg
 2026-12-10_r_bluemarble2.png https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Marble_2002.png?width=2048
+search_1210w_er1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Christian%20Eriksen%20footballer
+search_1210w_er2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Christian%20Eriksen%20Tottenham
+search_1210w_er3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Christian%20Eriksen%20Ajax
+search_1210w_er4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Christian%20Eriksen%20Denmark%20national%20team
+search_1210w_er5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Christian%20Eriksen%20Manchester%20United
+search_1210w_er6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Christian%20Eriksen%20Inter%20OR%20Brentford%20OR%20Wolfsburg
+search_1210w_parken.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Parken%20Stadium%20Copenhagen%20football
+search_1210w_odense.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Odense%20Stadion%20Nature%20Energy%20Park
+search_1210w_icd.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=implantable%20cardioverter%20defibrillator%20x-ray

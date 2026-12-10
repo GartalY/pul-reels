@@ -1966,4 +1966,6 @@ search_1210w_wc.json https://commons.wikimedia.org/w/api.php?action=query&format
 2026-12-10_E_odense.jpg https://upload.wikimedia.org/wikipedia/commons/b/bb/Odense_Stadion_maj_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-10_E_odense2.jpg https://upload.wikimedia.org/wikipedia/commons/c/c2/Richard_M%C3%B8ller_Nielsen_Stand_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-10_E_icd.jpg https://upload.wikimedia.org/wikipedia/commons/a/a0/Subcutaneous_ICD_XRay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-2026-12-10_E_xray.jpg https://upload.wikimedia.org/wikipedia/commons/e/e6/Herzschrittmacher_auf_Roentgenbild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-12-10_E_bre06.jpg https://upload.wikimedia.org/wikipedia/commons/0/0a/Manchester_United_v_Brentford%2C_2_May_2022_%2806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-12-10_E_bre14.jpg https://upload.wikimedia.org/wikipedia/commons/9/9c/Manchester_United_v_Brentford%2C_2_May_2022_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+search_1210w_bre2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=%22Manchester%20United%20v%20Brentford%2C%202%20May%202022%22

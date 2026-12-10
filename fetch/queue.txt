@@ -1950,7 +1950,6 @@ search_1210w_icd.json https://commons.wikimedia.org/w/api.php?action=query&forma
 2026-12-10_E_2010.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Eriksen.jpg
 2026-12-10_E_2014.jpg https://commons.wikimedia.org/wiki/Special:FilePath/20140904%20-%20Christian%20Eriksen.jpg
 2026-12-10_E_ars.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Eriksen%20v%20Arsenal%201314.jpg
-2026-12-10_E_parkair.jpg https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A6lledparken%20og%20Parken%20stadion%20aerial.jpg?width=2560
 search_1210w_cat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=categorymembers&gcmtype=file&gcmlimit=200&gcmtitle=Category:Christian%20Eriksen
 search_1210w_cats.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=search&gsrnamespace=6&gsrlimit=50&gsrsearch=Eriksen%20Denmark%202018%20FIFA%20World%20Cup
 search_1210w_den22.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=search&gsrnamespace=6&gsrlimit=50&gsrsearch=Denmark%20national%20football%20team%202022

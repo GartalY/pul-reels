@@ -293,5 +293,41 @@
   ],
   "recheck_1523": "Search 'Babək Rzazadə' again (reaction, interview, more photos) and the AZ feeds; swap only for something clearly bigger. Fallback = facts[1] Əli Cavan."
  },
- "pending_check_0910": "10 Dec 09:12: no non-empty pending_schedule in any Oct–Dec day JSON; nothing to retry."
+ "pending_check_0910": "10 Dec 09:12: no non-empty pending_schedule in any Oct–Dec day JSON; nothing to retry.",
+ "reel_1830": {
+  "topic": "Astara şəhər 1 nömrəli məktəbin ingilis dili müəllimi Babək Rzazadə GEMS Education Global Teacher Prize 2027-nin (1 milyon dollar) ilk 50 finalçısı sırasındadır: 125 ölkədən 20 mindən çox müraciət; twist: 2015-ci ildə Balakəndən Mahammad Garakishiyev də finalçı idi.",
+  "format": "trend",
+  "picked_at": "14:48–15:00 Baku 10 Dec (2nd trend check, 14:47 voice task). No TOPIC OVERRIDE for 10 Dec, no format day (test ended 2 Dec). Re-scan: AZ/EN news searches for 10 Dec show nothing bigger that is allowed (Russia–Azerbaijan ambassador summons = conflict politics, football ban, bonds, crypto, casino ads → skipped). Morning pick stays. oxu.az home page and Google Trends AZ not checked. Not football → no TikTok swap.",
+  "tiebreak": true,
+  "tiktok_swap": false,
+  "sources": [
+   "https://www.prnewswire.co.uk/news-releases/top-50-shortlist-announced-for-1-million-gems-education-global-teacher-prize-2027-302960475.html",
+   "https://report.az/elm-ve-tehsil-xeberleri/astarali-muellim-dunyanin-en-yaxsi-50-muellimi-sirasina-dusub",
+   "https://media.az/society/uchitel-iz-astary-voshyol-v-top-50-pretendentov-na-nobelevskuyu-premiyu-dlya-pedagogov",
+   "https://azedu.az/az/news/105787/internet-zeif-idi-ideya-guclu-astara-muelliminin-tetbiqi-9-min-istifadeci-topladi",
+   "https://globalteacherprize.org/news/global-teacher-prize-finalists/2015-finalists-global-teacher-prize/388/388-Mahammad-Garakishiyev",
+   "https://report.az/en/education-and-science/azerbaijani-teacher-named-among-global-teacher-prize-2027-top-50",
+   "https://azedu.az/en/news/105791/internet-was-weak-the-idea-was-strong-astara-teachers-application-gathered-9-thousand-users",
+   "https://www.azernews.az/nation/74723.html"
+  ],
+  "fact_check": "Re-read 10 Dec afternoon: finalist, 20 000+ applicants, 125 countries = report.az + media.az. 75 listening texts written and voiced by himself, works offline after download = azedu.az interview (his own words, single source). 2015 finalist from Balakən, School No. 3 named after Z. Əliyeva = globalteacherprize.org + azernews.az. $1M prize, February final and Dubai = organiser's release, read in the 09:10 run; it could not be reopened this afternoon.",
+  "context_check": "(1) NOT the first Azerbaijani: Mahammad Garakishiyev, English teacher from Balakən, was a 2015 finalist (globalteacherprize.org) → never say 'ilk azərbaycanlı'; we use it as the honest twist. (2) Shortlist, not a win: say 'finalçı / ilk 50-də', never 'qalib'. (3) 'Dünyanın ən yaxşı 50 müəllimi' is the media's phrase → we say '50 finalçıdan biri'. (4) Dates differ: organiser 1–3 Feb, AZ media 1–2 Feb → say only 'fevralda Dubayda'. (5) 9 000 users = his own approximate figure → 'təxminən 9 min'. (6) AZ spelling of the 2015 finalist's name unconfirmed → 'Balakəndən bir ingilis dili müəllimi', full name in the original spelling only if needed. (7) Not the Nobel Prize: 'Müəllimlərin Nobeli' is a nickname → always 'adlandırılır'. VOICE: says 'finalçı', never 'qalib' and never 'ilk azərbaycanlı'; 'adlanan' keeps 'müəllimlərin Nobeli' a nickname; month only. The real name 'Global Teacher Prize' must be on screen by the 2nd sentence.",
+  "hooks": [
+   "Bir milyon dollar! Astaralı müəllim «müəllimlərin Nobeli»nin finalında.",
+   "İyirmi mindən çox müraciət, əlli finalçı: biri astaralı müəllimdir!",
+   "Dünyanın ən böyük müəllim mükafatlarından birinin finalında Astara var!",
+   "İnternet zəif idi. İndi o, bir milyon dollarlıq mükafatın finalındadır!",
+   "Yüz iyirmi beş ölkə, əlli finalçı — biri Astaradandır!"
+  ],
+  "hook_pick": "Bir milyon dollar! — biggest number first, Babək Rzazadə named in sentence 2, 'Nobel' on the day of the Nobel ceremony; the 2015 twist and the February winner are kept for the end.",
+  "voice_text": "Bir milyon dollar! Astaralı müəllim Babək Rzazadə «müəllimlərin Nobeli» adlanan mükafatın finalçısıdır. İyirmi mindən çox müraciətdən əlli nəfər seçilib. O, internetsiz də işləyən ingilis dili tətbiqi hazırlayıb. Yetmiş beş mətni özü səsləndirib. İki min on beşdə balakənli müəllim də finalçı idi. Qalib fevralda bəlli olacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 53,
+  "language_check": "Section L: short sentences, numbers written out, no Turkish/Russian calques; 'müraciətdən … seçilib', 'finalçısıdır' checked.",
+  "voice": "none",
+  "arif_credits": {
+   "attempt": "14:54 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 371 characters → cannot be generated. generate_speech NOT called (would fail on quota, as on 2 and 4–5 Dec).",
+   "resets": "13 Dec 2026 08:56 Baku"
+  },
+  "voice_note": "Free ElevenLabs credits used up → 18:30 reel ships with subtitles only (never Banu), drop 'Səs: elevenlabs.io'. Gartal was already told once (2 Dec) → no new message."
+ }
 }

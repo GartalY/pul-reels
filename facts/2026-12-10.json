@@ -320,12 +320,12 @@
    "Yüz iyirmi beş ölkə, əlli finalçı — biri Astaradandır!"
   ],
   "hook_pick": "Bir milyon dollar! — biggest number first, Babək Rzazadə named in sentence 2, 'Nobel' on the day of the Nobel ceremony; the 2015 twist and the February winner are kept for the end.",
-  "voice_text": "Bir milyon dollar! Astaralı müəllim Babək Rzazadə «müəllimlərin Nobeli» adlanan mükafatın finalçısıdır. İyirmi mindən çox müraciətdən əlli nəfər seçilib. O, internetsiz də işləyən ingilis dili tətbiqi hazırlayıb. Yetmiş beş mətni özü səsləndirib. İki min on beşdə balakənli müəllim də finalçı idi. Qalib fevralda bəlli olacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-  "voice_words": 53,
+  "voice_text": "Bir milyon dollar! Astaralı müəllim Babək Rzazadə «müəllimlərin Nobeli» adlanan mükafatın finalçısıdır. İyirmi mindən çox müraciətdən əlli nəfər seçilib. O, internetsiz işləyən ingilis dili tətbiqi hazırlayıb. Mətnləri özü səsləndirib. İki min on beşdə balakənli müəllim də finalçı idi. Qalib fevralda bəlli olacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 50,
   "language_check": "Section L: short sentences, numbers written out, no Turkish/Russian calques; 'müraciətdən … seçilib', 'finalçısıdır' checked.",
   "voice": "none",
   "arif_credits": {
-   "attempt": "14:54 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 371 characters → cannot be generated. generate_speech NOT called (would fail on quota, as on 2 and 4–5 Dec).",
+   "attempt": "14:54 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 360 characters → cannot be generated. generate_speech NOT called (would fail on quota, as on 2 and 4–5 Dec).",
    "resets": "13 Dec 2026 08:56 Baku"
   },
   "voice_note": "Free ElevenLabs credits used up → 18:30 reel ships with subtitles only (never Banu), drop 'Səs: elevenlabs.io'. Gartal was already told once (2 Dec) → no new message."

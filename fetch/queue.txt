@@ -1915,3 +1915,17 @@ search_1211_astara_school.json https://commons.wikimedia.org/w/api.php?action=qu
 2026-12-10_W_natgeo.jpg https://upload.wikimedia.org/wikipedia/commons/b/bb/Spinosaurus_Skeleton_Cast_at_the_National_Geographic_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-10_W_attack.jpg https://upload.wikimedia.org/wikipedia/commons/6/6b/Spinosaurus_attacking_Onchopristis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-10_W_japan.jpg https://upload.wikimedia.org/wikipedia/commons/1/11/Spinosaurus_in_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-12-10_r_class_warm.jpg https://images.unsplash.com/photo-1735616284972-82da6f5b3be2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1620
+2026-12-10_r_class_city.jpg https://images.unsplash.com/photo-1757194455329-541f39364057?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1620
+2026-12-10_r_mic.jpg https://images.unsplash.com/photo-1590602847861-f357a9332bbc?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1620
+2026-12-10_r_dubai.jpg https://images.unsplash.com/photo-1634007626524-f47fa37810a7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1620
+2026-12-10_r_phone.jpg https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1620
+2026-12-10_r_dollar.jpg https://images.unsplash.com/photo-1603777953662-5310c93eeb1c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1620
+2026-12-10_r_class_dark.jpg https://images.unsplash.com/photo-1761532276195-5d975abae829?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1620
+2026-12-10_r_garakishiyev.jpg https://globalteacherprize.org/uploads/varkeyfoundation/news/images/1bb7f6e9b7db5cd8.jpg
+2026-12-10_r_garakishiyev2.jpg https://globalteacherprize.org/files/large/1fa25b064e73df6
+2026-12-10_s_astara.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Astara%20Azerbaijan
+2026-12-10_s_balaken.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Balak%C9%99n
+2026-12-10_s_balakan.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Balakan%20Azerbaijan
+2026-12-10_s_lerik.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Lerik%20Azerbaijan
+2026-12-10_s_earth.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Black%20Marble%20Earth%20at%20night%20globe%20NASA%20Europe%20Asia

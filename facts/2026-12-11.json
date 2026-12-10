@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "fact"
@@ -32,7 +32,7 @@
    "hook_pick_reason": "Number + world-famous name + an unexpected AZ place, all on frame 0. The 70 000-rouble price has one source, so it stays out of the hook.",
    "reel_beats": [
     "1864-cü ildə Verner və Karl Siemens qardaşları Gədəbəydə mis mədəni aldılar.",
-    "Vaxt gəldi, Çar Rusiyasında misin təxminən dörddə biri onların zavodlarından çıxırdı.",
+    "Bir vaxtlar Çar Rusiyasında misin təxminən dörddə biri onların zavodlarından çıxırdı.",
     "Yanacaq daşımaq üçün Gədəbəylə Qalakənd arasında təxminən 30 km dəmir yolu çəkdilər.",
     "Dağda qatar üçün daş körpülər tikildi."
    ],
@@ -40,7 +40,7 @@
    "payoff": "Zavod 1914-cü ildə dayandı. Amma Siemens körpüləri bu gün də Gədəbəyin dağlarında durur. 🌉",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Gədəbəyli dostuna göndər 🌉",
-   "caption": "Siemens Gədəbəydə: 162 il əvvəl başlayan hekayə 🌉\n\n1864-cü ildə Verner və Karl Siemens qardaşları Gədəbəydə mis mədəni aldılar. Vaxt gəldi, Çar Rusiyasında misin təxminən dörddə biri onların zavodlarından çıxırdı. Yanacaq daşımaq üçün Gədəbəylə Qalakənd arasında təxminən 30 km dəmir yolu çəkildi, 1894-cü ildə isə dağa neft kəməri çatdı. Zavod 1914-cü ildə dayandı, amma qatar üçün tikilən daş körpülər bu gün də durur.\n\n📩 Gədəbəyli dostuna göndər 🌉\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — Giacomo Brogi (ictimai mülkiyyət); Khalig Valizadeh, Ttabefbou98, Gani Nasirov (CC BY-SA 4.0); Sefer azeri (CC0)\n\n#bilirdinizmi #gədəbəy #siemens #azərbaycantarixi #qalakənd",
+   "caption": "Siemens Gədəbəydə: 162 il əvvəl başlayan hekayə 🌉\n\n1864-cü ildə Verner və Karl Siemens qardaşları Gədəbəydə mis mədəni aldılar. Bir vaxtlar Çar Rusiyasında misin təxminən dörddə biri onların zavodlarından çıxırdı. Yanacaq daşımaq üçün Gədəbəylə Qalakənd arasında təxminən 30 km dəmir yolu çəkildi, 1894-cü ildə isə dağa neft kəməri çatdı. Zavod 1914-cü ildə dayandı, amma qatar üçün tikilən daş körpülər bu gün də durur.\n\n📩 Gədəbəyli dostuna göndər 🌉\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — Giacomo Brogi (ictimai mülkiyyət); Khalig Valizadeh, Ttabefbou98, Gani Nasirov (CC BY-SA 4.0); Sefer azeri (CC0)\n\n#bilirdinizmi #gədəbəy #siemens #azərbaycantarixi #qalakənd",
    "first_comment": "Gədəbəydəki Siemens körpülərini görmüsən? 🌉👇",
    "youtube_title": "Siemens Gədəbəydə: 1864-cü ilin mis mədəni və daş körpülər #shorts",
    "photo": {
@@ -110,7 +110,8 @@
     "https://www.trend.az/azerbaijan/society/4005226.html",
     "https://www.azernews.az/culture/29682.html",
     "https://de.wikipedia.org/wiki/G%C9%99d%C9%99b%C9%99y_(Rayon)"
-   ]
+   ],
+   "language_fix": "«Vaxt gəldi, …» → «Bir vaxtlar …» (more natural)"
   },
   {
    "n": 2,
@@ -195,5 +196,32 @@
    "reused_from": "2026-12-09 backup, never published (the snow trend took the slot). Verified in the 8 Dec run; on 10 Dec only a search re-check (Wikipedia film + Behbudov pages still listed), pages not re-opened.",
    "voice_note": "Arif's credits return 13 Dec → on 11 Dec subtitles only; then drop 'Səs: elevenlabs.io' from the caption."
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Siemens qardaşları Gədəbəydə (static, music, IG REEL)": 462714583
+ },
+ "tiktok": {
+  "13:00 Siemens qardaşları Gədəbəydə": 462714873
+ },
+ "youtube": {
+  "13:00 Siemens qardaşları Gədəbəydə": 462714644
+ },
+ "media": {
+  "13:00 Siemens qardaşları Gədəbəydə": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-11_1300_siemens_gedebey_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-11_1300_siemens_gedebey_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 67987,
+ "scheduled_check": "10 Dec 20:46: getScheduledPosts 11 Dec was empty, JSON had no IDs, no pending_schedule in Dec JSONs. TikTok was refused once ('TikTok title is required') → resent with tiktokData.title; IG + YT (custom thumb) first try.",
+ "build_1300": {
+  "spec": "out/2026-12-11/1_reel_spec.json",
+  "prep": "out/2026-12-11/prep_photos.py",
+  "duration_s": 29.1,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 67987 (crc32 of out path); ebur128 integrated -30.1 LUFS",
+  "photos": "8 different images: Werner (hook), Carl, Gədəbəy view, Qalakənd bridge, arches, forest, bridge dark, bridge + mountain (credits in facts[0])",
+  "notes": "2 renders: v1 hid Werner's face and the bridges behind text → reframed. AZ letters, safe zone, CTA last checked. No voice."
+ }
 }

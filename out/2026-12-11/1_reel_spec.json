@@ -1,0 +1,19 @@
+{
+ "hook": "162 İL ƏVVƏL SIEMENS QARDAŞLARI GƏDƏBƏYDƏ MİS MƏDƏNİ ALDI",
+ "beats": [
+  "1864-cü ildə Verner və Karl Siemens qardaşları Gədəbəydə mis mədəni aldılar.",
+  "Bir vaxtlar Çar Rusiyasında misin təxminən dörddə biri onların zavodlarından çıxırdı.",
+  "Yanacaq daşımaq üçün Gədəbəylə Qalakənd arasında təxminən 30 km dəmir yolu çəkdilər.",
+  "Dağda qatar üçün daş körpülər tikildi.",
+  "Sonra meşələrdə odun azaldı.",
+  "1894-cü ildə neft kəməri Gədəbəyə çatdı və sobalar neftlə yandı.",
+  "Zavod 1914-cü ildə dayandı. Amma Siemens körpüləri bu gün də Gədəbəyin dağlarında durur."
+ ],
+ "pills": ["KARL SIEMENS · 1864", "MİSİN 1/4-İ", "30 KM DƏMİR YOLU", "DAŞ KÖRPÜLƏR", "ODUN AZALDI", "NEFT KƏMƏRİ · 1894", "BU GÜN DƏ DURUR"],
+ "photo_beats": {
+  "0": "out/2026-12-11/p1_carl.jpg", "1": "out/2026-12-11/p2_view.jpg", "2": "out/2026-12-11/p3_qalakend.jpg",
+  "3": "out/2026-12-11/p4_chaldash.jpg", "4": "out/2026-12-11/p5_forest.jpg", "5": "out/2026-12-11/p6_dark.jpg", "6": "out/2026-12-11/p7_bridge.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true, "hook_bg": true, "hook_s": 2.8
+}

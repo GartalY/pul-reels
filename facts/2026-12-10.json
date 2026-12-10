@@ -8,7 +8,7 @@
  "planned_note": "Planned in the 2026-12-09 09:10 run. Thu 10 Dec. 13:00 static facts[0] = Baku–Sabunçu–Suraxanı electric railway, 6 July 1926: the first electrified railway of the USSR (Azerbaijan Railways via APA; Wikipedia 'Railway electrification in the Soviet Union': Baku 1926, 19 km, 1 200 V DC — Moscow–Mytishchi only in 1929); the line itself opened in 1880 for Absheron oil; Moorish-Revival Sabunçu station built 1926 for it; 2026 = its 100th year. 18:30 animated backup facts[1] = Əli Cavan (Ali Javan), born Tehran 26 Dec 1926 to Azerbaijani parents from Tabriz: first gas (helium-neon) laser = first continuous laser, Bell Labs 12 Dec 1960; next day 13 Dec 1960 the first telephone call carried by a laser beam; principle behind supermarket bar-code scanners; Inventors Hall of Fame 2006; 100th birthday on 26 Dec 2026. Categories: transport/history (facts[0]) + science/invention (facts[1]); both AZ. Week 7–13 Dec quotas: sport 2/2 used, space 0. No carousels/quizzes/stories. (Thursday was MYTH day in the 19 Nov–2 Dec test; test ended → plain 'fact'.)",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (10 Dec 09:10 pick) — else facts[1] Əli Cavan"
+  "18:30": "trend (10 Dec 09:10 pick: Astara teacher, Global Teacher Prize top 50) — else facts[1] Əli Cavan"
  },
  "pending_schedule": [],
  "facts": [
@@ -198,5 +198,100 @@
   "audio": "reelgen.quiet_music seed 10592 (crc32 of out path); ebur128 integrated -30.1 LUFS",
   "photos": "8 different full-bleed images: Bsemu2.jpg electric train 1930 (PD, hook), Vokzal_Baku_1930 (PD), tower (Interfase CC BY-SA 4.0), building today (Ludvig14 CC BY-SA 4.0), Sabunçu station (Interfase CC BY-SA 4.0), facade with 1926 (Simplellali CC0), USSR in Construction 7/1938 train + derricks (via Artem Svetlov CC BY 2.0), Stadler ES2-020 (shankar s. CC BY 2.0)",
   "notes": "Frames checked: AZ letters, safe zone, CTA last. No voice."
- }
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Təhsil / Azərbaycan (Astara) — big named world prize with an Azerbaijani inside",
+  "picked_at": "09:12–10:20 Baku 10 Dec (1st trend check)",
+  "rule_note": "Thu 10 Dec. Fresh (organiser's release 8 Dec 17:00 Baku; AZ media 9 Dec 17:45–20:07), positive, AZ person inside a big named world event. Sport quota 7–13 Dec used (2/2) → no Eriksen / Real–Arsenal / judo. Iran row, court cases, crypto, the annulled beauty contest (gossip about private people) → skipped. Not football → no TikTok swap: all 3 platforms get this reel.",
+  "tiebreak": true,
+  "tiebreak_note": "vs 'Union of Architects 90 yrs' (small AZ institutional story) → the big named event with AZ inside wins (Gartal 2026-11-29 rule 2).",
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch AZ+EN 10 Dec; feeds read: report.az/en (to 10 Dec 07:49), apa.az feed (to 09:09), az.trend.az feed (to 09:13), news.az, thestandard.com.hk recap, dailydigest 10 Dec. World: Fed hike, Nobel ceremonies tonight, Real–Arsenal 4-2, Eriksen retires, El Niño/2027. apa.az, report.az and oxu.az home pages could not be opened directly (read via article pages instead); Google Trends AZ not checked.",
+  "subject": "Babək Rzazadə, English teacher at Astara city M.Ə. Sabir full secondary school No. 1, is in the Top 50 shortlist of the GEMS Education Global Teacher Prize 2027 ($1 million, Varkey Foundation with UNESCO, 11th year). 20 000+ nominations and applications from 125 countries (PR Newswire 8 Dec, names him for Azerbaijan; report.az, media.az, 1news.az, caliber.az 9 Dec). Next: 50 → top 10 → winner announced at the World Governments Summit, Dubai, 1–3 Feb 2027 (organiser). Background (azedu.az interview 30 Apr 2026, his own words): ~10 years teaching, started in Lerik (2 yrs) and a village school; made an app for English reading/listening: 75 texts + 75 audio texts he voiced himself, works offline after download, ~9 000 registered users.",
+  "context_check": "(1) NOT the first Azerbaijani: Mahammad Garakishiyev, English teacher from Balakən, was a 2015 finalist (globalteacherprize.org) → never say 'ilk azərbaycanlı'; we use it as the honest twist. (2) Shortlist, not a win: say 'finalçı / ilk 50-də', never 'qalib'. (3) 'Dünyanın ən yaxşı 50 müəllimi' is the media's phrase → we say '50 finalçıdan biri'. (4) Dates differ: organiser 1–3 Feb, AZ media 1–2 Feb → say only 'fevralda Dubayda'. (5) 9 000 users = his own approximate figure → 'təxminən 9 min'. (6) AZ spelling of the 2015 finalist's name unconfirmed → 'Balakəndən bir ingilis dili müəllimi', full name in the original spelling only if needed. (7) Not the Nobel Prize: 'Müəllimlərin Nobeli' is a nickname → always 'adlandırılır'.",
+  "hook_options": [
+   "20 000 NAMİZƏD, 50 FİNALÇI: ASTARALI MÜƏLLİM 1 MİLYON DOLLARLIQ MÜKAFATIN FİNALINDA",
+   "1 MİLYON DOLLAR: ASTARALI MÜƏLLİM «MÜƏLLİMLƏRİN NOBELİ» UĞRUNDA",
+   "400 NƏFƏRDƏN 1-İ: ASTARALI MÜƏLLİM DÜNYA FİNALINDA",
+   "İNTERNET ZƏİF İDİ — İNDİ O, 1 MİLYON DOLLARLIQ MÜKAFATIN FİNALINDADIR",
+   "125 ÖLKƏ, 50 MÜƏLLİM — BİRİ ASTARADANDIR"
+  ],
+  "reel_hook": "1 MİLYON DOLLAR: ASTARALI MÜƏLLİM «MÜƏLLİMLƏRİN NOBELİ» UĞRUNDA",
+  "hook_pick_reason": "Biggest number first, a world-famous word (Nobel) on the very day of the Nobel ceremony, and a local hero; short enough for frame 0. Put 'BABƏK RZAZADƏ' under it on frame 0 (ALWAYS NAME IT).",
+  "reel_beats": [
+   "Astaradakı 1 nömrəli məktəbin ingilis dili müəllimi Babək Rzazadə Global Teacher Prize 2027-nin finalçısı oldu.",
+   "Mükafata 125 ölkədən 20 mindən çox müraciət gəldi. İlk 50-yə düşənlərdən biri odur.",
+   "O, kənd məktəbində də işləyib. Orada internet zəif idi.",
+   "Ona görə internetsiz də işləyən ingilis dili tətbiqi hazırladı: 75 mətn, 75 səs yazısı. Hamısını özü səsləndirdi."
+  ],
+  "twist": "O, finala çıxan ilk azərbaycanlı deyil: 2015-ci ildə Balakəndən bir ingilis dili müəllimi də finalçı olmuşdu.",
+  "payoff": "İndi 50 nəfərdən 10-u seçiləcək. 1 milyon dolların sahibi fevralda Dubayda bəlli olacaq. 🍎",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Bir milyon dollar! Astaralı müəllim Babək Rzazadə bu mükafatın finalındadır. İyirmi mindən çox müraciətdən cəmi əlli nəfər seçilib. O, internetsiz işləyən ingilis dili tətbiqi hazırlayıb. Mətnləri də özü səsləndirib. İki min on beşdə balakənli müəllim də finalçı idi. Qalib fevralda Dubayda bəlli olacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_note": "Arif's free credits are used up until 13 Dec 08:56 Baku → subtitles only, never Banu; then drop 'Səs: elevenlabs.io'. Use digits in the subtitle bar.",
+  "send_line": "📩 Ən sevdiyin müəlliminə göndər 🍎",
+  "caption": "Astaralı müəllim Babək Rzazadə 1 milyon dollarlıq Global Teacher Prize 2027-nin finalında 🍎\n\nBu mükafatı «müəllimlərin Nobeli» adlandırırlar. 125 ölkədən 20 mindən çox müraciət gəlib, ilk 50-yə düşənlərdən biri Astara şəhər 1 nömrəli məktəbin ingilis dili müəllimidir. O, internetsiz də işləyən ingilis dili tətbiqi hazırlayıb: 75 mətn və 75 səs yazısı. Tətbiqin təxminən 9 min istifadəçisi var. 2015-ci ildə Balakəndən bir müəllim də finalçı olmuşdu. Qalib fevralda Dubayda açıqlanacaq.\n\n📩 Ən sevdiyin müəlliminə göndər 🍎\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Varkey Foundation (PR Newswire), Report, Media.az, AzEdu\nFoto: Global Teacher Prize; Sefer azeri / Wikimedia Commons (CC0)\n\n#bilirdinizmi #astara #müəllim #globalteacherprize #təhsil",
+  "first_comment": "Sənə ən çox təsir edən müəllim kim olub? Adını yaz 🍎👇",
+  "youtube_title": "Astaralı müəllim Babək Rzazadə 1 milyon dollarlıq mükafatın finalında #shorts",
+  "visual_ideas": [
+   "Frame 0: '1 000 000 $' rolling up fast, under it 'BABƏK RZAZADƏ · ASTARA'; his portrait slams in full-bleed.",
+   "Persistent funnel counter in a corner: 20 000+ → 50 → 10 → 1 (the last two stay '?' until the payoff).",
+   "125 country dots light up on a map, camera dives to Astara at the southern edge of Azerbaijan.",
+   "50 chairs/desks grid: one lights up in the accent colour.",
+   "Phone with the Wi-Fi icon crossed out, the lesson still plays (sound waves); counters 75 / 75 / ~9 000. Generic UI, no invented app name.",
+   "Twist: map jumps Astara → Balakən (south to north-west), stamp '2015'.",
+   "Payoff: 50 → 10 → 1, calendar flips to FEVRAL 2027, generic Dubai skyline.",
+   "End card: @bilirdinizmi_az, İZLƏ + the send line. Soft SFX only, no music."
+  ],
+  "photos": [
+   {
+    "path": "fetch/img/2026-12-10_T_teacher_b.webp",
+    "credit": "Global Teacher Prize (organiser's finalist card, via bakues.az)",
+    "note": "1200×800, viewed: portrait + 'TOP 50 FINALIST', no news watermark. Portrait itself is small → sharp on a blurred fill, or the whole card."
+   },
+   {
+    "path": "fetch/img/2026-12-10_T_astara_view.jpg",
+    "credit": "Sefer azeri / Wikimedia Commons, CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Astara_%C5%9F%C9%99h%C9%99ri_%C3%BCmumi_g%C3%B6r%C3%BCn%C3%BC%C5%9F.jpg",
+    "note": "1080×719 aerial, viewed"
+   },
+   {
+    "path": "fetch/img/2026-12-10_T_astara_center.jpg",
+    "credit": "Sefer azeri / Wikimedia Commons, CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Astara_city_center.jpg",
+    "note": "1276×685, viewed"
+   }
+  ],
+  "photo_note": "Only ONE usable photo of him found (fewer than 4 → places + graphics, never the same face again). DO NOT use the azedu.az interview photos: 'azedu' watermark AND schoolchildren's faces. More usable: classroom / empty desks / phone from Unsplash.",
+  "sources": [
+   "https://www.prnewswire.co.uk/news-releases/top-50-shortlist-announced-for-1-million-gems-education-global-teacher-prize-2027-302960475.html",
+   "https://report.az/elm-ve-tehsil-xeberleri/astarali-muellim-dunyanin-en-yaxsi-50-muellimi-sirasina-dusub",
+   "https://media.az/society/uchitel-iz-astary-voshyol-v-top-50-pretendentov-na-nobelevskuyu-premiyu-dlya-pedagogov",
+   "https://azedu.az/az/news/105787/internet-zeif-idi-ideya-guclu-astara-muelliminin-tetbiqi-9-min-istifadeci-topladi",
+   "https://globalteacherprize.org/news/global-teacher-prize-finalists/2015-finalists-global-teacher-prize/388/388-Mahammad-Garakishiyev"
+  ],
+  "runner_ups": [
+   {
+    "story": "Nobel Prize ceremonies TODAY (Stockholm 19:00 Baku, Oslo earlier; 12 M SEK per prize; 125 years of the prize). AZ angles: Baku oil money in Nobel's fortune and Baku-born Lev Landau (Nobel 1962) — BOTH already used (18 Oct, 4 Nov), so only with a new angle.",
+    "sources": [
+     "https://tass.com/society/2232227",
+     "https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/"
+    ]
+   },
+   {
+    "story": "Union of Architects of Azerbaijan — 90th anniversary, 12 architects awarded (8–9 Dec). Angle: 90 years of Baku landmarks; founding date still to be checked.",
+    "sources": [
+     "https://report.az/en/cultural-policy/azerbaijani-president-awards-12-architects-on-90th-anniversary-of-union-of-architects"
+    ]
+   }
+  ],
+  "recheck_1523": "Search 'Babək Rzazadə' again (reaction, interview, more photos) and the AZ feeds; swap only for something clearly bigger. Fallback = facts[1] Əli Cavan."
+ },
+ "pending_check_0910": "10 Dec 09:12: no non-empty pending_schedule in any Oct–Dec day JSON; nothing to retry."
 }

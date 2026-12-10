@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-11",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "fact"
+ },
+ "planned_note": "Planned in the 2026-12-10 09:10 run. Fri 11 Dec. 13:00 static facts[0] = Siemens brothers in Gədəbəy (new). 18:30 animated backup facts[1] = «Arşın mal alan» 1945, re-used unpublished 9 Dec backup (Behbudov's birthday 14 Dec). Categories: industry/history + music/cinema; both AZ. If unused today, Əli Cavan (facts/2026-12-10.json facts[1]) fits 12 Dec best — the laser's anniversary. Week 7–13 Dec quotas: sport 2/2, space 0. No carousels/quizzes/stories.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (11 Dec 09:10 pick) — else facts[1] Arşın mal alan"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Sənaye / Tarix (Gədəbəy)",
+   "subject": "The Siemens brothers in Gədəbəy (Kedabeg). Werner and Carl von Siemens bought the copper mine in 1864 as a private business, on their brother Walter's advice (Siemens official biography; de.wikipedia). Price 70 000 roubles, nearly 400 000 more invested (kalmakov.com). ~1 500 employees in 1890 (kalmakov). Narrow-gauge railway Gədəbəy–Qalakənd 1879–1883/84: 28 km (Wikipedia), 29 versts ≈ 31 km (kalmakov), 32 km (trend.az). Second smelter at Qalakənd 1883. Forests ran short → oil-fired furnaces; pipeline Dəllər–Çardaqlı 1892, extended to Gədəbəy 1894 (Wikipedia + kalmakov); naphtha from Baku (de.wikipedia). Share of Russia's copper: 'one-fourth' (azernews), 35 % in 1900 (trend.az). Werner visited 1865, 1868, 1890 (de.wikipedia). Stopped 1914; nationalised 1920. Stone railway bridges still stand.",
+   "hook_options": [
+    "70 000 RUBL: SIEMENS QARDAŞLARI GƏDƏBƏYDƏ MİS MƏDƏNİ ALDI",
+    "162 İL ƏVVƏL SIEMENS GƏDƏBƏYƏ GƏLDİ",
+    "BAKI NEFTİ DAĞA QALXDI: SIEMENS-İN GƏDƏBƏY SİRRİ",
+    "SIEMENS GƏDƏBƏYDƏ: 1 500 İŞÇİ, 30 KM DƏMİR YOLU",
+    "ÇAR RUSİYASININ HƏR 4 TON MİSİNDƏN 1-İ GƏDƏBƏYDƏN İDİ"
+   ],
+   "reel_hook": "162 İL ƏVVƏL SIEMENS QARDAŞLARI GƏDƏBƏYDƏ MİS MƏDƏNİ ALDI",
+   "hook_pick_reason": "Number + world-famous name + an unexpected AZ place, all on frame 0. The 70 000-rouble price has one source, so it stays out of the hook.",
+   "reel_beats": [
+    "1864-cü ildə Verner və Karl Siemens qardaşları Gədəbəydə mis mədəni aldılar.",
+    "Vaxt gəldi, Çar Rusiyasında misin təxminən dörddə biri onların zavodlarından çıxırdı.",
+    "Yanacaq daşımaq üçün Gədəbəylə Qalakənd arasında təxminən 30 km dəmir yolu çəkdilər.",
+    "Dağda qatar üçün daş körpülər tikildi."
+   ],
+   "twist": "Sonra meşələrdə odun azaldı. 1894-cü ildə neft kəməri Gədəbəyə çatdı və sobalar neftlə yandı.",
+   "payoff": "Zavod 1914-cü ildə dayandı. Amma Siemens körpüləri bu gün də Gədəbəyin dağlarında durur. 🌉",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Gədəbəyli dostuna göndər 🌉",
+   "caption": "Siemens Gədəbəydə: 162 il əvvəl başlayan hekayə 🌉\n\n1864-cü ildə Verner və Karl Siemens qardaşları Gədəbəydə mis mədəni aldılar. Vaxt gəldi, Çar Rusiyasında misin təxminən dörddə biri onların zavodlarından çıxırdı. Yanacaq daşımaq üçün Gədəbəylə Qalakənd arasında təxminən 30 km dəmir yolu çəkildi, 1894-cü ildə isə dağa neft kəməri çatdı. Zavod 1914-cü ildə dayandı, amma qatar üçün tikilən daş körpülər bu gün də durur.\n\n📩 Gədəbəyli dostuna göndər 🌉\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — Giacomo Brogi (ictimai mülkiyyət); Khalig Valizadeh, Ttabefbou98, Gani Nasirov (CC BY-SA 4.0); Sefer azeri (CC0)\n\n#bilirdinizmi #gədəbəy #siemens #azərbaycantarixi #qalakənd",
+   "first_comment": "Gədəbəydəki Siemens körpülərini görmüsən? 🌉👇",
+   "youtube_title": "Siemens Gədəbəydə: 1864-cü ilin mis mədəni və daş körpülər #shorts",
+   "photo": {
+    "path": "fetch/img/2026-12-11_1_werner.png",
+    "credit": "Werner von Siemens — Giacomo Brogi / Wikimedia Commons, public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Werner-von-Siemens.png",
+    "cy": 0.3,
+    "full": true,
+    "note": "1494×1909 RGBA portrait, viewed: clean. Face first = hook frame; label 'Verner fon Siemens'."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-11_1_qanli1872.jpg",
+     "credit": "Khalig Valizadeh / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "3041×3359 bridge + snowy mountain, best landscape shot; payoff frame",
+     "full": true
+    },
+    {
+     "path": "fetch/img/2026-12-11_1_carl1870.jpg",
+     "credit": "Carl von Siemens c. 1870, unknown author / Wikimedia Commons, public domain",
+     "note": "595×800 → blurred fill + sharp on top",
+     "full": false
+    },
+    {
+     "path": "fetch/img/2026-12-11_1_qanli1879.jpg",
+     "credit": "Ttabefbou98 / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "3490×2327, dark — lift brightness",
+     "full": true
+    },
+    {
+     "path": "fetch/img/2026-12-11_1_chaldash.jpg",
+     "credit": "Gani Nasirov / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "3264×2448 close arches",
+     "full": true
+    },
+    {
+     "path": "fetch/img/2026-12-11_1_qalakend.jpg",
+     "credit": "Gani Nasirov / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "1024×768",
+     "full": true
+    },
+    {
+     "path": "fetch/img/2026-12-11_1_gedebey_view.png",
+     "credit": "Sefer azeri / Wikimedia Commons, CC0",
+     "note": "1440×1800 village view",
+     "full": true
+    },
+    {
+     "path": "fetch/img/2026-12-11_1_gedebey_nature.png",
+     "credit": "Sefer azeri / Wikimedia Commons, CC0",
+     "note": "1440×1799 forest — wood/fuel beat",
+     "full": true
+    },
+    {
+     "path": "fetch/img/2026-12-11_1_kedabek5.jpg",
+     "credit": "Asif Masimov / Wikimedia Commons, CC BY-SA 4.0",
+     "note": "2592×1728 spare; smoke is modern — don't label it as the smelter"
+    }
+   ],
+   "photo_note": "All viewed on a contact sheet 10 Dec: no watermarks. Spares: carl1898 (PD), 3bridges (collage, avoid).",
+   "context_check": "(1) Private business of the brothers, not the firm Siemens & Halske → say 'Siemens qardaşları', never 'Siemens şirkəti'. (2) They rebuilt an older local works (1855–56) → never 'ilk mis zavodu'. (3) Copper share: ¼ (azernews) vs 35 % in 1900 (trend.az) → 'təxminən dörddə biri', no year. (4) Railway length 28–32 km by source → 'təxminən 30 km'. (5) Don't claim 'ilk dəmir yolu' (Baku–Sabunçu 1880, posted 10 Dec) or 'ilk SES'. (6) Number of bridges differs (7 vs 35) → no number. (7) One bridge's nickname comes from a fatal crash → don't use it. (8) Closure: production stopped 1914, nationalised 1920.",
+   "language_check": "mis mədəni, zavod, kəmər, sobalar, daş körpülər — read twice; short sentences; 'Verner və Karl Siemens' in text, 'Siemens' in its known spelling.",
+   "sources": [
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:ee53cb794036c44e60f800e7fa562d6785c5140b/085-shi-communication-lifelines-5-werner-von-siemens-2016-web-e.pdf",
+    "https://en.wikipedia.org/wiki/Siemens_brothers_copper-smelting_plant",
+    "https://kalmakov.com/historical/kedabek%20and%20slavianka.html",
+    "https://www.trend.az/azerbaijan/society/4005226.html",
+    "https://www.azernews.az/culture/29682.html",
+    "https://de.wikipedia.org/wiki/G%C9%99d%C9%99b%C9%99y_(Rayon)"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "Musiqi / Kino",
+   "subject": "«Arşın mal alan» (The Cloth Peddler), Soviet-Azerbaijani musical film released 1 October 1945, directors Rza Təhmasib and Nikolay Leshchenko, script by Üzeyir Hacıbəyov from his own 1913 operetta (premiere 25 Oct 1913) (Wikipedia). Rəşid Behbudov played Əsgər (Wikipedia film + Wikipedia Behbudov); Leyla Bədirbəyli = Gülçöhrə. Shown in 136 countries and translated into 86 languages (Wikipedia + azernews.az 209115; aztc.gov.az gives 140 countries → use 136 / '130-dan çox'). Behbudov received the Stalin Prize (2nd class) in 1946 for the role (Wikipedia). Restored and colorized in Los Angeles 2012–13, colour premiere Baku Dec 2013, Hollywood screening 2015 (Wikipedia). Operetta: staged in 80 countries / ~200 theatres, 80 languages (azernews) — Wikipedia: 'over 60 countries' → use only 'onlarla ölkədə'. Behbudov born 14 Dec 1915 in Tbilisi, died 9 Jun 1989 (Wikipedia). NOT used: 16 million viewers in 6 weeks, Stalin watched 3 times, profit figures (single state-linked source, inconsistent).",
+   "hook_options": [
+    "136 ÖLKƏ, 86 DİL: «ARŞIN MAL ALAN» DÜNYANI GƏZDİ",
+    "1945-Cİ İLİN FİLMİ 2013-DƏ HOLLİVUDDA RƏNGLƏNDİ: «ARŞIN MAL ALAN»",
+    "BİR KİNO, 86 DİL: RƏŞİD BEHBUDOVUN ƏSGƏRİ",
+    "1913-ÜN OPERETTASI, 1945-İN FİLMİ, 136 ÖLKƏ: «ARŞIN MAL ALAN»",
+    "AZƏRBAYCANIN ƏN ÇOX ÖLKƏ GƏZƏN FİLMİ? 136 ÖLKƏ"
+   ],
+   "reel_hook": "136 ÖLKƏ, 86 DİL: «ARŞIN MAL ALAN» DÜNYANI GƏZDİ",
+   "hook_pick_reason": "Two big numbers + the film's NAME on frame 0. No unverified superlative ('ən çox' dropped). Colorized-in-LA twist + Behbudov birthday payoff.",
+   "reel_beats": [
+    "1913-cü ildə Üzeyir Hacıbəyov «Arşın mal alan» operettasını yazdı.",
+    "1945-ci ildə onun əsasında film çəkildi. Əsgər rolunda — Rəşid Behbudov.",
+    "Film 136 ölkədə göstərildi və 86 dilə tərcümə olundu.",
+    "Behbudov bu rola görə 1946-cı ildə Stalin mükafatı aldı."
+   ],
+   "twist": "Ağ-qara film 2012–2013-cü illərdə Los-Ancelesdə bərpa olunub rəngləndi, 2015-də isə Hollivudda göstərildi.",
+   "payoff": "Və 14 dekabr — 3 gün sonra — Əsgəri oynayan Rəşid Behbudovun doğum günüdür. O, 1915-ci ildə doğulmuşdu. 🎬",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Yüz otuz altı ölkə, səksən altı dil! «Arşın mal alan» dünyanı gəzdi. Üzeyir Hacıbəyov operettanı min doqquz yüz on üçdə yazdı, min doqquz yüz qırx beşdə isə film çəkildi — Əsgər rolunda Rəşid Behbudov. Bu rol ona Stalin mükafatı gətirdi. Ağ-qara film sonra Los-Ancelesdə rəngləndi və Hollivudda göstərildi. On dörd dekabr isə Behbudovun doğum günüdür. Bəyən və izlə!",
+   "send_line": "📩 Kino sevən dostuna göndər 🎬",
+   "caption": "«Arşın mal alan»: 136 ölkə, 86 dil 🎬\n\nÜzeyir Hacıbəyovun 1913-cü ildə yazdığı operetta əsasında 1945-ci ildə çəkilən «Arşın mal alan» filmi 136 ölkədə nümayiş olunub və 86 dilə tərcümə edilib. Əsgər rolunu oynayan Rəşid Behbudov bu rola görə 1946-cı ildə Stalin mükafatı aldı. 2012–2013-cü illərdə film Los-Ancelesdə bərpa olunub rənglənib, 2015-də Hollivudda göstərilib. 14 dekabr Rəşid Behbudovun doğum günüdür.\n\n📩 Kino sevən dostuna göndər 🎬\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: Wikimedia Commons (ictimai mülkiyyət)\n\n#bilirdinizmi #arşınmalalan #rəşidbehbudov #hacıbəyov #azərbaycankinosu",
+   "first_comment": "Filmdən hansı mahnını hələ də zümzümə edirsən? 🎶👇",
+   "youtube_title": "«Arşın mal alan» 1945: 136 ölkə, 86 dil — Rəşid Behbudov #shorts",
+   "visual_ideas": [
+    "Frame 0: globe spinning, country dots lighting up with a counter 0→136, big '136 ÖLKƏ · 86 DİL', title «ARŞIN MAL ALAN».",
+    "Speech-bubble cascade of 'Arşın mal alan' in different scripts (Latin, Cyrillic, Arabic, Chinese…) with a 0→86 language counter (use generic text, don't invent translations' titles).",
+    "Timeline bar 1913 (operetta) → 1945 (film) → 1946 (prize) → 2013 (colour) → 2015 (Hollywood), progress counter 0/5.",
+    "Full-bleed photos: Behbudov + Bülbül (PD), 1917 film still (CC BY-SA 4.0), Paris 1924 + USA 1924 posters (PD) — small, so blurred-fill per FULL-SCREEN PHOTOS.",
+    "Twist: the black-and-white photo washes into colour (colour grade animation, not fake film frames).",
+    "Payoff: calendar page flips to '14 DEKABR' with 'Rəşid Behbudov · 1915'; end card @bilirdinizmi_az İZLƏ."
+   ],
+   "photos": [
+    {
+     "path": "fetch/img/2026-12-09_2_bulbul_behbudov.jpg",
+     "credit": "Bülbül and Rəşid Behbudov / Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Bulbul_and_Rashid_Behbudov.jpg",
+     "note": "3698×2915 photo of a framed print (Behbudov LEFT, young; Bülbül right) — crop inside the frame; label only Behbudov unless Bülbül is mentioned."
+    },
+    {
+     "path": "fetch/img/2026-12-09_2_arshin1917.jpg",
+     "credit": "Nasibli95 / Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Arshin_mal_alan_(1917).jpg",
+     "note": "2040×1294, 1917 film still (earlier version) — say '1917-ci il ekran əsəri' if labelled; not the 1945 film. Not yet viewed at full size — check before use."
+    },
+    {
+     "path": "fetch/img/2026-12-09_2_paris1924.jpg",
+     "credit": "Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Archine-Mal-Alan_(Paris,_1924).jpg",
+     "note": "542×690 poster — blurred-fill."
+    },
+    {
+     "path": "fetch/img/2026-12-09_2_usa1924.jpg",
+     "credit": "Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Poster_of_Arshin_Mal_Alan_(USA,_1924).jpg",
+     "note": "501×676 poster — blurred-fill."
+    },
+    {
+     "path": null,
+     "note": "More on fetch/img/search_1209_arshin.json and search_1209_behbudov.json (1938/1939 scenes, Meshhed 1943 poster, Behbudov 2015 stamp PD, Behbudov ship/statue CC BY-SA). Fewer than 4 photos of the 1945 film itself exist on Commons → fill with posters/places, not the same face."
+    }
+   ],
+   "context_check": "(1) 136 countries / 86 languages = film (Wikipedia + azernews); operetta numbers differ by source → don't use. (2) No 'most-watched'/'first' superlatives — unverified. (3) Stalin Prize: just a fact, no praise/politics. (4) Los Angeles 2012–13 = restoration+colorization; Hollywood 2015 = a screening. (5) Behbudov born in Tbilisi — don't say Baku.",
+   "language_check": "operetta, nümayiş olunub, tərcümə edilib, rəngləndi, bərpa olunub, Stalin mükafatı, Los-Anceles, Hollivud — checked twice.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Cloth_Peddler_(1945_film)",
+    "https://www.azernews.az/culture/209115.html",
+    "https://en.wikipedia.org/wiki/Rashid_Behbudov",
+    "https://en.wikipedia.org/wiki/Arshin_Mal_Alan_(operetta)",
+    "https://aztc.gov.az/en/posts/id:289"
+   ],
+   "reused_from": "2026-12-09 backup, never published (the snow trend took the slot). Verified in the 8 Dec run; on 10 Dec only a search re-check (Wikipedia film + Behbudov pages still listed), pages not re-opened.",
+   "voice_note": "Arif's credits return 13 Dec → on 11 Dec subtitles only; then drop 'Səs: elevenlabs.io' from the caption."
+  }
+ ]
+}

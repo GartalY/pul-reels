@@ -1,14 +1,15 @@
 {
  "date": "2026-12-10",
- "status": "scheduled_1300",
+ "status": "scheduled_1300_1830",
  "format": "quality_reset_2026-11-12",
  "content_format": {
-  "13:00": "fact"
+  "13:00": "fact",
+  "18:30": "trend"
  },
  "planned_note": "Planned in the 2026-12-09 09:10 run. Thu 10 Dec. 13:00 static facts[0] = Baku–Sabunçu–Suraxanı electric railway, 6 July 1926: the first electrified railway of the USSR (Azerbaijan Railways via APA; Wikipedia 'Railway electrification in the Soviet Union': Baku 1926, 19 km, 1 200 V DC — Moscow–Mytishchi only in 1929); the line itself opened in 1880 for Absheron oil; Moorish-Revival Sabunçu station built 1926 for it; 2026 = its 100th year. 18:30 animated backup facts[1] = Əli Cavan (Ali Javan), born Tehran 26 Dec 1926 to Azerbaijani parents from Tabriz: first gas (helium-neon) laser = first continuous laser, Bell Labs 12 Dec 1960; next day 13 Dec 1960 the first telephone call carried by a laser beam; principle behind supermarket bar-code scanners; Inventors Hall of Fame 2006; 100th birthday on 26 Dec 2026. Categories: transport/history (facts[0]) + science/invention (facts[1]); both AZ. Week 7–13 Dec quotas: sport 2/2 used, space 0. No carousels/quizzes/stories. (Thursday was MYTH day in the 19 Nov–2 Dec test; test ended → plain 'fact'.)",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (10 Dec 09:10 pick: Astara teacher, Global Teacher Prize top 50) — else facts[1] Əli Cavan"
+  "18:30": "trend"
  },
  "pending_schedule": [],
  "facts": [
@@ -328,6 +329,36 @@
    "attempt": "14:54 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 360 characters → cannot be generated. generate_speech NOT called (would fail on quota, as on 2 and 4–5 Dec).",
    "resets": "13 Dec 2026 08:56 Baku"
   },
-  "voice_note": "Free ElevenLabs credits used up → 18:30 reel ships with subtitles only (never Banu), drop 'Səs: elevenlabs.io'. Gartal was already told once (2 Dec) → no new message."
+  "voice_note": "Free ElevenLabs credits used up → 18:30 reel ships with subtitles only (never Banu), drop 'Səs: elevenlabs.io'. Gartal was already told once (2 Dec) → no new message.",
+  "status": "scheduled 18:30 IG + TikTok + YouTube (same video, no voice)",
+  "metricool": {
+   "instagram": 462266373,
+   "tiktok": 462266407,
+   "youtube": 462266430
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-10_1830_astarali_muellim.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-10_1830_astarali_muellim_thumb_yt.jpg",
+  "build": "Motion Reel 60 fps, 9x16, 26.5 s, 12 different full-bleed images, fixed subtitle bar, soft SFX only (sfx -9 dB), -14.8 LUFS / -1.4 dBTP, CRF 22 = 17.6 MB, 3 critique rounds (reels/2026-12-10_1830/docs/critique.md)",
+  "fact_recheck": "15:40 Baku: organiser's PR Newswire release read again: $1M, 20,000+ nominations and applications, 125 countries, 1-3 Feb 2027 World Governments Summit Dubai, 'Babak Rzazade (Azerbaijan)'. 75 + 75 texts, offline use: azedu.az interview (single source, his own words).",
+  "photos": "teacher: Global Teacher Prize card; Astara: Sefer azeri CC0; Balakən: Tərxan Paşazadə + Golden CC BY-SA 4.0; map: NASA Blue Marble; Unsplash: Nathan Dumlao (dollars), Allen Y, UThan Zaw, 陆还生 (classrooms), Omid Armin (phone), Jukka Aalho (mic), Ahmed Aldaie (Dubai)",
+  "agency_photos": [],
+  "first_comment": "Sənə ən çox təsir edən müəllim kim olub? Adını yaz 🍎👇",
+  "youtube_title": "Astaralı müəllim Babək Rzazadə 1 milyon dollarlıq mükafatın finalçısı #shorts",
+  "subtitle_text": [
+   "1 milyon dollar!",
+   "Astaralı müəllim Babək Rzazadə",
+   "«müəllimlərin Nobeli» adlanan",
+   "mükafatın finalçısıdır.",
+   "20 mindən çox müraciətdən",
+   "50 nəfər seçilib.",
+   "O, internetsiz işləyən",
+   "ingilis dili tətbiqi hazırlayıb.",
+   "Mətnləri özü səsləndirib.",
+   "2015-ci ildə",
+   "balakənli bir müəllim də finalçı idi.",
+   "Qalib fevralda bəlli olacaq.",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ]
  }
 }

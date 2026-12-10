@@ -1,0 +1,42 @@
+{
+ "hook": "11",
+ "hook_sub": "bite wounds in a Spinosaurus jaw. It lived.",
+ "first_pill": "SPINOSAURUS · NEW STUDY",
+ "beats": [
+  "11 deep wounds in one jaw from Morocco. One goes almost 1 cm into the bone.",
+  "Scientists suspect another Spinosaurus its own size, biting it in the face.",
+  "But they healed: it survived. About 100 million years ago."
+ ],
+ "credit": "Journal of Vertebrate Paleontology, 10 Dec 2026 · Museum mounts shown, not the studied jaw · Photos: 3blindMies (CC BY-SA 4.0), Ryan Somma, Mike Bowler (CC BY 2.0)",
+ "cta": "Send this to your dinosaur-loving friend",
+ "seed": 110,
+ "out_dur": 1.9,
+ "preview_at": [
+  0,
+  2.5,
+  6.5,
+  10.0,
+  14.0
+ ],
+ "photos": [
+  {
+   "file": "field.jpg",
+   "from_beat": 0,
+   "cx": 0.0,
+   "cx_to": 0.05,
+   "cy": 0.5
+  },
+  {
+   "file": "attack.jpg",
+   "from_beat": 1,
+   "cx": 1.0,
+   "cy": 0.5
+  },
+  {
+   "file": "natgeo.jpg",
+   "from_beat": 2,
+   "cx": 1.0,
+   "cy": 0.5
+  }
+ ]
+}

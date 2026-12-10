@@ -1911,7 +1911,6 @@ search_1211_astara_school.json https://commons.wikimedia.org/w/api.php?action=qu
 2026-12-10_W_search_spino3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&gsrsearch=Spinosaurus%20museum%20exhibition
 2026-12-10_W_jawmilan.jpg https://upload.wikimedia.org/wikipedia/commons/8/8e/Spinosaurus_aegyptiacus_-_jaw.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-10_W_jawparis.jpg https://upload.wikimedia.org/wikipedia/commons/7/7f/Spinosaurus_marocannus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-2026-12-10_W_skull.jpg https://upload.wikimedia.org/wikipedia/commons/3/38/Spinosaurus_skull_FPDM-V7011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-10_W_field.jpg https://upload.wikimedia.org/wikipedia/commons/f/f2/Field_Spinosaurus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-10_W_natgeo.jpg https://upload.wikimedia.org/wikipedia/commons/b/bb/Spinosaurus_Skeleton_Cast_at_the_National_Geographic_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-10_W_attack.jpg https://upload.wikimedia.org/wikipedia/commons/6/6b/Spinosaurus_attacking_Onchopristis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original

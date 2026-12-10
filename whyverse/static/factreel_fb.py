@@ -30,7 +30,7 @@ def shade():
     for y in range(H):
         a = 0
         if y < 700: a = 215 * (1 - y / 700) ** 1.2 + 25
-        elif y > 1050: a = min(225, 235 * ((y - 1050) / 600) ** 0.9)
+        elif y > 1050: a = min(225, max(25, 235 * ((y - 1050) / 600) ** 0.9))
         else: a = 25
         d.line([(0, y), (W, y)], fill=int(a))
     return m

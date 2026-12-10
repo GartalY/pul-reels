@@ -1929,3 +1929,12 @@ search_1211_astara_school.json https://commons.wikimedia.org/w/api.php?action=qu
 2026-12-10_s_balakan.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Balakan%20Azerbaijan
 2026-12-10_s_lerik.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Lerik%20Azerbaijan
 2026-12-10_s_earth.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Black%20Marble%20Earth%20at%20night%20globe%20NASA%20Europe%20Asia
+2026-12-10_r_ast41.jpg https://upload.wikimedia.org/wikipedia/commons/7/76/Astara._07_41.jpg
+2026-12-10_r_ast44.jpg https://upload.wikimedia.org/wikipedia/commons/7/73/Astara._07_44.jpg
+2026-12-10_r_ast_beach.jpg https://upload.wikimedia.org/wikipedia/commons/1/18/Astara_beach_houses.jpg
+2026-12-10_r_bal_city.jpg https://upload.wikimedia.org/wikipedia/commons/3/3b/Balakan_city.jpg
+2026-12-10_r_bal_city1.jpg https://upload.wikimedia.org/wikipedia/commons/9/9d/Balakan_city_1.jpg
+2026-12-10_r_bal_c.jpg https://upload.wikimedia.org/wikipedia/commons/3/3f/Balaken%2C_Azerbaijan.jpg
+2026-12-10_r_bal_minare.jpg https://upload.wikimedia.org/wikipedia/commons/b/bd/Balak%C9%99n%2C_%C5%9F%C9%99h%C9%99r_m%C9%99scidinin_minar%C9%99si.jpg
+2026-12-10_r_bluemarble.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Land_ocean_ice_2048.jpg
+2026-12-10_r_bluemarble2.png https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Marble_2002.png?width=2048

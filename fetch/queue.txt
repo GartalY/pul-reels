@@ -1906,3 +1906,6 @@ search_1211_astara_school.json https://commons.wikimedia.org/w/api.php?action=qu
 2026-12-11_1_carl1898.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/Max_Koner_-_Bildnis_Carl_von_Siemens%2C_1898_%28Heliograv%C3%BCre%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-10_T_teacher_a.webp https://img.redaktor.az/news/2026/12/photo_353097.webp
 2026-12-10_T_teacher_b.webp https://bakues.az/storage/articles/LImxjPTYlfvtNKRwcZpzrQQ0OT4C9iOKIuTtxgwD.webp
+2026-12-10_W_search_spino1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&gsrsearch=Spinosaurus%20skeleton
+2026-12-10_W_search_spino2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&gsrsearch=Spinosaurus%20skull%20OR%20jaw
+2026-12-10_W_search_spino3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&gsrsearch=Spinosaurus%20museum%20exhibition

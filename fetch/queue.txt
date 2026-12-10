@@ -1891,12 +1891,6 @@ search_1211_wsiemens.json https://commons.wikimedia.org/w/api.php?action=query&f
 search_1211_cwsiemens.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Carl%20von%20Siemens
 search_1211_waltersiemens.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Walter%20Siemens%20Tiflis
 search_1211_astara_school.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Astara%20Azerbaijan%20city
-2026-12-10_T_rzazade1.jpg https://files.azedu.az/photo/orginal/2026/04/30/1777531359_whatsapp-image-2026-04-30-at-10.23.50-1.jpeg
-2026-12-10_T_rzazade2.jpg https://files.azedu.az/articles/2026/04/30/1777531398_whatsapp-image-2026-04-30-at-10.23.49-2.jpeg
-2026-12-10_T_rzazade3.jpg https://files.azedu.az/articles/2026/04/30/1777531445_whatsapp-image-2026-04-30-at-10.23.50.jpeg
-2026-12-10_T_rzazade4.jpg https://files.azedu.az/articles/2026/04/30/1777531409_whatsapp-image-2026-04-30-at-10.23.49-3.jpeg
-2026-12-10_T_rzazade5.jpg https://files.azedu.az/articles/2026/04/30/1777531425_whatsapp-image-2026-04-30-at-10.23.49.jpeg
-2026-12-10_T_rzazade6.jpg https://files.azedu.az/articles/2026/04/30/1777531385_whatsapp-image-2026-04-30-at-10.23.49-1.jpeg
 2026-12-11_1_werner.png https://upload.wikimedia.org/wikipedia/commons/9/95/Werner-von-Siemens.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-10_T_astara_center.jpg https://upload.wikimedia.org/wikipedia/commons/9/90/Astara_city_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-10_T_astara_view.jpg https://upload.wikimedia.org/wikipedia/commons/8/82/Astara_%C5%9F%C9%99h%C9%99ri_%C3%BCmumi_g%C3%B6r%C3%BCn%C3%BC%C5%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -1910,3 +1904,5 @@ search_1211_astara_school.json https://commons.wikimedia.org/w/api.php?action=qu
 2026-12-11_1_qanli1879.jpg https://upload.wikimedia.org/wikipedia/commons/f/fc/Qanli_bridge_1879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-11_1_carl1870.jpg https://upload.wikimedia.org/wikipedia/commons/d/d2/1870ca_Carl-von-Siemens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-11_1_carl1898.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/Max_Koner_-_Bildnis_Carl_von_Siemens%2C_1898_%28Heliograv%C3%BCre%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-12-10_T_teacher_a.webp https://img.redaktor.az/news/2026/12/photo_353097.webp
+2026-12-10_T_teacher_b.webp https://bakues.az/storage/articles/LImxjPTYlfvtNKRwcZpzrQQ0OT4C9iOKIuTtxgwD.webp

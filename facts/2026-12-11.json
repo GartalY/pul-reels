@@ -8,7 +8,7 @@
  "planned_note": "Planned in the 2026-12-10 09:10 run. Fri 11 Dec. 13:00 static facts[0] = Siemens brothers in Gədəbəy (new). 18:30 animated backup facts[1] = «Arşın mal alan» 1945, re-used unpublished 9 Dec backup (Behbudov's birthday 14 Dec). Categories: industry/history + music/cinema; both AZ. If unused today, Əli Cavan (facts/2026-12-10.json facts[1]) fits 12 Dec best — the laser's anniversary. Week 7–13 Dec quotas: sport 2/2, space 0. No carousels/quizzes/stories.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (11 Dec 09:10 pick) — else facts[1] Arşın mal alan"
+  "18:30": "trend (11 Dec 09:10 pick: Sindarov world chess champion) — else facts[1] Arşın mal alan"
  },
  "pending_schedule": [],
  "facts": [
@@ -223,5 +223,126 @@
   "audio": "reelgen.quiet_music seed 67987 (crc32 of out path); ebur128 integrated -30.1 LUFS",
   "photos": "8 different images: Werner (hook), Carl, Gədəbəy view, Qalakənd bridge, arches, forest, bridge dark, bridge + mountain (credits in facts[0])",
   "notes": "2 renders: v1 hid Werner's face and the bridges behind text → reframed. AZ letters, safe zone, CTA last checked. No voice."
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Şahmat / Türk dünyası — big named world event with an Azerbaijani link",
+  "picked_at": "09:11–09:40 Baku 11 Dec (1st trend check)",
+  "rule_note": "Fri 11 Dec. Freshest big story in AZ feeds: Uzbek Javokhir Sindarov (21) became the 19th undisputed world chess champion in Geneva on Thu 10 Dec ~23:00 Baku, beating Gukesh 7½–5½ (game 14 not needed). Top item on metbuat.az (00:05), trend.az ('Türk dünyası adına tarixi uğur', 00:40), musavat, idman.biz, qol.az, arena.az, far.az, konkret.az. Sport quota 7–13 Dec is 2/2, but NEVER LOCK A TOPIC (Gartal 2026-11-22, newer than the 17 Nov quota) says the day's biggest story always wins; chess is a mind sport, not football → no TikTok swap, all 3 platforms get this reel. No betting/odds mentions (TikTok warning).",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch AZ+EN 11 Dec 09:11: news.az (to 11 Dec 09:05), trend.az sidebar (10 Dec 17:46 → 9 Dec 17:01), en.apa.az article page list (10 Dec 10:45–14:02), report.az page list (to 10 Dec 20:30), metbuat.az (to 11 Dec 09:12), azertag search pages. AZ-angle searches (AZ ANGLE INSIDE WORLD STORIES): 'Sindarov dünya çempionu Azərbaycan', 'Sindarov Bakı şahmat Azərbaycan məşqçi' → musavat.com (from Modern.az): GM Rauf Məmmədov says he trained with Sindarov ~10 h in Dec 2020; idman.biz: Sindarov played the 2023 World Cup in Baku. Garry Kasparov (born Baku 1963) = the comparison for the age record. oxu.az / apa.az home pages and Google Trends AZ not opened directly.",
+  "subject": "Javokhir Sindarov (AZ media: Cavohir / Cavahir Sindarov), Uzbekistan, born 8 Dec 2005 Tashkent (trend.az). Won the Salesforce FIDE World Championship Match 2026 in Geneva vs Gukesh Dommaraju (India, 18th champion) 7½–5½ with game 14 unplayed; clinched with a 68-move draw in game 13 on Thu 10 Dec 2026 (FIDE, chess.com). Games 1–4 draws, won games 5 and 6, 7–10 draws, lost game 11, won game 12 on his 21st birthday (8 Dec), draw in 13 (chess.com table; trend.az). Prize fund $2.5 M: Sindarov $1 450 000, Gukesh $1 050 000 (chess.com). Path: GM at 12 y 10 m 8 d (2018); FIDE World Cup 2025 in Goa — youngest winner, first Uzbek (idman.biz, FIDE/IANS); Candidates 2026 in Cyprus 10/14, unbeaten (trend.az, idman.biz). He was world No. 46 when Gukesh won the title in Dec 2024; now No. 4 (chess.com). Second-youngest undisputed champion after Gukesh (18) — idman.biz; Kasparov (born Baku 13 Apr 1963) won at 22 in Nov 1985 (well-known; was the youngest until Gukesh). Closing ceremony at CERN, Sat 12 Dec 18:00 (FIDE) — exactly 2 years after Gukesh won the title on 12 Dec 2024.",
+  "context_check": "(1) NOT the first Uzbek world champion: Rustam Kasimdzhanov won the FIDE knockout World Championship in 2004 (Tripoli) → never say 'ilk özbək dünya çempionu'; say '19-cu mübahisəsiz dünya çempionu' and use Kasimdzhanov as the honest twist. (2) Don't call him 'Türk dünyasının ilk çempionu' (same reason) — trend.az's 'tarixi uğur' is their headline, not ours. (3) 'Second-youngest' is for undisputed champions only (Gukesh 18 yrs; Sindarov 21 yrs 2 days; Kasparov 22) — say 'tarixin ən gənc ikinci çempionu'. (4) Rauf Məmmədov's 10 hours of training = one source (Modern.az via musavat) → 'deyir ki' only, optional beat. (5) No odds/betting, no Kasparov politics — only his age record and that he was born in Baku. (6) Spelling: on screen 'CAVOHİR SİNDAROV' + small 'Javokhir Sindarov' once.",
+  "hook_options": [
+   "21 YAŞ, 1,45 MİLYON DOLLAR: SİNDAROV DÜNYA ŞAHMAT ÇEMPİONU",
+   "7,5 : 5,5 — QUKEŞ TACI İTİRDİ, 21 YAŞLI ÖZBƏK ŞAHMAT KRALI OLDU",
+   "AD GÜNÜNDƏ QAZANDI, 2 GÜN SONRA DÜNYA ÇEMPİONU OLDU: SİNDAROV",
+   "TARİXİN 2-Cİ ƏN GƏNC ŞAHMAT KRALI: 21 YAŞLI SİNDAROV",
+   "2 İL ƏVVƏL DÜNYADA 46-CI İDİ, İNDİ 19-CU ÇEMPİONDUR: SİNDAROV"
+  ],
+  "reel_hook": "21 YAŞ, 1,45 MİLYON DOLLAR: SİNDAROV DÜNYA ŞAHMAT ÇEMPİONU",
+  "hook_pick_reason": "Two big numbers (age + prize) + NAME + superlative title on frame 0; the birthday win, the Baku-born Kasparov comparison and the Kasimdzhanov twist carry the middle and end. Frame 0 text: '21 YAŞ' huge, 'CAVOHİR SİNDAROV' under it.",
+  "reel_beats": [
+   "Özbəkistanlı Cavohir Sindarov Cenevrədə hindistanlı Qukeşi 7,5 : 5,5 hesabı ilə məğlub etdi. O, 19-cu dünya şahmat çempionudur.",
+   "12-ci partiyanı 8 dekabrda, 21-ci ad günündə qazandı. 2 gün sonra heç-heçə ona tacı gətirdi.",
+   "O, Qukeşdən sonra tarixin ən gənc ikinci çempionudur. Bakıda doğulan Qarri Kasparov 1985-də 22 yaşında çempion olmuşdu.",
+   "Mükafat fondu 2,5 milyon dollar idi. Sindarova 1 milyon 450 min dollar düşdü."
+  ],
+  "beat_optional_az": "Azərbaycanlı qrossmeyster Rauf Məmmədov deyir ki, 2020-ci ildə Sindarovla təxminən 10 saat məşq edib. (one source — 'deyir ki' only; use if it fits 40–50 words)",
+  "twist": "Amma o, ilk özbək dünya çempionu deyil: 2004-cü ildə Rüstəm Kasımcanov FIDE çempionatını qazanmışdı.",
+  "payoff": "Bağlanış mərasimi sabah, 12 dekabrda CERN-də olacaq. Düz 2 il əvvəl, 12 dekabrda Qukeş də çempion olmuşdu. ♟️",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "İyirmi bir yaş, bir milyon dörd yüz əlli min dollar! Özbəkistanlı Cavohir Sindarov dünya şahmat çempionu oldu. O, Qukeşi yeddi yarım — beş yarım hesabı ilə məğlub etdi. On ikinci partiyanı öz ad günündə qazandı. Bakıda doğulan Kasparov iyirmi iki yaşında çempion olmuşdu. Sindarov ondan da gəncdir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_note": "Arif's free credits are used up until 13 Dec 08:56 Baku (10 Dec note) → subtitles only, never Banu; then drop 'Səs: elevenlabs.io'. Digits in the subtitle bar.",
+  "send_line": "📩 Şahmat oynayan dostuna göndər ♟️",
+  "caption": "Cavohir Sindarov — 21 yaşında dünya şahmat çempionu ♟️\n\nÖzbəkistanlı qrossmeyster Cavohir Sindarov (Javokhir Sindarov) 10 dekabrda Cenevrədə hindistanlı Qukeşi 7,5 : 5,5 hesabı ilə məğlub etdi və 19-cu dünya çempionu oldu. 12-ci partiyanı 21-ci ad günündə qazandı. O, tarixin ən gənc ikinci çempionudur — Bakıda doğulan Qarri Kasparov 1985-ci ildə 22 yaşında çempion olmuşdu. Mükafat: 1 milyon 450 min dollar. Maraqlıdır ki, o, ilk özbək dünya çempionu deyil: 2004-cü ildə Rüstəm Kasımcanov FIDE çempionatını qazanmışdı.\n\n📩 Şahmat oynayan dostuna göndər ♟️\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — TheBoburshokh, ChessKelly (CC BY 4.0); MiroJP, Stefan64 (CC BY-SA)\n\n#bilirdinizmi #sindarov #şahmat #dünyaçempionu #kasparov",
+  "first_comment": "Sən şahmat oynayırsan? Kimi daha güclü hesab edirsən — Sindarov, yoxsa Kasparov? ♟️👇",
+  "youtube_title": "Cavohir Sindarov: 21 yaşında dünya şahmat çempionu #shorts",
+  "visual_ideas": [
+   "Frame 0: '21 YAŞ' huge + '1,45 MİLYON $' counter rolling, 'CAVOHİR SİNDAROV' label on a full-bleed photo (Olympiad photo, smiling, Uzbek flag patch).",
+   "SCOREBOARD running the whole reel: SİNDAROV vs QUKEŞ, game-by-game dots ½ ½ ½ ½ 1 1 ½ ½ ½ ½ 0 1 ½ → 7,5 : 5,5 (progress counter 'PARTİYA 1/13 → 13/13').",
+   "Game 12 beat: a birthday-cake candle '21' lights on the board square; calendar flip 8 DEK → 10 DEK.",
+   "Age ruler: QUKEŞ 18 · SİNDAROV 21 · KASPAROV 22 (Baku pin on a small map, Kasparov b/w photo fetch/img/2026-11-09_4_kasparov_a.jpg CC0).",
+   "Rank climb: '№ 46 (dekabr 2024) → № 4' arrow, then a crown drops onto a king piece.",
+   "Twist card: '2004 — RÜSTƏM KASIMCANOV' (text only, no photo needed). Payoff: CERN ring graphic + '12.12.2024 → 12.12.2026'.",
+   "60 fps chessboard world, pieces sliding every ~1 s; soft click/thud SFX only."
+  ],
+  "photos": [
+   {
+    "path": "fetch/img/2026-12-11_T_sindarov_olymp.jpg",
+    "credit": "TheBoburshokh / Wikimedia Commons, CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_(1).jpg",
+    "note": "2143×2862, viewed: clean, smiling at the board, Uzbek flag patch — frame 0."
+   },
+   {
+    "path": "fetch/img/2026-12-11_T_sindarov_mirojp.jpg",
+    "credit": "MiroJP / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_(cropped).jpg",
+    "note": "LOOK before use"
+   },
+   {
+    "path": "fetch/img/2026-12-11_T_sindarov_tata23.jpg",
+    "credit": "Stefan64 / Wikimedia Commons, CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:JavokhirSindarov23.jpg",
+    "note": "2023 (younger) — LOOK before use"
+   },
+   {
+    "path": "fetch/img/2026-12-11_T_sindarov_rapid26.jpg",
+    "credit": "ChessKelly / Wikimedia Commons, CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_at_the_2026_Naroditsky_Memorial_Rapid_tournament_(cropped).jpg",
+    "note": "LOOK before use"
+   },
+   {
+    "path": "fetch/img/2026-12-11_T_sindarov_tata2026.jpg",
+    "credit": "Vysotsky / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TataSteelChess2026-36.jpg",
+    "note": "LOOK before use (may show the opponent)"
+   },
+   {
+    "path": "fetch/img/2026-12-11_T_uzb_team44.jpg",
+    "credit": "Yoshlar ishlari agentligi / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Uzbekistan_Chess_Team_at_the_44th_Chess_Olympiad_(2).jpg",
+    "note": "Uzbek team (2022 Olympiad gold team) — LOOK before use"
+   },
+   {
+    "path": "fetch/img/2026-11-09_4_kasparov_a.jpg",
+    "credit": "Nationaal Archief / Anefo, CC0",
+    "note": "Kasparov 1980s, already checked 9 Nov"
+   },
+   {
+    "path": "MISSING: Gukesh",
+    "note": "fetch of 'Gukesh_in_2024_(cropped).jpg' returned an HTML error page — re-queue https://upload.wikimedia.org/wikipedia/commons/8/8a/D_Gukesh_at_2025_Tata_Steel_CT.jpg (Frans Peeters, CC BY-SA 2.0) or reuse whyverse/shorts/2026-11-24_chess-youngest-20 img/gukesh.jpg"
+   }
+  ],
+  "agency_photos": [],
+  "sources": [
+   "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
+   "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
+   "https://az.trend.az/azerbaijan/sports/4256272.html",
+   "https://www.idman.biz/az/news/chess/171146",
+   "https://musavat.com/news/azerbaycanli-qrossmeyster-cavohir-sindarova-muellimlik-edib-maraqli-aciqlama_1311133.html",
+   "https://www.abc.net.au/news/2026-12-11/javokhir-sindarov-becomes-new-fide-world-chess-champion/107486836"
+  ],
+  "runner_ups": [
+   {
+    "story": "Moody's raised Azerbaijan's sovereign rating Baa3 → Baa2 (stable) on 10 Dec — highest since independence, 2nd annual upgrade in a row (investment grade Baa3 came last year). Positive national news (AZ POLITICS RULE OK).",
+    "sources": [
+     "https://report.az/en/finance/ministry-moody-s-upgrades-azerbaijan-s-sovereign-rating-to-baa2-for-first-time",
+     "https://en.apa.az/finance/azerbaijans-sovereign-credit-rating-upgraded-to-baa2-investment-grade-for-first-time-541381",
+     "https://www.trend.az/azerbaijan/4256055.html"
+    ],
+    "note": "Finance stories have done poorly at 18:30 (Nvidia 156, BMT e-gov 185) → only if nothing else."
+   },
+   {
+    "story": "15:23 re-check: World Rapid & Blitz Championship in Istanbul later in December (Sindarov + AZ players, per Rauf Məmmədov) and any Sindarov interview/closing-ceremony news (CERN, Sat 12 Dec). Also re-scan oxu.az/apa.az for a fresh AZ story that broke after 09:40.",
+    "sources": []
+   }
+  ]
  }
 }

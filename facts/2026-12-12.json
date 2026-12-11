@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-12",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "fact"
+ },
+ "planned_note": "Planned in the 2026-12-11 09:10 run. Sat 12 Dec. 13:00 static facts[0] = Candy Cane Mountains (Şəkər əsası dağları), Xızı–Siyazan (new; geography/nature). 18:30 animated backup facts[1] = Əli Cavan, first gas laser — re-used unpublished 10 Dec backup, and 12 Dec is its exact 66th anniversary. Categories: nature/geography + science/invention; both AZ. Week 7–13 Dec quotas: sport 2/2 (+ chess trend 11 Dec, biggest-story rule), space 0. No carousels/quizzes/stories. «Arşın mal alan» (11 Dec backup) stays a spare for 14 Dec (Behbudov's birthday) if unused.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (12 Dec 09:10 pick) — else facts[1] Əli Cavan"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Coğrafiya / Təbiət (Xızı–Siyazan)",
+   "subject": "Candy Cane Mountains — Şəkər əsası dağları — in Xızı and Siyazan districts, Greater Caucasus, along the Baku–Quba road (Wikipedia; Atlas Obscura). Shale and other thin-layered sedimentary rocks of Cretaceous age (Wikipedia; Abbasova 2021 on Lower Cretaceous rocks of the Khizi zone). Red bands = iron-bearing layers oxidised by groundwater ('rusted'); white/grey bands had no iron (IFLScience 12 Dec 2024; Atlas Obscura; Wikipedia: iron oxidation + diagenesis). Many belemnite fossils (extinct squid-like sea animals of the Cretaceous) visible on the surface (Wikipedia; IFLScience; Atlas Obscura). Nickname coined by travel writer Mark Elliott in his 1999 guidebook 'Azerbaijan with Excursions to Georgia' (IFLScience; Wikipedia). Distance from Baku: ~90 km (IFLScience) / ~50 miles (Atlas Obscura) → say only 'Bakı–Quba yolunun kənarında'. No entry fee, no facilities (Atlas Obscura). Cretaceous = 145–66 million years ago (standard geological timescale).",
+   "context_check": "(1) Age: only 'Təbaşir dövrü' is sourced → say '66 milyon ildən də qədim' (true for any Cretaceous layer); never '100 milyon' or 'dinozavrlar burada yaşayıb'. (2) 'Dəniz dibi': belemnites were marine animals → 'bu qatlar vaxtilə dəniz dibində yığılıb' is a fair inference; phrase as 'deməli'. (3) Name: an English writer's nickname, not an official AZ name; AZ media use 'Şəkər əsası dağları' / 'Qırmızı-ağ dağlar'. (4) Distance differs by source → no km figure. (5) 'Pas' = simplified for iron oxidation — OK.",
+   "hook_options": [
+    "66 MİLYON İLDƏN QƏDİM: XIZININ QIRMIZI-AĞ ZOLAQLI DAĞLARI",
+    "2 RƏNG, 1 SİRR: XIZIDAKI «ŞƏKƏR ƏSASI» DAĞLARI NİYƏ ZOLAQLIDIR?",
+    "BAKIDAN 1 SAATLIQ YOLDA DƏNİZİN DİBİ: «ŞƏKƏR ƏSASI» DAĞLARI",
+    "DAĞLAR NİYƏ «PASLANIR»? XIZININ QIRMIZI ZOLAQLARI",
+    "1999-DA BİR İNGİLİS ONLARA AD QOYDU: «ŞƏKƏR ƏSASI» DAĞLARI"
+   ],
+   "reel_hook": "66 MİLYON İLDƏN QƏDİM: XIZININ QIRMIZI-AĞ ZOLAQLI DAĞLARI",
+   "hook_pick_reason": "Big number + place NAME (Xızı) + the striking visual on frame 0; December/new-year 'candy cane' peg; the rust explanation, the sea-floor fossils and the 1999 English nickname are the payoff chain.",
+   "reel_beats": [
+    "Xızı və Siyazan arasında qırmızı-ağ zolaqlı dağlar var. Onlara «Şəkər əsası dağları» deyirlər.",
+    "Bu qat-qat süxurlar Təbaşir dövründə yaranıb — 66 milyon ildən də qədim.",
+    "Qırmızı zolaqlarda dəmir var. Yeraltı su dəmiri «paslandırıb», ona görə qırmızıdır.",
+    "Ağ zolaqlarda isə dəmir yoxdur."
+   ],
+   "twist": "Qayaların üstündə belemnit fosilləri görünür. Bunlar kalmara oxşayan dəniz heyvanları idi. Deməli, bu dağlar vaxtilə dənizin dibi olub.",
+   "payoff": "Adı isə ingilis yazıçısı Mark Elliottdan gəlir: 1999-cu ildə o, bu dağları Milad konfetinə — şəkər əsasına bənzətdi. 🍬",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Səyahəti sevən dostuna göndər 🍬",
+   "caption": "Şəkər əsası dağları: Xızının qırmızı-ağ zolaqlı sirri 🍬\n\nXızı və Siyazan rayonlarında, Bakı–Quba yolunun kənarında qırmızı-ağ zolaqlı dağlar var. Bu qat-qat süxurlar Təbaşir dövründə — 66 milyon ildən də əvvəl yaranıb. Qırmızı zolaqlarda dəmir var: yeraltı su onu «paslandırıb». Ağ zolaqlarda dəmir yoxdur. Qayaların üstündə kalmara oxşayan qədim dəniz heyvanlarının — belemnitlərin fosilləri görünür, yəni bu yer vaxtilə dənizin dibi olub. «Şəkər əsası» adını isə 1999-cu ildə ingilis səyahət yazıçısı Mark Elliott qoyub.\n\n📩 Səyahəti sevən dostuna göndər 🍬\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — lumoplank (CC0); Sefer azeri (CC0); Ymblanter, AlexFirstov (CC BY-SA 4.0)\n\n#bilirdinizmi #xızı #şəkərəsasıdağları #azərbaycantəbiəti #siyəzən",
+   "first_comment": "Şəkər əsası dağlarına getmisən? Ən gözəl hansı fəsildə olur? 🍬👇",
+   "youtube_title": "Şəkər əsası dağları, Xızı: 66 milyon ildən qədim zolaqlar #shorts",
+   "photo": {
+    "path": "fetch/img/2026-12-12_1_candy_cc0.jpg",
+    "credit": "Candy Cane Mountains — lumoplank / Wikimedia Commons, CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Candy_Cane_Mountains_-_CandyCaneMts8300.jpg",
+    "cy": 0.5,
+    "full": true,
+    "note": "5184×3456, viewed: clean, no watermark, strong red-white bands filling the frame — hook frame (crop 9:16 on the left-centre bands)."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-12_1_candy_sefer.jpg",
+     "credit": "Şəkər əsası dağları, Xızı rayonu — Sefer azeri / Wikimedia Commons, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Şəkər_əsası_dağları,_Xızı_rayonu.jpg",
+     "note": "1080×1350 portrait, spring, green + striped peaks; viewed: clean."
+    },
+    {
+     "path": "fetch/img/2026-12-12_1_candy_close.jpg",
+     "credit": "Candy Cane Mountains close up — Ymblanter / Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Candy_Cane_Mountains_close_up.jpg",
+     "note": "3648×2736, viewed: clean but paler bands — use as a 2nd shot only."
+    },
+    {
+     "path": "fetch/img/2026-12-12_1_candy_red1.jpg",
+     "credit": "Red mountains Khizy 1 — AlexFirstov / Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Red_mountains_Khizy_1.jpg",
+     "note": "3000×2000 — LOOK before use."
+    }
+   ],
+   "language_check": "Read aloud twice (section L): short sentences, 'paslandırıb' in quotes as a simple image, 'kalmara oxşayan' instead of a Latin name explanation; no English words in brackets; ı/i, ə/e checked.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Candy_Cane_Mountains",
+    "https://www.iflscience.com/admire-azerbaijans-beautiful-candy-cane-mountains-just-dont-lick-them-77202",
+    "https://www.atlasobscura.com/places/candy-cane-mountains"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30 backup",
+   "motion": true,
+   "fps": 60,
+   "voiced": "Arif",
+   "format": "fact",
+   "cat": "Elm / İxtira",
+   "subject": "Ali Javan (Əli Cavan), physicist. Born 26 Dec 1926 in Tehran (Wikipedia; Lemelson-MIT: 'of Azerbaijani heritage'); both parents born in Tabriz, 'of Azerbaijani parentage' (Azerbaijan International 4.2, 1996, interview). Proposed the gas laser 1959 (Physical Review Letters); at Bell Telephone Laboratories with W. R. Bennett Jr. and D. R. Herriott his helium-neon laser produced the first continuous laser beam on 12 Dec 1960 — the first gas laser and the first continuous-wave laser (MIT News 2016; Lemelson-MIT). On 13 Dec 1960 the team used the beam to transmit a telephone call — the first time a laser carried a telephone conversation (MIT News; Lemelson; Wikipedia). Uses: telecom, bar-code scanners, welding (Lemelson); Javan: the He-Ne principle underlies supermarket red bar-code scanners (AI 1996). MIT professor from 1961; Albert Einstein World Award of Science 1993; National Inventors Hall of Fame 2006; died 12 Sep 2016, Los Angeles, aged 89 (MIT News).",
+   "context_check": "(1) He did NOT invent 'the first laser': Maiman's ruby laser (May 1960) came ~6 months earlier (AI 1996) → say 'ilk QAZ lazeri' / 'ilk fasiləsiz lazer' and use Maiman as the honest twist. (2) Origin wording: 'Təbrizli azərbaycanlı ailədə, Tehranda doğulub' — no politics, nothing about Iran today. (3) Don't say 'every barcode scanner uses his laser' — 'barkod skanerlərində də istifadə olunub'. (4) Spelling: Əli Cavan (Ali Javan) — show both on screen once.",
+   "hook_options": [
+    "12 DEKABR 1960: AZƏRBAYCANLI ALİM DÜNYANIN İLK QAZ LAZERİNİ YANDIRDI",
+    "DÜZ 66 İL ƏVVƏL BU GÜN: ƏLİ CAVANIN LAZERİ İLK DƏFƏ YANDI",
+    "1 GÜN, 1 ZƏNG: TARİXDƏ İLK DƏFƏ LAZERLƏ TELEFON DANIŞIĞI — ƏLİ CAVAN",
+    "SUPERMARKETDƏKİ QIRMIZI ŞÜA: AZƏRBAYCANLI ALİMİN 1960 İXTİRASI",
+    "100 YAŞ: ƏLİ CAVAN VƏ DÜNYANIN İLK FASİLƏSİZ LAZERİ"
+   ],
+   "reel_hook": "12 DEKABR 1960: AZƏRBAYCANLI ALİM DÜNYANIN İLK QAZ LAZERİNİ YANDIRDI",
+   "hook_pick_reason": "Posted ON the anniversary (12 Dec): the date is the number, 'ilk' the superlative, AZ pride the emotion. Avoids '66' because the 13:00 static hook uses '66 milyon'. Say 'Düz 66 il əvvəl, bu gün' as the first spoken words.",
+   "reel_beats": [
+    "Əli Cavan 1926-cı ildə Tehranda, Təbrizdən olan azərbaycanlı ailədə doğuldu.",
+    "12 dekabr 1960-cı ildə ABŞ-ın Bell Laboratoriyasında onun helium-neon lazeri ilk dəfə fasiləsiz şüa verdi — dünyanın ilk qaz lazeri.",
+    "Ertəsi gün, 13 dekabrda, bu şüa ilə tarixdə ilk dəfə telefon danışığı ötürüldü.",
+    "Bu qırmızı lazerin prinsipi sonra supermarketlərdə barkod oxuyan skanerlərdə də istifadə olundu."
+   ],
+   "twist": "Maraqlıdır ki, ilk lazer onun deyildi: Teodor Meymanın yaqut lazeri 6 ay əvvəl işə düşmüşdü. Amma o, işıq çaxırdı — Cavanınkı isə fasiləsiz yanan ilk lazer oldu.",
+   "payoff": "2006-cı ildə adı ABŞ-ın Milli İxtiraçılar Şöhrət Zalına yazıldı. 26 dekabr 2026 isə Əli Cavanın 100 illiyidir. 🔴",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Düz altmış altı il əvvəl, bu gün, azərbaycanlı alim dünyanın ilk qaz lazerini yandırdı! Əli Cavan Tehranda, təbrizli bir ailədə doğulmuşdu. On iki dekabr min doqquz yüz altmışda onun helium-neon lazeri ilk dəfə fasiləsiz şüa verdi. Ertəsi gün bu şüa ilə ilk telefon danışığı ötürüldü. İlk lazer onun deyildi, amma fasiləsiz yanan ilk lazer onunku idi. Bəyən və izlə!",
+   "send_line": "📩 Fizikanı sevən dostuna göndər 🔴",
+   "caption": "Əli Cavan: 66 il əvvəl bu gün — dünyanın ilk qaz lazeri 🔴\n\nTəbrizli azərbaycanlı ailədə, 1926-cı ildə Tehranda doğulan Əli Cavan (Ali Javan) 12 dekabr 1960-cı ildə ABŞ-ın Bell Laboratoriyasında helium-neon lazerini işə saldı — bu, dünyanın ilk qaz lazeri və fasiləsiz şüa verən ilk lazer idi. Ertəsi gün, 13 dekabrda, bu şüa ilə tarixdə ilk dəfə telefon danışığı ötürüldü. Bu lazerin prinsipi sonralar barkod skanerlərində də istifadə olundu. 2006-cı ildə ABŞ Milli İxtiraçılar Şöhrət Zalına daxil edildi; 26 dekabr 2026 onun 100 illiyidir.\n\n📩 Fizikanı sevən dostuna göndər 🔴\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — Ali Javan (ictimai mülkiyyət); He-Ne lazer (CC0)\n\n#bilirdinizmi #əlicavan #lazer #ixtira #azərbaycanlıalim",
+   "first_comment": "Barkod skanerindəki qırmızı şüanın tarixini bilirdin? 🔴👇",
+   "youtube_title": "Əli Cavan: dünyanın ilk qaz lazeri (1960) — azərbaycanlı alim #shorts",
+   "visual_ideas": [
+    "Frame 0: '66 İL' + 'İLK QAZ LAZERİ' with a red laser beam drawing across the frame (60 fps glow).",
+    "Portrait of Javan (293×394 → blurred fill + sharp on top), name label 'Əli Cavan (Ali Javan)'.",
+    "Calendar flip 12 → 13 DEKABR 1960; a phone handset with sound waves riding along the laser beam.",
+    "Barcode scanner beat: red line sweeping a barcode (code-drawn, generic, no brand).",
+    "Twist split screen: 'YAQUT LAZERİ — MAY 1960, ÇAXIR' (pulsing) vs 'HE-NE — DEKABR 1960, FASİLƏSİZ' (steady beam).",
+    "Progress counter 1/4 → 4/4 'İLK'lər; payoff '100' counter rolling to 26.12.2026."
+   ],
+   "photo": {
+    "path": "fetch/img/2026-12-10_2_javan.jpg",
+    "credit": "Ali Javan — Wikimedia Commons, public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Javan_ali.jpg",
+    "full": false,
+    "note": "293×394 b/w portrait, clean; small → blurred fill + sharp on top. Fewer than 4 photos of him exist on Commons — fill with laser photos/graphics, not the same face twice."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-10_2_henelaser.jpg",
+     "credit": "Helium-Neon (He-Ne) laser — Wikimedia Commons, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Helium-Neon_(He-Ne)_laser.jpg",
+     "note": "LOOK before use"
+    },
+    {
+     "path": "fetch/img/2026-12-10_2_henelaser5.jpg",
+     "credit": "Helium-Neon (He-Ne) laser view 05 — Wikimedia Commons, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Helium-Neon_(He-Ne)_laser_view_05.jpg",
+     "note": "LOOK before use"
+    }
+   ],
+   "sources": [
+    "https://news.mit.edu/2016/physics-professor-emeritus-ali-javan-dies-0929",
+    "https://lemelson.mit.edu/resources/ali-javan",
+    "https://en.wikipedia.org/wiki/Ali_Javan",
+    "https://azer.com/aiweb/categories/magazine/42_folder/42_articles/42_javan.html"
+   ],
+   "reused_from": "facts/2026-12-10.json facts[1] (unused 10 Dec backup; verified 9–10 Dec). Peg: 12 Dec = 66th anniversary of the first gas laser.",
+   "voice_note": "Arif credits back from 13 Dec 08:56 Baku → on 12 Dec subtitles only (never Banu) and remove 'Səs: elevenlabs.io' from the caption."
+  }
+ ]
+}

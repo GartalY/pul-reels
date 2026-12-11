@@ -1,0 +1,20 @@
+{
+  "hook": "2.05°C",
+  "hook_sub": "November 2026: the first month on record above the 2°C line",
+  "first_pill": "COPERNICUS · NEW DATA",
+  "beats": [
+    "Earth's average air temperature was 2.05°C above the 1850–1900 November level.",
+    "15 days went over 2°C. 12 of them in a row, from 19 to 30 November.",
+    "2026 will almost surely pass 1.5°C: only the 2nd year ever, after 2024."
+  ],
+  "credit": "Source: Copernicus Climate Change Service (10 Dec 2026) · Photos: Daniel Olah, Nico, Shawn / Unsplash",
+  "cta": "Send to the friend who says it's cold",
+  "seed": 205,
+  "out_dur": 1.9,
+  "preview_at": [0, 2.0, 5.5, 9.0, 12.5, 14.4],
+  "photos": [
+    {"file": "earth.jpg", "from_beat": 0, "cx": 0.5, "cy": 0.5},
+    {"file": "sun.jpg", "from_beat": 1, "cx": 0.5, "cy": 0.5},
+    {"file": "ice_d.jpg", "from_beat": 2, "cx": 0.5, "cy": 0.5}
+  ]
+}

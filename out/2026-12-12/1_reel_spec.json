@@ -1,0 +1,19 @@
+{
+ "hook": "66 MİLYON İLDƏN QƏDİM: XIZININ QIRMIZI-AĞ ZOLAQLI DAĞLARI",
+ "beats": [
+  "Xızı və Siyəzən arasında qırmızı-ağ zolaqlı dağlar var. Onlara «Şəkər əsası dağları» deyirlər.",
+  "Bu qat-qat süxurlar Təbaşir dövründə yaranıb — 66 milyon ildən də qədimdir.",
+  "Qırmızı zolaqlarda dəmir var. Yeraltı su dəmiri «paslandırıb», ona görə qırmızıdır.",
+  "Ağ zolaqlarda isə dəmir yoxdur.",
+  "Qayaların üstündə belemnit fosilləri tapılır. Bunlar kalmara oxşayan dəniz heyvanları idi.",
+  "Deməli, bu dağlar vaxtilə dənizin dibi olub.",
+  "Adını isə 1999-cu ildə ingilis yazıçısı Mark Elliott qoyub: dağları şəkər əsası konfetinə bənzədib."
+ ],
+ "pills": ["XIZI · SİYƏZƏN", "TƏBAŞİR DÖVRÜ", "DƏMİR = QIRMIZI", "DƏMİR YOX = AĞ", "BELEMNİT (NÜMUNƏ)", "DƏNİZİN DİBİ", "MARK ELLIOTT · 1999"],
+ "photo_beats": {
+  "0": "out/2026-12-12/p6_spring.jpg", "1": "out/2026-12-12/p2_layers.jpg", "2": "out/2026-12-12/p3_red.jpg",
+  "3": "out/2026-12-12/p1_road.jpg", "4": "out/2026-12-12/p5_belem.jpg", "5": "out/2026-12-12/p7_aerial.jpg", "6": "out/2026-12-12/p8_east.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true, "hook_bg": true, "hook_s": 2.8
+}

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "fact"
@@ -41,7 +41,7 @@
    "payoff": "Adı isə ingilis yazıçısı Mark Elliottdan gəlir: 1999-cu ildə o, bu dağları Milad konfetinə — şəkər əsasına bənzətdi. 🍬",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Səyahəti sevən dostuna göndər 🍬",
-   "caption": "Şəkər əsası dağları: Xızının qırmızı-ağ zolaqlı sirri 🍬\n\nXızı və Siyazan rayonlarında, Bakı–Quba yolunun kənarında qırmızı-ağ zolaqlı dağlar var. Bu qat-qat süxurlar Təbaşir dövründə — 66 milyon ildən də əvvəl yaranıb. Qırmızı zolaqlarda dəmir var: yeraltı su onu «paslandırıb». Ağ zolaqlarda dəmir yoxdur. Qayaların üstündə kalmara oxşayan qədim dəniz heyvanlarının — belemnitlərin fosilləri görünür, yəni bu yer vaxtilə dənizin dibi olub. «Şəkər əsası» adını isə 1999-cu ildə ingilis səyahət yazıçısı Mark Elliott qoyub.\n\n📩 Səyahəti sevən dostuna göndər 🍬\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — lumoplank (CC0); Sefer azeri (CC0); Ymblanter, AlexFirstov (CC BY-SA 4.0)\n\n#bilirdinizmi #xızı #şəkərəsasıdağları #azərbaycantəbiəti #siyəzən",
+   "caption": "Şəkər əsası dağları: Xızının qırmızı-ağ zolaqlı sirri 🍬\n\nXızı və Siyəzən rayonlarında, Bakı–Quba yolunun kənarında qırmızı-ağ zolaqlı dağlar var. Bu qat-qat süxurlar Təbaşir dövründə — 66 milyon ildən də əvvəl yaranıb. Qırmızı zolaqlarda dəmir var: yeraltı su onu «paslandırıb». Ağ zolaqlarda dəmir yoxdur. Qayaların üstündə kalmara oxşayan qədim dəniz heyvanlarının — belemnitlərin fosilləri görünür, yəni bu yer vaxtilə dənizin dibi olub. «Şəkər əsası» adını isə 1999-cu ildə ingilis səyahət yazıçısı Mark Elliott qoyub.\n\n📩 Səyahəti sevən dostuna göndər 🍬\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Wikimedia Commons — lumoplank, Sefer azeri (CC0); AlexFirstov, Ymblanter (CC BY-SA 4.0); belemnit fosili (Belçika): Géry Parent (CC BY-SA 3.0)\n\n#bilirdinizmi #xızı #şəkərəsasıdağları #azərbaycantəbiəti #siyəzən",
    "first_comment": "Şəkər əsası dağlarına getmisən? Ən gözəl hansı fəsildə olur? 🍬👇",
    "youtube_title": "Şəkər əsası dağları, Xızı: 66 milyon ildən qədim zolaqlar #shorts",
    "photo": {
@@ -70,6 +70,32 @@
      "credit": "Red mountains Khizy 1 — AlexFirstov / Wikimedia Commons, CC BY-SA 4.0",
      "source": "https://commons.wikimedia.org/wiki/File:Red_mountains_Khizy_1.jpg",
      "note": "3000×2000 — LOOK before use."
+    },
+    {
+     "path": "fetch/img/2026-12-12_1_candy_red2.jpg",
+     "credit": "Red mountains Khizy 2 — AlexFirstov / Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Red_mountains_Khizy_2.jpg"
+    },
+    {
+     "path": "fetch/img/2026-12-12_1_candy_red3.jpg",
+     "credit": "Red mountains Khizy 3 — AlexFirstov / Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Red_mountains_Khizy_3.jpg"
+    },
+    {
+     "path": "fetch/img/2026-12-12_1_candy_east.jpg",
+     "credit": "Candy Cane Mountains eastern side — Ymblanter / Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Candy_Cane_Mountains_eastern_side.jpg"
+    },
+    {
+     "path": "fetch/img/2026-12-12_1_candy_sefer2.jpg",
+     "credit": "Şəkər əsası dağları — Sefer azeri / Wikimedia Commons, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Şəkər_əsası_dağları.jpg"
+    },
+    {
+     "path": "fetch/img/2026-12-12_1_belem_rostrum.jpg",
+     "credit": "Rostre de bélemnite sur craie (Belgique) — Géry Parent / Wikimedia Commons, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Rostre_de_bélemnite_sur_craie_(Belgique)_1.JPG",
+     "note": "illustrative example, not from Xızı — on screen labelled NÜMUNƏ"
     }
    ],
    "language_check": "Read aloud twice (section L): short sentences, 'paslandırıb' in quotes as a simple image, 'kalmara oxşayan' instead of a Latin name explanation; no English words in brackets; ı/i, ə/e checked.",
@@ -77,6 +103,15 @@
     "https://en.wikipedia.org/wiki/Candy_Cane_Mountains",
     "https://www.iflscience.com/admire-azerbaijans-beautiful-candy-cane-mountains-just-dont-lick-them-77202",
     "https://www.atlasobscura.com/places/candy-cane-mountains"
+   ],
+   "reel_beats_final": [
+    "Xızı və Siyəzən arasında qırmızı-ağ zolaqlı dağlar var. Onlara «Şəkər əsası dağları» deyirlər.",
+    "Bu qat-qat süxurlar Təbaşir dövründə yaranıb — 66 milyon ildən də qədimdir.",
+    "Qırmızı zolaqlarda dəmir var. Yeraltı su dəmiri «paslandırıb», ona görə qırmızıdır.",
+    "Ağ zolaqlarda isə dəmir yoxdur.",
+    "Qayaların üstündə belemnit fosilləri tapılır. Bunlar kalmara oxşayan dəniz heyvanları idi.",
+    "Deməli, bu dağlar vaxtilə dənizin dibi olub.",
+    "Adını isə 1999-cu ildə ingilis yazıçısı Mark Elliott qoyub: dağları şəkər əsası konfetinə bənzədib."
    ]
   },
   {
@@ -151,5 +186,32 @@
    "reused_from": "facts/2026-12-10.json facts[1] (unused 10 Dec backup; verified 9–10 Dec). Peg: 12 Dec = 66th anniversary of the first gas laser.",
    "voice_note": "Arif credits back from 13 Dec 08:56 Baku → on 12 Dec subtitles only (never Banu) and remove 'Səs: elevenlabs.io' from the caption."
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Şəkər əsası dağları (static, music, IG REEL)": 464210482
+ },
+ "tiktok": {
+  "13:00 Şəkər əsası dağları": 464210504
+ },
+ "youtube": {
+  "13:00 Şəkər əsası dağları": 464210521
+ },
+ "media": {
+  "13:00 Şəkər əsası dağları": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-12_1300_seker_esasi_daglari_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-12_1300_seker_esasi_daglari_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 49059,
+ "scheduled_check": "11 Dec 20:56: getScheduledPosts 12 Dec was empty, JSON had no IDs, no pending_schedule in 8–12 Dec JSONs. IG, TikTok (with tiktokData.title), YT (custom thumb accepted) all first try.",
+ "build_1300": {
+  "spec": "out/2026-12-12/1_reel_spec.json",
+  "prep": "out/2026-12-12/prep_photos.py",
+  "duration_s": 30.6,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 49059 (crc32 of out path); ebur128 integrated -30.1 LUFS",
+  "photos": "8 different images: hook bands (lumoplank CC0), spring view (Sefer azeri CC0), layers/red/pale bands (AlexFirstov CC BY-SA 4.0), belemnite rostrum on chalk, Belgium, labelled «NÜMUNƏ» (Géry Parent CC BY-SA 3.0), aerial (Sefer azeri CC0, blur-fill), eastern side (Ymblanter CC BY-SA 4.0)",
+  "notes": "2 renders: v1 beat 0 photo was mostly sky → swapped. Spelling fixed Siyazan→Siyəzən (beats + caption). AZ letters, safe zone, CTA last checked. No voice."
+ }
 }

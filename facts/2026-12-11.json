@@ -371,12 +371,12 @@
    "Yeddi yarım — beş yarım: Qukeş tacını itirdi!"
   ],
   "hook_pick": "Hook 1 — two big numbers (age + prize), matches the frame-0 text '21 YAŞ' chosen in the 09:10 run; name in sentence 2; birthday + Baku-born Kasparov comparison as the payoff.",
-  "voice_text": "İyirmi bir yaş, bir milyon dörd yüz əlli min dollar! Özbəkistanlı Cavohir Sindarov dünya şahmat çempionu oldu. Cenevrədə o, hindistanlı Qukeşi yeddi yarım — beş yarım hesabı ilə məğlub etdi. On ikinci partiyanı öz ad günündə qazandı. Bakıda doğulan Kasparov iyirmi iki yaşında çempion olmuşdu. Sindarov ondan da gəncdir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-  "voice_words": 56,
-  "language_check": "Section L: 7 short sentences (≤ 12 words), numbers written out, 'X-ı … hesabı ilə məğlub etmək', 'çempion olmuşdu', 'ondan da gəncdir' checked; no Turkish/Russian calques; AZ spellings Cavohir, Qukeş, Kasparov, Cenevrə.",
+  "voice_text": "İyirmi bir yaş, bir milyon dörd yüz əlli min dollar! Özbəkistanlı Cavohir Sindarov dünya şahmat çempionu oldu. O, Qukeşi yeddi yarım — beş yarım hesabla məğlub etdi. On ikinci partiyanı ad günündə qazandı. Bakıda doğulan Kasparov iyirmi iki yaşında çempion olmuşdu. Sindarov daha gəncdir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 51,
+  "language_check": "Section L: 7 short sentences (≤ 12 words), numbers written out, 'X-ı … hesabı ilə məğlub etmək', 'çempion olmuşdu', 'ondan da gəncdir' checked; no Turkish/Russian calques; AZ spellings Cavohir, Qukeş, Kasparov, Cenevrə. Trimmed 56 → 51 words (40–50 rule).",
   "voice": "none",
   "arif_credits": {
-   "attempt": "~14:52 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 365 characters → cannot be generated. creative_generate_speech NOT called (would fail on quota and still count as a charged attempt).",
+   "attempt": "~14:52 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 333 characters → cannot be generated. creative_generate_speech NOT called (would fail on quota and still count as a charged attempt).",
    "resets": "13 Dec 2026 08:56 Baku"
   },
   "voice_note": "Free ElevenLabs credits used up → 18:30 reel ships with subtitles only (never Banu), drop 'Səs: elevenlabs.io'. Gartal was already told once (2 Dec) → no new message."

@@ -1973,3 +1973,15 @@ search_1211_candy.json https://commons.wikimedia.org/w/api.php?action=query&form
 search_1211_candy2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Khizi%20mountains%20striped
 search_1211_sindarov.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Javokhir%20Sindarov
 search_1211_gukesh.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Gukesh%20Dommaraju
+2026-12-12_1_candy_cc0.jpg https://upload.wikimedia.org/wikipedia/commons/9/96/Candy_Cane_Mountains_-_CandyCaneMts8300.jpg
+2026-12-12_1_candy_sefer.jpg https://upload.wikimedia.org/wikipedia/commons/6/6c/%C5%9E%C9%99k%C9%99r_%C9%99sas%C4%B1_da%C4%9Flar%C4%B1%2C_X%C4%B1z%C4%B1_rayonu.jpg
+2026-12-12_1_candy_close.jpg https://upload.wikimedia.org/wikipedia/commons/1/1e/Candy_Cane_Mountains_close_up.jpg
+2026-12-12_1_candy_red1.jpg https://upload.wikimedia.org/wikipedia/commons/d/d7/Red_mountains_Khizy_1.jpg
+2026-12-11_T_sindarov_olymp.jpg https://upload.wikimedia.org/wikipedia/commons/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg
+2026-12-11_T_sindarov_mirojp.jpg https://upload.wikimedia.org/wikipedia/commons/6/61/Javokhir_Sindarov_%28cropped%29.jpg
+2026-12-11_T_sindarov_tata23.jpg https://upload.wikimedia.org/wikipedia/commons/8/80/JavokhirSindarov23.jpg
+2026-12-11_T_sindarov_rapid26.jpg https://upload.wikimedia.org/wikipedia/commons/7/72/Javokhir_Sindarov_at_the_2026_Naroditsky_Memorial_Rapid_tournament_%28cropped%29.jpg
+2026-12-11_T_sindarov_tata2026.jpg https://upload.wikimedia.org/wikipedia/commons/4/48/TataSteelChess2026-36.jpg
+2026-12-11_T_uzb_team44.jpg https://upload.wikimedia.org/wikipedia/commons/7/71/Uzbekistan_Chess_Team_at_the_44th_Chess_Olympiad_%282%29.jpg
+2026-12-11_T_gukesh24.jpg https://upload.wikimedia.org/wikipedia/commons/f/f2/Gukesh_in_2024_%28cropped%29.jpg
+search_1211_kasparov.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Garry%20Kasparov%201985

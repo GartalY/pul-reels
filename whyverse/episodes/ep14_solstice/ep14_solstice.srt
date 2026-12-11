@@ -1,0 +1,900 @@
+1
+00:00:01,240 --> 00:00:05,020
+This year, on the twelfth of December,
+
+2
+00:00:05,040 --> 00:00:05,887
+the Sun set over London at
+
+3
+00:00:05,907 --> 00:00:07,130
+three fifty-one in the afternoon.
+
+4
+00:00:07,530 --> 00:00:10,090
+The earliest sunset of the entire year.
+
+5
+00:00:11,190 --> 00:00:12,000
+But wait.
+
+6
+00:00:12,110 --> 00:00:15,330
+The shortest day of the year isn't until the twenty-first.
+
+7
+00:00:15,530 --> 00:00:16,870
+And the darkest morning?
+
+8
+00:00:17,080 --> 00:00:19,794
+That doesn't come until the very end of December.
+
+9
+00:00:20,724 --> 00:00:22,044
+The darkest evening,
+
+10
+00:00:22,074 --> 00:00:24,314
+the shortest day and the darkest morning,
+
+11
+00:00:24,354 --> 00:00:25,784
+all on different dates.
+
+12
+00:00:26,134 --> 00:00:27,635
+If the Sun just slides down
+
+13
+00:00:27,655 --> 00:00:29,604
+into winter and climbs back out,
+
+14
+00:00:29,724 --> 00:00:31,538
+how is that even possible?
+
+15
+00:00:32,548 --> 00:00:33,888
+By the end of this video,
+
+16
+00:00:33,948 --> 00:00:35,908
+you'll know why winter happens at all,
+
+17
+00:00:36,168 --> 00:00:39,438
+why people built a stone machine to catch one sunrise,
+
+18
+00:00:39,638 --> 00:00:41,219
+and why your clock and the
+
+19
+00:00:41,239 --> 00:00:43,574
+Sun quietly disagree every December.
+
+20
+00:00:44,474 --> 00:00:47,531
+So, why isn't the shortest day the darkest evening?
+
+21
+00:00:54,931 --> 00:00:55,781
+Chapter one.
+
+22
+00:00:55,801 --> 00:00:57,039
+The wrong answer.
+
+23
+00:00:57,719 --> 00:00:59,742
+Ask people why it's cold in winter,
+
+24
+00:00:59,762 --> 00:01:00,839
+and many will say:
+
+25
+00:01:00,859 --> 00:01:03,082
+because Earth is farther from the Sun.
+
+26
+00:01:03,102 --> 00:01:04,445
+It's the opposite.
+
+27
+00:01:04,845 --> 00:01:07,815
+Earth's path around the Sun isn't a perfect circle.
+
+28
+00:01:08,125 --> 00:01:09,845
+It's a slightly stretched loop.
+
+29
+00:01:10,095 --> 00:01:12,905
+And we are closest to the Sun in early January.
+
+30
+00:01:13,345 --> 00:01:16,455
+This time, it happens on the third of January,
+
+31
+00:01:16,535 --> 00:01:19,999
+at about one hundred and forty-seven million kilometres.
+
+32
+00:01:20,859 --> 00:01:25,939
+In July, at the far end of the loop,
+
+33
+00:01:26,329 --> 00:01:27,509
+we're about five million kilometres farther away.
+
+34
+00:01:27,539 --> 00:01:30,629
+So in January,
+
+35
+00:01:30,649 --> 00:01:31,009
+the whole planet gets about seven
+
+36
+00:01:31,029 --> 00:01:31,669
+percent more sunlight than in July.
+
+37
+00:01:32,029 --> 00:01:33,762
+In the middle of northern winter.
+
+38
+00:01:34,802 --> 00:01:36,287
+And here's the clincher.
+
+39
+00:01:36,307 --> 00:01:38,293
+Right now, while London shivers,
+
+40
+00:01:38,313 --> 00:01:39,630
+Sydney is in summer.
+
+41
+00:01:39,650 --> 00:01:43,601
+Same planet, same distance from the Sun, opposite seasons.
+
+42
+00:01:44,601 --> 00:01:46,631
+So distance can't be the reason.
+
+43
+00:01:46,831 --> 00:01:49,001
+Something else decides who gets summer.
+
+44
+00:01:49,221 --> 00:01:51,541
+And it has been leaning on us the whole time.
+
+45
+00:01:53,161 --> 00:01:54,011
+Chapter two.
+
+46
+00:01:54,031 --> 00:01:54,927
+The lean.
+
+47
+00:01:55,657 --> 00:01:57,387
+Our planet doesn't spin upright.
+
+48
+00:01:57,587 --> 00:01:58,567
+It's tipped over,
+
+49
+00:01:58,587 --> 00:02:00,093
+and it never straightens up.
+
+50
+00:02:00,493 --> 00:02:03,873
+Earth's axis leans about twenty-three and a half degrees.
+
+51
+00:02:04,193 --> 00:02:06,553
+And it keeps pointing the same way in space,
+
+52
+00:02:06,663 --> 00:02:07,723
+all year long,
+
+53
+00:02:07,743 --> 00:02:09,247
+towards the North Star.
+
+54
+00:02:10,107 --> 00:02:10,869
+So in June,
+
+55
+00:02:10,889 --> 00:02:13,496
+the northern half leans towards the Sun.
+
+56
+00:02:13,516 --> 00:02:15,229
+In December, it leans away.
+
+57
+00:02:15,249 --> 00:02:17,241
+The Sun stays low in the sky,
+
+58
+00:02:17,261 --> 00:02:19,831
+and its light arrives at a slant.
+
+59
+00:02:20,691 --> 00:02:22,431
+Shine a torch straight down,
+
+60
+00:02:22,451 --> 00:02:24,511
+and you get a small, bright spot.
+
+61
+00:02:24,531 --> 00:02:27,658
+Tilt it, and the same light spreads over a bigger,
+
+62
+00:02:27,678 --> 00:02:28,458
+dimmer patch.
+
+63
+00:02:28,478 --> 00:02:29,791
+That's winter sunlight:
+
+64
+00:02:29,811 --> 00:02:31,931
+the same energy, spread thin.
+
+65
+00:02:33,081 --> 00:02:34,551
+And the days get short.
+
+66
+00:02:34,851 --> 00:02:35,991
+On the solstice,
+
+67
+00:02:36,011 --> 00:02:37,281
+London gets less than eight hours of daylight.
+
+68
+00:02:37,301 --> 00:02:41,301
+In Tromsø, in northern Norway,
+
+69
+00:02:41,391 --> 00:02:43,211
+the Sun doesn't rise at all,
+
+70
+00:02:43,261 --> 00:02:45,752
+from late November to the middle of January.
+
+71
+00:02:46,762 --> 00:02:48,486
+Weaker light, for fewer hours.
+
+72
+00:02:48,506 --> 00:02:49,255
+That's winter.
+
+73
+00:02:49,275 --> 00:02:50,281
+And once a year,
+
+74
+00:02:50,301 --> 00:02:52,284
+the lean reaches its limit.
+
+75
+00:02:53,914 --> 00:02:54,844
+Chapter three.
+
+76
+00:02:54,864 --> 00:02:56,651
+The day the Sun stands still.
+
+77
+00:02:57,411 --> 00:02:58,891
+Five thousand years ago,
+
+78
+00:02:58,921 --> 00:03:00,571
+people built a stone machine,
+
+79
+00:03:00,681 --> 00:03:02,543
+just to catch one sunrise.
+
+80
+00:03:02,953 --> 00:03:04,813
+Watch where the Sun rises,
+
+81
+00:03:04,833 --> 00:03:06,329
+morning after morning.
+
+82
+00:03:06,349 --> 00:03:10,453
+In autumn, its rising point slides south along the horizon.
+
+83
+00:03:10,473 --> 00:03:13,182
+Then, near the solstice, it slows, stops,
+
+84
+00:03:13,202 --> 00:03:14,641
+and turns back.
+
+85
+00:03:15,661 --> 00:03:17,334
+That's what solstice means.
+
+86
+00:03:17,354 --> 00:03:20,325
+It comes from Latin: sol, the Sun, and sistere,
+
+87
+00:03:20,345 --> 00:03:21,706
+to stand still.
+
+88
+00:03:22,596 --> 00:03:23,806
+In Ireland, around thirty-two hundred BC,
+
+89
+00:03:23,826 --> 00:03:25,586
+farmers built Newgrange:
+
+90
+00:03:25,956 --> 00:03:27,586
+a great mound,
+
+91
+00:03:27,716 --> 00:03:28,866
+older than Stonehenge,
+
+92
+00:03:28,956 --> 00:03:30,406
+and older than the pyramids of Giza.
+
+93
+00:03:30,426 --> 00:03:32,446
+Above its door,
+
+94
+00:03:32,856 --> 00:03:36,749
+they left a small stone window, a roof-box.
+
+95
+00:03:37,659 --> 00:03:40,039
+For a few mornings around the winter solstice,
+
+96
+00:03:40,129 --> 00:03:42,819
+the rising Sun shines through that window,
+
+97
+00:03:42,949 --> 00:03:45,049
+along a nineteen-metre passage,
+
+98
+00:03:45,109 --> 00:03:47,179
+and lights up the chamber at its heart.
+
+99
+00:03:47,589 --> 00:03:49,126
+For about seventeen minutes.
+
+100
+00:03:50,326 --> 00:03:51,366
+At Stonehenge,
+
+101
+00:03:51,386 --> 00:03:54,656
+the great stones were set to frame the midwinter sunset.
+
+102
+00:03:55,046 --> 00:03:57,366
+People watched this day very closely.
+
+103
+00:03:57,766 --> 00:04:01,366
+This year, the solstice comes on the twenty-first of December,
+
+104
+00:04:01,476 --> 00:04:04,455
+at ten to nine in the evening, London time.
+
+105
+00:04:05,465 --> 00:04:07,915
+So if the solstice is the shortest day,
+
+106
+00:04:08,105 --> 00:04:10,923
+why did the darkest evening come nine days early?
+
+107
+00:04:12,543 --> 00:04:13,463
+Chapter four.
+
+108
+00:04:13,483 --> 00:04:14,800
+The sliding noon.
+
+109
+00:04:15,500 --> 00:04:17,590
+Here's something your clock never tells you.
+
+110
+00:04:17,700 --> 00:04:19,049
+Noon isn't at noon.
+
+111
+00:04:19,459 --> 00:04:21,184
+Solar noon is the moment the
+
+112
+00:04:21,204 --> 00:04:23,249
+Sun stands highest in the sky,
+
+113
+00:04:23,399 --> 00:04:26,399
+exactly halfway between sunrise and sunset.
+
+114
+00:04:26,849 --> 00:04:29,029
+In London, on the first of December,
+
+115
+00:04:29,159 --> 00:04:31,275
+it came at eleven forty-nine.
+
+116
+00:04:32,175 --> 00:04:33,245
+By the end of December,
+
+117
+00:04:33,265 --> 00:04:35,425
+it comes at three minutes past twelve.
+
+118
+00:04:35,825 --> 00:04:37,165
+Around the solstice,
+
+119
+00:04:37,205 --> 00:04:39,905
+solar noon slides about half a minute later,
+
+120
+00:04:39,945 --> 00:04:41,262
+every single day.
+
+121
+00:04:42,282 --> 00:04:44,362
+Now picture daylight as a bar,
+
+122
+00:04:44,382 --> 00:04:45,932
+centred on solar noon.
+
+123
+00:04:46,242 --> 00:04:48,452
+Through December, the bar gets shorter.
+
+124
+00:04:48,692 --> 00:04:51,463
+But the whole bar is also sliding to the right.
+
+125
+00:04:52,663 --> 00:04:53,563
+Early in the month,
+
+126
+00:04:53,583 --> 00:04:54,783
+the shrinking wins,
+
+127
+00:04:54,803 --> 00:04:56,793
+and sunsets keep getting earlier.
+
+128
+00:04:57,123 --> 00:04:58,433
+But near the solstice,
+
+129
+00:04:58,453 --> 00:05:00,813
+the shrinking slows almost to nothing.
+
+130
+00:05:01,183 --> 00:05:02,423
+The slide doesn't.
+
+131
+00:05:02,593 --> 00:05:03,853
+So from about the twelfth,
+
+132
+00:05:03,873 --> 00:05:06,131
+the sunset end starts moving later.
+
+133
+00:05:07,491 --> 00:05:08,811
+And the sunrise end?
+
+134
+00:05:08,991 --> 00:05:12,411
+Shrinking and sliding push it the same way: later.
+
+135
+00:05:12,741 --> 00:05:13,721
+So in London,
+
+136
+00:05:13,741 --> 00:05:16,591
+mornings keep getting darker until the end of December,
+
+137
+00:05:16,661 --> 00:05:18,851
+more than a week after the shortest day.
+
+138
+00:05:20,071 --> 00:05:21,781
+Which leaves the real question.
+
+139
+00:05:21,911 --> 00:05:23,663
+Why would noon slide at all?
+
+140
+00:05:25,283 --> 00:05:26,283
+Chapter five.
+
+141
+00:05:26,303 --> 00:05:27,967
+The extra thirty seconds.
+
+142
+00:05:28,667 --> 00:05:31,317
+Myth: a day is exactly twenty-four hours.
+
+143
+00:05:31,407 --> 00:05:32,677
+Your clock's day is.
+
+144
+00:05:32,787 --> 00:05:34,264
+The Sun's day isn't.
+
+145
+00:05:34,664 --> 00:05:36,577
+Earth turns once on its axis in
+
+146
+00:05:36,597 --> 00:05:39,374
+about twenty-three hours and fifty-six minutes.
+
+147
+00:05:39,704 --> 00:05:40,874
+But while it turns,
+
+148
+00:05:40,944 --> 00:05:43,074
+it also moves along its orbit.
+
+149
+00:05:43,354 --> 00:05:44,914
+So it has to turn a little more,
+
+150
+00:05:44,934 --> 00:05:46,574
+about four extra minutes,
+
+151
+00:05:46,644 --> 00:05:48,857
+to bring the Sun back to the same spot.
+
+152
+00:05:49,957 --> 00:05:52,367
+Those four minutes are only an average.
+
+153
+00:05:52,647 --> 00:05:55,847
+In early January,
+
+154
+00:05:55,867 --> 00:05:56,795
+Earth is closest to the Sun
+
+155
+00:05:56,815 --> 00:05:58,207
+and moving fastest along its orbit.
+
+156
+00:05:58,487 --> 00:05:59,405
+So it has to turn a
+
+157
+00:05:59,425 --> 00:06:00,865
+little extra to catch up.
+
+158
+00:06:01,715 --> 00:06:03,119
+And near the solstice,
+
+159
+00:06:03,139 --> 00:06:05,474
+the tilt adds a stretch of its own.
+
+160
+00:06:05,494 --> 00:06:07,774
+The Sun's slow drift across our sky
+
+161
+00:06:07,794 --> 00:06:10,676
+runs straight along the direction Earth spins,
+
+162
+00:06:10,696 --> 00:06:12,593
+instead of slanting across it.
+
+163
+00:06:12,613 --> 00:06:15,759
+So, again, Earth has to turn a little extra.
+
+164
+00:06:16,869 --> 00:06:18,029
+Put both together,
+
+165
+00:06:18,109 --> 00:06:20,477
+and in late December each solar day lasts
+
+166
+00:06:20,497 --> 00:06:23,469
+about thirty seconds longer than twenty-four hours.
+
+167
+00:06:23,809 --> 00:06:25,089
+Our clocks don't care.
+
+168
+00:06:25,319 --> 00:06:27,539
+They tick exactly twenty-four hours.
+
+169
+00:06:27,679 --> 00:06:28,739
+So every day,
+
+170
+00:06:28,759 --> 00:06:31,693
+the Sun falls about half a minute behind the clock.
+
+171
+00:06:32,913 --> 00:06:34,023
+That's the slide.
+
+172
+00:06:34,153 --> 00:06:35,613
+And it's not just London.
+
+173
+00:06:35,933 --> 00:06:37,193
+Closer to the equator,
+
+174
+00:06:37,213 --> 00:06:39,603
+the earliest sunset comes even sooner,
+
+175
+00:06:39,643 --> 00:06:40,835
+back in November.
+
+176
+00:06:41,685 --> 00:06:43,485
+So the lean gives us seasons,
+
+177
+00:06:43,585 --> 00:06:46,545
+and the lean plus our stretched orbit shuffle the calendar.
+
+178
+00:06:46,865 --> 00:06:48,561
+But what if the lean were different?
+
+179
+00:06:50,181 --> 00:06:50,914
+Chapter six.
+
+180
+00:06:50,934 --> 00:06:52,950
+Other worlds, other winters.
+
+181
+00:06:53,640 --> 00:06:54,650
+On one planet,
+
+182
+00:06:54,730 --> 00:06:56,794
+a winter can last twenty-one years.
+
+183
+00:06:57,204 --> 00:07:00,674
+Uranus is tipped over by almost ninety-eight degrees.
+
+184
+00:07:00,944 --> 00:07:03,034
+It rolls around the Sun on its side.
+
+185
+00:07:03,294 --> 00:07:06,417
+And one Uranus year takes eighty-four Earth years.
+
+186
+00:07:07,307 --> 00:07:09,007
+For nearly a quarter of that year,
+
+187
+00:07:09,077 --> 00:07:10,847
+the Sun shines almost straight down on one pole,
+
+188
+00:07:10,867 --> 00:07:11,322
+while the other half of the planet sits
+
+189
+00:07:11,342 --> 00:07:12,107
+in a dark winter that lasts twenty-one years.
+
+190
+00:07:12,347 --> 00:07:20,217
+Scientists think a giant collision, long ago,
+
+191
+00:07:20,307 --> 00:07:21,631
+may have knocked it over.
+
+192
+00:07:22,631 --> 00:07:24,771
+Even our own lean isn't fixed.
+
+193
+00:07:25,011 --> 00:07:27,171
+Over about forty-one thousand years,
+
+194
+00:07:27,281 --> 00:07:29,629
+Earth's tilt rocks between twenty-two point
+
+195
+00:07:29,649 --> 00:07:32,071
+one and twenty-four point five degrees.
+
+196
+00:07:32,431 --> 00:07:34,776
+Right now, it's slowly shrinking.
+
+197
+00:07:35,626 --> 00:07:38,706
+Those slow rocks change how sharp our seasons are,
+
+198
+00:07:38,846 --> 00:07:40,367
+and they help pace the coming
+
+199
+00:07:40,387 --> 00:07:42,006
+and going of the ice ages.
+
+200
+00:07:42,276 --> 00:07:43,526
+Tiny angles.
+
+201
+00:07:43,656 --> 00:07:45,382
+Enormous consequences.
+
+202
+00:07:46,782 --> 00:07:49,839
+So, why isn't the shortest day the darkest evening?
+
+203
+00:07:50,689 --> 00:07:52,429
+Winter isn't about distance.
+
+204
+00:07:52,659 --> 00:07:54,819
+We're closest to the Sun in January.
+
+205
+00:07:55,109 --> 00:07:56,249
+It's about the lean:
+
+206
+00:07:56,409 --> 00:07:58,214
+twenty-three and a half degrees that
+
+207
+00:07:58,234 --> 00:08:00,424
+make sunlight slant and days shrink.
+
+208
+00:08:01,304 --> 00:08:02,888
+And the calendar shuffle is the
+
+209
+00:08:02,908 --> 00:08:04,594
+lean and our stretched orbit,
+
+210
+00:08:04,714 --> 00:08:05,764
+working together.
+
+211
+00:08:06,134 --> 00:08:08,257
+They make each December solar day about
+
+212
+00:08:08,277 --> 00:08:10,534
+thirty seconds longer than our clocks.
+
+213
+00:08:10,834 --> 00:08:12,334
+Noon slides later,
+
+214
+00:08:12,374 --> 00:08:14,251
+and it drags the sunset with it.
+
+215
+00:08:15,251 --> 00:08:16,871
+So here's the good news.
+
+216
+00:08:17,151 --> 00:08:17,911
+In London,
+
+217
+00:08:17,931 --> 00:08:20,931
+the darkest evening of this winter has already passed,
+
+218
+00:08:20,951 --> 00:08:22,351
+on the twelfth of December.
+
+219
+00:08:22,701 --> 00:08:25,651
+Since then, every sunset comes a little later.
+
+220
+00:08:26,031 --> 00:08:27,731
+The light starts coming back,
+
+221
+00:08:27,751 --> 00:08:30,063
+before the shortest day even arrives.
+
+222
+00:08:31,363 --> 00:08:32,873
+If you learned something today,
+
+223
+00:08:32,923 --> 00:08:35,833
+give this video a like and subscribe to Whyverse.
+
+224
+00:08:36,153 --> 00:08:37,593
+And for shorter stories,
+
+225
+00:08:37,723 --> 00:08:39,845
+find us on Instagram and TikTok.
+

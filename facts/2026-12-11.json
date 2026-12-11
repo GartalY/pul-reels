@@ -344,5 +344,41 @@
     "sources": []
    }
   ]
+ },
+ "reel_1830": {
+  "topic": "Özbəkistanlı Cavohir Sindarov (Javokhir Sindarov, 21) 10 dekabrda Cenevrədə Qukeşi 7,5 : 5,5 hesabı ilə məğlub edib 19-cu mübahisəsiz dünya şahmat çempionu oldu; 12-ci partiyanı 21-ci ad günündə qazandı; Bakıda doğulan Kasparov 22 yaşında çempion olmuşdu.",
+  "format": "trend",
+  "picked_at": "14:50–15:10 Baku 11 Dec (2nd trend check, 14:47 voice task). No TOPIC OVERRIDE for 11 Dec (only one exists: 22 Nov); Friday GUESS format test ended 2 Dec → trend. Re-scan: report.az son-xəbərlər (10 Dec to 22:38: Olise, IMF/Iran, Karimli verdict = politics/court → skip, UN landmine report, futsal), azertag search, chess news (kun.uz 8 Dec, daryo.uz 9 Dec). Nothing bigger with an AZ angle broke since 09:40 → morning pick stays. Chess = mind sport, not football → no TikTok swap. oxu.az / apa.az home pages and Google Trends AZ not opened directly.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "sources": [
+   "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
+   "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
+   "https://az.trend.az/azerbaijan/sports/4256272.html",
+   "https://www.idman.biz/az/news/chess/171146",
+   "https://musavat.com/news/azerbaycanli-qrossmeyster-cavohir-sindarova-muellimlik-edib-maraqli-aciqlama_1311133.html",
+   "https://www.abc.net.au/news/2026-12-11/javokhir-sindarov-becomes-new-fide-world-chess-champion/107486836",
+   "https://kun.uz/en/news/2026/12/08/sindarov-moves-closer-to-world-title-after-taking-7-5-lead-over-gukesh-in-12th-game-63983",
+   "https://daryo.uz/en/2026/12/09/sindarov-closes-in-on-world-title-after-defeating-gukesh-to-take-7-5-lead/"
+  ],
+  "fact_check": "Title + 7½–5½ + Geneva + 10 Dec: FIDE, chess.com, ABC, trend.az (09:10 run). Game 12 win on 8 Dec (his 21st birthday) giving 7–5: kun.uz 8 Dec + daryo.uz 9 Dec (re-checked 15:00) + chess.com table. Prize $1 450 000: chess.com (morning) — voice keeps it in the hook only as the winner's share. Kasparov born Baku, champion at 22 (1985): well established; Sindarov 21 → 'ondan da gəncdir' true.",
+  "context_check": "Not 'ilk özbək dünya çempionu' (Kasimdzhanov, FIDE 2004) → the voice never says 'ilk'. Not 'the youngest ever' (Gukesh 18) → voice only compares with Kasparov. No betting/odds. No Kasparov politics.",
+  "hooks": [
+   "İyirmi bir yaş, bir milyon dörd yüz əlli min dollar!",
+   "Ad günündə qazandı, iki gün sonra dünya çempionu oldu!",
+   "Tarixin ən gənc ikinci şahmat kralı cəmi iyirmi bir yaşındadır!",
+   "İki il əvvəl dünyada qırx altıncı idi, indi dünya çempionudur!",
+   "Yeddi yarım — beş yarım: Qukeş tacını itirdi!"
+  ],
+  "hook_pick": "Hook 1 — two big numbers (age + prize), matches the frame-0 text '21 YAŞ' chosen in the 09:10 run; name in sentence 2; birthday + Baku-born Kasparov comparison as the payoff.",
+  "voice_text": "İyirmi bir yaş, bir milyon dörd yüz əlli min dollar! Özbəkistanlı Cavohir Sindarov dünya şahmat çempionu oldu. Cenevrədə o, hindistanlı Qukeşi yeddi yarım — beş yarım hesabı ilə məğlub etdi. On ikinci partiyanı öz ad günündə qazandı. Bakıda doğulan Kasparov iyirmi iki yaşında çempion olmuşdu. Sindarov ondan da gəncdir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 56,
+  "language_check": "Section L: 7 short sentences (≤ 12 words), numbers written out, 'X-ı … hesabı ilə məğlub etmək', 'çempion olmuşdu', 'ondan da gəncdir' checked; no Turkish/Russian calques; AZ spellings Cavohir, Qukeş, Kasparov, Cenevrə.",
+  "voice": "none",
+  "arif_credits": {
+   "attempt": "~14:52 Baku: account_get_usage → free tier, 9 846 / 10 000 characters used (154 left); voice_text is 365 characters → cannot be generated. creative_generate_speech NOT called (would fail on quota and still count as a charged attempt).",
+   "resets": "13 Dec 2026 08:56 Baku"
+  },
+  "voice_note": "Free ElevenLabs credits used up → 18:30 reel ships with subtitles only (never Banu), drop 'Səs: elevenlabs.io'. Gartal was already told once (2 Dec) → no new message."
  }
 }

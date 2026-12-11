@@ -1989,3 +1989,8 @@ search_1211_kasparov.json https://commons.wikimedia.org/w/api.php?action=query&f
 2026-12-11_W_earth.jpg https://images.unsplash.com/photo-1540198163009-7afda7da2945?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 2026-12-11_W_sun.jpg https://images.unsplash.com/photo-1691592844823-fda85b741a91?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 2026-12-11_W_ice.jpg https://images.unsplash.com/photo-1549598685-0058b114c9d6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-11_A_geneva.jpg https://images.unsplash.com/photo-1779305849453-c8d5ec7d557b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-11_A_king.jpg https://images.unsplash.com/photo-1678115995736-699ac9dc6b3f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-11_A_board.jpg https://images.unsplash.com/photo-1649622716282-bd031e43038e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-11_A_tashkent.jpg https://images.unsplash.com/photo-1715966743489-0ac1138420a5?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-11_A_kasparov85.jpg https://upload.wikimedia.org/wikipedia/commons/b/b2/KRO_schaaktweekamp_Timman_tegen_Kasparov_Garri_Kasparov%2C_Bestanddeelnr_933-5171.jpg

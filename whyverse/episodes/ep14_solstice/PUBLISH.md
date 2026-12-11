@@ -1,6 +1,6 @@
 # Ep14 — publishing kit
 
-## YouTube (long video) — Sat 12 Dec 2026, 19:00 Europe/London (23:00 Baku, 14:00 New York)
+## YouTube (long video) — Sat 12 Dec 2026, 19:00 Europe/London (23:00 Baku, 14:00 New York) — Metricool 464552460
 (The run started Fri 11 Dec 20:24 London = Sat 12 Dec 00:24 Baku; checked against the api.github.com / pypi.org HTTP Date header. Baku "today" = Sat 12 Dec.)
 
 **Title:** The Shortest Day Isn't the Darkest Evening. Here's Why
@@ -41,10 +41,10 @@ Whyverse — big questions, visual answers.
 ## Cut Short (burned-in captions, tools/make_shorts.py, 9:16, 60 fps)
 | file | London time | networks | hook |
 |---|---|---|---|
-| ep14_s1_darkest_evening.mp4 | Sun 13 Dec 23:00 (Mon 14 Dec 03:00 Baku) | YouTube short + Instagram REEL + TikTok | YOUR DARKEST EVENING ALREADY PASSED → the shrinking stops, the slide doesn't |
+| ep14_s1_darkest_evening.mp4 | Sun 13 Dec 23:00 (Mon 14 Dec 03:00 Baku) | YouTube short + Instagram REEL + TikTok | LONDON'S DARKEST EVENING WAS 12 DECEMBER → the shrinking stops, the slide doesn't (Metricool YT 464552704 with thumb_yt / IG 464552722 / TT 464552740) |
 
 Short caption:
-Your darkest evening of the winter already happened. 🌇 (London: 12 December, sunset 15:51)
+London's darkest evening of the winter was 12 December 🌇 Sunset: 15:51.
 The days keep shrinking until 21 December, but noon slides about 30 seconds later every day, and from the 12th the slide wins: every sunset now comes a little later.
 Full video on our YouTube channel: Whyverse (link in bio)
 📩 Send this to the friend who hates dark winter evenings

@@ -10,7 +10,7 @@ os.makedirs(OUT, exist_ok=True)
 s = open(TLF).read(); TL = json.loads(s[s.index('=') + 1:s.index(';if(')]); LINES = {l['id']: l for l in TL['lines']}
 
 SHORTS = [
-    ('ep13_s1_40_quadrillion', 'c1_4', 'c1_5', ['UNBREAKABLE FOR', '40 QUADRILLION', 'YEARS?']),
+    ('ep14_s1_darkest_evening', 'c4_5', 'c4_6', ["LONDON'S DARKEST", 'EVENING WAS', '12 DECEMBER']),
 ]
 
 def ass_for(t0, t1, path):
@@ -19,8 +19,7 @@ def ass_for(t0, t1, path):
     import re
     words = [w for l in TL['lines'] for w in l['words'] if w['t'] >= t0 - 0.05 and w['t'] < t1 - 1.45]
     # captions read better with digits: merge spelled-out numbers into one token (keeps the first word's start, the last word's end)
-    NUM = [('a hundred dollars', '$100'), ('a hundred and twenty-nine digit', 'a 129-digit'), ('forty quadrillion years.', '40 quadrillion years.'),
-           ('seventeen.', '17 years.'), ('nineteen ninety-four,', '1994,'), ('six hundred volunteers', '600 volunteers'), ('sixteen hundred computers,', '1,600 computers,')]
+    NUM = [('twelfth,', '12th,'), ('the twelfth,', 'the 12th,')]
     i = 0; out = []
     while i < len(words):
         hit = None

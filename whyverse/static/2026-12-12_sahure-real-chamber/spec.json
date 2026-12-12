@@ -1,0 +1,42 @@
+{
+  "hook": "4,500",
+  "hook_sub": "years later, Pharaoh Sahure's real burial chamber is found",
+  "first_pill": "EGYPT · NEW FIND",
+  "beats": [
+    "For over 100 years, experts called the main room of his Abusir pyramid the burial chamber.",
+    "It was only the antechamber. The real one lay further west, under rubble.",
+    "Inside: a broken basalt sarcophagus, smashed by robbers in ancient times."
+  ],
+  "credit": "Egypt Antiquities Ministry, Dec 2026 · Photos: ISAWNYU, C. Wheeler, V. Argenberg / Wikimedia (CC)",
+  "cta": "Send to the friend who loves ancient Egypt",
+  "seed": 4500,
+  "out_dur": 1.9,
+  "preview_at": [
+    0,
+    2.0,
+    5.5,
+    9.0,
+    12.5,
+    14.4
+  ],
+  "photos": [
+    {
+      "file": "p1.jpg",
+      "from_beat": 0,
+      "cx": 0.5,
+      "cy": 0.5
+    },
+    {
+      "file": "p2.jpg",
+      "from_beat": 1,
+      "cx": 0.5,
+      "cy": 0.5
+    },
+    {
+      "file": "p3.jpg",
+      "from_beat": 2,
+      "cx": 0.78,
+      "cy": 0.5
+    }
+  ]
+}

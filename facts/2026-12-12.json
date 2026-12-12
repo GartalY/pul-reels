@@ -287,5 +287,37 @@
    }
   ],
   "status": "picked — 15:23 re-check"
+ },
+ "reel_1830": {
+  "topic": "Ethel Caterham (İngiltərə), dünyanın yaşayan ən yaşlı insanı, 117 yaşında (117 il 111 gün) yuxuda dünyasını dəyişdi (10 Dec, announced 11–12 Dec); 6 Britaniya hökmdarının dövrünü gördü; sirri «heç kimlə mübahisə etmə»; yeni ən yaşlı: Naomi Whitehead (ABŞ, 116); tarixi rekord Jeanne Calment 122; Lerikli Şirəli Müslümovun 168 yaşı iddiadır, sübut olunmayıb.",
+  "format": "trend",
+  "picked_at": "14:51–15:05 Baku 12 Dec (2nd trend check, 14:47 voice task). No TOPIC OVERRIDE for 12 Dec (only 22 Nov exists); Saturday is not a format day (3 NEW FORMATS test ended 2 Dec) → trend. Re-scan: 'Azərbaycan xəbərlər 12 dekabr 2026' (azertag), 'Azerbaijan news today December 12 2026' (trend.az: Congress of World Azerbaijanis plan, Senegal consultations, Baku master plan, Section 907 repeal (politics), Baku Metro ADB, Heydar Aliyev tribute) — nothing bigger with an AZ angle than the morning pick → stays. report.az home page fetch refused; Google Trends AZ / oxu.az not opened directly.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "sources": [
+   "https://www.abc.net.au/news/2026-12-12/world-oldest-person-ethel-caterham-dies-117/107492780",
+   "https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/",
+   "https://www.thedailystar.net/news/world/news/worlds-oldest-person-ethel-caterham-dies-117-researchers-4358786",
+   "https://www.grg-supercentenarians.org/2026/12/11/ethel-caterham-worlds-oldest-living-person-dies-at-117/",
+   "https://report.az/diger-olkeler/dunyanin-en-yasli-sakini-vefat-edib/",
+   "https://apa.az/europe/dunyanin-en-yasli-sakini-118-yasinda-vefat-edib-1021868",
+   "https://www.guinnessworldrecords.com/world-records/84549-oldest-person-living",
+   "https://en.wikipedia.org/wiki/Shirali_Muslimov"
+  ],
+  "fact_check": "Death at 117, in her sleep, Surrey care home; 6 British monarchs; 'I never argue with anyone…'; Naomi Whitehead 116 new oldest: ABC News 12 Dec (fetched 14:55) + GRG/PinkNews/APA (09:10 run); Japan Times / Daily Star / Seattle Times / report.az headlines confirm death at 117. Calment 122 = Guinness. Müslümov 168 = unverified claim (Wikipedia; morning run).",
+  "context_check": "Voice says 'dünyanın ən yaşlı sakini idi' (= living oldest, as AZ media say), never 'tarixin ən yaşlı insanı' — Calment 122 is the record and is said next. APA's '118 yaşında' = 118th year → we say 117. 6 'hökmdar' not 'kral' (incl. Queen Elizabeth II). Müslümov stays a claim: 'sübut olunmayıb'. Respectful tone, no jokes. Exact death date not spoken (10 Dec per GRG).",
+  "hooks": [
+   "Yüz on yeddi il yaşadı, altı hökmdarın dövrünü gördü!",
+   "Dünyanın ən yaşlı insanının sirri cəmi bir cümlə idi!",
+   "Yüz on yeddi, yüz iyirmi iki, yüz altmış səkkiz: uzun ömrün üç rəqəmi!",
+   "Doxsan yeddi yaşına qədər maşın sürdü, yüz on yeddi il yaşadı!",
+   "Min doqquz yüz doqquzda doğuldu, dünyanın ən yaşlısı oldu!"
+  ],
+  "hook_pick": 0,
+  "hook_pick_reason": "Biggest number (117) + the wow scale (6 monarchs) in one short calm line; superlative 'ən yaşlı' lands in sentence 3; name in sentence 2 (ALWAYS NAME IT). Lerik claim is the AZ twist at the end.",
+  "voice_text": "Yüz on yeddi il yaşadı, altı hökmdarın dövrünü gördü! İngiltərəli Ethel Caterham yuxuda dünyasını dəyişdi. O, dünyanın ən yaşlı sakini idi. Onun sirri: heç kimlə mübahisə etmə. Tarixi rekord yüz iyirmi iki ildir. Lerikli Şirəli Müslümovun yüz altmış səkkiz yaşı isə sübut olunmayıb. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 51,
+  "language_check": "Section L pass: all sentences ≤ 10 words; 'dünyasını dəyişdi' (respectful), 'sakini', 'hökmdarın dövrünü', 'sübut olunmayıb' — standard AZ; numbers written out; no Turkish/Russian calques; ə/ı/ö/ü/ş checked.",
+  "voice": "pending"
  }
 }

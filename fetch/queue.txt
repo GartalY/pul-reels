@@ -2128,3 +2128,4 @@ search_s13b_ru_neft.json https://commons.wikimedia.org/w/api.php?action=query&fo
 search_s13b_ru_neftyanik.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=%D0%B1%D0%B0%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B8%D0%BA%D0%B8
 search_s13b_surakhani.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Surakhany%20oil
 search_s13b_caucasus_map.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Case%20Blue%20map%20Caucasus
+2026-12-13_1_caucasus1942map.jpg https://upload.wikimedia.org/wikipedia/commons/e/e4/Caucasus_1942.jpg

@@ -318,6 +318,15 @@
   "voice_text": "Yüz on yeddi il yaşadı, altı hökmdarın dövrünü gördü! İngiltərəli Ethel Caterham yuxuda dünyasını dəyişdi. O, dünyanın ən yaşlı sakini idi. Sirri: heç kimlə mübahisə etmə. Tarixi rekord yüz iyirmi iki ildir. Lerikli Şirəli Müslümovun yüz altmış səkkiz yaşı isə sübut olunmayıb. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "voice_words": 50,
   "language_check": "Section L pass: all sentences ≤ 10 words; 'dünyasını dəyişdi' (respectful), 'sakini', 'hökmdarın dövrünü', 'sübut olunmayıb' — standard AZ; numbers written out; no Turkish/Russian calques; ə/ı/ö/ü/ş checked.",
-  "voice": "pending"
+  "voice": "none",
+  "arif_mp3": null,
+  "arif_credits": {
+   "attempted": 322,
+   "charged": 0,
+   "remaining": 154,
+   "monthly_quota": 10000,
+   "resets": "2026-12-13"
+  },
+  "voice_note": "14:58 Baku: creative_generate_speech (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take, flow W18Rjh6qWHSzyDtExYCr) failed: 'exceeds your quota of 10000. You have 154 credits remaining, while 322 credits are required'. Free credits used up → no retry, voice none (captions only, never Banu). Gartal told once. Drop 'Səs: elevenlabs.io' from the caption."
  }
 }

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -34,15 +34,18 @@
    "hook_pick_reason": "Simple ratio a viewer gets in 1 s + place NAME (Bakı) + year; then the 23,6 M t number, the planes, the women, and the Hitler plan + cake legend as the payoff; ending 'he never reached Baku'.",
    "reel_beats": [
     "1941-ci ildə Bakı 23,6 milyon ton neft çıxardı. Bu, SSRİ neftinin təxminən dörddə üçü idi.",
-    "Müharibə illərində hər 5 təyyarədən və maşından 4-ü Bakı yanacağı ilə işləyirdi.",
-    "Kişilər cəbhəyə gedəndə buruqlarda qadınlar dayandı: 1942-ci ilin yayında 25 mindən çox qadın, 18 saatlıq növbə.",
-    "Almaniyanın planında Bakı 25 sentyabr 1942-də tutulmalı idi."
+    "Müharibə illərində hər 5 təyyarə və maşından 4-ü Bakı yanacağı ilə işləyirdi.",
+    "Təyyarə benzini almağın yeni üsulunu Bakıda alim Yusif Məmmədəliyev tapmışdı.",
+    "Kişilər cəbhəyə gedəndə buruqlarda qadınlar işlədi. 1942-ci ilin yayında 25 mindən çox qadın 18 saatlıq növbədə çalışırdı.",
+    "Almaniyanın planına görə, Bakı 25 sentyabr 1942-ci ildə alınmalı idi.",
+    "Deyilənə görə, Hitlerə Xəzər və Bakı şəklində tort hədiyyə ediblər. O, «Bakı» dilimini özü götürüb.",
+    "Amma alman ordusu Bakıya heç vaxt çatmadı."
    ],
    "twist": "Deyilənə görə, Hitlerə Xəzər və Bakı şəklində tort hədiyyə edildi. O, «Bakı» dilimini özü götürdü.",
    "payoff": "Amma alman ordusu Bakıya heç vaxt çatmadı.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Tarixi sevən dostuna göndər",
-   "caption": "Bakı nefti və İkinci Dünya müharibəsi: hər 4 tondan 3-ü Bakıdan\n\n1941-ci ildə Bakı 23,6 milyon ton neft çıxardı — SSRİ neftinin təxminən dörddə üçü. Müharibə illərində hər 5 təyyarədən və maşından 4-ü Bakı yanacağı ilə işləyirdi. Kişilər cəbhəyə gedəndə buruqlarda qadınlar dayandı: 1942-ci ilin yayında 25 mindən çox qadın 18 saatlıq növbədə işləyirdi. Almaniyanın planında Bakı 25 sentyabr 1942-də tutulmalı idi. Deyilənə görə, Hitlerə Xəzər və Bakı şəklində tort hədiyyə edilib, o da «Bakı» dilimini özü götürüb. Amma alman ordusu Bakıya heç vaxt çatmadı.\n\n📩 Tarixi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Bakı ətrafında neft mədəni, 1940 — Royal Air Force / The National Archives (UK), ictimai mülkiyyət\n\n#bilirdinizmi #bakınefti #ikincidünyamüharibəsi #azərbaycantarixi #bakı",
+   "caption": "Bakı nefti və İkinci Dünya müharibəsi: hər 4 tondan 3-ü Bakıdan\n\n1941-ci ildə Bakı 23,6 milyon ton neft çıxardı — SSRİ neftinin təxminən dörddə üçü. Müharibə illərində hər 5 təyyarə və maşından 4-ü Bakı yanacağı ilə işləyirdi. Təyyarə benzini almağın yeni üsulunu Bakıda alim Yusif Məmmədəliyev tapmışdı. Kişilər cəbhəyə gedəndə buruqlarda qadınlar işlədi: 1942-ci ilin yayında 25 mindən çox qadın 18 saatlıq növbədə çalışırdı. Almaniyanın planına görə, Bakı 25 sentyabr 1942-ci ildə alınmalı idi. Deyilənə görə, Hitlerə Xəzər və Bakı şəklində tort hədiyyə ediblər, o da «Bakı» dilimini özü götürüb. Amma alman ordusu Bakıya heç vaxt çatmadı.\n\n📩 Tarixi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Kaqanoviç neft mədəni, 1940 — Royal Air Force (ictimai mülkiyyət); Yusif Məmmədəliyev — «Kommunist» qəzeti, 1946 (ictimai mülkiyyət); DKK sərəncamı, 1941 (ictimai mülkiyyət); Qafqaz döyüşü xəritəsi, 1942 — RF Müdafiə Nazirliyi (CC BY 4.0)\n\n#bilirdinizmi #bakınefti #ikincidünyamüharibəsi #azərbaycantarixi #bakı",
    "first_comment": "Sənin ailəndə müharibə illərində neft mədənində işləyən olub? 👇",
    "youtube_title": "Bakı nefti 1941: hər 4 tondan 3-ü Bakıdan #shorts",
    "photo": {
@@ -142,5 +145,33 @@
     "https://dic.academic.ru/dic.nsf/ruwiki/1816982"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Bakı nefti 1941 (static, music, IG REEL)": 465382431
+ },
+ "tiktok": {
+  "13:00 Bakı nefti 1941": 465382458
+ },
+ "youtube": {
+  "13:00 Bakı nefti 1941": 465382493
+ },
+ "media": {
+  "13:00 Bakı nefti 1941": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-13_1300_baki_nefti_1941_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-13_1300_baki_nefti_1941_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 35248,
+ "scheduled_check": "12 Dec 20:59: getScheduledPosts 13 Dec was empty, JSON had no IDs, no pending_schedule in 1–13 Dec JSONs. IG, TikTok (tiktokData.title), YT (custom thumb accepted) all first try.",
+ "build_1300": {
+  "spec": "out/2026-12-13/1_reel_spec.json",
+  "prep": "out/2026-12-13/prep_photos.py",
+  "duration_s": 34.2,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 35248 (crc32 of out path); ebur128 integrated -30.0 LUFS",
+  "photos": "6 different images (8 frames): RAF 1940 Kaganovich oilfield (3 crops + whole, sky scratch inpainted), Yusif Məmmədəliyev 1946 portrait (blur-fill), GKO order 14 Dec 1941 on Baku port (blur-fill), Battle of the Caucasus 1942 map, RU MoD CC BY 4.0 (2 crops). Rejected: Baku VOV-5 + Bundesarchiv Gebirgsjäger (tanks/ammo — TikTok weapons caution).",
+  "notes": "2 renders: v2 fixed wording (Məmmədəliyev beat added and simplified; '25 sentyabr' kept together with NBSP, 'alınmalı idi'). Hook names Bakı on frame 0, CTA last on screen, safe zone OK, AZ letters OK. No voice."
+ },
+ "language_fix": "Beat 'hər 5 təyyarədən və maşından' → 'hər 5 təyyarə və maşından'; women beat split into 2 sentences; German plan beat → 'Almaniyanın planına görə, Bakı 25 sentyabr 1942-ci ildə alınmalı idi.'"
 }

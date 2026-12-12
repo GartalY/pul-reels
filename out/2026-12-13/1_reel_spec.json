@@ -1,0 +1,34 @@
+{
+ "hook": "HƏR 4 TON NEFTDƏN 3-Ü BAKIDAN: 1941-Cİ İL",
+ "beats": [
+  "1941-ci ildə Bakı 23,6 milyon ton neft çıxardı. Bu, SSRİ neftinin təxminən dörddə üçü idi.",
+  "Müharibə illərində hər 5 təyyarə və maşından 4-ü Bakı yanacağı ilə işləyirdi.",
+  "Təyyarə benzini almağın yeni üsulunu Bakıda alim Yusif Məmmədəliyev tapmışdı.",
+  "Kişilər cəbhəyə gedəndə buruqlarda qadınlar işlədi. 1942-ci ilin yayında 25 mindən çox qadın 18 saatlıq növbədə çalışırdı.",
+  "Almaniyanın planına görə, Bakı 25 sentyabr 1942-ci ildə alınmalı idi.",
+  "Deyilənə görə, Hitlerə Xəzər və Bakı şəklində tort hədiyyə ediblər. O, «Bakı» dilimini özü götürüb.",
+  "Amma alman ordusu Bakıya heç vaxt çatmadı."
+ ],
+ "pills": [
+  "BAKI · 1941",
+  "5-DƏN 4-Ü",
+  "YUSİF MƏMMƏDƏLİYEV",
+  "25 000+ QADIN",
+  "PLAN: 25.09.1942",
+  "DEYİLƏNƏ GÖRƏ",
+  "BAKIYA ÇATMADI"
+ ],
+ "photo_beats": {
+  "0": "out/2026-12-13/p1_left.jpg",
+  "1": "out/2026-12-13/p2_gko.jpg",
+  "2": "out/2026-12-13/p3_mamed.jpg",
+  "3": "out/2026-12-13/p4_right.jpg",
+  "4": "out/2026-12-13/p5_map_n.jpg",
+  "5": "out/2026-12-13/p6_map_e.jpg",
+  "6": "out/2026-12-13/p7_whole.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 2.6
+}

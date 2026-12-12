@@ -2091,3 +2091,6 @@ search_gta_n64.json https://commons.wikimedia.org/w/api.php?action=query&format=
 search_gta_perez.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Manni%20Perez
 search_gta_gta6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Grand%20Theft%20Auto%20VI
 search_gta_ocarina.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Ocarina%20of%20Time
+2026-12-12_u_pirasora.jpg https://upload.wikimedia.org/wikipedia/commons/1/1c/Lerik_pirasora.jpg
+2026-12-12_v_lerik_road.jpg https://upload.wikimedia.org/wikipedia/commons/e/ea/Lerik_road.jpg
+2026-12-12_u_qelebin.jpg https://upload.wikimedia.org/wikipedia/commons/0/07/Q%C9%99l%C9%99bin_%C5%9F%C9%99lal%C9%99si%2CLerik_rayonu%2C_2024.jpg

@@ -315,8 +315,8 @@
   ],
   "hook_pick": 0,
   "hook_pick_reason": "Biggest number (117) + the wow scale (6 monarchs) in one short calm line; superlative 'ən yaşlı' lands in sentence 3; name in sentence 2 (ALWAYS NAME IT). Lerik claim is the AZ twist at the end.",
-  "voice_text": "Yüz on yeddi il yaşadı, altı hökmdarın dövrünü gördü! İngiltərəli Ethel Caterham yuxuda dünyasını dəyişdi. O, dünyanın ən yaşlı sakini idi. Onun sirri: heç kimlə mübahisə etmə. Tarixi rekord yüz iyirmi iki ildir. Lerikli Şirəli Müslümovun yüz altmış səkkiz yaşı isə sübut olunmayıb. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-  "voice_words": 51,
+  "voice_text": "Yüz on yeddi il yaşadı, altı hökmdarın dövrünü gördü! İngiltərəli Ethel Caterham yuxuda dünyasını dəyişdi. O, dünyanın ən yaşlı sakini idi. Sirri: heç kimlə mübahisə etmə. Tarixi rekord yüz iyirmi iki ildir. Lerikli Şirəli Müslümovun yüz altmış səkkiz yaşı isə sübut olunmayıb. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 50,
   "language_check": "Section L pass: all sentences ≤ 10 words; 'dünyasını dəyişdi' (respectful), 'sakini', 'hökmdarın dövrünü', 'sübut olunmayıb' — standard AZ; numbers written out; no Turkish/Russian calques; ə/ı/ö/ü/ş checked.",
   "voice": "pending"
  }

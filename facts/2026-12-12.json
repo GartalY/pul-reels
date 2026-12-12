@@ -8,7 +8,7 @@
  "planned_note": "Planned in the 2026-12-11 09:10 run. Sat 12 Dec. 13:00 static facts[0] = Candy Cane Mountains (Şəkər əsası dağları), Xızı–Siyazan (new; geography/nature). 18:30 animated backup facts[1] = Əli Cavan, first gas laser — re-used unpublished 10 Dec backup, and 12 Dec is its exact 66th anniversary. Categories: nature/geography + science/invention; both AZ. Week 7–13 Dec quotas: sport 2/2 (+ chess trend 11 Dec, biggest-story rule), space 0. No carousels/quizzes/stories. «Arşın mal alan» (11 Dec backup) stays a spare for 14 Dec (Behbudov's birthday) if unused.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (12 Dec 09:10 pick) — else facts[1] Əli Cavan"
+  "18:30": "trend"
  },
  "pending_schedule": [],
  "facts": [
@@ -327,6 +327,38 @@
    "monthly_quota": 10000,
    "resets": "2026-12-13"
   },
-  "voice_note": "14:58 Baku: creative_generate_speech (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take, flow W18Rjh6qWHSzyDtExYCr) failed: 'exceeds your quota of 10000. You have 154 credits remaining, while 322 credits are required'. Free credits used up → no retry, voice none (captions only, never Banu). Gartal told once. Drop 'Səs: elevenlabs.io' from the caption."
+  "voice_note": "14:58 Baku: creative_generate_speech (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take, flow W18Rjh6qWHSzyDtExYCr) failed: 'exceeds your quota of 10000. You have 154 credits remaining, while 322 credits are required'. Free credits used up → no retry, voice none (captions only, never Banu). Gartal told once. Drop 'Səs: elevenlabs.io' from the caption.",
+  "status": "scheduled 18:30 IG + TikTok + YouTube (same video, no voice)",
+  "metricool": {
+   "instagram": 465105078,
+   "tiktok": 465105092,
+   "youtube": 465105110
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-12_1830_ethel_caterham.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-12_1830_ethel_caterham_thumb_yt.jpg",
+  "build": "Motion Reel 60 fps, 9x16, 26.2 s, 13 different full-bleed photos, fixed subtitle bar (12 chunks), 6-monarch timeline, 117/122/168? bar scale, «SƏNƏD YOXDUR» stamp, soft SFX only (sfx -9 dB, no music), -14.1 LUFS / -1.1 dBTP, CRF 22 = 10.5 MB, 3 critique rounds (reels/2026-12-12_1830/docs/critique.md)",
+  "subtitle_text": [
+   "117 il yaşadı,",
+   "6 hökmdarın dövrünü gördü!",
+   "İngiltərəli Ethel Caterham",
+   "yuxuda dünyasını dəyişdi.",
+   "O, dünyanın ən yaşlı sakini idi.",
+   "Sirri: heç kimlə mübahisə etmə.",
+   "Tarixi rekord 122 ildir.",
+   "Lerikli Şirəli Müslümovun",
+   "168 yaşı isə",
+   "sübut olunmayıb.",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "photos": "GWR/LongeviQuest (Caterham ×3, 684 px → blur-fill, each ≤ 2.3 s); Wikimedia: Jeanne Calment 1895 (PD), Calment aged 40 (Gustave Ouvière, PD), Calment birth record (Arles état civil, PD), Barzavu 1973 (Fotocollectie Anefo, CC BY-SA 3.0 nl), Talış dağları + Qələbin şəlaləsi (Sefer azeri, CC0), Lerik road (AlexFirstov, CC BY-SA 4.0), Lightwater All Saints' Church (Mertbiol, CC0), Lightwater Country Park (Alan Hunt, CC BY-SA 2.0), Lightwater Meadow (David Howard, unused), Shipton Bellinger cottages (Robin Webster) + Salisbury Road (Julian P Guffogg) (CC BY-SA 2.0). No photo of Müslümov on Commons → his village instead.",
+  "agency_photos": [
+   "Guinness World Records news 21 Aug 2026 ('Images courtesy of LongeviQuest via families'): ethel-117-birthday-at-116.jpg (hook 0–1.9 s), -in-aug-2025.jpg (4.2–6.2 s), -at-115.jpg (8.3–10.6 s); credited in caption"
+  ],
+  "caption": "Ethel Caterham: 117 il 111 gün\n\nDünyanın yaşayan ən yaşlı insanı, ingiltərəli Ethel Caterham 117 yaşında yuxuda dünyasını dəyişdi. O, 1909-cu ildə doğulmuşdu və altı Britaniya hökmdarının dövrünü gördü. Uzun ömrünün sirrini belə deyirdi: «Heç kimlə mübahisə etmə». İndi dünyanın ən yaşlısı 116 yaşlı amerikalı Naomi Uaythed sayılır. Tarixi rekord isə 122 ildir — fransız Jeanne Calment. Lerikin Barzavu kəndindən olan Şirəli Müslümovun 168 il yaşadığı deyilir, amma bu, sənədlə sübut olunmayıb.\n\n📩 Uzun ömür arzuladığın birinə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: GRG (Gerontology Research Group), Guinness World Records, ABC News, report.az, apa.az\nFoto: Guinness World Records / LongeviQuest (Ethel Caterham); Wikimedia Commons — Jeanne Calment və doğum qeydi (ictimai mülkiyyət, Arl arxivi; Gustave Ouvière); Barzavu: Fotocollectie Anefo (CC BY-SA 3.0 nl); Talış dağları, Qələbin şəlaləsi: Sefer azeri (CC0); Lerik yolu: AlexFirstov (CC BY-SA 4.0); Lightwater: Mertbiol (CC0), Alan Hunt (CC BY-SA 2.0); Shipton Bellinger: Robin Webster, Julian P Guffogg (CC BY-SA 2.0)\n\n#bilirdinizmi #ethelcaterham #uzunömür #lerik #rekord",
+  "first_comment": "Sənin tanıdığın ən yaşlı insan neçə yaşındadır? 👇",
+  "youtube_title": "Ethel Caterham: 117 il 111 gün — dünyanın ən yaşlı sakini #shorts",
+  "send_line": "📩 Uzun ömür arzuladığın birinə göndər",
+  "scheduled_check": "15:52 Baku getScheduledPosts 12 Dec 15:00–24:00 was empty → 3 new posts, all first try (YT custom thumb accepted)."
  }
 }

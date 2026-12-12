@@ -2094,3 +2094,9 @@ search_gta_ocarina.json https://commons.wikimedia.org/w/api.php?action=query&for
 2026-12-12_u_pirasora.jpg https://upload.wikimedia.org/wikipedia/commons/1/1c/Lerik_pirasora.jpg
 2026-12-12_v_lerik_road.jpg https://upload.wikimedia.org/wikipedia/commons/e/ea/Lerik_road.jpg
 2026-12-12_u_qelebin.jpg https://upload.wikimedia.org/wikipedia/commons/0/07/Q%C9%99l%C9%99bin_%C5%9F%C9%99lal%C9%99si%2CLerik_rayonu%2C_2024.jpg
+gta_u_miami.jpg https://images.unsplash.com/photo-1652112428671-fceb3e666710?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1800
+gta_u_causeway.jpg https://images.unsplash.com/photo-1744042270296-736605c85156?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1800
+gta_u_pad.jpg https://images.unsplash.com/photo-1693929291343-f38cb7519d5d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1800
+gta_u_crowd.jpg https://images.unsplash.com/photo-1573339886518-264aa6f194b2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1800
+gta_u_la.jpg https://images.unsplash.com/photo-1638204997506-6dd11dd187de?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1800
+gta_u_mic.jpg https://images.unsplash.com/photo-1531651008558-ed1740375b39?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1800

@@ -2081,3 +2081,13 @@ search_1212_centenarian.json https://commons.wikimedia.org/w/api.php?action=quer
 2026-12-12_u_lerik_road.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Lerik_road.jpg/1600px-Lerik_road.jpg
 2026-12-12_u_tal_da_lar.jpg https://upload.wikimedia.org/wikipedia/commons/3/32/Tal%C4%B1%C5%9F_da%C4%9Flar%C4%B1%2C_Lerik_rayonu_%C9%99razisi.jpg
 2026-12-12_u_view_from_lerik.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/View_from_Lerik_-_panoramio.jpg/1600px-View_from_Lerik_-_panoramio.jpg
+search_gta_keighley.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Geoff%20Keighley
+search_gta_peacock.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Peacock%20Theater%20Los%20Angeles
+search_gta_msft.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Microsoft%20Theater%20Los%20Angeles
+search_gta_tga.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=The%20Game%20Awards
+search_gta_rnorth.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Rockstar%20North
+search_gta_rhq.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Rockstar%20Games%20office
+search_gta_n64.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Nintendo%2064%20console
+search_gta_perez.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Manni%20Perez
+search_gta_gta6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Grand%20Theft%20Auto%20VI
+search_gta_ocarina.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Ocarina%20of%20Time

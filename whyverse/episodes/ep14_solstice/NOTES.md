@@ -1,6 +1,6 @@
 # Ep14 — The Shortest Day Isn't the Darkest Evening. Here's Why — NOTES
 
-status: DONE — scheduled 2026-12-12 (YouTube Sat 12 Dec 19:00 London / 23:00 Baku, Metricool 464552460; cut Short YouTube/Instagram/TikTok Sun 13 Dec 23:00 London /
+status: DONE — PUBLISHED Sat 12 Dec 2026 19:00 London / 23:00 Baku (https://www.youtube.com/watch?v=IlcuXQHORo4, Metricool 464552460; thumbnail + .srt sent to Gartal 19:15 London; cut Short YouTube/Instagram/TikTok Sun 13 Dec 23:00 London /
 Mon 14 Dec 03:00 Baku, Metricool YT 464552704 (with thumb_yt) / IG 464552722 / TT 464552740; see ../../posts.json, PUBLISH.md)
 
 - **Timing:** the run started Fri 11 Dec 20:24 London (Sat 12 Dec 00:24 Baku; VM clock = UTC, checked against the api.github.com / pypi.org HTTP Date header).

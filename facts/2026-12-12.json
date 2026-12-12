@@ -213,5 +213,79 @@
   "audio": "reelgen.quiet_music seed 49059 (crc32 of out path); ebur128 integrated -30.1 LUFS",
   "photos": "8 different images: hook bands (lumoplank CC0), spring view (Sefer azeri CC0), layers/red/pale bands (AlexFirstov CC BY-SA 4.0), belemnite rostrum on chalk, Belgium, labelled «NÜMUNƏ» (Géry Parent CC BY-SA 3.0), aerial (Sefer azeri CC0, blur-fill), eastern side (Ymblanter CC BY-SA 4.0)",
   "notes": "2 renders: v1 beat 0 photo was mostly sky → swapped. Spelling fixed Siyazan→Siyəzən (beats + caption). AZ letters, safe zone, CTA last checked. No voice."
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "İnsan / Rekordlar — big world story with an Azerbaijani (Lerik) twist",
+  "picked_at": "09:12–09:45 Baku 12 Dec (1st trend check)",
+  "rule_note": "Sat 12 Dec. Ethel Caterham (UK), the world's oldest living person, died Thu 10 Dec aged 117 y 111 d; announced 11 Dec, in AZ feeds overnight: apa.az 'Dünyanın ən yaşlı sakini 118 yaşında vəfat edib' (12 Dec 03:28, = in her 118th year), report.az (maraqlı məlumatlar), metbuat.az, oxu.az, en.apa.az. Peaceful natural death of a 117-year-old → not a tragedy, but respectful tone: no jokes, no 'finally', minimal emoji. Not football, not sport → no TikTok swap, all 3 platforms. Rejected today: Kəlbəcər poisoning (tragedy), Ganja stabbing (crime), US Islamic-centre shooting (tragedy), Zelensky/Trump ceasefire (war), Heydər Əliyev memorial day (state commemoration — no fact angle beyond politics), Şirvan building collapse.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch 12 Dec 09:12: 'Azərbaycan xəbərlər 12 dekabr 2026' (trend.az, apa.az), 'Azerbaijan news December 11 2026' (trend.az), apa.az home page (most read + latest to 12 Dec 08:25), idman search (sportinfo.az, idman.biz), report.az/oxu.az/metbuat.az via site search for the Caterham story. AZ-angle searches (AZ ANGLE INSIDE WORLD STORIES): 'Şirəli Müslümov 168 yaş Lerik Uzunömürlülər Muzeyi', 'Shirali Muslumov 168 claim unverified' → Lerik long-livers / Barzavu, Wikipedia + azerbaijan.travel (museum: 2 halls, 2 000+ exhibits, 50+ Lerik centenarians). Google Trends AZ and oxu.az home page not opened directly.",
+  "subject": "Ethel Caterham (née Farrant), born 21 Aug 1909, Shipton Bellinger, Hampshire, England; died Thu 10 Dec 2026 in her sleep at a care home in Lightwater, Surrey, aged 117 years 111 days (GRG 11 Dec; PinkNews 11 Dec citing Guinness 'saddened'). World's oldest living person since 30 Apr 2025 (after Inah Canabarro Lucas); oldest Briton ever (GRG). 2nd-youngest of 8 children; at 18 sailed 3 weeks to India, nanny for 3 years; married Major Norman Caterham 1933 (†1976), lived in Hong Kong (founded a nursery) and Gibraltar; drove until 97, bridge past 100, beat COVID-19 at 110 (2020); King Charles III visited after her 116th birthday (2025); lived through 6 British monarchs (Edward VII → Charles III). Outlived both daughters; 3 granddaughters, 5 great-grandchildren. Secret: 'everything in moderation' and never argue with anyone — 'listen and do as I like' (PinkNews; widely quoted). New oldest living person: Naomi Whitehead, USA (Greenville, Pennsylvania), born 26 Sep 1910, 116 (GRG; LongeviQuest via PinkNews). All-time verified record: Jeanne Calment (France) 122 y 164 d, 1875–1997 (Guinness).",
+  "context_check": "(1) Age: 117 years 111 days — APA's '118 yaşında' means 'in her 118th year'; we say '117 yaşında' / '117 il 111 gün'. (2) She is NOT the oldest ever: record = Jeanne Calment 122 → never 'tarixin ən yaşlı insanı'; say 'dünyanın yaşayan ən yaşlı insanı idi'. (3) 'Oldest Briton ever' only from GRG → optional, say 'Britaniya tarixinin ən yaşlı insanı' only with 'GRG-yə görə' or skip. (4) Şirəli Müslümov 168 = UNPROVEN claim (only a 1939 passport; no birth certificate; gerontologists dispute; National Geographic retracted) → 'deyilir', 'sənədlə sübut olunmayıb'. Müslümov was a 13:00 topic on 12 Nov → here only as the twist (one beat). (5) Death of a real person: respectful, no photos of her in hospital/care; public photos with King Charles / birthday photos are agency photos → agency rule (credit, ≤ 2–3 s, log agency_photos). (6) Naomi Whitehead is a living private-ish person made public by the record → name OK, no personal details beyond age/state.",
+  "hook_options": [
+   "117 İL 111 GÜN: DÜNYANIN ƏN YAŞLI İNSANI ETHEL CATERHAM",
+   "6 KRAL GÖRDÜ, 97 YAŞINA QƏDƏR MAŞIN SÜRDÜ: 117 YAŞLI ETHEL CATERHAM",
+   "117 YAŞ VƏ 1 QAYDA: «HEÇ KİMLƏ MÜBAHİSƏ ETMƏ»",
+   "117, 122, 168: UZUN ÖMRÜN 3 RƏQƏMİ — BİRİ LERİKDƏNDİR",
+   "1909-DA DOĞULDU, 2026-DA YUXUDA GETDİ: DÜNYANIN ƏN YAŞLI İNSANI"
+  ],
+  "reel_hook": "117 İL 111 GÜN: DÜNYANIN ƏN YAŞLI İNSANI ETHEL CATERHAM",
+  "hook_pick_reason": "Big precise number + superlative + NAME on frame 0 (ALWAYS NAME IT). The '6 monarchs / drove to 97' beat and her 'never argue' secret carry the middle; the Calment 122 record and Lerik's unproven 168 give the AZ twist at the end. Alternative #4 (117/122/168 countdown) if the 15:23 build prefers a countdown — it is true and AZ-angled.",
+  "reel_beats": [
+   "İngiltərəli Ethel Caterham 10 dekabrda yuxuda dünyasını dəyişdi. O, 117 yaşında idi — dünyanın yaşayan ən yaşlı insanı.",
+   "1909-cu ildə doğulmuşdu. Altı Britaniya hökmdarının dövrünü gördü. 97 yaşına qədər maşın sürdü.",
+   "Uzun ömrün sirri? «Heç kimlə mübahisə etmə». İndi rekord 116 yaşlı amerikalı Naomi Uaythedindir."
+  ],
+  "twist": "Amma tarixi rekord 122 ildir — fransız Jeanne Calment. Lerikdə isə Şirəli Müslümovun 168 il yaşadığı deyilir. Bu, sənədlə sübut olunmayıb.",
+  "payoff": "Səncə, Lerikin uzunömürlülərinin sirri nədir? 👇",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words_note": "beats + twist ≈ 60 words → trim to 40–50 at build (drop 'Altı Britaniya hökmdarının dövrünü gördü' or the Naomi line).",
+  "caption": "Ethel Caterham: 117 il 111 gün\n\nDünyanın yaşayan ən yaşlı insanı, ingiltərəli Ethel Caterham 10 dekabrda, 117 yaşında yuxuda dünyasını dəyişdi. O, 1909-cu ildə doğulmuşdu, altı Britaniya hökmdarının dövrünü gördü və 97 yaşına qədər maşın sürdü. Uzun ömrünün sirrini belə deyirdi: «Heç kimlə mübahisə etmə». İndi dünyanın ən yaşlısı 116 yaşlı amerikalı Naomi Uaythed sayılır. Tarixi rekord isə 122 ildir — fransız Jeanne Calment. Lerikdə Şirəli Müslümovun 168 il yaşadığı deyilir, amma bu, sənədlə sübut olunmayıb.\n\n📩 Uzun ömür arzuladığın birinə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\n\n#bilirdinizmi #ethelcaterham #uzunömür #lerik #rekord",
+  "first_comment": "Sənin tanıdığın ən yaşlı insan neçə yaşındadır? 👇",
+  "youtube_title": "117 il 111 gün: dünyanın ən yaşlı insanı Ethel Caterham #shorts",
+  "visual_ideas": [
+   "Frame 0: giant counter '117' ticking from 0 with 'İL 111 GÜN' under it, name ETHEL CATERHAM; full-bleed photo behind (her 116th/117th birthday photo — agency/press, ≤ 2–3 s, credit).",
+   "Timeline ribbon 1909 → 2026 running across the bottom with 6 crown icons popping (Edward VII … Charles III) as the year passes their reigns.",
+   "Car key / steering-wheel icon with '97' when 'maşın sürdü' is said.",
+   "Quote card «Heç kimlə mübahisə etmə» with a speech bubble; then a baton passes to a US map pin 'Naomi Uaythed, 116'.",
+   "Bar race 116 → 117 → 122 (Calment, gold) → a dashed, grey, question-marked 168 bar for Lerik 'sübut olunmayıb'.",
+   "Lerik: Talysh mountains photo (Wikimedia) + Uzunömürlülər Muzeyi exterior, Barzavu label on a map of the south of Azerbaijan.",
+   "Progress counter 1/4 → 4/4 in a corner; end card CTA; soft ticks only (no music)."
+  ],
+  "photo_leads": "Ethel Caterham: Wikimedia Commons search 'Ethel Caterham' first; else Guinness World Records / Surrey care-home press photos (agency rule). Jeanne Calment: Commons has public-domain/CC portraits. Lerik / Talysh mountains / Uzunömürlülər Muzeyi: Commons 'Lerik', 'Museum of Longevity Lerik'. Şirəli Müslümov: Commons/old Soviet press photo if PD; else silhouette.",
+  "sources": [
+   "https://www.grg-supercentenarians.org/2026/12/11/ethel-caterham-worlds-oldest-living-person-dies-at-117/",
+   "https://www.thepinknews.com/2026/12/11/ethel-caterham-dies-2026/",
+   "https://apa.az/europe/dunyanin-en-yasli-sakini-118-yasinda-vefat-edib-1021868",
+   "https://en.apa.az/europe/worlds-oldest-person-dies-aged-117-541766",
+   "https://report.az/maraqli-melumatlar/dunyanin-en-yasli-sakini-boyuk-britaniyada-vefat-edib",
+   "https://www.guinnessworldrecords.com/world-records/84549-oldest-person-living",
+   "https://en.wikipedia.org/wiki/Shirali_Muslimov",
+   "https://azerbaijan.travel/uzunomurluler-muzeyine-ziyaret"
+  ],
+  "runner_ups": [
+   {
+    "story": "Neftçi forward Adeleke Akinyemi voted best player of the 2026 Veikkausliiga season (Finland) by the players — he joined Neftçi from IF Gnistan in September",
+    "source": "https://az.trend.az/azerbaijan/sports/4256698.html (12 Dec 02:09)",
+    "note": "football → TikTok swap if picked; needs a 2nd source + his goals tally at 15:23"
+   },
+   {
+    "story": "Sindarov closing ceremony at CERN tonight 18:00 (follow-up of 11 Dec trend) — only if a fresh AZ angle appears",
+    "source": "FIDE"
+   },
+   {
+    "story": "'ASF Festivalı 2026' — first held in Baku, finished (swimming)",
+    "source": "https://idman.biz/az/news/swimming/171323",
+    "note": "small; verify what/size"
+   }
+  ],
+  "status": "picked — 15:23 re-check"
  }
 }

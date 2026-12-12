@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-13",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-12 09:10 run. Sun 13 Dec. 13:00 static facts[0] = Baku oil in WWII (1941: 23,6 M t ≈ ¾ of Soviet oil; 4 of 5 planes on Baku fuel; 25 000+ women; Hitler's 25 Sep 1942 plan + cake legend; never reached Baku) — history, new. 18:30 animated backup facts[1] = Qızılağac reserve DATA: ~10 M wintering waterbirds (1930) → 40 000 (1989) → 628 370 (Jan 1991, 12 970 flamingos) — nature/animals, new. Both AZ (MANDATE DECISION 2026-11-11). Week 7–13 Dec quotas: sport 2/2, space 0 → neither is sport/space. No carousels/quizzes/stories. Spares still unused: Əli Cavan laser (12 Dec backup; 13 Dec = 66th anniversary of the first laser phone call), «Arşın mal alan» (for 14 Dec, Behbudov's birthday).",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (or data if facts[1] is used)"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Tarix / Neft (Bakı, İkinci Dünya müharibəsi)",
+   "subject": "Baku oil in WWII. 1941: Azerbaijan produced 23.6 million t of oil ≈ 76 % of all Soviet output (minenergy.gov.az history page); report.az (May 2020): 23.5 M t in 1941, a record, = 71.4 % of USSR oil; Wikipedia 'Baku during WWII': in 1940 Baku produced 71.4 % of USSR oil and 80 % of aviation gasoline; azer.com (Azerbaijan International 3.2): 1940 22.2 M t ≈ 72 %, first war year 25.4 M t (figures differ by source → say 'təxminən dörddə üçü' and 23,6 milyon ton per the Ministry). During the war the USSR got 75 M t oil + 22 M t gasoline from Baku and 'four of every five aircraft, tanks and cars ran on Baku fuel' (report.az); aviation-gasoline technology by academician Yusif Məmmədəliyev (report.az). Women: by summer 1942 25 000+ women = 33 % of oil workers, 18-hour shifts; 60 % by 1944 (azer.com). Germany: Rosenberg's plan assumed Baku occupied by 25 Sep 1942; Hitler's March 1941 order on Baku oil (Wikipedia); Operation Edelweiss (summer 1942) aimed at Grozny + Baku (Wikipedia). Cake legend: generals gave Hitler a cake shaped as the Caspian with Baku, he took the Baku slice (azer.com — anecdote, 'deyilənə görə'). German troops never reached Baku (Edelweiss stopped in the North Caucasus — common knowledge).",
+   "context_check": "(1) Numbers differ by source (71.4 % / ~72 % / ~76 %; 22.2 / 23.5 / 23.6 / 25.4 M t) → on screen '23,6 milyon ton' (Ministry of Energy) + 'təxminən dörddə üçü' (true for all). (2) '5 təyyarədən 4-ü' = report.az's 'four of every five aircraft…' + Wikipedia 80 % aviation gasoline (1940) → OK as 'Bakı yanacağı ilə'. Do NOT mention tanks in the hook (TikTok weapons caution); 'təyyarə və maşın' only. (3) Cake = anecdote → 'deyilənə görə'. (4) No Hitler image, no swastika; the photo is an oilfield. (5) 'Bakı müharibəni qazandırdı' = opinion → never say it; facts only. (6) Not about any conflict with neighbours → AZ POLITICS RULE OK.",
+   "hook_options": [
+    "HƏR 4 TON NEFTDƏN 3-Ü BAKIDAN: 1941-Cİ İL",
+    "5 TƏYYARƏDƏN 4-Ü BAKI YANACAĞI İLƏ UÇURDU",
+    "23,6 MİLYON TON: MÜHARİBƏ İLLƏRİNDƏ BAKI NEFTİ",
+    "25 000 QADIN, 18 SAATLIQ NÖVBƏ: BAKI BURUQLARI 1942",
+    "HİTLER BAKINI 25 SENTYABR 1942-DƏ ALMAQ İSTƏYİRDİ"
+   ],
+   "reel_hook": "HƏR 4 TON NEFTDƏN 3-Ü BAKIDAN: 1941-Cİ İL",
+   "hook_pick_reason": "Simple ratio a viewer gets in 1 s + place NAME (Bakı) + year; then the 23,6 M t number, the planes, the women, and the Hitler plan + cake legend as the payoff; ending 'he never reached Baku'.",
+   "reel_beats": [
+    "1941-ci ildə Bakı 23,6 milyon ton neft çıxardı. Bu, SSRİ neftinin təxminən dörddə üçü idi.",
+    "Müharibə illərində hər 5 təyyarədən və maşından 4-ü Bakı yanacağı ilə işləyirdi.",
+    "Kişilər cəbhəyə gedəndə buruqlarda qadınlar dayandı: 1942-ci ilin yayında 25 mindən çox qadın, 18 saatlıq növbə.",
+    "Almaniyanın planında Bakı 25 sentyabr 1942-də tutulmalı idi."
+   ],
+   "twist": "Deyilənə görə, Hitlerə Xəzər və Bakı şəklində tort hədiyyə edildi. O, «Bakı» dilimini özü götürdü.",
+   "payoff": "Amma alman ordusu Bakıya heç vaxt çatmadı.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Tarixi sevən dostuna göndər",
+   "caption": "Bakı nefti və İkinci Dünya müharibəsi: hər 4 tondan 3-ü Bakıdan\n\n1941-ci ildə Bakı 23,6 milyon ton neft çıxardı — SSRİ neftinin təxminən dörddə üçü. Müharibə illərində hər 5 təyyarədən və maşından 4-ü Bakı yanacağı ilə işləyirdi. Kişilər cəbhəyə gedəndə buruqlarda qadınlar dayandı: 1942-ci ilin yayında 25 mindən çox qadın 18 saatlıq növbədə işləyirdi. Almaniyanın planında Bakı 25 sentyabr 1942-də tutulmalı idi. Deyilənə görə, Hitlerə Xəzər və Bakı şəklində tort hədiyyə edilib, o da «Bakı» dilimini özü götürüb. Amma alman ordusu Bakıya heç vaxt çatmadı.\n\n📩 Tarixi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Bakı ətrafında neft mədəni, 1940 — Royal Air Force / The National Archives (UK), ictimai mülkiyyət\n\n#bilirdinizmi #bakınefti #ikincidünyamüharibəsi #azərbaycantarixi #bakı",
+   "first_comment": "Sənin ailəndə müharibə illərində neft mədənində işləyən olub? 👇",
+   "youtube_title": "Bakı nefti 1941: hər 4 tondan 3-ü Bakıdan #shorts",
+   "photo": {
+    "path": "fetch/img/2026-12-13_1_kaganovich1940.jpg",
+    "credit": "Bakı ətrafında Kaqanoviç neft mədəni, 1940 — Royal Air Force / The National Archives (UK) AIR 34/717, public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaganovich_Oilfield_1940.jpg",
+    "cy": 0.5,
+    "full": true,
+    "note": "1613×1017 B/W print, viewed at full size: clean (no logo/watermark; one small dark scratch mid-right sky near x≈0.76 — keep it out of the crop or it's harmless). Ground-level view of a dense derrick field + low houses + steam. Crop 9:16 around the central derrick cluster (cx≈0.57) — FULL-SCREEN, slow zoom-in.",
+    "cx": 0.57
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-13_1_mamedaliyev.jpg",
+     "credit": "Yusif Məmmədəliyev — «Kommunist» qəzeti 1946 / Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Yusif_M%C9%99mm%C9%99d%C9%99liyev.jpg",
+     "note": "425×600 portrait (pending fetch, queued 12 Dec 09:2x) — small: blurred-fill rule; optional 2nd photo, not required for the static reel."
+    }
+   ],
+   "sources": [
+    "https://minenergy.gov.az/en/neft/neft-senayesinin-inkisaf-tarixi",
+    "https://report.az/en/amp/domestic-politics/75-years-passed-since-victory-over-fascism",
+    "https://en.wikipedia.org/wiki/Baku_during_World_War_II",
+    "https://www.azer.com/aiweb/categories/magazine/32_folder/32_articles/32_ww22.html"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "data",
+   "cat": "Təbiət / Heyvanlar (Qızılağac, Lənkəran)",
+   "subject": "Qızılağac (Ghizil-Agaj / Gizilagach) State Reserve, Qızılağac Bay, SW Caspian shore, Lənkəran district. Founded 1929 (3 July per en.wikipedia; 3 June per ru.wikipedia — say only '1929'); 884 km² / 88 360 ha — largest reserve in Azerbaijan by area, 3rd oldest (en.wikipedia; ruwiki 88 360 ha); Ramsar site since 21 May 2001 (no. 1076); 248 bird species (en.wikipedia). Wintering waterbirds (KBA factsheet 143, BirdLife data): 1930 ~10 million; late 1950s 5–7 M; end of 1960s ~1.5 M; 1970s 338 000–715 000; 1989 40 000 total; January 1991 628 370 waterbirds incl. 243 250 coots, 12 970 flamingos, 1 750 pelicans; 1996 180 000–362 000. ruwiki: 1938/39 >3.5–4 M river ducks wintered; Jan 1967/68 whole reserve ~1.2 / 1.5 M birds (matches KBA); cause: Caspian level fell, large parts dried out 1929–39, area ~180 000 ha (1936–37) halved by 1951, land ploughed; hunting banned in the reserve 1958. KBA: 'the largest colonies of Ciconiiformes in Europe' (herons etc.). Caspian rose again 1977–1995 (Caspian DATA reel 30 Nov: −29.0 m 1977 → −26.6 m 1995) → 1991 rebound.",
+   "context_check": "(1) '10 milyon' is one source (KBA/BirdLife, 1930) → say 'təxminən 10 milyon' and show 'BirdLife/KBA' on screen; ruwiki confirms millions (3.5–4 M river ducks alone in 1938/39, coots up to 3 M). (2) 1.5 M end-1960s confirmed by 2 sources. (3) 1991 rise: KBA gives the number; the link to the Caspian rise is our inference → say 'Xəzər yenidən qalxanda quşlar da qayıtmağa başladı' only as 'ehtimal' or just show the numbers without cause. (4) No recent count found (latest 1996) → never say 'bu gün 600 min'; say 'son sayımlardan biri'. (5) Flamingos: greater flamingo (AZ Red Book) — 'flaminqo', fine. (6) Don't overlap with the 30 Nov Caspian DATA reel: the chart here is BIRDS, Caspian only as one line of cause.",
+   "hook_options": [
+    "10 MİLYON QUŞ → 40 MİN: QIZILAĞACIN QIŞI",
+    "BİR QIŞDA 10 MİLYON QUŞ: LƏNKƏRANDA QIZILAĞAC",
+    "12 970 FLAMİNQO BİR KÖRFƏZDƏ: QIZILAĞAC, 1991",
+    "AZƏRBAYCANIN ƏN BÖYÜK QORUĞU: 884 KM², 248 QUŞ NÖVÜ",
+    "60 İLDƏ 250 DƏFƏ AZ: QIZILAĞAC QUŞLARI"
+   ],
+   "reel_hook": "10 MİLYON QUŞ → 40 MİN: QIZILAĞACIN QIŞI",
+   "hook_pick_reason": "Shocking drop (10 M → 40 000) + NAME on frame 0; the DATA chart builds itself (1930 → 1989), the cause (Caspian fell, wetlands halved) is the middle, and the 1991 rebound with 12 970 flamingos is the hopeful twist/payoff — saved for the end.",
+   "reel_beats": [
+    "1930-cu ildə Lənkəranın Qızılağac körfəzində qışı təxminən 10 milyon su quşu keçirirdi.",
+    "Sonra Xəzərin suyu çəkildi, bataqlıqlar qurudu. Qoruğun sahəsi 1951-ci ilə qədər yarıya düşdü.",
+    "1960-cı illərin sonunda quşlar 1,5 milyon idi. 1989-cu ildə isə cəmi 40 min."
+   ],
+   "twist": "Amma 1991-ci ilin yanvarında sayanlar 628 min quş gördü — onların 12 970-i flaminqo idi.",
+   "payoff": "Qızılağac bu gün də Azərbaycanın ən böyük qoruğudur: 248 quş növü. Qışda get, öz gözünlə gör.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Bir qışda on milyon quş! 1930-cu ildə Lənkəranın Qızılağac körfəzində qışı təxminən on milyon su quşu keçirirdi. Sonra Xəzərin suyu çəkildi, bataqlıqlar qurudu. 1989-cu ildə quşlar cəmi qırx min idi. Amma 1991-ci ilin yanvarında altı yüz iyirmi səkkiz min quş sayıldı — on iki min doqquz yüz yetmişi flaminqo! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Təbiəti sevən dostuna göndər 🦩",
+   "caption": "Qızılağac: bir qışda 10 milyon quş 🦩\n\n1930-cu ildə Lənkəranın Qızılağac körfəzində qışı təxminən 10 milyon su quşu keçirirdi. Sonra Xəzərin səviyyəsi düşdü, bataqlıqlar quruyub şumlandı, qoruğun sahəsi 1951-ci ilə qədər yarıya endi. 1960-cı illərin sonunda quşlar 1,5 milyon idi, 1989-cu ildə isə cəmi 40 min. Amma 1991-ci ilin yanvarında 628 min su quşu sayıldı — onlardan 12 970-i flaminqo idi. 1929-cu ildə yaradılan Qızılağac bu gün də Azərbaycanın ən böyük qoruğudur: 884 km², 248 quş növü.\n\n📩 Təbiəti sevən dostuna göndər 🦩\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: BirdLife / KBA, Qızılağac qoruğu\nSəs: elevenlabs.io\n\n#bilirdinizmi #qızılağac #lənkəran #flaminqo #azərbaycantəbiəti",
+   "first_comment": "Qışda Qızılağacda flaminqo görmüsən? 🦩👇",
+   "youtube_title": "Qızılağac: bir qışda 10 milyon quş, Lənkəran #shorts",
+   "visual_ideas": [
+    "Frame 0: '10 000 000' giant counter with a flock of bird silhouettes filling the screen, 'QIZILAĞAC' label.",
+    "Line/bar chart builds itself 1930 → 1950s → late 1960s → 1970s → 1989, counter falling 10 M → 40 000; dots/birds vanish as it falls.",
+    "Map of the SW Caspian: blue water retreating from Qızılağac Bay (1929–39), reserve area shape halving (180 000 ha → ~90 000 ha).",
+    "Twist: counter jumps to 628 370 in Jan 1991; pink flamingo icons count up to 12 970.",
+    "Full-bleed flamingo photos (Absheron NP, Şirvan NP — Wikimedia CC BY-SA) + 1999 AZ stamp 'Qızılağac' + old 1950s flamingo photo (PD).",
+    "Progress counter 1930 → 1991 in a corner; source 'BirdLife / KBA' on screen; soft SFX only."
+   ],
+   "photo": {
+    "path": "fetch/img/2026-12-13_2_flamingo_absheron.jpg",
+    "credit": "Flaminqolar, Abşeron Milli Parkı — AlexFirstov / Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flamingos_in_Absheron_National_Park.jpg",
+    "cy": 0.5,
+    "full": true,
+    "note": "1620×1080, viewed: clean, 17 flamingos in a line on blue water + a swan; crop 9:16 in the centre-left group."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-13_2_flamingo_shirvan.jpg",
+     "credit": "Flaminqo, Şirvan Milli Parkı — Naturefriends / Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:(M)_Flamingo,_%C5%9Eirvan_MP.JPG"
+    },
+    {
+     "path": "fetch/img/2026-12-13_2_flamingo_qizilagac_old.jpg",
+     "credit": "Flaminqo Qızılağacda (1956-dan əvvəl) — V. Jeyranov / Wikimedia Commons, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Flamingo_in_Ghizil-Agaj.jpg",
+     "note": "454×417 — small: blurred-fill rule"
+    },
+    {
+     "path": "fetch/img/2026-12-13_2_stamp1999.jpg",
+     "credit": "Azərbaycan poçt markası, 1999 — Qızılağac qoruğu, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Stamp_of_Azerbaijan_-_1999_-_Colnect_289549_-_Flamingo_-_Qizilagdz_Nature_Reserve.jpeg"
+    }
+   ],
+   "sources": [
+    "https://www.keybiodiversityareas.org/site/factsheet/143",
+    "https://en.wikipedia.org/wiki/Ghizil-Agaj_State_Reserve",
+    "https://dic.academic.ru/dic.nsf/ruwiki/1816982"
+   ]
+  }
+ ]
+}

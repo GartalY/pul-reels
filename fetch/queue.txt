@@ -2078,3 +2078,6 @@ search_1212_centenarian.json https://commons.wikimedia.org/w/api.php?action=quer
 2026-12-12_t_gwr_115.jpg https://www.guinnessworldrecords.com/news/2026/8/images/ethel-117-birthday-at-115.jpg
 2026-12-12_t_gwr_aug25.jpg https://www.guinnessworldrecords.com/news/2026/8/images/ethel-117-birthday-in-aug-2025.jpg
 2026-12-12_t_gwr_split.jpg https://www.guinnessworldrecords.com/news/2026/8/images/ethel-117-birthday-split-header.jpg
+2026-12-12_u_lerik_road.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Lerik_road.jpg/1600px-Lerik_road.jpg
+2026-12-12_u_tal_da_lar.jpg https://upload.wikimedia.org/wikipedia/commons/3/32/Tal%C4%B1%C5%9F_da%C4%9Flar%C4%B1%2C_Lerik_rayonu_%C9%99razisi.jpg
+2026-12-12_u_view_from_lerik.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/View_from_Lerik_-_panoramio.jpg/1600px-View_from_Lerik_-_panoramio.jpg

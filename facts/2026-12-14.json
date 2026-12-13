@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -34,19 +34,19 @@
    "hook_pick_reason": "Number + a famous country everyone knows + AZ name + year; the USA/Switzerland comparison grows the surprise, the girls'-school building is the screenshot detail, and 'the election never happened' is the honest twist at the end.",
    "reel_beats": [
     "1919-cu il 21 iyulda Azərbaycan Xalq Cümhuriyyətinin parlamenti seçki qanunu qəbul etdi.",
-    "20 yaşı olan hər kəs səs verə bilərdi — kişi də, qadın da.",
+    "20 yaşı tamam olan hər kəs səs verə bilərdi — kişi də, qadın da.",
     "Bu, ABŞ-dan 1 il, Fransadan 25 il, İsveçrədən 52 il əvvəl idi.",
     "120 yerlik parlament Bakıda, Hacı Zeynalabdin Tağıyevin qızlar məktəbinin binasında toplanırdı.",
-    "Bu bina bu gün Əlyazmalar İnstitutudur.",
+    "Bu binada bu gün Əlyazmalar İnstitutu yerləşir.",
     "Amma bu qanunla seçki keçirməyə vaxt çatmadı: 1920-ci ilin aprelində respublika süqut etdi."
    ],
    "twist": "Parlament qızlar məktəbinin binasında toplanırdı — bu gün orada Əlyazmalar İnstitutu yerləşir.",
    "payoff": "Amma bu qanunla seçki keçirməyə vaxt çatmadı: 1920-ci ilin aprelində respublika süqut etdi.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Tarixi sevən dostuna göndər",
-   "caption": "Azərbaycan qadınları 1919-cu ildə seçki hüququ aldı — Fransadan 25 il əvvəl\n\n1919-cu il 21 iyulda Azərbaycan Xalq Cümhuriyyətinin parlamenti seçki qanunu qəbul etdi: 20 yaşı olan hər vətəndaş — kişi də, qadın da — səs verə bilərdi. ABŞ-da qadınlar bu hüququ 1920-ci ildə, Fransada 1944-cü ildə, İsveçrədə 1971-ci ildə aldı. 120 yerlik parlament Bakıda, Hacı Zeynalabdin Tağıyevin qızlar məktəbinin binasında toplanırdı — bu gün orada Əlyazmalar İnstitutu yerləşir. Amma bu qanunla seçki keçirməyə vaxt çatmadı: 1920-ci ilin aprelində respublika süqut etdi.\n\n📩 Tarixi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Azərbaycan Xalq Cümhuriyyəti parlamentinin iclası, 1918–1920 (ictimai mülkiyyət); Əlyazmalar İnstitutunun binası — En Merker / Wikimedia (CC0)\n\n#bilirdinizmi #AzərbaycanXalqCümhuriyyəti #azərbaycantarixi #qadınlar #bakı",
+   "caption": "Azərbaycan qadınları 1919-cu ildə seçki hüququ aldı — Fransadan 25 il əvvəl\n\n1919-cu il 21 iyulda Azərbaycan Xalq Cümhuriyyətinin parlamenti seçki qanunu qəbul etdi: 20 yaşı tamam olan hər vətəndaş — kişi də, qadın da — səs verə bilərdi. ABŞ-da qadınlar bu hüququ 1920-ci ildə, Fransada 1944-cü ildə, İsveçrədə 1971-ci ildə aldı. 120 yerlik parlament Bakıda, Hacı Zeynalabdin Tağıyevin qızlar məktəbinin binasında toplanırdı — bu gün orada Əlyazmalar İnstitutu yerləşir. Amma bu qanunla seçki keçirməyə vaxt çatmadı: 1920-ci ilin aprelində respublika süqut etdi.\n\n📩 Tarixi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: AXC parlamentinin iclası və deputatları (1918–1920), H. Z. Tağıyev qızlar məktəbinin şagirdləri ilə — ictimai mülkiyyət; Əlyazmalar İnstitutunun binası — En Merker / Wikimedia (CC0)\n\n#bilirdinizmi #AzərbaycanXalqCümhuriyyəti #azərbaycantarixi #qadınlar #bakı",
    "first_comment": "Əlyazmalar İnstitutunun binasının yanından keçmisən? Bu tarixi bilirdin? 👇",
-   "youtube_title": "1919: Azərbaycan qadınları Fransadan 25 il əvvəl seçki hüququ aldı #AzərbaycanXalqCümhuriyyəti #tarix",
+   "youtube_title": "1919: Azərbaycan qadınları Fransadan 25 il əvvəl seçki hüququ aldı #AzərbaycanXalqCümhuriyyəti",
    "photo": {
     "path": "fetch/img/2026-12-14_1_adr_session.jpg",
     "credit": "Session of the Parliament of the Azerbaijan Democratic Republic, 1918–1920 — unknown author, public domain (Wikimedia Commons)",
@@ -182,5 +182,33 @@
     "https://en.wikipedia.org/wiki/Polad_B%C3%BClb%C3%BClo%C4%9Flu"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 AXC qadın seçki hüququ 1919 (static, music, IG REEL)": 466439769
+ },
+ "tiktok": {
+  "13:00 AXC qadın seçki hüququ 1919": 466439797
+ },
+ "youtube": {
+  "13:00 AXC qadın seçki hüququ 1919": 466439812
+ },
+ "media": {
+  "13:00 AXC qadın seçki hüququ 1919": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-14_1300_adr_qadin_secki_1919_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-14_1300_adr_qadin_secki_1919_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 58627,
+ "scheduled_check": "13 Dec 20:52: getScheduledPosts 14 Dec was empty, JSON had no IDs, pending_schedule empty in 10–14 Dec JSONs. IG, TikTok (tiktokData.title), YT (custom thumb accepted) all first try.",
+ "build_1300": {
+  "spec": "out/2026-12-14/1_reel_spec.json",
+  "prep": "out/2026-12-14/prep_photos.py",
+  "duration_s": 28.9,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 58627 (crc32 of out path); ebur128 integrated -30.0 LUFS",
+  "photos": "4 different PD/CC0 images, 7 frames: ADR parliament session (3 crops + whole, blur-fill), ADR deputies 1920, Tağıyev with girls'-school pupils, Institute of Manuscripts building today.",
+  "notes": "2 renders: v2 NBSP in '25 il' etc. (number split across lines). Wording: '20 yaşı tamam olan', 'Bu binada bu gün … yerləşir'. Caption photo credit extended to all 4 photos; YT title shortened to 94 chars (was 101). Hook names Azərbaycan on frame 0, CTA last on screen, safe zone OK, AZ letters OK. No voice."
+ },
+ "language_fix": "13 Dec 20:50: '20 yaşı olan' → '20 yaşı tamam olan' (means 20+); 'Bu bina bu gün Əlyazmalar İnstitutudur' → 'Bu binada bu gün Əlyazmalar İnstitutu yerləşir'."
 }

@@ -1,0 +1,31 @@
+{
+ "hook": "FRANSADAN 25 İL ƏVVƏL: AZƏRBAYCAN QADINLARI SEÇKİ HÜQUQU ALDI (1919)",
+ "beats": [
+  "1919-cu il 21 iyulda Azərbaycan Xalq Cümhuriyyətinin parlamenti seçki qanunu qəbul etdi.",
+  "20 yaşı tamam olan hər kəs səs verə bilərdi — kişi də, qadın da.",
+  "Bu, ABŞ-dan 1 il, Fransadan 25 il, İsveçrədən 52 il əvvəl idi.",
+  "120 yerlik parlament Bakıda, Hacı Zeynalabdin Tağıyevin qızlar məktəbinin binasında toplanırdı.",
+  "Bu binada bu gün Əlyazmalar İnstitutu yerləşir.",
+  "Amma bu qanunla seçki keçirməyə vaxt çatmadı: 1920-ci ilin aprelində respublika süqut etdi."
+ ],
+ "pills": [
+  "21 İYUL 1919",
+  "KİŞİ DƏ, QADIN DA",
+  "ABŞ · FRANSA · İSVEÇRƏ",
+  "TAĞIYEVİN QIZLAR MƏKTƏBİ",
+  "BU GÜN",
+  "SEÇKİ KEÇİRİLMƏDİ"
+ ],
+ "photo_beats": {
+  "0": "out/2026-12-14/p2_members.jpg",
+  "1": "out/2026-12-14/p1_hall.jpg",
+  "2": "out/2026-12-14/p6_left.jpg",
+  "3": "out/2026-12-14/p3_tagiyev.jpg",
+  "4": "out/2026-12-14/p4_bldg.jpg",
+  "5": "out/2026-12-14/p5_whole.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

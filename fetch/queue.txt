@@ -2173,3 +2173,13 @@ search_1213r_g20miami.json https://commons.wikimedia.org/w/api.php?action=query&
 2026-12-13_r2_mia_bay.jpg https://upload.wikimedia.org/wikipedia/commons/b/bf/Miami_skyline_across_Biscayne_Bay_01.jpg
 2026-12-13_r2_mia_ocean.jpg https://upload.wikimedia.org/wikipedia/commons/c/c6/Miami_skyline_from_the_ocean.jpg
 2026-12-13_r2_g20_2015_hall.jpg https://upload.wikimedia.org/wikipedia/commons/9/92/G20_Summit_in_Turkey_%28P-029271-00-35%29.jpg
+wv1213_sky.jpg https://images.unsplash.com/photo-1534841090574-cba2d662b62e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+wv1213_neowise.jpg https://images.unsplash.com/photo-1596308045155-86f512e9e19b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+wv1213_winter.jpg https://images.unsplash.com/photo-1626972759319-f32a691f6d1e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+wv1213_watcher.jpg https://images.unsplash.com/photo-1516571748831-5d81767b788d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+wv1213_tent.jpg https://images.unsplash.com/photo-1646929589933-04399d5547b9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+wv1213_moon.jpg https://images.unsplash.com/photo-1763389568414-1fb002c6e1a7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+wv1213_car.jpg https://images.unsplash.com/photo-1771186936798-ba204c911381?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+search_wv1213_geminids.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Geminids%20meteor
+search_wv1213_phaethon.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=3200%20Phaethon
+search_wv1213_gemini.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Gemini%20constellation%20Castor%20Pollux%20photo

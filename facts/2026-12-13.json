@@ -257,5 +257,38 @@
    }
   ],
   "status": "picked_0910"
+ },
+ "reel_1830": {
+  "topic": "G20 Leaders' Summit, Miami (14–15 Dec 2026): Azerbaijan is not a member but an invited guest; President Ilham Aliyev arrived in Miami 12 Dec; G20 ≈ 85% of world GDP; not the first time — guest at G20 Antalya 2015.",
+  "format": "trend",
+  "picked_at": "14:50–15:00 Baku 13 Dec (2nd trend check, 14:47 voice task). No TOPIC OVERRIDE for 13 Dec; Sunday is not a format day → trend. Re-scan: 'Azərbaycan xəbərlər 13 dekabr 2026' (azertag), 'G20 Miami summit Aliyev December 13 2026' (wiki, report.az, trend.az, en.apa.az: summit 14–15 Dec confirmed), 'world news December 13 2026' — nothing bigger with an AZ angle → morning pick stays. Google Trends AZ / oxu.az not opened directly.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "sources": [
+   "https://report.az/en/foreign-politics/azerbaijan-invited-to-attend-g20-summit-in-miami",
+   "https://en.apa.az/political/the-city-where-world-leaders-will-meet-why-is-miami-hosting-the-g20-summit-reportage-541889",
+   "https://en.axar.az/news/politics/1157769.html",
+   "https://en.wikipedia.org/wiki/2026_G20_Miami_summit",
+   "https://www.trend.az/azerbaijan/4256973.html",
+   "https://anewz.tv/world/world-news/28088/major-deals-signed-in-miami-between-azerbaijan-and-us/news",
+   "https://president.az/en/articles/view/16778",
+   "https://www.cfr.org/backgrounder/what-does-g20-do",
+   "https://www.dfat.gov.au/trade/organisations/g20",
+   "https://report.az/en/foreign-politics/forbes-g20-invitation-reflects-azerbaijan-s-growing-strategic-importance"
+  ],
+  "fact_check": "Summit 14–15 Dec Miami: wiki + report.az (2 Dec) + en.apa.az. Guest, not member: report.az 7 Jul + wiki. Aliyev arrived Miami 12 Dec: axar.az + report.az. ~85% world GDP: CFR + DFAT. Antalya 2015 guest: president.az 15 Nov 2015 + wiki (2015 G20 Antalya summit guests).",
+  "context_check": "Uses morning trend.context_check: 'təxminən 85 faiz' = members' share; 'qonaq' not member; not the first time (Antalya 2015 = the twist); no praise words; Comstock/deal beats dropped to fit 40–50 words; nothing on AZ–Armenia.",
+  "hooks": [
+   "85% DÜNYA İQTİSADİYYATI BİR MASADA — AZƏRBAYCAN DA ORADA: G20 MAYAMİ",
+   "20 ÜZV, BİR NEÇƏ QONAQ: AZƏRBAYCAN G20 SAMMİTİNDƏ",
+   "G20: AZƏRBAYCAN ÜZV DEYİL, AMMA MASADADIR",
+   "2015 ANTALYA → 2026 MAYAMİ: AZƏRBAYCAN YENƏ G20-DƏ",
+   "17 İLDƏN SONRA ABŞ-DA İLK G20 — QONAQLARDAN BİRİ AZƏRBAYCAN"
+  ],
+  "hook": "85% DÜNYA İQTİSADİYYATI BİR MASADA — AZƏRBAYCAN DA ORADA: G20 MAYAMİ",
+  "voice_text": "Dünya iqtisadiyyatının təxminən səksən beş faizi bir masada! Sabah Mayamidə Ge-iyirmi sammiti başlayır. Azərbaycan Ge-iyirmi üzvü deyil. Amma qonaq kimi dəvət olunub. Prezident İlham Əliyev artıq Mayamidədir. Bu, ilk dəfə deyil. İki min on beşinci ildə Antalyadakı sammitə də qonaq çağırılmışdı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 49,
+  "voice_note": "'Ge-iyirmi' = how G20 is read aloud in Azerbaijani (on screen: G20). Numbers written out. Section L self-check done: short sentences, no Turkish/Russian forms, 'dəvət olunub', 'çağırılmışdı' correct.",
+  "voice": "pending"
  }
 }

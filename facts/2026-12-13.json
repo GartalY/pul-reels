@@ -289,6 +289,9 @@
   "voice_text": "Dünya iqtisadiyyatının təxminən səksən beş faizi bir masada! Sabah Mayamidə Ge-iyirmi sammiti başlayır. Azərbaycan Ge-iyirmi üzvü deyil. Amma qonaq kimi dəvət olunub. Prezident İlham Əliyev artıq Mayamidədir. Bu, ilk dəfə deyil. İki min on beşinci ildə Antalyadakı sammitə də qonaq çağırılmışdı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "voice_words": 49,
   "voice_note": "'Ge-iyirmi' = how G20 is read aloud in Azerbaijani (on screen: G20). Numbers written out. Section L self-check done: short sentences, no Turkish/Russian forms, 'dəvət olunub', 'çağırılmışdı' correct.",
-  "voice": "pending"
+  "voice": "none",
+  "arif_mp3": null,
+  "arif_credits": 0,
+  "voice_error": "15:00 Baku 13 Dec: ElevenLabs generation failed — 'This request exceeds your quota of 10000. You have 154 credits remaining, while 340 credits are required.' Free credits used up → no retry, captions only (never Banu). Flow 2CeVcVKffLVyPSAFGeQY."
  }
 }

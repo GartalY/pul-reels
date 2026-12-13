@@ -34,7 +34,7 @@
    "hook_pick_reason": "Number + a famous country everyone knows + AZ name + year; the USA/Switzerland comparison grows the surprise, the girls'-school building is the screenshot detail, and 'the election never happened' is the honest twist at the end.",
    "reel_beats": [
     "1919-cu il 21 iyulda Azərbaycan Xalq Cümhuriyyətinin parlamenti seçki qanunu qəbul etdi.",
-    "20 yaşı olan hər kəs səs verə bilərdi — kişi də, qadın də.",
+    "20 yaşı olan hər kəs səs verə bilərdi — kişi də, qadın da.",
     "Bu, ABŞ-dan 1 il, Fransadan 25 il, İsveçrədən 52 il əvvəl idi.",
     "120 yerlik parlament Bakıda, Hacı Zeynalabdin Tağıyevin qızlar məktəbinin binasında toplanırdı.",
     "Bu bina bu gün Əlyazmalar İnstitutudur.",
@@ -170,7 +170,7 @@
      "path": "fetch/img/2026-12-14_2_polad.jpg",
      "credit": "Polad Bülbüloğlu, 2019 — President.az press service, CC BY 4.0",
      "source": "https://commons.wikimedia.org/wiki/File:Polad_Bülbüloğlu_(cropped,_2019-09-07).jpg",
-     "note": "first fetch got a Wikimedia rate-limit page; re-queued 13 Dec 10:1x — check it exists and is a JPEG before use."
+     "note": "Not downloaded yet (first fetch hit a Wikimedia rate-limit page, re-queue did not land by 10:20). Optional photo for the payoff beat: the 15:23/14:47 build re-queues it or uses a stylised name-build instead."
     }
    ],
    "sources": [

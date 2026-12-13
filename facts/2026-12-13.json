@@ -292,6 +292,35 @@
   "voice": "none",
   "arif_mp3": null,
   "arif_credits": 0,
-  "voice_error": "15:00 Baku 13 Dec: ElevenLabs generation failed — 'This request exceeds your quota of 10000. You have 154 credits remaining, while 340 credits are required.' Free credits used up → no retry, captions only (never Banu). Flow 2CeVcVKffLVyPSAFGeQY."
+  "voice_error": "15:00 Baku 13 Dec: ElevenLabs generation failed — 'This request exceeds your quota of 10000. You have 154 credits remaining, while 340 credits are required.' Free credits used up → no retry, captions only (never Banu). Flow 2CeVcVKffLVyPSAFGeQY.",
+  "status": "scheduled 18:30 IG + TikTok + YouTube (same video, no voice)",
+  "metricool": {
+   "instagram": 466147125,
+   "tiktok": 466147310,
+   "youtube": 466147160
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-13_1830_g20_mayami.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-13_1830_g20_mayami_thumb_yt.jpg",
+  "build": "Motion Reel 60 fps, 9x16, 25.4 s, 13 different full-bleed photos (6 of Aliyev: 2014 Strasbourg, 2015 G20 Antalya front row push-in, 2017, Dec 2025, Davos 2026, Feb 2026), 85% ring hook, G20 table ring, SABAH stamp, ÜZV DEYİL stamp, DƏVƏT envelope, Bakı→Mayami route, 2015→2026 timeline, QONAQ stamp; fixed subtitle bar (11 chunks); soft SFX only (sfx -9 dB, no music), -14.7 LUFS after AAC; CRF 22 = 10.1 MB; 3 critique rounds (reels/2026-12-13_1830/docs/critique.md)",
+  "subtitle_text": [
+   "Dünya iqtisadiyyatının təxminən 85 faizi",
+   "bir masada!",
+   "Sabah Mayamidə G20 sammiti başlayır.",
+   "Azərbaycan G20 üzvü deyil.",
+   "Amma qonaq kimi dəvət olunub.",
+   "Prezident İlham Əliyev artıq Mayamidədir.",
+   "Bu, ilk dəfə deyil.",
+   "2015-ci ildə Antalyadakı sammitə də",
+   "qonaq çağırılmışdı.",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "photos": "Wikimedia Commons: İlham Əliyev — Press Service of the President of Azerbaijan (CC BY 4.0: Dec 2025, Davos 2026, Feb 2026), khamenei.ir (CC BY 4.0, Nov 2017), Claude Truong-Ngoc (CC BY-SA 3.0, 2014); G20 Antalya 2015 family photo P-029271-00-19 + meeting hall P-029271-00-35 — European Commission Audiovisual Service (CC BY 4.0; Aliyev named in the front row in the file description); Miami: Wilfredo Rodríguez (CC0, Biscayne Bay), Daniel Christensen (CC BY-SA 3.0, night skyline), Murray Foubister (CC BY-SA 2.0, aerial night), Matthew T Rader (CC BY-SA 4.0, from the ocean), InvadingInvader (CC BY 4.0, Fontainebleau aerial); Antalya harbour: Unsplash (cached 2026-11-09). Fetched via the fetch-photos GitHub Action (shell network blocks wikimedia today). White House Aug 2025 photos skipped (Armenia context, AZ POLITICS RULE).",
+  "agency_photos": [],
+  "caption": "G20 Mayami sammiti: Azərbaycan qonaq kimi dəvət olunub\n\nDünya iqtisadiyyatının təxminən 85 faizini təmsil edən G20 liderləri 14–15 dekabrda ABŞ-ın Mayami şəhərində toplaşır. Azərbaycan G20 üzvü deyil, amma sammitə qonaq kimi dəvət olunub. Prezident İlham Əliyev dekabrın 12-də Mayamiyə gəlib. Bu, ilk dəfə deyil: 2015-ci ildə Türkiyənin Antalya şəhərində keçirilən G20 sammitinə də Azərbaycan qonaq kimi çağırılmışdı.\n\n📩 ABŞ-da yaşayan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: report.az, apa.az, axar.az, trend.az, president.az, CFR (cfr.org), Wikipedia\nFoto: Wikimedia Commons — İlham Əliyev: Azərbaycan Prezidentinin Mətbuat Xidməti (CC BY 4.0), khamenei.ir (CC BY 4.0), Claude Truong-Ngoc (CC BY-SA 3.0); G20 Antalya 2015: Avropa Komissiyası (CC BY 4.0); Mayami: Wilfredo Rodríguez (CC0), Daniel Christensen (CC BY-SA 3.0), Murray Foubister (CC BY-SA 2.0), Matthew T Rader (CC BY-SA 4.0), InvadingInvader (CC BY 4.0); Antalya: Unsplash\n\n#bilirdinizmi #G20 #Mayami #Azərbaycan #İlhamƏliyev",
+  "first_comment": "G20-nin neçə üzvünü sadalaya bilərsən? 👇",
+  "youtube_title": "G20 Mayami: Azərbaycan qonaq kimi dəvət olunub — 85% bir masada #shorts",
+  "send_line": "📩 ABŞ-da yaşayan dostuna göndər",
+  "scheduled_check": "15:50 Baku getScheduledPosts 13 Dec 15:00–24:00 was empty → 3 new posts (TikTok needed a title on the 2nd try; YT custom thumb accepted)."
  }
 }

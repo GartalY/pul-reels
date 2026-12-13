@@ -2183,3 +2183,8 @@ wv1213_car.jpg https://images.unsplash.com/photo-1771186936798-ba204c911381?ixli
 search_wv1213_geminids.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Geminids%20meteor
 search_wv1213_phaethon.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=3200%20Phaethon
 search_wv1213_gemini.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Gemini%20constellation%20Castor%20Pollux%20photo
+wv1213_fireball.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Geminid_Fireball_%28ann23043v%29.jpg/1920px-The_Geminid_Fireball_%28ann23043v%29.jpg
+wv1213_kitt.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Geminids_Over_Kitt_Peak_National_Observatory_%28iotw2352a%29.jpg/2560px-Geminids_Over_Kitt_Peak_National_Observatory_%28iotw2352a%29.jpg
+wv1213_trona.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Geminids_over_the_Trona_Pinnacles_%2855074101695%29.jpg/2560px-Geminids_over_the_Trona_Pinnacles_%2855074101695%29.jpg
+wv1213_third.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Meteor_showers%2C_Third_Place_%28ann21047l%29.jpg/1920px-Meteor_showers%2C_Third_Place_%28ann21047l%29.jpg
+wv1213_radar.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/PIA22185.tif/lossy-page1-1280px-PIA22185.tif.jpg

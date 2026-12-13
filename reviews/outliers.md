@@ -266,3 +266,33 @@ Note: IG for this slot is bimodal (≈ 1 200–1 900 or ≈ 110–200), so the m
 | Cyber Monday $15 B (static text) | shopping record | 1 Dec 03:00 | IG / YouTube | 18 / 1 | 0.10× / 0.01× | 0 | FLOP (1.8 s avg) |
 | AI chatbot toys banned | policy | 28 Nov 03:00 | YouTube | 29 | 0.34× | – | FLOP |
 → Pattern (≥ 2): Whyverse YouTube outliers this week = **big hard-news headlines with a named country/person** (Spain, Buffett, Estonia, Korea). "Record" finance/shopping titles flopped (Iran, Cyber Monday) → the 29 Nov "first/record" YouTube pattern did not repeat this week (E13 judges 13 Dec). Text-heavy static cards flop on IG (3rd week).
+
+## 2026-12-13 review (pieces 4 Dec – 10 Dec, now ≥ 72 h; medians 16 Nov – 10 Dec, pieces ≥ 72 h)
+YouTube per-video synced only through 9 Dec 18:30 (bilirdinizmi) / 10 Dec 03:00 (Whyverse). † = bilirdinizmi IG/TikTok include the 15 Nov paid promo.
+### bilirdinizmi — 13:00 STATIC — medians IG 148 · TikTok 156 · YouTube 904.5 (n 25 / 25 / 24)
+| Piece | Topic · hook | Posted (Baku) | Platform | Views | × median | Sends / view | Verdict |
+|---|---|---|---|---|---|---|---|
+| Vaqif Mustafazadə, Monako 1978 | AZ person first abroad · "1978, MONAKO: … BİRİNCİ OLDU" | 7 Dec 13:00 | IG † | 1 015 | 6.9× | 8 / 1 015 (0.8 %) + 5 saves | OUTLIER (best 13:00 ever; TikTok 150, YT 1 026 = ordinary) |
+Əkinçi 1875 YouTube 516 = 0.57× (repeat of a 17 Nov topic) — not a flop.
+### bilirdinizmi — 18:30 ANIMATED (no Arif voice since 2 Dec) — medians IG 188 · TikTok 194 · YouTube 1 238.5 (n 25 / 25 / 24)
+| Tramp portret xalçası | AZ gift to Trump, "826 851 ilmə" | 4 Dec 18:30 | IG † | 29 | 0.15× | 0 | FLOP (TikTok 226, YT 1 246 ≈ median) |
+| Sabah – Vilyarreal | football (TikTok swap logged true but not applied) | 8 Dec 18:30 | TikTok † | 47 | 0.24× | 11 / 47 | FLOP (YT 1 377 = 1.1×) |
+| Babək Rzazadə, Global Teacher Prize | AZ teacher in a world prize final (tie-break pick) | 10 Dec 18:30 | TikTok † | 390 | 2.0× | 19 / 390 (4.9 %) | OUTLIER |
+Note: IG for this slot has collapsed to 128–157 on 10 of 11 reels since 3 Dec (all without voice); the median 188 is pulled down by them.
+→ Pattern: not enough data yet (one outlier per platform). Watch: Sindarov (11 Dec, < 72 h) TikTok 593 — a named person winning a world title; with Babək that would be 2 "person wins world title" TikTok hits.
+### Whyverse — 19:00 TREND — medians IG 147 · TikTok 141 · YouTube 191.5 (n 25 / 25 / 24)
+| GUESS Bitcoin −14 % | finance guess | 4 Dec 19:16 | IG / YouTube | 63 / 63 | 0.43× / 0.33× | 0 | FLOP |
+| AI found cracks in encryption | tech | 6 Dec 19:08 | YouTube | 48 | 0.25× | – | FLOP (IG 86) |
+| Chuck Schumer won't run again | US politics data | 7 Dec 20:26 | IG | 63 | 0.43× | 0 | FLOP (YT 334 = 1.7×) |
+| Tesla record $168 B loss | finance "record" | 8 Dec 19:08 | IG / YouTube | 18 / 71 | 0.12× / 0.37× | 0 | FLOP |
+| MH370 search restarts | mystery + "239 people, 12 years" | 9 Dec 19:09 | YouTube | 564 | 2.9× | – | OUTLIER |
+→ Pattern (≥ 2): finance/markets trend Shorts flop on IG and YouTube (Bitcoin, Tesla; before Iran rial, Nvidia earnings, Anthropic IPO).
+### Whyverse — 03:00 — medians IG 150 · TikTok 139 · YouTube 162 (n 24 / 23 / 24)
+| Alexander the Great's tomb found? | archaeology mystery (static) | 4 Dec 03:03 | YouTube | 1 170 | 7.2× | – | OUTLIER |
+| HK lottery 160 000 winners | lottery (static; TikTok removed it) | 5 Dec 03:04 | IG | 18 | 0.12× | 0 | FLOP |
+| World's largest wildlife crossing | record + place (static) | 7 Dec 03:03 | YouTube | 377 | 2.3× | – | OUTLIER |
+| Strongest El Niño ever | record + nature (static) | 8 Dec 03:05 | YouTube / IG | 482 / 53 | 3.0× / 0.35× | 0 | YT OUTLIER, IG FLOP |
+| Navajo Code Talkers | history, "400 Marines, a code never broken" (static) | 9 Dec 03:05 | YouTube / IG | 930 / 29 | 5.7× / 0.19× | 0 | YT OUTLIER, IG FLOP |
+| 40 quadrillion years to crack RSA | tech (cut) | 10 Dec 03:04 | YouTube | 13 | 0.08× | – | first sync only — not counted as a flop yet |
+→ Pattern (≥ 2): **Whyverse 03:00 photo statics with a history / discovery / nature-record story are outliers on YouTube** (Alexander 1 170, Navajo 930, El Niño 482, wildlife 377; before: Estonia 306). The same pieces are flat or flops on IG. Note these 03:00 statics had NO custom YouTube thumbnail (logged "none").
+→ Whyverse IG: 6 flops this week across both slots, sends 0 everywhere — IG is weakening for the brand as a whole, not one topic.

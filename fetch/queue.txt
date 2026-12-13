@@ -2160,3 +2160,10 @@ search_1213r_miami_night.json https://commons.wikimedia.org/w/api.php?action=que
 search_1213r_g20leaders.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=G20%20leaders%20summit%20family%20photo
 search_1213r_miamibeach.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Miami%20Beach%20aerial
 search_1213r_g20miami.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=G20%20Miami%202026
+2026-12-13_r_mia_beach.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Fontainebleau_Miami_Beach_Aerial_2025.jpg/3000px-Fontainebleau_Miami_Beach_Aerial_2025.jpg
+2026-12-13_r_mia_air.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Downtown_Miami_Florida_from_the_air_at_night%2C_January_2014.jpg/3000px-Downtown_Miami_Florida_from_the_air_at_night%2C_January_2014.jpg
+2026-12-13_r_mia_night.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Miami_Night_Skyline_from_across_the_Biscayne_Bay-Downtown-March_2011.JPG/3000px-Miami_Night_Skyline_from_across_the_Biscayne_Bay-Downtown-March_2011.JPG
+2026-12-13_r_mia_bay.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Miami_skyline_across_Biscayne_Bay_01.jpg/3000px-Miami_skyline_across_Biscayne_Bay_01.jpg
+2026-12-13_r_mia_ocean.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Miami_skyline_from_the_ocean.jpg/3000px-Miami_skyline_from_the_ocean.jpg
+2026-12-13_r_g20_2015_group.jpg https://upload.wikimedia.org/wikipedia/commons/a/a9/G20_Summit_in_Turkey_%28P-029271-00-19%29.jpg
+2026-12-13_r_g20_2015_hall.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/G20_Summit_in_Turkey_%28P-029271-00-35%29.jpg/2560px-G20_Summit_in_Turkey_%28P-029271-00-35%29.jpg

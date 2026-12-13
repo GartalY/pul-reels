@@ -2188,3 +2188,5 @@ wv1213_kitt.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Geminid
 wv1213_trona.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Geminids_over_the_Trona_Pinnacles_%2855074101695%29.jpg/2560px-Geminids_over_the_Trona_Pinnacles_%2855074101695%29.jpg
 wv1213_third.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Meteor_showers%2C_Third_Place_%28ann21047l%29.jpg/1920px-Meteor_showers%2C_Third_Place_%28ann21047l%29.jpg
 wv1213_radar.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/PIA22185.tif/lossy-page1-1280px-PIA22185.tif.jpg
+wv1213_kitt2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Geminids_Over_Kitt_Peak_National_Observatory_%28iotw2352a%29.jpg/1920px-Geminids_Over_Kitt_Peak_National_Observatory_%28iotw2352a%29.jpg
+wv1213_trona2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Geminids_over_the_Trona_Pinnacles_%2855074101695%29.jpg/1920px-Geminids_over_the_Trona_Pinnacles_%2855074101695%29.jpg

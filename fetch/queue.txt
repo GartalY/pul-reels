@@ -2134,3 +2134,14 @@ search_s14_bulbul_az.json https://commons.wikimedia.org/w/api.php?action=query&f
 search_s14_adr_parl.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Parliament%20Azerbaijan%20Democratic%20Republic
 search_s14_manuscripts.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Institute%20of%20Manuscripts%20Baku
 search_s14_taghiyev_school.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Taghiyev%20girls%20school%20Baku
+2026-12-14_1_adr_session.jpg https://upload.wikimedia.org/wikipedia/commons/e/eb/Session_of_the_Parliament_of_the_Azerbaijan_Democratic_Republic.jpg
+2026-12-14_1_adr_members1920.jpg https://upload.wikimedia.org/wikipedia/commons/b/bf/Members_of_the_Parliament_of_the_Azerbaijan_Democratic_Republic_%281920%29.jpg
+2026-12-14_1_manuscripts_bldg.jpg https://upload.wikimedia.org/wikipedia/commons/c/c5/Manuscripts_Institute_building.jpg
+2026-12-14_1_tagiyev_girls.jpg https://upload.wikimedia.org/wikipedia/commons/6/62/Tagiyev_with_schoolgirls_of_the_first_muslim_school_for_girls.jpg
+2026-12-14_2_bulbul1917.jpg https://upload.wikimedia.org/wikipedia/commons/0/03/Bulbul_1917.jpg
+2026-12-14_2_bulbul_ganja.jpg https://upload.wikimedia.org/wikipedia/commons/f/fc/B%C3%BClb%C3%BCl_g%C9%99nclik_ill%C9%99rind%C9%99_G%C9%99nc%C9%99d%C9%99.jpg
+2026-12-14_2_bulbul_nizami.jpg https://upload.wikimedia.org/wikipedia/commons/f/f0/Bulbul_as_Nizami.jpg
+2026-12-14_2_bulbul_koroghlu.jpg https://upload.wikimedia.org/wikipedia/commons/f/f9/Bulbul_as_Koroghlu.jpg
+2026-12-14_2_bulbul_composers.jpg https://upload.wikimedia.org/wikipedia/commons/4/47/Bulbul_and_Azerbaijani_composers.jpg
+2026-12-14_2_bulbul10.jpg https://upload.wikimedia.org/wikipedia/commons/4/45/Bulbul_10.jpg
+2026-12-14_2_polad.jpg https://upload.wikimedia.org/wikipedia/commons/9/95/Polad_B%C3%BClb%C3%BClo%C4%9Flu_%28cropped%2C_2019-09-07%29.jpg

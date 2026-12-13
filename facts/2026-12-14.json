@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-14",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-13 09:10 run. Mon 14 Dec. 13:00 static facts[0] = ADR women's suffrage law 21 Jul 1919 (USA 1920, France 1944, Switzerland 1971; parliament in Taghiyev's girls' school = Institute of Manuscripts today; elections never held) — history. 18:30 animated backup facts[1] = Bülbül (Murtuza Məmmədov): nickname from Şuşa, Milan 1927–31, «Koroğlu» written for his voice, Bolshoi 1938, folk-music cabinet 1932, son Polad Bülbüloğlu — music/people. Note: Monday = DATA ANIMATION day in the 3 NEW FORMATS table, but that test ended 2 Dec; the 18:30 trend wins anyway.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (or fact if facts[1] is used)"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Tarix / Cəmiyyət (Azərbaycan Xalq Cümhuriyyəti, 1919)",
+   "subject": "Women's suffrage in the Azerbaijan Democratic Republic (ADR). On 21 July 1919 the ADR parliament passed the election law: every citizen aged 20+, women included, could vote and stand for office (caliber.az; ednews.net). Comparisons (caliber.az): 1 year before the USA (19th Amendment, Aug 1920), 9 before the UK (equal terms 1928; partial 1918), 12 before Spain, 25 before France (1944), 26 before Italy, 29 before Belgium, 52 before Switzerland (1971). Parliament: opened 7 Dec 1918, 120 seats, met in Haji Zeynalabdin Taghiyev's former Muslim girls' school on Nikolayev Street, Baku; ~230 of 270+ bills adopted; last session 27 April 1920 (Parliament of the ADR, Wikipedia/wikiwand). The school: Empress Alexandra Russian-Muslim Girls' School, opened 7 Sep 1901, funded by Taghiyev; today the building houses the Institute of Manuscripts of ANAS (Wikipedia). The Constituent Assembly elections the law was made for were never held — the republic ended in April 1920.",
+   "context_check": "(1) Date: law of 21 July 1919 (2 sources). Many AZ sources say '1918' — that is the declaration of equality; the suffrage LAW is 1919 → use 1919. (2) UK: women over 30 voted from 1918; EQUAL suffrage 1928 → never say 'Britaniyadan 9 il əvvəl' without 'kişilərlə bərabər'; simplest: leave the UK out, use USA 1920 / France 1944 / Switzerland 1971 (all clean). (3) The elections under this law never took place (ADR fell April 1920) → say it honestly as the twist; don't claim women actually voted in ADR elections. (4) 'First in the Muslim world' is a common AZ claim but disputed (Crimean People's Republic 1917) → don't use it on screen; caption at most 'müsəlman Şərqində ilklərdən biri'. (5) No female deputies in the 1918–20 parliament → the woman in the session photo is staff; don't call her a deputy. (6) Not about any conflict; 1920 end told neutrally ('respublika süqut etdi'), no Red Army/war words → AZ POLITICS RULE OK.",
+   "hook_options": [
+    "FRANSADAN 25 İL ƏVVƏL: AZƏRBAYCAN QADINLARI SEÇKİ HÜQUQU ALDI (1919)",
+    "1919: ABŞ-DAN 1, FRANSADAN 25, İSVEÇRƏDƏN 52 İL ƏVVƏL",
+    "21 İYUL 1919: AZƏRBAYCANDA QADINLAR SƏS VERMƏ HÜQUQU ALDI",
+    "120 DEPUTAT, 1 QANUN: 1919-DA QADINLARA SEÇKİ HÜQUQU",
+    "QIZLAR MƏKTƏBİNDƏ TOPLANAN PARLAMENT: 1919"
+   ],
+   "reel_hook": "FRANSADAN 25 İL ƏVVƏL: AZƏRBAYCAN QADINLARI SEÇKİ HÜQUQU ALDI (1919)",
+   "hook_pick_reason": "Number + a famous country everyone knows + AZ name + year; the USA/Switzerland comparison grows the surprise, the girls'-school building is the screenshot detail, and 'the election never happened' is the honest twist at the end.",
+   "reel_beats": [
+    "1919-cu il 21 iyulda Azərbaycan Xalq Cümhuriyyətinin parlamenti seçki qanunu qəbul etdi.",
+    "20 yaşı olan hər kəs səs verə bilərdi — kişi də, qadın də.",
+    "Bu, ABŞ-dan 1 il, Fransadan 25 il, İsveçrədən 52 il əvvəl idi.",
+    "120 yerlik parlament Bakıda, Hacı Zeynalabdin Tağıyevin qızlar məktəbinin binasında toplanırdı.",
+    "Bu bina bu gün Əlyazmalar İnstitutudur.",
+    "Amma bu qanunla seçki keçirməyə vaxt çatmadı: 1920-ci ilin aprelində respublika süqut etdi."
+   ],
+   "twist": "Parlament qızlar məktəbinin binasında toplanırdı — bu gün orada Əlyazmalar İnstitutu yerləşir.",
+   "payoff": "Amma bu qanunla seçki keçirməyə vaxt çatmadı: 1920-ci ilin aprelində respublika süqut etdi.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Tarixi sevən dostuna göndər",
+   "caption": "Azərbaycan qadınları 1919-cu ildə seçki hüququ aldı — Fransadan 25 il əvvəl\n\n1919-cu il 21 iyulda Azərbaycan Xalq Cümhuriyyətinin parlamenti seçki qanunu qəbul etdi: 20 yaşı olan hər vətəndaş — kişi də, qadın da — səs verə bilərdi. ABŞ-da qadınlar bu hüququ 1920-ci ildə, Fransada 1944-cü ildə, İsveçrədə 1971-ci ildə aldı. 120 yerlik parlament Bakıda, Hacı Zeynalabdin Tağıyevin qızlar məktəbinin binasında toplanırdı — bu gün orada Əlyazmalar İnstitutu yerləşir. Amma bu qanunla seçki keçirməyə vaxt çatmadı: 1920-ci ilin aprelində respublika süqut etdi.\n\n📩 Tarixi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Azərbaycan Xalq Cümhuriyyəti parlamentinin iclası, 1918–1920 (ictimai mülkiyyət); Əlyazmalar İnstitutunun binası — En Merker / Wikimedia (CC0)\n\n#bilirdinizmi #AzərbaycanXalqCümhuriyyəti #azərbaycantarixi #qadınlar #bakı",
+   "first_comment": "Əlyazmalar İnstitutunun binasının yanından keçmisən? Bu tarixi bilirdin? 👇",
+   "youtube_title": "1919: Azərbaycan qadınları Fransadan 25 il əvvəl seçki hüququ aldı #AzərbaycanXalqCümhuriyyəti #tarix",
+   "photo": {
+    "path": "fetch/img/2026-12-14_1_adr_session.jpg",
+    "credit": "Session of the Parliament of the Azerbaijan Democratic Republic, 1918–1920 — unknown author, public domain (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Session_of_the_Parliament_of_the_Azerbaijan_Democratic_Republic.jpg",
+    "cx": 0.42,
+    "cy": 0.55,
+    "full": true,
+    "note": "4096×3014 B/W, viewed: clean, no watermark/logo. Packed hall of deputies in papakhas, a woman (staff) in the foreground. Crop 9:16 around the centre-left rows (cx≈0.42), full-bleed, slow zoom-in."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-14_1_manuscripts_bldg.jpg",
+     "credit": "Institute of Manuscripts building, Baku — En Merker, CC0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Manuscripts_Institute_building.jpg",
+     "note": "6000×4000 colour, sunny street view; for the 'bu bina bu gün' beat."
+    },
+    {
+     "path": "fetch/img/2026-12-14_1_adr_members1920.jpg",
+     "credit": "Members of the Parliament of the ADR in front of the building (1920) — unknown author, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Members_of_the_Parliament_of_the_Azerbaijan_Democratic_Republic_(1920).jpg",
+     "note": "1934×1220 B/W, clean."
+    },
+    {
+     "path": "fetch/img/2026-12-14_1_tagiyev_girls.jpg",
+     "credit": "H. Z. Tağıyev with pupils of the girls' school — unknown author, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Tagiyev_with_schoolgirls_of_the_first_muslim_school_for_girls.jpg",
+     "note": "2045×1069 B/W, historical (children = historical/public-domain → allowed)."
+    }
+   ],
+   "sources": [
+    "https://caliber.az/en/post/azerbaijan-marks-103-years-of-women-s-voting-rights",
+    "https://ednews.net/en/news/society/383593-celebrating-100-years-of-voting-rights-for-women-in-azerbaijan",
+    "https://wikiwand.com/en/Parliament_of_the_Azerbaijan_Democratic_Republic",
+    "https://en.wikipedia.org/wiki/Empress_Alexandra_Russian_Muslim_Boarding_School_for_Girls"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Musiqi / İnsanlar (Bülbül, Şuşa)",
+   "subject": "Bülbül = Murtuza Məşədi Rza oğlu Məmmədov, born 22 June 1897 in Xanbağı near Şuşa (en.wikipedia; azernews says Shusha), died 26 Sep 1961, Baku, buried in the First Alley of Honour (Wikipedia; preslib.az). Nickname: Şuşa people called him 'Bülbül' (nightingale) as a child for his voice; it became his stage name (preslib.az; Wikipedia). Stage debut 1916 in the opera «Seyfəlmülk» in Gəncə (azernews). Soloist of the Azerbaijan Opera from 1920; graduated Baku Conservatory 1927 (azernews). 1927: sent for FOUR years to the Milan Conservatory, one of the first Soviet singers sent there (preslib.az); graduated 1931 (azertag; azernews). Üzeyir Hacıbəyli wrote «Koroğlu» for his voice; staged at the Bolshoi, Moscow, 1938 (preslib.az); Bülbül was the first Koroğlu (Wikipedia); opera premiered in Baku 30 Apr 1937 (Koroghlu opera wiki). 1932: on his initiative the Scientific-Research Music Cabinet for folk music opened at the Conservatory (preslib.az; azernews). People's Artist of the USSR 1938; USSR State Prize 1950 (azernews). Son Polad Bülbüloğlu (b. 4 Feb 1945, Baku) — Soviet pop star, 3 Songs of the Year, Minister of Culture 1988–2006, ambassador to Russia 2006–2024 (Wikipedia).",
+   "context_check": "(1) Birthplace: Xanbağı near Şuşa (Wikipedia) vs 'Şuşa' (azernews) → say 'Şuşa yaxınlığında' or just 'Şuşalı'. (2) Debut age: 1916, born June 1897 → 18 or 19 → no age on screen. (3) Koroğlu: premiere 1937 Baku; Moscow Bolshoi 1938 → never 'premyerası Moskvada'. (4) Milan: '4 il' (preslib) + graduated 1931 (azertag) = consistent 1927–1931. (5) Skip the Shusha bust story (it touches the conflict) and the 'Stella di Garibaldi' order (unclear). (6) Polad: name meaning 'Bülbülün oğlu' = obvious from the -oğlu suffix → fine; his ministry/ambassador posts optional, not needed. (7) His real recordings exist on Commons (public domain .ogg) but NO MUSIC ON BILIRDINIZMI → don't use them in the reel.",
+   "hook_options": [
+    "4 İL MİLANDA, 1 OPERA ONUN SƏSİ ÜÇÜN: BÜLBÜL",
+    "ŞUŞALILAR ONA «BÜLBÜL» DEDİ — ƏSL ADI MURTUZA İDİ",
+    "ÜZEYİR BƏY «KOROĞLU»NU ONUN SƏSİ ÜÇÜN YAZDI: BÜLBÜL",
+    "1927: MİLANA GÖNDƏRİLƏN ŞUŞALI TENOR",
+    "ADI BÜLBÜL, OĞLUNUN SOYADI BÜLBÜLOĞLU"
+   ],
+   "reel_hook": "4 İL MİLANDA, 1 OPERA ONUN SƏSİ ÜÇÜN: BÜLBÜL",
+   "hook_pick_reason": "Two numbers + the NAME on frame 0; Milan (the home of opera) and Üzeyir bəy writing «Koroğlu» for his voice are the surprises, the folk-music cabinet gives depth, and the Polad 'Bülbüloğlu = son of Bülbül' reveal is the loop-friendly payoff.",
+   "reel_beats": [
+    "Əsl adı Murtuza Məmmədov idi. 1897-ci ildə Şuşa yaxınlığında doğuldu.",
+    "Uşaq ikən elə gözəl oxuyurdu ki, şuşalılar ona «Bülbül» dedilər. Bu ad sonra səhnə adı oldu.",
+    "1927-ci ildə onu 4 illiyə İtaliyaya, Milan konservatoriyasına oxumağa göndərdilər.",
+    "Üzeyir Hacıbəyli «Koroğlu» operasını onun səsi üçün yazdı. 1938-ci ildə Moskvada, Böyük Teatrda oxudu."
+   ],
+   "twist": "1932-ci ildə o, konservatoriyada xalq mahnılarını not yazısına köçürən elmi kabinet yaratdı.",
+   "payoff": "Oğlu Polad da məşhur müğənni oldu. Onun soyadı Bülbüloğludur — yəni «Bülbülün oğlu».",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Dörd il Milanda, bir opera onun səsi üçün! Əsl adı Murtuza Məmmədov idi. Uşaq ikən elə gözəl oxuyurdu ki, şuşalılar ona Bülbül dedilər. Min doqquz yüz iyirmi yeddidə onu dörd illiyə Milana, oxumağa göndərdilər. Üzeyir Hacıbəyli «Koroğlu»nu onun səsi üçün yazdı. Oğlu Polad da məşhur oldu — soyadı Bülbüloğlu. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Musiqi sevən dostuna göndər",
+   "caption": "Bülbül: 4 il Milanda, «Koroğlu» onun səsi üçün yazıldı\n\nƏsl adı Murtuza Məmmədov idi (1897–1961). Uşaq ikən gözəl oxuduğu üçün şuşalılar ona «Bülbül» dedilər və bu ad onun səhnə adı oldu. 1927-ci ildə 4 illiyə Milan konservatoriyasına oxumağa göndərildi. Üzeyir Hacıbəyli «Koroğlu» operasını onun səsi üçün yazdı; 1938-ci ildə Bülbül bu rolu Moskvada, Böyük Teatrda oxudu. 1932-ci ildə konservatoriyada xalq musiqisini öyrənən elmi kabinet onun təşəbbüsü ilə yaradıldı. Oğlu Polad da məşhur müğənni oldu — soyadı Bülbüloğlu, yəni «Bülbülün oğlu».\n\n📩 Musiqi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: Bülbülün arxiv fotoları (ictimai mülkiyyət, Wikimedia Commons)\n\n#bilirdinizmi #Bülbül #Şuşa #Koroğlu #azərbaycanmusiqisi",
+   "first_comment": "Bülbülün ifasında hansı mahnını bilirsən? 👇",
+   "youtube_title": "Bülbül: 4 il Milanda, «Koroğlu» onun səsi üçün yazıldı #Bülbül #Şuşa",
+   "visual_ideas": [
+    "Frame 0: big '4 İL' + '1 OPERA' counters, name BÜLBÜL; full-bleed young portrait (Bulbul 1917) with slow zoom.",
+    "A small nightingale icon flies across when the nickname is said; label 'Murtuza Məmmədov → Bülbül'.",
+    "Map arc Şuşa → Bakı → Milan with a 1927 → 1931 year counter.",
+    "Opera curtain opens on the Koroğlu costume photo; 'Böyük Teatr, Moskva 1938' label.",
+    "Sheet-music lines drawing themselves for the 1932 folk-music cabinet beat.",
+    "Payoff: split screen father/son, 'BÜLBÜL + OĞLU = BÜLBÜLOĞLU' text build; then loop back to frame 0.",
+    "Progress counter 1/5 → 5/5; no music (NO MUSIC rule) — ticks/whooshes only."
+   ],
+   "photo": {
+    "path": "fetch/img/2026-12-14_2_bulbul1917.jpg",
+    "credit": "Bülbül, 1917 — unknown author, public domain (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bulbul_1917.jpg",
+    "cx": 0.5,
+    "cy": 0.35,
+    "full": true,
+    "note": "1285×1870 B/W full-length studio portrait in chokha, clean. Crop 9:16 tight on the upper body."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-14_2_bulbul_ganja.jpg",
+     "credit": "Bülbül in his youth in Ganja — A. Skorikov, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Bülbül_gənclik_illərində_Gəncədə.jpg",
+     "note": "1409×2048, he is the standing man in the centre."
+    },
+    {
+     "path": "fetch/img/2026-12-14_2_bulbul_koroghlu.jpg",
+     "credit": "Bülbül as Koroğlu — unknown author, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Bulbul_as_Koroghlu.jpg",
+     "note": "549×609 — small: use blurred-fill + sharp on top (FULL-SCREEN rule)."
+    },
+    {
+     "path": "fetch/img/2026-12-14_2_bulbul_nizami.jpg",
+     "credit": "Bülbül as Nizami — unknown author, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Bulbul_as_Nizami.jpg",
+     "note": "1144×1766 stage role."
+    },
+    {
+     "path": "fetch/img/2026-12-14_2_bulbul_composers.jpg",
+     "credit": "Bülbül with Azerbaijani composers — unknown author, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Bulbul_and_Azerbaijani_composers.jpg",
+     "note": "2008×1314 group, he is in the light suit (centre)."
+    },
+    {
+     "path": "fetch/img/2026-12-14_2_bulbul10.jpg",
+     "credit": "Bülbül — public domain (Wikimedia Commons, Pinkfloyd1990)",
+     "source": "https://commons.wikimedia.org/wiki/File:Bulbul_10.jpg",
+     "note": "3267×4331 photo of a sepia print with a dog; crop inside the print border."
+    },
+    {
+     "path": "fetch/img/2026-12-14_2_polad.jpg",
+     "credit": "Polad Bülbüloğlu, 2019 — President.az press service, CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Polad_Bülbüloğlu_(cropped,_2019-09-07).jpg",
+     "note": "first fetch got a Wikimedia rate-limit page; re-queued 13 Dec 10:1x — check it exists and is a JPEG before use."
+    }
+   ],
+   "sources": [
+    "https://www.preslib.az/en/historical/page/WgLdBao",
+    "https://en.wikipedia.org/wiki/Bulbul_(singer)",
+    "https://www.azernews.az/culture/247994.html",
+    "https://azertag.az/en/xeber/Bulbul___founder_of_Azerbaijans_professional_vocal_art-2041862",
+    "https://wikiwand.com/en/Koroghlu_(opera)",
+    "https://en.wikipedia.org/wiki/Polad_B%C3%BClb%C3%BClo%C4%9Flu"
+   ]
+  }
+ ]
+}

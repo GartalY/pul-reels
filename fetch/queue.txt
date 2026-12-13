@@ -2145,3 +2145,4 @@ search_s14_taghiyev_school.json https://commons.wikimedia.org/w/api.php?action=q
 2026-12-14_2_bulbul_composers.jpg https://upload.wikimedia.org/wikipedia/commons/4/47/Bulbul_and_Azerbaijani_composers.jpg
 2026-12-14_2_bulbul10.jpg https://upload.wikimedia.org/wikipedia/commons/4/45/Bulbul_10.jpg
 2026-12-14_2_polad.jpg https://upload.wikimedia.org/wikipedia/commons/9/95/Polad_B%C3%BClb%C3%BClo%C4%9Flu_%28cropped%2C_2019-09-07%29.jpg
+2026-12-14_2_polad.jpg https://upload.wikimedia.org/wikipedia/commons/9/95/Polad_B%C3%BClb%C3%BClo%C4%9Flu_%28cropped%2C_2019-09-07%29.jpg

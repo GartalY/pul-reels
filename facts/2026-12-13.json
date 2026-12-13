@@ -173,5 +173,89 @@
   "photos": "6 different images (8 frames): RAF 1940 Kaganovich oilfield (3 crops + whole, sky scratch inpainted), Yusif Məmmədəliyev 1946 portrait (blur-fill), GKO order 14 Dec 1941 on Baku port (blur-fill), Battle of the Caucasus 1942 map, RU MoD CC BY 4.0 (2 crops). Rejected: Baku VOV-5 + Bundesarchiv Gebirgsjäger (tanks/ammo — TikTok weapons caution).",
   "notes": "2 renders: v2 fixed wording (Məmmədəliyev beat added and simplified; '25 sentyabr' kept together with NBSP, 'alınmalı idi'). Hook names Bakı on frame 0, CTA last on screen, safe zone OK, AZ letters OK. No voice."
  },
- "language_fix": "Beat 'hər 5 təyyarədən və maşından' → 'hər 5 təyyarə və maşından'; women beat split into 2 sentences; German plan beat → 'Almaniyanın planına görə, Bakı 25 sentyabr 1942-ci ildə alınmalı idi.'"
+ "language_fix": "Beat 'hər 5 təyyarədən və maşından' → 'hər 5 təyyarə və maşından'; women beat split into 2 sentences; German plan beat → 'Almaniyanın planına görə, Bakı 25 sentyabr 1942-ci ildə alınmalı idi.'",
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Dünya / İqtisadiyyat — big world event with Azerbaijan inside it (G20, Miami)",
+  "picked_at": "09:15–10:05 Baku 13 Dec (1st trend check)",
+  "rule_note": "Sun 13 Dec. Biggest fresh AZ-angle story: President Ilham Aliyev arrived in Miami on 12 Dec (report.az 19:41, axar.az 19:00) for the G20 Leaders' Summit, 14–15 Dec, Trump National Doral, at Trump's invitation; Azerbaijan is NOT a G20 member but one of the invited guest countries. Top of report.az 'Trending' (4 of 6 items) and news.az. Positive/neutral official news → allowed by AZ POLITICS RULE (facts only, no praise words). Rule 2 tie-break (big named event with AZ inside) fits → tiebreak not needed, it is clearly the biggest. Not football → no TikTok swap, all 3 platforms. Rejected: Serbia industrial-zone explosions (tragedy, 11 dead), Israel government protests (politics abroad, no fact angle), Neftçala M4.8 quake (no damage reported, small), Heydar Aliyev memorial events (commemoration, no fact angle), Trump meeting with AZ/UZ/KZ/Armenia leaders (touches AZ–Armenia relations → keep out of the reel). Category note: politics/economy, not space/sport → no quota issue.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch 13 Dec 09:15: 'Azərbaycan xəbərlər 13 dekabr 2026' (trend.az idman, apa.az world, report.az futbol), 'Azerbaijan news December 12 2026' (trend.az, en.apa.az, news.az), 'world news December 12 2026'; report.az/en home + Trending (fetched 04:06 UTC), news.az home (latest + most viewed), sports search (no fresh AZ medal found), Baku Metro ADB + snow-polo checks. AZ-angle searches for the G20: 'Ilham Aliyev Miami G20', 'İlham Əliyev Mayami G20 sammiti' → report.az (invited, 7 Jul), en.apa.az reportage 12 Dec, trend.az (Comstock/Jerry Jones meeting), anewz.tv (Miami deals), president.az 2015 (Antalya guest). apa.az home page fetch timed out; Google Trends AZ not opened.",
+  "subject": "G20 Leaders' Summit 2026 = 21st G20 summit, 14–15 Dec 2026, Trump National Doral Miami resort, Doral (Miami-Dade County), chaired by the USA (wiki; en.apa.az 12 Dec). First G20 leaders' summit in the US since 2009 (Pittsburgh) and the first in South Florida (en.apa.az). G20 = 19 countries + EU + African Union; members ≈ 85 % of world GDP and 75 % of world trade (CFR backgrounder; DFAT Australia — population share differs: 'two-thirds' vs '80 %' → don't use). Invited guests (wiki list): Azerbaijan, Finland, Ireland, Kazakhstan, Netherlands, Norway, Poland, Qatar, Singapore, Spain, UAE, Uzbekistan (report.az 7 Jul listed 11 without Poland → say 'qonaq ölkələrdən biri', no exact count). South Africa (member) not invited by Trump (wiki) — leave out. Aliyev + Mehriban Aliyeva arrived at Miami International Airport on 12 Dec, working visit 'at the invitation of President Donald Trump' (axar.az; report.az 19:41 'arrives in US for working visit'). 12 Dec in Miami: met Jerry Jones, major shareholder of Comstock Resources (= owner of the Dallas Cowboys NFL team), SOCAR and Comstock signed a Closing Agreement (trend.az 4256973); met ACRA chairman / Apollo partner Jamshid Ehsani — SOCAR–Apollo documents (Alat supply-chain hub, aircraft leasing company, refinery financing) + IonQ, Cisco, Mastercard memoranda (anewz.tv only → 1 source, use at most as 'bir neçə saziş'). Precedent: Azerbaijan was a G20 guest before — Antalya summit, 15–16 Nov 2015, invited by host Türkiye, Aliyev attended (president.az 15 Nov 2015). Follows the 1 Dec Washington charter (trend 2 Dec) — mention not needed.",
+  "context_check": "(1) NOT the first time: Antalya 2015 → never say 'ilk dəfə G20-də'; this IS the twist. (2) Azerbaijan is a GUEST, not a member → say 'qonaq kimi dəvət olunub'. (3) '85 %' = members' share, not the summit's decisions → 'dünya iqtisadiyyatının təxminən 85 faizi bu ölkələrin payına düşür'. (4) Deals: Comstock = 2 sources (trend.az + anewz.tv); the rest only anewz.tv → no amounts, no list on screen. (5) No praise words ('tarixi', 'böyük uğur') — facts only (AZ POLITICS RULE). (6) Leave out AZ–Armenia / peace-process items and South Africa's exclusion. (7) Summit starts TOMORROW (14 Dec) relative to the 18:30 post → 'sabah başlayır'; 15:23 re-check if any summit news changes this. (8) Trump National Doral is owned by Trump (fact) — skip, it invites opinion.",
+  "hook_options": [
+   "85% DÜNYA İQTİSADİYYATI BİR MASADA — AZƏRBAYCAN DA ORADA: G20 MAYAMİ",
+   "20 ÜZV, BİR NEÇƏ QONAQ: AZƏRBAYCAN G20 SAMMİTİNDƏ",
+   "G20: AZƏRBAYCAN ÜZV DEYİL, AMMA MASADADIR",
+   "2015 ANTALYA → 2026 MAYAMİ: AZƏRBAYCAN YENƏ G20-DƏ",
+   "17 İLDƏN SONRA ABŞ-DA İLK G20 — QONAQLARDAN BİRİ AZƏRBAYCAN"
+  ],
+  "reel_hook": "85% DÜNYA İQTİSADİYYATI BİR MASADA — AZƏRBAYCAN DA ORADA: G20 MAYAMİ",
+  "hook_pick_reason": "Number first (85 %) + NAME (G20, Mayami, Azərbaycan) on frame 0; the 'not a member, still at the table' angle carries the middle; Jerry Jones/Dallas Cowboys gives a famous-name beat; the payoff 'not the first time — Antalya 2015' rewards the end. #4 is the countdown/timeline alternative for 15:23.",
+  "reel_beats": [
+   "Sabah ABŞ-ın Mayami şəhərində G20 sammiti başlayır. Dünya iqtisadiyyatının təxminən 85 faizi bu ölkələrin payına düşür.",
+   "Azərbaycan G20 üzvü deyil. Amma qonaq kimi dəvət olunub. Prezident İlham Əliyev dünən Mayamiyə gəlib.",
+   "Qonaqlar arasında Qazaxıstan, Özbəkistan, Qətər və Sinqapur da var.",
+   "Dünən Mayamidə SOCAR amerikalı Comstock şirkəti ilə saziş imzaladı. Şirkətin əsas səhmdarı «Dallas Cowboys» komandasının sahibi Cerri Consdur."
+  ],
+  "twist": "Amma bu, ilk dəfə deyil: 2015-ci ildə Türkiyə Azərbaycanı Antalyadakı G20 sammitinə də qonaq kimi dəvət etmişdi.",
+  "payoff": "ABŞ isə G20 sammitinə 2009-cu ildən bəri ilk dəfə ev sahibliyi edir.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words_note": "~70 words with twist+payoff+CTA → trim to 40–50 words for 25–30 s (VIEWER FEEDBACK 3): drop beat 3 or the payoff first. Numbers written out for Arif: 'səksən beş faiz', 'iki min on beş', 'iki min doqquz'.",
+  "voice_text_draft": "Dünya iqtisadiyyatının səksən beş faizi bir masada! Sabah Mayamidə G20 sammiti başlayır. Azərbaycan G20 üzvü deyil, amma qonaq kimi dəvət olunub. Dünən SOCAR Comstock şirkəti ilə saziş imzaladı — onun əsas səhmdarı «Dallas Cowboys»un sahibi Cerri Consdur. Bu, ilk dəfə deyil: iki min on beşdə Antalyada da Azərbaycan qonaq idi. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "caption": "G20 Mayami: Azərbaycan da masada 🌍\n\nSabah ABŞ-ın Mayami şəhərində G20 sammiti başlayır (14–15 dekabr). G20 ölkələrinin payına dünya iqtisadiyyatının təxminən 85 faizi düşür. Azərbaycan G20 üzvü deyil, amma qonaq ölkələrdən biri kimi dəvət olunub — Prezident İlham Əliyev 12 dekabrda Mayamiyə çatıb. Həmin gün SOCAR amerikalı Comstock şirkəti ilə saziş imzaladı; şirkətin əsas səhmdarı «Dallas Cowboys» komandasının sahibi Cerri Consdur. Bu, ilk dəfə deyil: 2015-ci ildə Azərbaycan Antalyadakı G20 sammitinə də qonaq kimi dəvət olunmuşdu.\n\n📩 Xəbəri izləyən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: <build task fills in>\n\n#G20 #Mayami #Azərbaycan #bilirdinizmi #SOCAR",
+  "first_comment": "Sizcə, G20-yə növbəti dəfə hansı ölkə qonaq çağırılmalıdır? 👇",
+  "youtube_title": "G20 Mayami 2026: Azərbaycan üzv deyil, amma masadadır #G20 #Azərbaycan",
+  "visual_ideas": [
+   "Frame 0: a big round table seen from above, a ring '85%' fills like a pie as the counter runs 0→85; G20 + MAYAMİ label; full-bleed Miami skyline photo behind (Wikimedia/Unsplash).",
+   "20 seats light up one by one with member dots (no flags needed); then one extra chair slides in with an Azerbaijani flag tag 'QONAQ'.",
+   "Arc animation Baku → Miami on a flat world map (no distance number unless verified); official arrival photo from president.az (credit, ≤ 2–3 s).",
+   "Guest chips pop in: Qazaxıstan, Özbəkistan, Qətər, Sinqapur.",
+   "Handshake/contract card 'SOCAR × Comstock' + a football (American) helmet icon and the name Cerri Cons — photo of Jerry Jones from Wikimedia if licensable.",
+   "Twist: calendar flips 2026 → 2015, map pin jumps to Antalya with 'QONAQ' again; payoff: '2009 → 2026' US host counter.",
+   "Progress counter 1/4 → 4/4 in a corner; soft ticks/whooshes only (no music); end card CTA."
+  ],
+  "photo_leads": [
+   "president.az / report.az photos of the Miami arrival 12 Dec (official, credit)",
+   "Commons: 'Trump National Doral' resort",
+   "Commons: 'G20 Antalya 2015' family photo (kremlin.ru CC BY 4.0)",
+   "Commons: 'Jerry Jones' portrait",
+   "Unsplash: 'Miami skyline'"
+  ],
+  "sources": [
+   "https://report.az/en/foreign-politics/azerbaijan-invited-to-attend-g20-summit-in-miami",
+   "https://en.apa.az/political/the-city-where-world-leaders-will-meet-why-is-miami-hosting-the-g20-summit-reportage-541889",
+   "https://en.axar.az/news/politics/1157769.html",
+   "https://en.wikipedia.org/wiki/2026_G20_Miami_summit",
+   "https://www.trend.az/azerbaijan/4256973.html",
+   "https://anewz.tv/world/world-news/28088/major-deals-signed-in-miami-between-azerbaijan-and-us/news",
+   "https://president.az/en/articles/view/16778",
+   "https://www.cfr.org/backgrounder/what-does-g20-do",
+   "https://www.dfat.gov.au/trade/organisations/g20"
+  ],
+  "runner_ups": [
+   {
+    "story": "Misli Premyer Liqası round 15 today — Sabah, Qarabağ and Zirə play (report.az / trend.az 13 Dec)",
+    "source": "https://report.az/futbol-xeberleri/bu-gun-sabah-qarabag-ve-zire-premyer-liqada-novbeti-oyunlarini-kecirecekler",
+    "note": "football → TikTok swap if picked; only if a result is big (record, top-of-table change) before 15:23"
+   },
+   {
+    "story": "G20 summit day-1 news (opens 14 Dec, but pre-summit meetings in Miami today) — any new Aliyev meeting with a famous name or a new AZ deal with 2 sources",
+    "source": "report.az / apa.az / trend.az",
+    "note": "would strengthen today's pick, not replace it; keep AZ–Armenia items out"
+   },
+   {
+    "story": "ADB to finance major modernization of Baku Metro by 2033 (news.az 12 Dec 10:50); ADB $302 M signalling loan approved earlier",
+    "source": "https://www.adb.org/news/adb-approves-302-million-loan-modernize-baku-metro-signaling-and-digital-operations",
+    "note": "weak freshness; Metro already used 6 Nov"
+   }
+  ],
+  "status": "picked_0910"
+ }
 }

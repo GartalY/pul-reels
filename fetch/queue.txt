@@ -2205,3 +2205,6 @@ search_1214_haynesville.json https://commons.wikimedia.org/w/api.php?action=quer
 2026-12-15_2_leyla_stamp.jpg https://upload.wikimedia.org/wikipedia/commons/6/67/M%C9%99mm%C9%99db%C9%99yova_stamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-14_T_baku_oilwells_1903.jpg https://upload.wikimedia.org/wikipedia/commons/7/74/1903_Baku_Oil_Wells.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-12-14_T_haynesville_rig.jpg https://upload.wikimedia.org/wikipedia/commons/a/a8/Natural_Gas_Drilling_Haynesville_Shale_Louisiana_Jan_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-12-14_W_snowmonkey_snow.jpg https://images.unsplash.com/photo-1674482098387-b8a3d91d349a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2400
+2026-12-14_W_snowmonkey_spring.jpg https://images.unsplash.com/photo-1775268782017-54712f5ed9df?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-14_W_snowmonkey_bath.jpg https://images.unsplash.com/photo-1767951443573-aba1048ec6b2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000

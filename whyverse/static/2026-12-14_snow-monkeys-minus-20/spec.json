@@ -1,0 +1,20 @@
+{
+  "hook": "-20°C",
+  "hook_sub": "No monkey on Earth lives farther north than Japan's snow monkeys",
+  "first_pill": "ANIMALS · JAPAN",
+  "beats": [
+    "Thick winter fur lets Japanese macaques survive winters as cold as -20°C.",
+    "In 1963, one young female climbed into a hot spring. Others copied her.",
+    "A 2018 Kyoto University study: the warm baths lower their stress hormones."
+  ],
+  "credit": "Sources: Wisconsin NPRC; Kyoto Univ., Primates (2018) · Photos: J. A. Moy de Vitry, R. Harvey, Ale / Unsplash",
+  "cta": "Send to the friend who'd live in a hot spring",
+  "seed": 1963,
+  "out_dur": 1.9,
+  "preview_at": [0, 1.5, 5.0, 8.6, 12.2, 13.8],
+  "photos": [
+    {"file": "p1.jpg", "from_beat": 0, "cx": 0.5, "cy": 0.5},
+    {"file": "p2.jpg", "from_beat": 1, "cx": 0.5, "cy": 0.5},
+    {"file": "p3.jpg", "from_beat": 2, "cx": 0.5, "cy": 0.5}
+  ]
+}

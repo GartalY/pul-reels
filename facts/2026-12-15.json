@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -42,7 +42,7 @@
    "payoff": "Yəni Azərbaycanın ən hündür nöqtəsi ilə Rusiyanın ən cənub nöqtəsi qonşudur.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Dağları sevən dostuna göndər",
-   "caption": "Bazardüzü — 4 466 metr, Azərbaycanın ən hündür zirvəsi\n\nBazardüzü Qusar rayonunda, Azərbaycan–Rusiya sərhədindədir və Dağıstanın da ən hündür nöqtəsidir. Zirvəyə yürüş adətən Xınalıqdan və ya Lazadan başlayır, ən yaxşı vaxt iyul–sentyabrdır. Adı «bazar düzü» deməkdir — deyilənə görə, orta əsrlərdə yaxındakı dərədə böyük yarmarkalar olurdu. Maraqlısı: zirvədən təxminən 7 km cənub-qərbdə Rusiyanın ən cənub nöqtəsi yerləşir.\n\n📩 Dağları sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Freieck / Wikimedia (CC BY-SA 3.0); Atlasouranospiscium / Wikimedia (CC BY 4.0)\n\n#bilirdinizmi #Bazardüzü #Qusar #Xınalıq #dağlar",
+   "caption": "Bazardüzü — 4 466 metr, Azərbaycanın ən hündür zirvəsi\n\nBazardüzü Qusar rayonunda, Azərbaycan–Rusiya sərhədindədir və Dağıstanın da ən hündür nöqtəsidir. Zirvəyə yürüş adətən Xınalıqdan və ya Lazadan başlayır, ən yaxşı vaxt iyul–sentyabrdır. Adı «bazar düzü» deməkdir — deyilənə görə, orta əsrlərdə yaxındakı dərədə böyük yarmarkalar olurdu. Maraqlısı: zirvədən təxminən 7 km cənub-qərbdə Rusiyanın ən cənub nöqtəsi yerləşir.\n\n📩 Dağları sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Freieck / Wikimedia (CC BY-SA 3.0); Atlasouranospiscium / Wikimedia (CC BY 4.0); Kupr31 / Wikimedia (CC BY-SA 4.0)\n\n#bilirdinizmi #Bazardüzü #Qusar #Xınalıq #dağlar",
    "first_comment": "Bazardüzünə qalxmısan, yoxsa planındadır? 👇",
    "youtube_title": "Bazardüzü: 4 466 metr — Azərbaycanın ən hündür zirvəsi #Bazardüzü",
    "photo": {
@@ -150,5 +150,32 @@
     "https://report.az/en/media/huffpost-leyla-mammadbeyova-was-first-female-pilot-in-caucasus-southern-europe-and-middle-east"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Bazardüzü 4 466 m (static, music, IG REEL)": 468049322
+ },
+ "tiktok": {
+  "13:00 Bazardüzü 4 466 m": 468049722
+ },
+ "youtube": {
+  "13:00 Bazardüzü 4 466 m": 468049764
+ },
+ "media": {
+  "13:00 Bazardüzü 4 466 m": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-15_1300_bazarduzu_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-15_1300_bazarduzu_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 50096,
+ "scheduled_check": "14 Dec 20:50: getScheduledPosts 15 Dec was empty, JSON had no IDs, pending_schedule empty in 10–15 Dec JSONs. IG, TikTok, YT (custom thumb accepted) all first try.",
+ "build_1300": {
+  "spec": "out/2026-12-15/1_reel_spec.json",
+  "prep": "out/2026-12-15/prep_photos.py",
+  "duration_s": 27.4,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 50096 (crc32 of out path); ebur128 integrated -29.9 LUFS",
+  "photos": "3 CC images, 7 frames: summit detail (hook + left ridge), Yarudag-pass view (crop + whole, kuprblog text mark cropped off the bottom 10%), aerial (crop + clouds + whole blur-fill). Summit photo with private climber NOT used.",
+  "notes": "1 render. Hook names Bazardüzü on frame 0, NBSP in 4 466 / 7 km, CTA last on screen, safe zone OK, AZ letters OK. No voice. Caption credit extended with Kupr31 (Yarudag photo used)."
+ }
 }

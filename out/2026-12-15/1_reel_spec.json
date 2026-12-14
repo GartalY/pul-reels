@@ -1,0 +1,31 @@
+{
+ "hook": "4 466 METR: BAZARDÜZÜ — AZƏRBAYCANIN ƏN HÜNDÜR ZİRVƏSİ",
+ "beats": [
+  "Bazardüzü 4 466 metrdir — Azərbaycanın ən hündür zirvəsi.",
+  "Qusar rayonunda, Azərbaycan–Rusiya sərhədindədir. Dağıstanın da ən hündür nöqtəsi odur.",
+  "Yürüş adətən Xınalıqdan və ya Lazadan başlayır. Ən yaxşı vaxt iyul–sentyabrdır.",
+  "Adı «bazar düzü» deməkdir. Deyilənə görə, orta əsrlərdə yaxındakı dərədə böyük yarmarkalar olurdu.",
+  "Zirvədən təxminən 7 km cənub-qərbdə Rusiyanın ən cənub nöqtəsi yerləşir.",
+  "Yəni Azərbaycanın ən hündür nöqtəsi ilə Rusiyanın ən cənub nöqtəsi qonşudur."
+ ],
+ "pills": [
+  "4 466 METR",
+  "QUSAR · SƏRHƏD",
+  "XINALIQ · LAZA",
+  "ADININ MƏNASI",
+  "7 KM",
+  "QONŞU NÖQTƏLƏR"
+ ],
+ "photo_beats": {
+  "0": "out/2026-12-15/p1_yarudag.jpg",
+  "1": "out/2026-12-15/p2_aerial.jpg",
+  "2": "out/2026-12-15/p3_ridge.jpg",
+  "3": "out/2026-12-15/p4_clouds.jpg",
+  "4": "out/2026-12-15/p5_aerial_whole.jpg",
+  "5": "out/2026-12-15/p6_yarudag_whole.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

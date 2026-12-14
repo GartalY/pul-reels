@@ -319,6 +319,10 @@
   "voice_words": 50,
   "voice_chars": 331,
   "voice_note": "'Bi-Pi' = how bp is read aloud (on screen: bp). Numbers written out. Short calm sentences (VIEWER FEEDBACK 24 Nov). Section L self-check: 'saziş imzaladı', 'pay alır', 'qazılıb', 'Luizianadakı', 'Mayamidə' — natural Baku Azerbaijani, no Turkish/Russian forms.",
-  "voice": "pending"
+  "voice": "none",
+  "arif_mp3": null,
+  "arif_credits": 0,
+  "voice_error": "~14:58 Baku 14 Dec: account_get_usage → free tier 9 846 / 10 000 used (154 left; listed reset 13 Dec 08:56 Baku has NOT refilled the quota). One creative_generate_speech call failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 331 credits are required.' Charged 0. Free credits used up → no retry, captions only (never Banu). Flow 21fFwKP7BJTHlUi9PoKW.",
+  "status": "script ready for the 15:23 build — no voice, captions only"
  }
 }

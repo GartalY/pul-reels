@@ -272,6 +272,20 @@
    "https://minenergy.gov.az/en/maariflendirici-melumat/bunu-bilmek-vacibdir",
    "https://www.aapg.org/?p=39386",
    "https://worldoil.com/news/2026/9/1/comstock-strikes-1-65-billion-socar-deal-450-million-haynesville-drilling-jv/"
+  ],
+  "photos": [
+   {
+    "path": "fetch/img/2026-12-14_T_baku_oilwells_1903.jpg",
+    "credit": "The Baku oil wells (1903) — unknown author, public domain (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:1903_Baku_Oil_Wells.jpg",
+    "note": "1500×965 B/W wooden derricks, clean — for the 1846/Bibiheybət twist (it shows Baku derricks c. 1900, not the 1846 well → label 'Bakı neft mədənləri, 1903')."
+   },
+   {
+    "path": "fetch/img/2026-12-14_T_haynesville_rig.jpg",
+    "credit": "Natural gas drilling, Haynesville Shale, Louisiana (2013) — Daniel Foster, CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Natural_Gas_Drilling_Haynesville_Shale_Louisiana_Jan_2013.jpg",
+    "note": "4155×2150 colour, rig on a green field, clean — not a SOCAR/bp rig → label 'Luiziana, Haynesville' only."
+   }
   ]
  }
 }

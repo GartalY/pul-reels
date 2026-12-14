@@ -210,5 +210,68 @@
   "photos": "4 different PD/CC0 images, 7 frames: ADR parliament session (3 crops + whole, blur-fill), ADR deputies 1920, Tağıyev with girls'-school pupils, Institute of Manuscripts building today.",
   "notes": "2 renders: v2 NBSP in '25 il' etc. (number split across lines). Wording: '20 yaşı tamam olan', 'Bu binada bu gün … yerləşir'. Caption photo credit extended to all 4 photos; YT title shortened to 94 chars (was 101). Hook names Azərbaycan on frame 0, CTA last on screen, safe zone OK, AZ letters OK. No voice."
  },
- "language_fix": "13 Dec 20:50: '20 yaşı olan' → '20 yaşı tamam olan' (means 20+); 'Bu bina bu gün Əlyazmalar İnstitutudur' → 'Bu binada bu gün Əlyazmalar İnstitutu yerləşir'."
+ "language_fix": "13 Dec 20:50: '20 yaşı olan' → '20 yaşı tamam olan' (means 20+); 'Bu bina bu gün Əlyazmalar İnstitutudur' → 'Bu binada bu gün Əlyazmalar İnstitutu yerləşir'.",
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "İqtisadiyyat / Enerji — Azerbaijan inside a big US story (SOCAR + bp, Louisiana, G20 Miami sidelines)",
+  "picked_at": "09:12–09:50 Baku 14 Dec (1st trend check)",
+  "rule_note": "Mon 14 Dec. Freshest AZ-angle story: on 13 Dec in Miami (G20 sidelines, after Aliyev met bp CEO Meg O'Neill) SOCAR and bp signed an agreement on the joint development of 8 gas wells in Louisiana, USA + a framework agreement (trend.az 14 Dec 00:29; report.az 01:31 'Trending'; bp/bpx press release 13 Dec 14:17 ET; oilprice.com 13 Dec). Same morning (report.az 08:03, top of Latest) Aliyev said agreements signed with the US this year exceed $20 billion. Positive/neutral official/economic news → AZ POLITICS RULE OK (facts only, no praise words). Not football → no TikTok swap. Category economy/energy (not space/sport) → no quota issue. NOTE: yesterday's 18:30 was G20 Miami (incl. Comstock) — this angle is new (bp, Louisiana wells, 1846 Bibiheybət twist), but if 15:23 finds an equally big NON-Miami AZ story, prefer it for variety (tie-break only). Rejected: Serbia factory explosion (tragedy, 13 Dec, already rejected yesterday), Iran shoots down US drone (conflict), AZ–Uzbekistan Zangezur Corridor memo (touches AZ–Armenia region → keep out), Berlin shooting / Shamkir CO poisoning / Baku road deaths (tragedies, private victims), Italy U-17 World Cup (no AZ angle).",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch 14 Dec 09:12: 'Azərbaycan xəbərlər 14 dekabr 2026' (azertag only, undated), 'Azerbaijan news December 13 2026', 'world news December 13 2026', 'biggest news this weekend December 13 2026' (Euronews 13 Dec evening bulletin: Serbia blast, AfD protests, G20 prep, Italy U-17), 'azərbaycanlı idmançı qızıl medal 13 dekabr' (only 2025 items), 'Qarabağ Premyer Liqa 15-ci tur' (Qarabağ 2-0 Zirə, Sabah–Şəfa draw — routine), 'G20 Miami summit December 14 Aliyev'. Fetched report.az/en home (Breaking + Trending + Latest, 04:07 UTC 14 Dec), oxu.az home (most-read = local tragedies/obituaries, 13 Dec copy), report.az $20 bn article, trend.az 4257170, prnewswire bpx release, oilprice.com. AZ-angle check done (story is AZ by itself). apa.az, Google Trends AZ not opened (fetch permission).",
+  "subject": "13 Dec 2026, Miami (G20 sidelines): SOCAR and bp signed an 'Agreement on the Joint Development of Eight Gas Wells in the State of Louisiana, USA' and a Framework Agreement, after President Ilham Aliyev met bp CEO Meg O'Neill (trend.az 14 Dec 00:29; report.az 14 Dec 01:31). bp's version (prnewswire, 13 Dec 14:17 ET): bpx energy (bp's US onshore unit) and SOCAR Haynesville Energy LLC (SOCAR's US subsidiary) — SOCAR gets a NON-OPERATED interest in a North Louisiana natural-gas development operated by bpx; drilling expected to be completed in 2027; terms and % not disclosed; framework = possible more interests in North Louisiana + ~12 000 acres in East Texas (subject to definitive agreements). bp calls it SOCAR's first investment in bp's US onshore business; SOCAR president Rovshan Najaf: 'Entering the Haynesville basin … marks an important step'. Haynesville = one of the main US dry-gas basins, ~16–17 bcf/d, near Gulf Coast LNG terminals (trend.az). bp–SOCAR partnership 30+ years in the Caspian (oilprice). $20 bn: Aliyev at a meeting with US Chamber of Commerce member companies in Miami — 'contracts worth more than 20 billion US dollars in different areas', signed at the Baku Investment Summit (Sept), his Washington visit (Dec) and in Miami (report.az 14 Dec 08:03). Twist: Bibiheybət, Baku — in January 1846 two wells were drilled under Lt-Col Nikolay Voskoboynikov and industrial oil production began (minenergy.gov.az); AAPG calls the 1846 Bibi-Heybat well (21 m / 69 ft) the world's first successful drilled oil well; the famous Drake well in Pennsylvania was 1859 → 13 years later. 1846 → 2026 = 180 years.",
+  "context_check": "(1) NOT SOCAR's first US asset: SOCAR–Comstock $1.65 bn Haynesville deal (Sept 2026, closing 12 Dec) → never say 'SOCAR ilk dəfə ABŞ-da'; bp only says 'first investment in bp's US onshore business'. (2) Non-operated: bp/bpx drills and operates, SOCAR takes a share → say 'bp-nin ABŞ şirkəti qazacaq, SOCAR pay alır'. (3) '8 wells' is in the AZ sources (trend.az, report.az) but not in bp's release → keep '8' (official AZ wording of the agreement title), no money amount (not disclosed). (4) $20 bn = the year's total of US–AZ contracts per Aliyev, NOT this deal → attribute: 'Prezident bildirdi'. (5) 1846: 'first oil well' wording varies (1844 start / 1846 well / 1848 in some texts; Chinese/other earlier shallow wells) → say '1846-cı ildə Bibiheybətdə neft quyusu qazıldı — Dreyk quyusundan 13 il əvvəl', on screen no 'dünyada ilk' without 'deyilir/sayılır'. (6) No praise words, no Zangezur/Armenia items, nothing about Trump personally. (7) 15:23: re-check G20 day-1 news; if the summit produces a bigger AZ item, update numbers.",
+  "hook_options": [
+   "8 QUYU AMERİKADA: SOCAR LUİZİANADA QAZ ÇIXARACAQ",
+   "20 MİLYARD DOLLAR: AZƏRBAYCAN–ABŞ SAZİŞLƏRİ, İNDİ DƏ LUİZİANA",
+   "1846 BİBİHEYBƏT → 2026 LUİZİANA: BAKI NEFTİ AMERİKADA",
+   "AMERİKADA 8 QAZ QUYUSU — PAYÇILARDAN BİRİ SOCAR",
+   "DREYKDƏN 13 İL ƏVVƏL BAKI — İNDİ SOCAR AMERİKADA"
+  ],
+  "reel_hook": "8 QUYU AMERİKADA: SOCAR LUİZİANADA QAZ ÇIXARACAQ",
+  "hook_pick_reason": "Number first + both names (SOCAR, Luiziana/Amerika) on frame 0, plain news promise; the $20 bn line gives scale in the middle; the 1846 Bibiheybət vs Drake 1859 comparison is the payoff people stay for and share.",
+  "reel_beats": [
+   "13 dekabrda Mayamidə SOCAR və bp saziş imzaladı.",
+   "ABŞ-ın Luiziana ştatında 8 qaz quyusu birgə işlənəcək. Quyuları bp-nin ABŞ şirkəti qazacaq, SOCAR isə pay alır.",
+   "Qazma işləri 2027-ci ildə bitməlidir.",
+   "Prezident İlham Əliyev bildirdi: bu il ABŞ ilə 20 milyard dollardan çox saziş imzalanıb."
+  ],
+  "twist": "Bakıda, Bibiheybətdə neft quyusu hələ 1846-cı ildə qazılıb — Amerikadakı məşhur Dreyk quyusundan 13 il əvvəl.",
+  "payoff": "180 il sonra Bakının neft şirkəti Amerikada qaz quyularına ortaq olur.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Amerikada səkkiz qaz quyusu — biri də Azərbaycanın. On üç dekabrda Mayamidə SOCAR və bp saziş imzaladı. Luizianada səkkiz quyunu bp-nin şirkəti qazacaq, SOCAR pay alır. Prezident bildirdi: bu il ABŞ ilə iyirmi milyard dollardan çox saziş imzalanıb. Maraqlısı: Bibiheybətdə neft quyusu min səkkiz yüz qırx altıda qazılıb — Amerikadakı məşhur quyudan on üç il əvvəl. Bəyən və izlə!",
+  "send_line": "📩 Neftçi dostuna göndər",
+  "caption": "SOCAR Amerikada: Luizianada 8 qaz quyusu üçün bp ilə saziş\n\n13 dekabrda Mayamidə, G20 sammitinin kənarında SOCAR və bp ABŞ-ın Luiziana ştatında 8 qaz quyusunun birgə işlənməsi haqqında saziş imzaladı. Quyuları bp-nin ABŞ şirkəti bpx energy qazacaq, SOCAR isə layihədə pay alır; qazma 2027-ci ildə bitməlidir. Prezident İlham Əliyev bildirdi ki, bu il ABŞ ilə 20 milyard dollardan çox saziş imzalanıb. Maraqlı fakt: Bakıda, Bibiheybətdə neft quyusu 1846-cı ildə qazılıb — Pensilvaniyadakı məşhur Dreyk quyusundan (1859) 13 il əvvəl.\n\n📩 Neftçi dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: trend.az, report.az, bp (bpx energy) press-reliz\n\n#bilirdinizmi #SOCAR #Luiziana #Bibiheybət #neft",
+  "first_comment": "Səncə 180 il əvvəl Bibiheybətdə neft necə çıxarılırdı? 👇",
+  "youtube_title": "SOCAR Amerikada: Luizianada 8 qaz quyusu (bp ilə saziş) #SOCAR",
+  "visual_ideas": [
+   "Frame 0: big '8' made of 8 drilling-rig icons popping onto a map of the USA, Louisiana lights up; title 'SOCAR · LUİZİANA'.",
+   "Signing beat: two logos/name plates 'SOCAR' + 'bp' slide together, pen-stroke line, date stamp '13.12.2026 · MAYAMİ'.",
+   "Counter in the corner: 'QUYU 0/8 → 8/8' filling as rigs appear; drilling bar runs to '2027'.",
+   "Money beat: '$20 000 000 000+' counter rolling up (attributed label 'Prezident: bu il ABŞ ilə sazişlər').",
+   "Twist: map whip-pans from Louisiana across the Atlantic to Baku/Bibiheybət; timeline 1846 (Bakı) ←13 il→ 1859 (Dreyk, Pensilvaniya), 1846 pin pulses.",
+   "Payoff: '1846 → 2026 = 180 il' big number, wooden derricks of old Bibiheybət (Commons archive photo, full-bleed) cross-fading to a modern rig.",
+   "Photos (full-bleed, credited): old Bibiheybət oil field (Commons, public domain), Haynesville/Louisiana gas rig (Commons), Aliyev–bp meeting photo from president.az (official, credit) if usable."
+  ],
+  "runner_ups": [
+   "G20 Miami summit day 1 (14–15 Dec) — check at 15:23 for any new AZ item (declaration, AZ meetings); only if clearly bigger, and avoid a 3rd Miami day unless it is the day's top story.",
+   "Rəşid Behbudov 111th birthday today (born 14 Dec 1915) — anniversary fallback with an AZ face if news is thin.",
+   "Azerbaijani table tennis team won the main prize of the Eurasian League (report.az 13 Dec 16:28) — small; verify details if used."
+  ],
+  "sources": [
+   "https://www.trend.az/azerbaijan/4257170.html",
+   "https://report.az/en/energy/socar-bp-sign-agreement-to-jointly-develop-eight-gas-wells-in-louisiana",
+   "https://www.prnewswire.com/news-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development-302966135.html",
+   "https://oilprice.com/Company-News/BP-Strikes-US-Shale-Gas-Deal-With-Azerbaijans-SOCAR.html",
+   "https://report.az/en/foreign-politics/azerbaijan-us-sign-agreements-worth-over-20-billion",
+   "https://minenergy.gov.az/en/maariflendirici-melumat/bunu-bilmek-vacibdir",
+   "https://www.aapg.org/?p=39386",
+   "https://worldoil.com/news/2026/9/1/comstock-strikes-1-65-billion-socar-deal-450-million-haynesville-drilling-jv/"
+  ]
+ }
 }

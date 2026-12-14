@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-15",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-14 09:10 run. Tue 15 Dec. 13:00 static facts[0] = Bazardüzü 4 466 m — highest peak of Azerbaijan (and Dagestan), Qusar, on the AZ–RU border; Russia's southernmost point ~7 km SW of the summit (twist) — geography/places, new. 18:30 animated backup facts[1] = Leyla Məmmədbəyova (1909–1989) — first flight 1931 at the Baku air club as a mother of two small children, 2nd woman parachutist in the USSR, first woman pilot of Azerbaijan/the Caucasus, instructor, last flight 1949 — people/aviation history, new. Different categories, both AZ (MANDATE DECISION 2026-11-11). Spare still unused: Bülbül (facts/2026-12-14.json facts[1]) if today's trend reel is used.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (or fact if facts[1] is used)"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Coğrafiya / Yerlər (Bazardüzü, Qusar)",
+   "subject": "Mount Bazardüzü: 4 466 m (14 652 ft), highest peak of Azerbaijan AND of Dagestan (Russia), Greater Caucasus, Qusar district, on the Azerbaijan–Russia border (en.wikipedia; summitpost). The southernmost point of Russia (Dagestan) lies about 7 km south-west of the summit (en.wikipedia; summitpost). Prominence ~2 454 m. Normal routes start from the Yatağdərə floodplain (~2 800 m), reached from Xınalıq or Laza (Qusar) — or Laza/Qəmərvan (Qəbələ) (wiki; summitpost: Laza or Xınalıq by 4x4). Best season July–September (summitpost; wiki: summer). Southern side in Şahdağ National Park (summitpost). Name: literally 'bazar düzü' (market plain); wiki says it is linked to medieval multinational fairs in the Şahnabad valley to the east — 'citation needed' → only as 'deyilənə görə'. First ascent: 1847 (summitpost, Aleksandrov) vs 1849 (wiki infobox) vs 1890 (wiki text) → leave out.",
+   "context_check": "(1) Height 4 466 m in both sources. (2) 'Ən cənub nöqtə 7 km' — both sources say ~7 km SW of the summit → 'təxminən 7 km'. (3) Etymology/fairs unsourced → 'deyilənə görə'. (4) First-ascent year conflicts → not used. (5) Border with Russia is neutral geography, no politics. (6) Climbing needs a guide/permits (summitpost) → don't suggest 'anyone can walk up'.",
+   "hook_options": [
+    "4 466 METR: BAZARDÜZÜ — AZƏRBAYCANIN ƏN HÜNDÜR ZİRVƏSİ",
+    "BAZARDÜZÜDƏN 7 KM: RUSİYANIN ƏN CƏNUB NÖQTƏSİ",
+    "4 466 M: İKİ ÖLKƏNİN ƏN HÜNDÜR NÖQTƏSİ — BAZARDÜZÜ",
+    "AZƏRBAYCANIN ZİRVƏSİ, RUSİYANIN SONU: BAZARDÜZÜ",
+    "ADI «BAZAR DÜZÜ», HÜNDÜRLÜYÜ 4 466 METR"
+   ],
+   "reel_hook": "4 466 METR: BAZARDÜZÜ — AZƏRBAYCANIN ƏN HÜNDÜR ZİRVƏSİ",
+   "hook_pick_reason": "Number + NAME + superlative on frame 0, a place everyone in AZ knows by name but few know details of; 'Dağıstanın da ən hündür nöqtəsi' and the Russia-southernmost-point twist are the screenshot details.",
+   "reel_beats": [
+    "Bazardüzü 4 466 metrdir — Azərbaycanın ən hündür zirvəsi.",
+    "Qusar rayonunda, Azərbaycan–Rusiya sərhədindədir. Dağıstanın da ən hündür nöqtəsi odur.",
+    "Yürüş adətən Xınalıqdan və ya Lazadan başlayır. Ən yaxşı vaxt iyul–sentyabrdır.",
+    "Adı «bazar düzü» deməkdir. Deyilənə görə, orta əsrlərdə yaxındakı dərədə böyük yarmarkalar olurdu."
+   ],
+   "twist": "Zirvədən təxminən 7 km cənub-qərbdə Rusiyanın ən cənub nöqtəsi yerləşir.",
+   "payoff": "Yəni Azərbaycanın ən hündür nöqtəsi ilə Rusiyanın ən cənub nöqtəsi qonşudur.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Dağları sevən dostuna göndər",
+   "caption": "Bazardüzü — 4 466 metr, Azərbaycanın ən hündür zirvəsi\n\nBazardüzü Qusar rayonunda, Azərbaycan–Rusiya sərhədindədir və Dağıstanın da ən hündür nöqtəsidir. Zirvəyə yürüş adətən Xınalıqdan və ya Lazadan başlayır, ən yaxşı vaxt iyul–sentyabrdır. Adı «bazar düzü» deməkdir — deyilənə görə, orta əsrlərdə yaxındakı dərədə böyük yarmarkalar olurdu. Maraqlısı: zirvədən təxminən 7 km cənub-qərbdə Rusiyanın ən cənub nöqtəsi yerləşir.\n\n📩 Dağları sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Freieck / Wikimedia (CC BY-SA 3.0); Atlasouranospiscium / Wikimedia (CC BY 4.0)\n\n#bilirdinizmi #Bazardüzü #Qusar #Xınalıq #dağlar",
+   "first_comment": "Bazardüzünə qalxmısan, yoxsa planındadır? 👇",
+   "youtube_title": "Bazardüzü: 4 466 metr — Azərbaycanın ən hündür zirvəsi #Bazardüzü",
+   "photo": {
+    "path": "fetch/img/2026-12-15_1_bazarduzu_detail.jpg",
+    "credit": "Bazardüzü — Freieck, CC BY-SA 3.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bazarduzu_detail.JPG",
+    "cx": 0.55,
+    "cy": 0.4,
+    "full": true,
+    "note": "4272×2848 colour, snowy summit ridge on blue sky, viewed: clean, no watermark/people. Crop 9:16 around the main peak (centre-right), full-bleed, slow zoom-in."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-15_1_bazarduzu_aerial.jpg",
+     "credit": "Aerial view of Mount Bazardüzü — Atlasouranospiscium, CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Vue_aérienne_du_mont_Bazardüzü.jpg",
+     "note": "5184×3456, clean, bluish aerial with clouds."
+    },
+    {
+     "path": "fetch/img/2026-12-15_1_bazarduzu_yarudag.jpg",
+     "credit": "Bazardüzü from Yarudag pass — Kupr31, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Bazardüzü_mountain_(view_from_Yarudag_pass).jpg",
+     "note": "5472×3648 — has a small 'kuprblog' text mark bottom-left → only if cropped away, else skip."
+    },
+    {
+     "path": "fetch/img/2026-12-15_1_bazarduzu_summit.jpg",
+     "note": "DON'T USE: a private climber with a flag on the summit."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Bazard%C3%BCz%C3%BC",
+    "https://summitpost.org/bazard-z/973069",
+    "https://en.wikipedia.org/wiki/List_of_the_highest_major_summits_of_Azerbaijan"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "İnsanlar / Aviasiya tarixi (Leyla Məmmədbəyova)",
+   "subject": "Leyla Məmmədbəyova, born 17 Sep 1909 Baku, died 4 Jul 1989 Baku (en.wikipedia; azertag 1909–1989). First flight 1931 at the Baku air club / Baku aviation school (wiki; azertag). She was a housewife and mother of two small children when she started (azertag; azernews). Further training in Moscow (Central Flight School of Osoaviakhim / Tushino) (azertag; azernews). Second woman parachutist of the USSR after Nina Kamneva — jump at Tushino, 17 March 1933 (wiki) or 1934 (azertag) → no year. Called the first woman pilot of Azerbaijan, the Caucasus, Southern Europe and the Middle East (wiki; azertag; azernews; HuffPost via report.az). Squadron leader 1941 (azertag). Instructor at the Baku air club: trained hundreds of pilots and ~4 000 paratroopers (wiki; azertag says thousands of pilots). Last flight 1949, retired 1961 (wiki; azertag; azernews). Six children in total (wiki only). Portrait public domain on Commons; Azerbaijan 2009 stamp shows her.",
+   "context_check": "(1) Parachute jump year 1933 vs 1934 → say only 'ikinci qadın', no year. (2) 'First Muslim woman pilot' / 'first in the East' claims vary → use 'Azərbaycanın və Qafqazın ilk qadın pilotu sayılır' (3 sources). (3) Six children = 1 source → not on screen; 'iki kiçik uşaq anası' at start = 2 sources. (4) Trained: 'yüzlərlə pilot və minlərlə paraşütçü' (safe union of wiki/azertag). (5) Leave out the sons' war service (conflict topic). (6) Age at first flight 21–22 → no age on screen.",
+   "hook_options": [
+    "1931: 2 UŞAQ ANASI TƏYYARƏYƏ OTURDU — LEYLA MƏMMƏDBƏYOVA",
+    "SSRİ-DƏ PARAŞÜTLƏ TULLANAN 2-Cİ QADIN BAKILI İDİ",
+    "18 İL GÖYDƏ: QAFQAZIN İLK QADIN PİLOTU — LEYLA MƏMMƏDBƏYOVA",
+    "2 UŞAQ, 1 TƏYYARƏ, 1931: LEYLA MƏMMƏDBƏYOVA",
+    "QAFQAZIN İLK QADIN PİLOTU BAKIDA DOĞULUB"
+   ],
+   "reel_hook": "1931: 2 UŞAQ ANASI TƏYYARƏYƏ OTURDU — LEYLA MƏMMƏDBƏYOVA",
+   "hook_pick_reason": "Year + number + an emotional surprise (a young mother in a cockpit in 1931) + the NAME on frame 0; the USSR-parachute 'second woman' line and '18 il göydə' carry the middle, 'yüzlərlə pilot, minlərlə paraşütçü' is the payoff.",
+   "reel_beats": [
+    "Leyla Məmmədbəyova 1909-cu ildə Bakıda doğuldu.",
+    "1931-ci ildə, iki kiçik uşaq anası ikən, Bakı aeroklubunda uçmağı öyrəndi.",
+    "Sonra Moskvada oxudu və Sovet İttifaqında paraşütlə tullanan ikinci qadın oldu.",
+    "Onu Azərbaycanın və bütün Qafqazın ilk qadın pilotu sayırlar."
+   ],
+   "twist": "Sonra müəllim oldu: yüzlərlə pilot və minlərlə paraşütçü hazırladı.",
+   "payoff": "Son uçuşunu 1949-cu ildə etdi — düz 18 il göydə.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Min doqquz yüz otuz birdə iki uşaq anası təyyarəyə oturdu. Adı Leyla Məmmədbəyova idi. Bakı aeroklubunda uçmağı öyrəndi, sonra Sovet İttifaqında paraşütlə tullanan ikinci qadın oldu. Onu Qafqazın ilk qadın pilotu sayırlar. Yüzlərlə pilot, minlərlə paraşütçü hazırladı. Son uçuşu min doqquz yüz qırx doqquzda oldu — on səkkiz il göydə! Bəyən və izlə!",
+   "send_line": "📩 Güclü bir qadına göndər",
+   "caption": "Leyla Məmmədbəyova: 1931-ci ildə 2 uşaq anası təyyarəyə oturdu\n\nLeyla Məmmədbəyova (1909–1989) Bakıda doğuldu. 1931-ci ildə, iki kiçik uşaq anası ikən, Bakı aeroklubunda uçmağı öyrəndi. Sonra Moskvada oxudu və Sovet İttifaqında paraşütlə tullanan ikinci qadın oldu. Onu Azərbaycanın və bütün Qafqazın ilk qadın pilotu sayırlar. Müəllim kimi yüzlərlə pilot və minlərlə paraşütçü hazırladı. Son uçuşunu 1949-cu ildə etdi.\n\n📩 Güclü bir qadına göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Leyla Məmmədbəyova — ictimai mülkiyyət (Wikimedia Commons); Azərpoçt markası, 2009\n\n#bilirdinizmi #LeylaMəmmədbəyova #pilot #azərbaycantarixi #bakı",
+   "first_comment": "Bu hekayəni bilirdin? Hansı azərbaycanlı qadın haqqında video istəyirsən? 👇",
+   "youtube_title": "Leyla Məmmədbəyova: Qafqazın ilk qadın pilotu (1931) #LeylaMəmmədbəyova",
+   "visual_ideas": [
+    "Frame 0: full-bleed portrait (uniform, wing badges) with slow zoom; big '1931' + '2 UŞAQ' counters, name label.",
+    "Biplane silhouette (U-2/Po-2 outline) loops across the frame; year counter 1931 → 1949 in a corner ('GÖYDƏ: 0 → 18 İL').",
+    "Map arc Bakı → Moskva; parachute icon opens, big '2-Cİ QADIN' stamp.",
+    "1930s newspaper clipping (Commons, Lejla Məhəmmədbəjova in Moscow) full-bleed with Ken-Burns pan on her face.",
+    "Payoff: rows of small pilot/parachute icons multiplying ('YÜZLƏRLƏ PİLOT, MİNLƏRLƏ PARAŞÜTÇÜ'), then the 2009 Azerbaijan stamp."
+   ],
+   "photo": {
+    "path": "fetch/img/2026-12-15_2_leyla.jpg",
+    "credit": "Leyla Məmmədbəyova — unknown author, public domain (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Leyla_Mammadbeyova.jpg",
+    "cx": 0.4,
+    "cy": 0.35,
+    "full": true,
+    "note": "1500×2252 B/W studio portrait in uniform with aviation collar badges, viewed: clean, no watermark. Portrait → fills 9:16 directly."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-15_2_leyla_trio.jpg",
+     "credit": "Leyla Məmmədbəyova, Sona Nuriyeva and Züleyxa Seyidməmmədova in Moscow (1930s newspaper) — public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Leyla_Mammadbeyova,_Sona_Nuriyeva_and_Zuleykha_Seyidmammadova.jpg",
+     "note": "720×555 halftone clipping → blurred-fill background rule (FULL-SCREEN PHOTOS) or crop on her face."
+    },
+    {
+     "path": "fetch/img/2026-12-15_2_leyla_stamp.jpg",
+     "credit": "Azerbaijan stamp 2009 — Azərpoçt, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Məmmədbəyova_stamp.jpg",
+     "note": "533×421 small → blurred-fill + sharp on top."
+    }
+   ],
+   "photo_count_note": "Only 3 photos of her found on Commons (portrait, clipping, stamp) → fill with Baku/aviation graphics, not the same face again (MANY PHOTOS rule).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leyla_Mammadbeyova",
+    "https://special.azertag.az/en/xeber/2056319",
+    "https://www.azernews.az/culture/236565.html",
+    "https://report.az/en/media/huffpost-leyla-mammadbeyova-was-first-female-pilot-in-caucasus-southern-europe-and-middle-east"
+   ]
+  }
+ ]
+}

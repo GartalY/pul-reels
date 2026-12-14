@@ -287,5 +287,38 @@
     "note": "4155×2150 colour, rig on a green field, clean — not a SOCAR/bp rig → label 'Luiziana, Haynesville' only."
    }
   ]
+ },
+ "reel_1830": {
+  "topic": "SOCAR + bp agreement (Miami, 13 Dec 2026, G20 sidelines): joint development of 8 gas wells in Louisiana, USA — bpx energy operates/drills, SOCAR takes a non-operated share; drilling to finish 2027. Twist: Bibiheybət oil well 1846, 13 years before the Drake well (1859).",
+  "format": "trend",
+  "picked_at": "14:50–15:00 Baku 14 Dec (2nd trend check, 14:47 voice task). No TOPIC OVERRIDE for 14 Dec; Monday DATA ANIMATION test ended 2 Dec → trend. Re-scan: 'Azerbaijan news December 14 2026', 'G20 Miami summit Aliyev December 14', report.az Latest (13:47–14:35: agriculture budget/subsidies, Baku Initiative Group, EU sanctions) — nothing bigger with an AZ angle → morning pick stays.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "sources": [
+   "https://www.trend.az/azerbaijan/4257170.html",
+   "https://report.az/en/energy/socar-bp-sign-agreement-to-jointly-develop-eight-gas-wells-in-louisiana",
+   "https://www.prnewswire.com/news-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development-302966135.html",
+   "https://oilprice.com/Company-News/BP-Strikes-US-Shale-Gas-Deal-With-Azerbaijans-SOCAR.html",
+   "https://report.az/en/foreign-politics/azerbaijan-us-sign-agreements-worth-over-20-billion",
+   "https://minenergy.gov.az/en/maariflendirici-melumat/bunu-bilmek-vacibdir",
+   "https://www.aapg.org/?p=39386",
+   "https://worldoil.com/news/2026/9/1/comstock-strikes-1-65-billion-socar-deal-450-million-haynesville-drilling-jv/"
+  ],
+  "fact_check": "8 wells + Miami 13 Dec: trend.az 4257170 + report.az; bpx operates, SOCAR non-operated, drilling done 2027: bp/bpx press release (prnewswire) + oilprice.com. 1846 Bibiheybət: minenergy.gov.az + AAPG; Drake 1859 → 13 years.",
+  "context_check": "Uses morning trend.context_check: not SOCAR's first US asset (Comstock, Sept 2026) → no 'ilk dəfə'; non-operated → 'Bi-Pi qazacaq, SOCAR pay alır'; no deal amount (undisclosed); $20 bn line dropped (it is the year total, not this deal, and kept the script short); 1846 said as 'qazılıb … Dreyk quyusundan 13 il əvvəl', no 'dünyada ilk'; no praise words; nothing on Armenia/Zangezur.",
+  "hooks": [
+   "Amerikada səkkiz qaz quyusu — onlarda Azərbaycanın da payı var!",
+   "Yüz səksən il sonra Bakının neft şirkəti Amerikada!",
+   "Dreyk quyusundan on üç il əvvəl — Bakı! İndi isə SOCAR Amerikada.",
+   "Səkkiz quyu, bir saziş: SOCAR Luizianada!",
+   "Amerikanın qaz quyularında ən gözlənilməz ortaq — Azərbaycan!"
+  ],
+  "hook": "8 QAZ QUYUSU AMERİKADA — AZƏRBAYCANIN DA PAYI VAR: SOCAR + bp, LUİZİANA",
+  "hook_pick_reason": "Number first + 'America' + surprise that Azerbaijan owns a share; SOCAR named in the 2nd sentence; the 1846 vs Drake comparison is the payoff.",
+  "voice_text": "Amerikada səkkiz qaz quyusu — onlarda Azərbaycanın da payı var! SOCAR və Bi-Pi Mayamidə saziş imzaladı. Luizianadakı quyuları Bi-Pi qazacaq, SOCAR isə pay alır. Ən maraqlısı: Bibiheybətdə neft quyusu min səkkiz yüz qırx altıncı ildə qazılıb. Amerikadakı Dreyk quyusundan on üç il əvvəl! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 50,
+  "voice_chars": 331,
+  "voice_note": "'Bi-Pi' = how bp is read aloud (on screen: bp). Numbers written out. Short calm sentences (VIEWER FEEDBACK 24 Nov). Section L self-check: 'saziş imzaladı', 'pay alır', 'qazılıb', 'Luizianadakı', 'Mayamidə' — natural Baku Azerbaijani, no Turkish/Russian forms.",
+  "voice": "pending"
  }
 }

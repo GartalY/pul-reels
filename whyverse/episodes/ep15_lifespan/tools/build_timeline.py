@@ -43,6 +43,10 @@ def words_with_times(text, a, sr, t0):
     for wi, g0, g1 in anchors:
         segs.append((prev_w, wi, prev_t, g0)); prev_w, prev_t = wi, g1
     segs.append((prev_w, len(words), prev_t, s1 + 1))
+    # sanity: if the gap→punctuation anchors give a phrase far too fast/slow for its letters, drop the anchors (ep15 fix)
+    def rate(w0, w1, a0, a1): return (a1 - a0) / max(1, sum(len(re.sub(r'[^A-Za-z0-9]', '', w)) + 2 for w in words[w0:w1]))
+    rs = [rate(*sg) for sg in segs]; med = sorted(rs)[len(rs) // 2]
+    if not all(0.45 * med <= r <= 2.2 * med for r in rs): segs = [(0, len(words), s0, s1 + 1)]
     out = []
     for w0, w1, a0, a1 in segs:
         ws = words[w0:w1]

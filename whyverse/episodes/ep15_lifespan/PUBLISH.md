@@ -1,6 +1,6 @@
 # Ep15 — publishing kit
 
-## YouTube (long video) — Tue 15 Dec 2026, 19:00 Europe/London (23:00 Baku, 14:00 New York)
+## YouTube (long video) — Tue 15 Dec 2026, 19:00 Europe/London (23:00 Baku, 14:00 New York) — Metricool 468479343
 (The run started Mon 14 Dec 20:23 London = Tue 15 Dec 00:23 Baku; VM clock = UTC, checked against the pypi.org HTTP Date header. Baku "today" = Tue 15 Dec.)
 
 **Title:** Nobody Has Lived Past 122. Is There a Limit to Human Life?
@@ -46,7 +46,7 @@ Whyverse — big questions, visual answers.
 ## Cut Short (burned-in captions, tools/make_shorts.py, 9:16, 60 fps)
 | file | London time | networks | hook |
 |---|---|---|---|
-| ep15_s1_doubles_every_8_years.mp4 | Wed 16 Dec 23:00 (Thu 17 Dec 03:00 Baku) | YouTube short + Instagram REEL + TikTok | YOUR RISK OF DYING DOUBLES EVERY 8 YEARS → 1 in 3,000 at 25 … a coin flip at 100 |
+| ep15_s1_doubles_every_8_years.mp4 | Wed 16 Dec 23:00 (Thu 17 Dec 03:00 Baku) | YouTube short + Instagram REEL + TikTok | YOUR RISK OF DYING DOUBLES EVERY 8 YEARS → 1 in 3,000 at 25 … a coin flip at 100 (Metricool YT 468479702 with thumb_yt / IG 468479719 / TT 468479835) |
 
 Short caption:
 Your chance of dying this year doubles roughly every 8 years ⏳

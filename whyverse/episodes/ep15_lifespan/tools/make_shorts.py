@@ -10,7 +10,7 @@ os.makedirs(OUT, exist_ok=True)
 s = open(TLF).read(); TL = json.loads(s[s.index('=') + 1:s.index(';if(')]); LINES = {l['id']: l for l in TL['lines']}
 
 SHORTS = [
-    ('ep15_s1_doubles_every_8_years', 'c2_2', 'c2_3', ['YOUR RISK', 'OF DYING DOUBLES', 'EVERY 8 YEARS']),
+    ('ep15_s1_doubles_every_8_years', 'c2_1h', 'c2_3', ['YOUR RISK', 'OF DYING DOUBLES', 'EVERY 8 YEARS']),
 ]
 
 def ass_for(t0, t1, path):
@@ -20,7 +20,7 @@ def ass_for(t0, t1, path):
     words = [w for l in TL['lines'] for w in l['words'] if w['t'] >= t0 - 0.05 and w['t'] < t1 - 1.45]
     # captions read better with digits: merge spelled-out numbers into one token (keeps the first word's start, the last word's end)
     NUM = [('twenty-five,', '25,'), ('three thousand.', '3,000.'), ('thirty-three,', '33,'), ('fifteen hundred.', '1,500.'), ('forty-two,', '42,'),
-           ('seven hundred and fifty.', '750.'), ('a hundred,', '100,'), ('eighties,', '80s,')]
+           ('seven hundred and fifty.', '750.'), ('a hundred,', '100,'), ('eighties,', '80s,'), ('eight years.', '8 years.')]
     i = 0; out = []
     while i < len(words):
         hit = None

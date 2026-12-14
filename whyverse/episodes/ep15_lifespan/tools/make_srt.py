@@ -6,8 +6,22 @@ def tc(t):
     ms = int(round(t * 1000)); h, ms = divmod(ms, 3600000); m, ms = divmod(ms, 60000); s_, ms = divmod(ms, 1000)
     return f'{h:02}:{m:02}:{s_:02},{ms:03}'
 cues = []
+def sane(l):
+    # if the punctuation-gap anchors went wrong (a phrase far too fast or slow for its letters), spread the words evenly by letters
+    ws = l['words']; import statistics
+    rates = []; cur = []
+    for i, w in enumerate(ws):
+        cur.append(w)
+        if re.search(r'[.,?!:;]$', w['w']) or i == len(ws) - 1:
+            ch = sum(len(x['w']) for x in cur); rates.append((cur[-1]['end'] - cur[0]['t']) / max(1, ch)); cur = []
+    m = statistics.median(rates)
+    if all(0.45 * m <= r <= 2.2 * m for r in rates): return ws
+    t0, t1 = ws[0]['t'], ws[-1]['end']; tot = sum(len(x['w']) + 2 for x in ws); acc = 0; out = []
+    for w in ws:
+        a = t0 + (t1 - t0) * acc / tot; acc += len(w['w']) + 2; out.append({'w': w['w'], 't': a, 'end': t0 + (t1 - t0) * acc / tot})
+    return out
 for l in d['lines']:
-    ws = l['words']; phr = []; cur = []
+    ws = sane(l); phr = []; cur = []
     for i, w in enumerate(ws):
         cur.append(w)
         if re.search(r'[.,?!:;]$', w['w']) or i == len(ws) - 1: phr.append(cur); cur = []

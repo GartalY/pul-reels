@@ -1,0 +1,968 @@
+1
+00:00:01,250 --> 00:00:01,880
+This week,
+
+2
+00:00:01,900 --> 00:00:05,186
+a woman in Pennsylvania named Naomi Whitehead became
+
+3
+00:00:05,206 --> 00:00:07,625
+the oldest living person in the world.
+
+4
+00:00:07,645 --> 00:00:10,645
+She is one hundred and sixteen years old.
+
+5
+00:00:11,765 --> 00:00:12,823
+When she was born,
+
+6
+00:00:12,843 --> 00:00:13,755
+in nineteen ten,
+
+7
+00:00:13,775 --> 00:00:15,862
+the Titanic hadn't even been launched.
+
+8
+00:00:15,882 --> 00:00:19,111
+She has lived through almost the whole modern age.
+
+9
+00:00:20,091 --> 00:00:20,531
+And yet,
+
+10
+00:00:20,551 --> 00:00:22,771
+she is still six years short of a record.
+
+11
+00:00:23,091 --> 00:00:24,561
+In nineteen ninety-seven,
+
+12
+00:00:24,581 --> 00:00:26,821
+a French woman, Jeanne Calment,
+
+13
+00:00:26,881 --> 00:00:28,891
+died at one hundred and twenty-two.
+
+14
+00:00:29,221 --> 00:00:29,931
+As a girl,
+
+15
+00:00:29,951 --> 00:00:31,815
+she had met Vincent van Gogh.
+
+16
+00:00:32,915 --> 00:00:34,295
+In almost thirty years,
+
+17
+00:00:34,315 --> 00:00:35,675
+nobody has beaten her.
+
+18
+00:00:35,975 --> 00:00:37,455
+Not with better medicine,
+
+19
+00:00:37,475 --> 00:00:39,735
+not with billions more people alive.
+
+20
+00:00:40,025 --> 00:00:41,819
+So is one hundred and twenty-two a
+
+21
+00:00:41,839 --> 00:00:43,725
+wall built into the human body?
+
+22
+00:00:43,945 --> 00:00:45,275
+Or just a record,
+
+23
+00:00:45,295 --> 00:00:46,490
+waiting to fall?
+
+24
+00:00:47,480 --> 00:00:48,820
+By the end of this video,
+
+25
+00:00:48,880 --> 00:00:51,560
+you'll know why your body ages on a schedule,
+
+26
+00:00:51,820 --> 00:00:53,647
+what strange thing happens to the
+
+27
+00:00:53,667 --> 00:00:55,580
+odds after a hundred and five,
+
+28
+00:00:55,800 --> 00:00:58,697
+and whether someone alive today could beat that record.
+
+29
+00:00:59,557 --> 00:01:00,077
+So,
+
+30
+00:01:00,097 --> 00:01:01,292
+is there a limit to how
+
+31
+00:01:01,312 --> 00:01:02,775
+long a human can live?
+
+32
+00:01:10,185 --> 00:01:11,095
+Chapter one.
+
+33
+00:01:11,115 --> 00:01:12,901
+The thirty-year-old elders.
+
+34
+00:01:13,591 --> 00:01:14,742
+Myth: in the old days,
+
+35
+00:01:14,762 --> 00:01:16,140
+people were old at thirty.
+
+36
+00:01:16,160 --> 00:01:17,150
+They weren't.
+
+37
+00:01:17,540 --> 00:01:19,794
+It's true that in nineteen hundred,
+
+38
+00:01:19,814 --> 00:01:23,660
+a newborn baby could expect to live about thirty-two years,
+
+39
+00:01:23,680 --> 00:01:25,024
+on average, worldwide.
+
+40
+00:01:25,044 --> 00:01:27,285
+Today, it's more than seventy.
+
+41
+00:01:28,315 --> 00:01:29,985
+But an average can fool you.
+
+42
+00:01:30,305 --> 00:01:31,095
+Back then,
+
+43
+00:01:31,115 --> 00:01:34,085
+a huge share of children died before they were five.
+
+44
+00:01:34,345 --> 00:01:35,817
+And every one of those early
+
+45
+00:01:35,837 --> 00:01:37,763
+deaths dragged the average down.
+
+46
+00:01:38,653 --> 00:01:40,083
+Picture two babies.
+
+47
+00:01:40,223 --> 00:01:41,933
+One dies in its first year.
+
+48
+00:01:42,013 --> 00:01:43,803
+The other lives to sixty-four.
+
+49
+00:01:43,943 --> 00:01:45,483
+Their average lifespan?
+
+50
+00:01:45,583 --> 00:01:46,363
+Thirty-two.
+
+51
+00:01:46,523 --> 00:01:49,635
+And yet, nobody in that family died at thirty-two.
+
+52
+00:01:50,835 --> 00:01:53,235
+So the average really did more than double,
+
+53
+00:01:53,325 --> 00:01:56,745
+mostly because far more of us now survive childhood,
+
+54
+00:01:56,865 --> 00:01:59,045
+and then survive into old age.
+
+55
+00:01:59,395 --> 00:02:00,745
+But with all our medicine,
+
+56
+00:02:00,765 --> 00:02:02,815
+nobody gets to skip getting old.
+
+57
+00:02:03,155 --> 00:02:05,263
+Why does the body wear out at all?
+
+58
+00:02:06,903 --> 00:02:07,803
+Chapter two.
+
+59
+00:02:07,823 --> 00:02:08,991
+The doubling rule.
+
+60
+00:02:09,691 --> 00:02:11,051
+Here's a number about you.
+
+61
+00:02:11,321 --> 00:02:12,917
+Your chance of dying this year
+
+62
+00:02:12,937 --> 00:02:14,947
+doubles roughly every eight years.
+
+63
+00:02:15,347 --> 00:02:17,606
+In the United States, at twenty-five,
+
+64
+00:02:17,626 --> 00:02:19,997
+the chance of dying within the next
+
+65
+00:02:20,017 --> 00:02:22,387
+year is about one in three thousand.
+
+66
+00:02:22,407 --> 00:02:25,111
+At thirty-three, it's one in fifteen hundred.
+
+67
+00:02:25,131 --> 00:02:28,324
+At forty-two, one in seven hundred and fifty.
+
+68
+00:02:29,584 --> 00:02:30,986
+Double, and double again.
+
+69
+00:02:31,006 --> 00:02:32,001
+By your eighties,
+
+70
+00:02:32,021 --> 00:02:33,220
+the odds turn steep.
+
+71
+00:02:33,240 --> 00:02:34,489
+And around a hundred,
+
+72
+00:02:34,509 --> 00:02:36,470
+the chance of making it to your
+
+73
+00:02:36,490 --> 00:02:39,067
+next birthday is roughly a coin flip.
+
+74
+00:02:40,277 --> 00:02:43,357
+This pattern was first spotted in eighteen twenty-five,
+
+75
+00:02:43,567 --> 00:02:47,157
+by a British insurance expert named Benjamin Gompertz.
+
+76
+00:02:47,487 --> 00:02:49,873
+Today we call it the Gompertz law.
+
+77
+00:02:50,773 --> 00:02:52,471
+And it isn't one disease.
+
+78
+00:02:52,491 --> 00:02:56,263
+It's everything at once: heart, lungs, bones, immune system,
+
+79
+00:02:56,283 --> 00:02:58,869
+all slowly losing their safety margin.
+
+80
+00:02:58,889 --> 00:03:01,180
+The curve has the same shape in
+
+81
+00:03:01,200 --> 00:03:04,362
+countries with long lives and short ones.
+
+82
+00:03:05,372 --> 00:03:07,342
+So what exactly is wearing down?
+
+83
+00:03:07,522 --> 00:03:08,352
+To find out,
+
+84
+00:03:08,422 --> 00:03:10,638
+scientists looked inside our cells.
+
+85
+00:03:12,258 --> 00:03:13,198
+Chapter three.
+
+86
+00:03:13,238 --> 00:03:14,920
+The countdown in your cells.
+
+87
+00:03:15,640 --> 00:03:16,777
+For half a century,
+
+88
+00:03:16,797 --> 00:03:18,537
+scientists believed that cells,
+
+89
+00:03:18,557 --> 00:03:20,248
+kept in the right conditions,
+
+90
+00:03:20,268 --> 00:03:21,354
+could live forever.
+
+91
+00:03:21,374 --> 00:03:22,689
+They were wrong.
+
+92
+00:03:23,089 --> 00:03:25,144
+In the early nineteen sixties,
+
+93
+00:03:25,164 --> 00:03:28,523
+a young American scientist named Leonard Hayflick
+
+94
+00:03:28,543 --> 00:03:30,835
+grew human cells in glass dishes.
+
+95
+00:03:30,855 --> 00:03:33,206
+They divided, and divided, and then,
+
+96
+00:03:33,226 --> 00:03:34,936
+they simply stopped.
+
+97
+00:03:35,946 --> 00:03:39,276
+Cells from a fetus split about forty to sixty times,
+
+98
+00:03:39,326 --> 00:03:40,196
+and no more.
+
+99
+00:03:40,606 --> 00:03:43,367
+Biologists now call it the Hayflick limit.
+
+100
+00:03:44,377 --> 00:03:45,652
+Part of the reason sits at
+
+101
+00:03:45,672 --> 00:03:47,217
+the tips of our chromosomes:
+
+102
+00:03:47,437 --> 00:03:49,617
+protective caps called telomeres,
+
+103
+00:03:49,697 --> 00:03:52,177
+a bit like the plastic tips on a shoelace.
+
+104
+00:03:52,507 --> 00:03:53,837
+In most of our cells,
+
+105
+00:03:53,857 --> 00:03:56,235
+they get a little shorter with every division.
+
+106
+00:03:57,335 --> 00:03:58,733
+In two thousand nine,
+
+107
+00:03:58,753 --> 00:04:02,876
+three scientists won the Nobel Prize for showing how telomeres,
+
+108
+00:04:02,896 --> 00:04:04,976
+and an enzyme called telomerase,
+
+109
+00:04:04,996 --> 00:04:06,508
+protect our chromosomes.
+
+110
+00:04:06,528 --> 00:04:07,756
+Cancer cells cheat.
+
+111
+00:04:07,776 --> 00:04:09,856
+They keep rebuilding their caps,
+
+112
+00:04:09,876 --> 00:04:11,805
+and never stop dividing.
+
+113
+00:04:12,805 --> 00:04:15,455
+But telomeres are only one clock among many.
+
+114
+00:04:15,825 --> 00:04:19,115
+Most researchers see ageing as many kinds of damage,
+
+115
+00:04:19,225 --> 00:04:21,435
+piling up in many places at once.
+
+116
+00:04:21,745 --> 00:04:23,948
+There's no single switch to turn it off.
+
+117
+00:04:24,968 --> 00:04:26,938
+So if the damage keeps piling up,
+
+118
+00:04:26,958 --> 00:04:30,258
+the very oldest people should die faster and faster.
+
+119
+00:04:30,548 --> 00:04:32,128
+That's what everyone expected.
+
+120
+00:04:32,338 --> 00:04:33,808
+Then someone counted.
+
+121
+00:04:35,428 --> 00:04:36,348
+Chapter four.
+
+122
+00:04:36,368 --> 00:04:37,493
+The coin flip.
+
+123
+00:04:38,173 --> 00:04:39,493
+After a hundred and five,
+
+124
+00:04:39,513 --> 00:04:41,063
+something strange happens.
+
+125
+00:04:41,273 --> 00:04:43,001
+The odds stop getting worse.
+
+126
+00:04:43,401 --> 00:04:44,501
+In twenty eighteen,
+
+127
+00:04:44,631 --> 00:04:47,876
+researchers followed nearly four thousand Italians aged
+
+128
+00:04:47,896 --> 00:04:49,961
+a hundred and five and older,
+
+129
+00:04:50,271 --> 00:04:53,234
+using carefully checked birth and death records from
+
+130
+00:04:53,254 --> 00:04:56,015
+two thousand nine to two thousand fifteen.
+
+131
+00:04:56,875 --> 00:04:58,635
+If the doubling rule kept going,
+
+132
+00:04:58,655 --> 00:05:00,515
+their risk should have kept soaring.
+
+133
+00:05:00,785 --> 00:05:01,565
+It didn't.
+
+134
+00:05:01,765 --> 00:05:02,855
+It levelled off.
+
+135
+00:05:03,165 --> 00:05:04,665
+From one birthday to the next,
+
+136
+00:05:04,685 --> 00:05:07,195
+the odds of dying were roughly fifty-fifty,
+
+137
+00:05:07,215 --> 00:05:08,349
+and they stayed there.
+
+138
+00:05:09,559 --> 00:05:12,239
+Scientists call this a mortality plateau.
+
+139
+00:05:12,459 --> 00:05:14,169
+And it means something wild.
+
+140
+00:05:14,399 --> 00:05:15,999
+There may be no fixed wall.
+
+141
+00:05:16,189 --> 00:05:19,241
+Every extra year is just one more coin flip.
+
+142
+00:05:20,281 --> 00:05:21,951
+But coin flips add up.
+
+143
+00:05:22,271 --> 00:05:23,554
+To get from a hundred and
+
+144
+00:05:23,574 --> 00:05:25,371
+five to a hundred and twenty-two,
+
+145
+00:05:25,511 --> 00:05:27,901
+you'd have to win about seventeen in a row.
+
+146
+00:05:28,281 --> 00:05:29,602
+That's roughly a one in a
+
+147
+00:05:29,622 --> 00:05:31,683
+hundred and thirty thousand chance.
+
+148
+00:05:33,003 --> 00:05:35,323
+That's why the record is so hard to beat.
+
+149
+00:05:35,583 --> 00:05:37,633
+Not because the body hits a wall,
+
+150
+00:05:37,653 --> 00:05:39,194
+but because so few people ever
+
+151
+00:05:39,214 --> 00:05:40,603
+get the chance to try.
+
+152
+00:05:40,803 --> 00:05:43,113
+Some even doubted Calment's age.
+
+153
+00:05:43,403 --> 00:05:44,563
+In twenty nineteen,
+
+154
+00:05:44,613 --> 00:05:46,733
+researchers rechecked the archives,
+
+155
+00:05:46,753 --> 00:05:47,859
+and confirmed it.
+
+156
+00:05:48,959 --> 00:05:52,039
+But not every scientist reads the numbers this way.
+
+157
+00:05:52,359 --> 00:05:55,749
+And some animals make the whole question even stranger.
+
+158
+00:05:57,379 --> 00:05:58,379
+Chapter five.
+
+159
+00:05:58,449 --> 00:06:00,138
+Nature's record holders.
+
+160
+00:06:00,818 --> 00:06:03,603
+Scientists studying Arctic sharks found one that
+
+161
+00:06:03,623 --> 00:06:06,286
+may have been born before Isaac Newton.
+
+162
+00:06:06,686 --> 00:06:10,586
+Greenland sharks grow incredibly slowly in icy water.
+
+163
+00:06:11,046 --> 00:06:13,336
+By dating the cores of their eye lenses,
+
+164
+00:06:13,446 --> 00:06:16,212
+researchers estimated that the biggest one in their study
+
+165
+00:06:16,232 --> 00:06:18,686
+was about three hundred and ninety years old,
+
+166
+00:06:18,946 --> 00:06:21,370
+give or take a hundred and twenty.
+
+167
+00:06:22,480 --> 00:06:24,530
+The females may not have babies until
+
+168
+00:06:24,550 --> 00:06:26,640
+they're around a hundred and fifty.
+
+169
+00:06:26,980 --> 00:06:29,190
+Bowhead whales can pass two hundred.
+
+170
+00:06:29,490 --> 00:06:32,610
+One whale was estimated at two hundred and eleven.
+
+171
+00:06:33,610 --> 00:06:37,190
+A clam from the seabed off Iceland, nicknamed Ming,
+
+172
+00:06:37,370 --> 00:06:40,273
+had five hundred and seven yearly bands on its shell.
+
+173
+00:06:41,273 --> 00:06:43,353
+And then there's the naked mole-rat,
+
+174
+00:06:43,613 --> 00:06:45,639
+a rodent about the size of a mouse
+
+175
+00:06:45,659 --> 00:06:48,003
+that can live more than thirty years.
+
+176
+00:06:48,353 --> 00:06:50,203
+In over three thousand records,
+
+177
+00:06:50,313 --> 00:06:53,183
+its risk of dying didn't rise with age at all.
+
+178
+00:06:54,303 --> 00:06:57,623
+So biology clearly allows very long lives.
+
+179
+00:06:57,943 --> 00:06:59,869
+The question is whether a human body
+
+180
+00:06:59,889 --> 00:07:01,735
+can ever be pushed that far.
+
+181
+00:07:03,355 --> 00:07:04,295
+Chapter six.
+
+182
+00:07:04,315 --> 00:07:05,548
+Wall or door?
+
+183
+00:07:06,218 --> 00:07:07,896
+Two groups of scientists looked at
+
+184
+00:07:07,916 --> 00:07:09,408
+the same kind of records,
+
+185
+00:07:09,578 --> 00:07:11,333
+and reached opposite answers.
+
+186
+00:07:11,733 --> 00:07:12,953
+In twenty sixteen,
+
+187
+00:07:13,063 --> 00:07:15,867
+researchers in New York found that the oldest
+
+188
+00:07:15,887 --> 00:07:19,483
+ages at death stopped rising around nineteen ninety-five.
+
+189
+00:07:19,973 --> 00:07:21,783
+They estimated that the chance of
+
+190
+00:07:21,803 --> 00:07:24,203
+anyone reaching a hundred and twenty-five,
+
+191
+00:07:24,363 --> 00:07:25,363
+in a given year,
+
+192
+00:07:25,563 --> 00:07:28,167
+is less than one in ten thousand.
+
+193
+00:07:29,267 --> 00:07:30,547
+Others pushed back.
+
+194
+00:07:30,917 --> 00:07:32,197
+In twenty twenty-one,
+
+195
+00:07:32,287 --> 00:07:35,430
+statisticians at the University of Washington modelled
+
+196
+00:07:35,450 --> 00:07:38,047
+the oldest people in thirteen countries,
+
+197
+00:07:38,257 --> 00:07:40,601
+all the way to the year twenty-one hundred.
+
+198
+00:07:41,481 --> 00:07:42,351
+Their answer:
+
+199
+00:07:42,411 --> 00:07:44,445
+it's nearly certain that someone will beat
+
+200
+00:07:44,465 --> 00:07:46,601
+one hundred and twenty-two this century.
+
+201
+00:07:47,041 --> 00:07:49,101
+Reaching one hundred and twenty-seven?
+
+202
+00:07:49,311 --> 00:07:51,011
+About sixty-eight percent.
+
+203
+00:07:51,201 --> 00:07:52,541
+One hundred and thirty?
+
+204
+00:07:52,721 --> 00:07:53,861
+Thirteen percent.
+
+205
+00:07:54,041 --> 00:07:57,479
+And one hundred and thirty-five is extremely unlikely.
+
+206
+00:07:58,799 --> 00:08:01,854
+Meanwhile, even average lifespans are slowing down.
+
+207
+00:08:01,874 --> 00:08:04,173
+A twenty twenty-four study found that
+
+208
+00:08:04,193 --> 00:08:06,439
+of children born in twenty nineteen,
+
+209
+00:08:06,459 --> 00:08:09,621
+only about thirteen percent of girls in Hong Kong,
+
+210
+00:08:09,641 --> 00:08:12,480
+and about three percent in the United States,
+
+211
+00:08:12,500 --> 00:08:14,893
+are expected to reach a hundred.
+
+212
+00:08:16,093 --> 00:08:18,433
+Its lead author, Jay Olshansky,
+
+213
+00:08:18,473 --> 00:08:19,473
+put it like this:
+
+214
+00:08:19,713 --> 00:08:21,473
+our bodies don't operate well when you
+
+215
+00:08:21,493 --> 00:08:23,630
+push them beyond their warranty period.
+
+216
+00:08:24,940 --> 00:08:25,460
+So,
+
+217
+00:08:25,480 --> 00:08:26,676
+is there a limit to how
+
+218
+00:08:26,696 --> 00:08:28,158
+long a human can live?
+
+219
+00:08:29,028 --> 00:08:30,078
+Here's what we know.
+
+220
+00:08:30,378 --> 00:08:33,238
+Your risk of dying doubles about every eight years,
+
+221
+00:08:33,328 --> 00:08:36,375
+because damage piles up in your cells and organs.
+
+222
+00:08:37,235 --> 00:08:38,455
+But at the very top,
+
+223
+00:08:38,495 --> 00:08:40,165
+the odds seem to level off,
+
+224
+00:08:40,225 --> 00:08:41,985
+at about a coin flip a year.
+
+225
+00:08:42,305 --> 00:08:45,325
+So there's no sharp wall at one hundred and twenty-two.
+
+226
+00:08:45,645 --> 00:08:46,885
+It's more like a steep,
+
+227
+00:08:46,905 --> 00:08:50,501
+slippery staircase that very few people ever get to climb.
+
+228
+00:08:51,531 --> 00:08:53,481
+And as more people reach a hundred,
+
+229
+00:08:53,501 --> 00:08:54,761
+more get to try.
+
+230
+00:08:55,131 --> 00:08:58,531
+So Jeanne Calment's record will probably fall this century,
+
+231
+00:08:58,631 --> 00:09:00,891
+maybe to someone who is alive today.
+
+232
+00:09:01,211 --> 00:09:02,591
+But a hundred and fifty?
+
+233
+00:09:02,861 --> 00:09:05,511
+Without a real breakthrough against ageing itself,
+
+234
+00:09:05,531 --> 00:09:06,718
+don't count on it.
+
+235
+00:09:07,818 --> 00:09:10,168
+And the real miracle has already happened.
+
+236
+00:09:10,488 --> 00:09:11,968
+In just over a century,
+
+237
+00:09:12,048 --> 00:09:14,648
+the average human life has more than doubled.
+
+238
+00:09:14,988 --> 00:09:18,043
+Naomi Whitehead has lived through almost all of it.
+
+239
+00:09:19,343 --> 00:09:20,853
+If you learned something today,
+
+240
+00:09:20,903 --> 00:09:23,813
+give this video a like and subscribe to Whyverse.
+
+241
+00:09:24,133 --> 00:09:25,573
+And for shorter stories,
+
+242
+00:09:25,703 --> 00:09:27,825
+find us on Instagram and TikTok.
+

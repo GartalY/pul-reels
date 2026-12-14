@@ -1,0 +1,8 @@
+range 0-1350 done in 56.5s (1350 frames)
+range 4050-5400 done in 56.2s (1350 frames)
+range 8100-9450 done in 50.5s (1350 frames)
+range 12150-13500 done in 57.1s (1350 frames)
+range 28350-29700 done in 50.4s (1350 frames)
+ALL DONE 34433 frames of 34433
+voice -25.6 dB · music bed -23.0 dB under-voice ratio · stings (no voice under them) -14.0 dB · sfx (per hit) -20.0 dB · master -14.0 LUFS
+wrote out/music.wav (573.88s)

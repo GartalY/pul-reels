@@ -631,8 +631,8 @@ search_karabakh_horse.json https://commons.wikimedia.org/w/api.php?action=query&
 2026-11-22_src_azstat_baku.json https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Demographics_of_Baku
 2026-11-22_T_alpoge_2018.jpg https://upload.wikimedia.org/wikipedia/commons/e/ea/Levent_Alp%C3%B6ge_2018_MFO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-11-22_T_alpoge_2024.jpg https://upload.wikimedia.org/wikipedia/commons/9/9b/Levent_Alp%C3%B6ge_2024_MFO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-2026-11-23_1_nizami_maus2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Nizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/2000px-Nizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-2026-11-23_1_nizami_maus.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Nizami_Mausoleum%2C_Ganja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/2000px-Nizami_Mausoleum%2C_Ganja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-11-23_1_nizami_maus2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Nizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/1920px-Nizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+2026-11-23_1_nizami_maus.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Nizami_Mausoleum%2C_Ganja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/1920px-Nizami_Mausoleum%2C_Ganja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-11-22_T_riemann.jpg https://upload.wikimedia.org/wikipedia/commons/0/05/Portrait_of_Bernhard_Riemann_%281826-1866%29%2C_Mathematician_%282551069295%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 2026-11-22_src_layla2.json https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&redirects=1&titles=Layla%20(song)
 2026-11-22_src_leiden.html https://www.universiteitleiden.nl/en/news/2019/08/a-persian-love-story-and-the-creation-of-a-rock-classic
@@ -641,8 +641,8 @@ search_karabakh_horse.json https://commons.wikimedia.org/w/api.php?action=query&
 2026-11-22_src_baku_wt.json https://en.wikipedia.org/w/api.php?action=parse&format=json&prop=wikitext&section=0&page=Baku
 2026-11-22_src_casrai.html https://casrai.org/news/anthropic-levent-alpoge-claude-lean-riemann-hypothesis-claim-2026
 2026-11-22_src_hwl.html https://hollywoodlife.com/2026/11/21/what-is-riemann-hypothesis-explained/
-2026-11-23_1_nizami_a.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Nizami_Mausoleum%2C_Ganja.jpg/2000px-Nizami_Mausoleum%2C_Ganja.jpg
-2026-11-23_1_nizami_b.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Nizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan.JPG/2000px-Nizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan.JPG
+2026-11-23_1_nizami_a.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Nizami_Mausoleum%2C_Ganja.jpg/1920px-Nizami_Mausoleum%2C_Ganja.jpg
+2026-11-23_1_nizami_b.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Nizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan.JPG/1920px-Nizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan.JPG
 2026-11-23_1_nizami_c.jpg https://upload.wikimedia.org/wikipedia/commons/6/6e/Nizami_Mausoleum%2C_Ganja.jpg
 2026-11-23_1_nizami_d.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Nizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan.JPG/1920px-Nizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan.JPG
 2026-11-22_src_countrystudies.html https://countrystudies.us/azerbaijan/7.htm
@@ -2215,7 +2215,7 @@ search_1214_haynesville.json https://commons.wikimedia.org/w/api.php?action=quer
 2026-12-14_r_s_bpx.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|DateTimeOriginal&gsrsearch=natural%20gas%20well%20Louisiana
 2026-12-14_r_socar01.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Socar_Tower_01.jpg/1600px-Socar_Tower_01.jpg
 2026-12-14_r_socar.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Socar_Tower.jpg/1600px-Socar_Tower.jpg
-2026-12-14_r_socar3.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/SOCAR_Tower_%28%D0%BE%D0%B1%D0%B7%D0%BE%D1%80_3%29.JPG/2000px-SOCAR_Tower_%28%D0%BE%D0%B1%D0%B7%D0%BE%D1%80_3%29.JPG
+2026-12-14_r_socar3.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/SOCAR_Tower_%28%D0%BE%D0%B1%D0%B7%D0%BE%D1%80_3%29.JPG/1920px-SOCAR_Tower_%28%D0%BE%D0%B1%D0%B7%D0%BE%D1%80_3%29.JPG
 2026-12-14_r_hmap.png https://upload.wikimedia.org/wikipedia/commons/5/57/Haynesville_Shale_Map.png
 2026-12-14_r_s2_drake.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|DateTimeOriginal&gsrsearch=Drake%20Well
 2026-12-14_r_s2_titusville.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|DateTimeOriginal&gsrsearch=Titusville%20oil%20well%201859
@@ -2234,3 +2234,10 @@ wv1214_h_guinness_cat.html https://www.guinnessworldrecords.com/news/2026/12/wor
 wv1214_h_lq.html https://longeviquest.com/?p=38853
 wv1214_h_npr.html https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116
 wv1214_h_cbs.html https://www.cbsnews.com/pittsburgh/news/pennsylvania-woman-oldest-living-person-north-america
+2026-12-14_r_drake_today.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Drakes_Well_00111.jpg/1920px-Drakes_Well_00111.jpg
+2026-12-14_r_drake_1859.jpg https://upload.wikimedia.org/wikipedia/commons/d/da/First_Oil_Well.jpg
+2026-12-14_r_edrake.png https://upload.wikimedia.org/wikipedia/commons/6/6a/The_History_of_the_Standard_Oil_Company_Vol_1_-_E._L._Drake.png
+2026-12-14_r_bibi2023b.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Bibiheyb%C9%99t_2023_%281%29.jpg/1920px-Bibiheyb%C9%99t_2023_%281%29.jpg
+2026-12-14_r_bibi2023.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Bibiheyb%C9%99t_2023_%285%29.jpg/1920px-Bibiheyb%C9%99t_2023_%285%29.jpg
+2026-12-14_r_socar01b.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Socar_Tower_01.jpg/1920px-Socar_Tower_01.jpg
+2026-12-14_r_socarb.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Socar_Tower.jpg/1920px-Socar_Tower.jpg

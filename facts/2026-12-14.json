@@ -323,6 +323,35 @@
   "arif_mp3": null,
   "arif_credits": 0,
   "voice_error": "~14:58 Baku 14 Dec: account_get_usage → free tier 9 846 / 10 000 used (154 left; listed reset 13 Dec 08:56 Baku has NOT refilled the quota). One creative_generate_speech call failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 331 credits are required.' Charged 0. Free credits used up → no retry, captions only (never Banu). Flow 21fFwKP7BJTHlUi9PoKW.",
-  "status": "script ready for the 15:23 build — no voice, captions only"
+  "status": "scheduled 18:30 (no voice, captions only)",
+  "metricool": {
+   "instagram": 467538129,
+   "tiktok": 467538163,
+   "youtube": 467538210
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-14_1830_socar_bp_luiziana.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-14_1830_socar_bp_luiziana_thumb_yt.jpg",
+  "build": "Motion Reel 60 fps, 9x16, 26.5 s, 13 different full-bleed photos (Haynesville rig, Flame Towers, Miami bay + night, EIA Haynesville well map (cropped, no logo), Neft Daşları, Michon 1887 Baku gusher, Bibiheybət photochrome, Bibiheybət 2023, Drake well 1860s, E. Drake portrait, Drake well today, Flame Towers night end card); hook 8 QAZ QUYUSU + 8 derricks counter, AZ-flag PAYI VAR stamp, SAZİŞ stamp, QAZIMA: bp stamp, SOCAR pay pie, year counter 2026→1846, 1846→1859 timeline + 13 İL; fixed subtitle bar (11 chunks, 0.47–0.92 s/word); soft SFX only (sfx -9 dB, no music), -14.6 LUFS after AAC; CRF 22 = 11.6 MB; 3 critique rounds (reels/2026-12-14_1830/docs/critique.md)",
+  "subtitle_text": [
+   "Amerikada 8 qaz quyusu —",
+   "onlarda Azərbaycanın da payı var!",
+   "SOCAR və bp Mayamidə saziş imzaladı.",
+   "Luizianadakı quyuları bp qazacaq,",
+   "SOCAR isə pay alır.",
+   "Ən maraqlısı:",
+   "Bibiheybətdə neft quyusu 1846-cı ildə qazılıb.",
+   "Amerikadakı Dreyk quyusundan",
+   "13 il əvvəl!",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "photos": "Wikimedia Commons via fetch-photos Action: Daniel Foster (CC BY-SA 2.0, Haynesville rig), EIA Haynesville Shale Map (PD), Interfase (PD, Oil Rocks), A. Michon 1887 (PD), Bibiheybət photochrome (PD), Rəcəb Yaxşı (CC BY 4.0, Bibiheybət 2023 (5)), First Oil Well.jpg (PD), Chris Light (CC BY-SA 4.0, Drakes Well 00111), Tarbell 1904 E. L. Drake (PD); Miami: Wilfredo Rodríguez (CC0), Daniel Christensen (CC BY-SA 3.0); Flame Towers: Unsplash (cached). SOCAR Tower photos on Commons all show it under construction → not used. People: Edwin Drake (historical, PD) only.",
+  "agency_photos": [],
+  "caption": "SOCAR və bp: Luizianada 8 qaz quyusu — Azərbaycanın da payı var\n\nDekabrın 13-də ABŞ-ın Mayami şəhərində SOCAR və bp Luiziana ştatında səkkiz qaz quyusunun birgə işlənməsi haqqında saziş imzaladı. Quyuları bp-nin ABŞ bölməsi bpx energy qazacaq, SOCAR isə layihədə pay alır. Qazma işlərinin 2027-ci ildə bitməsi gözlənilir.\n\nƏn maraqlısı: Bakının Bibiheybət qəsəbəsində neft quyusu hələ 1846-cı ildə qazılıb — ABŞ-dakı məşhur Dreyk quyusundan (1859) 13 il əvvəl.\n\n📩 Neftçi dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: trend.az, report.az, bp / bpx energy (prnewswire), oilprice.com, minenergy.gov.az, AAPG\nFoto: Wikimedia Commons — Daniel Foster (CC BY-SA 2.0, Luiziana qazma qurğusu); ABŞ Enerji İnformasiya İdarəsi (EIA, ictimai mülkiyyət, xəritə); Wilfredo Rodríguez (CC0) və Daniel Christensen (CC BY-SA 3.0) — Mayami; Interfase (ictimai mülkiyyət, Neft Daşları); A. Michon, 1887 (ictimai mülkiyyət); Bibiheybət fotoxromu (ictimai mülkiyyət); Rəcəb Yaxşı (CC BY 4.0, Bibiheybət 2023); Dreyk quyusu, 1860-cı illər (ictimai mülkiyyət); Chris Light (CC BY-SA 4.0, Dreyk quyusu bu gün); E. Dreyk portreti — Ida Tarbell kitabından (ictimai mülkiyyət); Alov qüllələri: Unsplash\n\n#bilirdinizmi #SOCAR #bp #Luiziana #Bibiheybət",
+  "first_comment": "Ailəndə neftçi var? Bibiheybəti görmüsən? 👇",
+  "youtube_title": "SOCAR və bp: Luizianada 8 qaz quyusu — Bakı isə Dreykdən 13 il əvvəl #shorts",
+  "tiktok_title": "SOCAR və bp: Luizianada 8 qaz quyusu",
+  "send_line": "📩 Neftçi dostuna göndər",
+  "scheduled_check": "15:50 Baku getScheduledPosts 14 Dec 15:00–24:00 was empty → 3 new posts (IG REEL isAiGenerated, TikTok isAigc, YT short isAiGeneratedContent + custom thumb accepted)."
  }
 }

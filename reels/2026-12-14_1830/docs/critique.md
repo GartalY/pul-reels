@@ -1,0 +1,7 @@
+# Critique — 14 Dec 18:30 «8 qaz quyusu Amerikada» (SOCAR + bp, Louisiana; Bibiheybət 1846 vs Drake 1859), no voice
+## Round 1 (9x16 contact + phone sheets, placeholders for 3 missing photos)
+Hook 8, readability 8, motion 7, variety 7, brand 8. Worst: SOCAR Tower photos on Commons are all under construction → SOCAR shot moved to Neft Daşları (SOCAR's field, Interfase PD); Nobel-era field photo had no date/place proof under a «1846» label → replaced by Bibiheybət today (Rəcəb Yaxşı 2023) with label «bu gün»; EIA map carried the eia logo → cropped to the well-dot area only (no logo, no title).
+## Round 2 (stills 0 / 20.0, phone sheets)
+Hook 8, readability 9, motion 8, variety 8, brand 8. Worst: «13 İL» stamp sat on the «1846» year → moved below the timeline card; hook number sat on the rig → 8/QAZ QUYUSU block moved up to y 540; Flame Towers shot 2.5 s → stronger zoom 1.0→1.25 so it never reads still. Added Edwin Drake portrait (Tarbell 1904, PD) as a 2nd Drake shot.
+## Round 3 (frames pulled from the final encode)
+See day JSON `reel_1830.build`. 13 different photos, each once. AZ checked word by word: «Amerikada 8 qaz quyusu», «onlarda Azərbaycanın da payı var», «Mayamidə saziş imzaladı», «Luizianadakı quyuları bp qazacaq», «SOCAR isə pay alır», «Bibiheybətdə neft quyusu 1846-cı ildə qazılıb», «Amerikadakı Dreyk quyusundan 13 il əvvəl», «Neftçi dostuna göndər». Subtitle bar fixed y 1252–1442, 11 chunks 0.47–0.92 s/word.

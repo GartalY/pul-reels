@@ -1,6 +1,6 @@
 # Ep15 — Nobody Has Lived Past 122. Is There a Limit to Human Life? — NOTES
 
-status: DONE — scheduled Tue 15 Dec 2026 19:00 London / 23:00 Baku (YouTube, Metricool 468479343); cut Short YouTube/Instagram/TikTok Wed 16 Dec 23:00 London /
+status: DONE — PUBLISHED Tue 15 Dec 2026 19:00 London / 23:00 Baku (https://www.youtube.com/watch?v=Ou192zkOLL0, Metricool 468479343; thumbnail + .srt sent to Gartal 19:15 London); cut Short YouTube/Instagram/TikTok Wed 16 Dec 23:00 London /
 Thu 17 Dec 03:00 Baku, Metricool YT 468479702 (with thumb_yt) / IG 468479719 / TT 468479835 (see ../../posts.json, PUBLISH.md)
 
 - **Timing:** the run started Mon 14 Dec 20:23 London (Tue 15 Dec 00:23 Baku; VM clock = UTC, checked against the pypi.org HTTP Date header).

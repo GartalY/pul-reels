@@ -177,5 +177,69 @@
   "audio": "reelgen.quiet_music seed 50096 (crc32 of out path); ebur128 integrated -29.9 LUFS",
   "photos": "3 CC images, 7 frames: summit detail (hook + left ridge), Yarudag-pass view (crop + whole, kuprblog text mark cropped off the bottom 10%), aerial (crop + clouds + whole blur-fill). Summit photo with private climber NOT used.",
   "notes": "1 render. Hook names Bazardüzü on frame 0, NBSP in 4 466 / 7 km, CTA last on screen, safe zone OK, AZ letters OK. No voice. Caption credit extended with Kupr31 (Yarudag photo used)."
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Texnologiya / Elm — Azerbaijan + IonQ quantum computer (world tech brand, AZ inside)",
+  "picked_at": "09:14–10:05 Baku 15 Dec (1st trend check)",
+  "rule_note": "Tue 15 Dec. A thin news morning for AZ: the top AZ items are all G20 Miami day 2 (Aliyev plenary speech 14 Dec = mostly Armenia peace + thanks to Trump → conflict-adjacent, keep out; and it would be a 3rd Miami day in a row). Picked the most 'fact-angle' AZ item of the Miami package that has NOT been used: on 12 Dec in Miami the Ministry of Economy (Minister Mikayil Jabbarov) and US quantum-computer maker IonQ (CBO Scott Millard) signed a memorandum to explore a national quantum computing hub in Azerbaijan incl. installing an IonQ quantum computer (trend.az 13 Dec, apa.az 13 Dec, azernews 13 Dec). Freshness: signed 12 Dec / reported 13 Dec → ~2 days, at the edge of the 24–48 h window; nothing fresher with an AZ angle and a fact angle was found → 15:23 MUST swap if a fresher AZ story breaks (runner_ups). Tech/science (not space, not sport) → no quota issue; not football → no TikTok swap. Positive/neutral official economic news → AZ POLITICS RULE OK (facts only, no praise words). Rejected: Aliyev G20 plenary (peace/conflict content, 3rd Miami day), AZ cargo ship refloated at Anzali after 52 h (13 Dec, small, Iran-side rescue), Bitcoin < $45 000 (crypto = TikTok banned topic), US–India $500 bn deal at G20 (no AZ angle), TIME Person of the Year Dario Amodei (10 Dec, stale), Iran tanker mines (conflict), Zaqatala house fire (tragedy).",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch 15 Dec 09:14–09:50: 'Azerbaijan news December 15 2026' (jam-news 14–18 Dec digest, trend.az G20 items), 'G20 Miami summit Aliyev December 14', 'world news December 14 2026', '\"15 dekabr 2026\" xəbər' (apa.az feed), 'azərbaycanlı idmançı qızıl medal dekabr 2026' (only old items), 'Qarabağ FK Neftçi Premyer Liqa ...' (nothing new), 'Azerbaijani first record December 2026', 'azərbaycanlı dünya 14 dekabr 2026 ilk dəfə', 'trend.az Azerbaijan December 14 2026' (CBA balance-of-payments numbers only), 'viral trending news December 14 2026'. Fetched: jam-news digest, apa.az home (most read + feed 08:05–08:42 15 Dec), trend.az 4257711 + 4257624 (Aliyev plenary), aljazeera G20 liveblog, Wikipedia 2026 G20 Miami (AZ among 13 guests), everythingbriefing 14 Dec, report.az + ednews (Anzali ship), trend.az 4257010 + azernews 269127 + apa 541905 (IonQ), ionq.com/technology, businesswire KISTI. report.az home fetch timed out (permission); Google Trends AZ not reachable. AZ-angle check: story is AZ by itself.",
+  "subject": "12 Dec 2026, Miami (before the G20 summit, in the presence of President Ilham Aliyev): Azerbaijan's Ministry of Economy (signed by Minister Mikayil Jabbarov) and US-based IonQ (signed by Scott Millard, Chief Business Officer, IonQ Quantum Inc.) signed a memorandum of understanding on developing quantum technologies in Azerbaijan (apa.az list of 5 documents signed in Miami). Five areas (trend.az 4257010; azernews 269127): (1) explore a national quantum computing hub/centre, (2) installing an IonQ quantum computer in the country, (3) joint hybrid quantum-classical solutions for industry — energy and logistics first, (4) knowledge exchange + training local specialists, (5) quantum-secure communications. A joint working group coordinates; specific projects need separate written agreements; each side pays its own costs; main provisions NOT legally binding. IonQ: revenue $130 M in 2025, projected $505–515 M in 2026, cash+investments ~$3.7 bn (trend.az/azernews). IonQ systems abroad: first European system in Basel, Switzerland (QuantumBasel, online Dec 2024, thequantuminsider/businesswire Aug 2024); 100-qubit 'Tempo 100' for KISTI, South Korea (agreement finalized Dec 2025, businesswire). How IonQ qubits work (ionq.com/technology): ionized YTTERBIUM atoms held by electromagnetic fields in an ultra-high vacuum chamber (~10^-11 Torr); Doppler laser cooling brings them to 'half of one one-thousandth of a degree above absolute zero' (≈0.0005 K), then sideband cooling even colder. Comparison: the cosmic background of open space is ~2.7 K → the ions are >5 000 times colder than empty space (2.7/0.0005 ≈ 5 400).",
+  "context_check": "(1) It is a MEMORANDUM to EXPLORE — not a purchase, no date, no money, non-binding → say 'gələ bilər', 'araşdırılacaq', never 'Azərbaycanda kvant kompüteri qurulur/alınır'. (2) Signed 12 Dec (not 14) → say '12 dekabrda Mayamidə'. (3) Signatory is the Ministry of Economy (Jabbarov), not SOCAR / not the President → name the ministry; 'Prezidentin iştirakı ilə' is fine (apa.az). (4) KISTI: agreement to deliver (Dec 2025), don't claim 'Koreyada işləyir'; Switzerland: online since Dec 2024 → OK to say 'İsveçrədə işləyir'. (5) 'Colder than space' applies to the ions (qubits) only; the machine itself is not frozen (Doppler cooling 'without needing to refrigerate any of the supporting hardware', ionq.com) → on screen 'atomlar', not 'kompüter'. (6) IonQ revenue/cash = company context only, keep out of the hook (no money promises). (7) No 'ilk dəfə Qafqazda/regionda' claims — not verified. (8) No praise words; facts only (AZ POLITICS RULE).",
+  "hook_options": [
+   "KOSMOSDAN 5 000 DƏFƏ SOYUQ ATOMLAR: KVANT KOMPÜTERİ AZƏRBAYCANA GƏLƏ BİLƏR",
+   "1 KVANT KOMPÜTERİ, 5 SAHƏ: IONQ İLƏ AZƏRBAYCAN MEMORANDUM İMZALADI",
+   "İSVEÇRƏ, KOREYA... İNDİ AZƏRBAYCAN? IONQ KVANT KOMPÜTERİ",
+   "−273 °C-YƏ 0,0005 DƏRƏCƏ QALIR: BU KOMPÜTER BAKIYA GƏLƏ BİLƏR",
+   "0 VƏ 1 EYNİ ANDA: KVANT KOMPÜTERİ ÜÇÜN AZƏRBAYCAN–IONQ SAZİŞİ"
+  ],
+  "reel_hook": "KOSMOSDAN 5 000 DƏFƏ SOYUQ ATOMLAR: KVANT KOMPÜTERİ AZƏRBAYCANA GƏLƏ BİLƏR",
+  "hook_pick_reason": "Number + superlative (colder than space) + emotion (wow) + both names (kvant kompüteri, Azərbaycan) on frame 0; the cold-atom image is the screenshot detail, the news is the promise, and 'hələlik memorandumdur' is the honest end. IonQ name in the first spoken sentence (ALWAYS NAME IT).",
+  "reel_beats": [
+   "12 dekabrda Mayamidə İqtisadiyyat Nazirliyi ABŞ-ın IonQ şirkəti ilə memorandum imzaladı.",
+   "Məqsəd: Azərbaycanda milli kvant hesablama mərkəzi qurmaq və ölkəyə IonQ kvant kompüteri gətirmək imkanını araşdırmaq.",
+   "İlk sahələr enerji və logistikadır; yerli mütəxəssislər də hazırlanacaq.",
+   "IonQ-nun kvant kompüteri İsveçrədə artıq işləyir, Cənubi Koreyaya isə 100 kubitlik sistem razılaşdırılıb."
+  ],
+  "twist": "Bu kompüterin 'beyni' lazerlə soyudulan iterbium atomlarıdır: mütləq sıfırdan cəmi 0,0005 dərəcə isti. Açıq kosmos 2,7 dərəcədir — atomlar ondan 5 000 dəfədən çox soyuqdur.",
+  "payoff": "Hələlik bu, memorandumdur: konkret layihələr üçün ayrıca müqavilələr imzalanmalıdır.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Kosmosdan beş min dəfə soyuq atomlar — və onlar Azərbaycana gələ bilər. On iki dekabrda Mayamidə İqtisadiyyat Nazirliyi IonQ şirkəti ilə memorandum imzaladı. Məqsəd: ölkədə kvant kompüteri olan milli mərkəz qurmaq imkanını araşdırmaq. Bu kompüterin beyni lazerlə soyudulan atomlardır. Hələlik bu, memorandumdur. Bəyən və izlə!",
+  "send_line": "📩 Proqramçı dostuna göndər",
+  "caption": "Kvant kompüteri Azərbaycana gələ bilər: İqtisadiyyat Nazirliyi IonQ ilə memorandum imzaladı\n\n12 dekabrda Mayamidə Azərbaycan İqtisadiyyat Nazirliyi ABŞ-ın IonQ şirkəti ilə kvant texnologiyaları üzrə anlaşma memorandumu imzaladı. Sənəd ölkədə milli kvant hesablama mərkəzi yaratmaq və IonQ kvant kompüterini quraşdırmaq imkanının araşdırılmasını, enerji və logistika üçün birgə həllər və yerli mütəxəssislərin hazırlanmasını nəzərdə tutur. Konkret layihələr üçün ayrıca müqavilələr imzalanmalıdır. Maraqlı fakt: IonQ kompüterlərində məlumatı iterbium atomları daşıyır — onlar lazerlə mütləq sıfırdan cəmi 0,0005 dərəcə yuxarıya qədər soyudulur, açıq kosmosdan 5 000 dəfədən çox soyuq.\n\n📩 Proqramçı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nMənbə: trend.az, apa.az, ionq.com\n\n#kvantkompüteri #IonQ #Azərbaycan #texnologiya #bilirdinizmi",
+  "first_comment": "Kvant kompüteri Azərbaycanda ilk nəyə kömək etməlidir? 👇",
+  "youtube_title": "Kvant kompüteri Azərbaycana gələ bilər: IonQ ilə memorandum #IonQ",
+  "visual_ideas": [
+   "Frame 0: dark lab-blue world, a row of glowing dots (ions) floating in a vacuum chamber outline; big '5 000×' counter + snowflake; title 'KVANT KOMPÜTERİ · AZƏRBAYCAN'.",
+   "Thermometer race: 'OTAQ 20 °C' → 'KOSMOS −270,45 °C (2,7 K)' → 'IONQ ATOMLARI 0,0005 K' — the needle overshoots past space, frost spreads on the frame.",
+   "Signing beat: two name plates 'İQTİSADİYYAT NAZİRLİYİ' + 'IonQ' slide together, pen stroke, stamp '12.12.2026 · MAYAMİ'; label 'MEMORANDUM' (not 'müqavilə').",
+   "Progress counter in the corner '0/5 → 5/5' for the five areas: mərkəz, kompüter, enerji+logistika, kadr hazırlığı, təhlükəsiz rabitə (icons pop one by one).",
+   "World map pins: Basel (İsveçrə, işləyir) → Daejeon (Koreya, 100 kubit razılaşdırılıb) → Bakı pin with a dashed outline and '?' — 'gələ bilər'.",
+   "Qubit explainer 1 s: a coin spinning = '0 və 1 eyni anda', then lands.",
+   "End: '?' on the Baku pin turns into 'HƏLƏLİK MEMORANDUM' stamp; CTA + loop back to the frozen dots."
+  ],
+  "runner_ups": [
+   "G20 Miami day 2 (15 Dec) outcomes — use only a positive/neutral AZ item with NO Armenia/conflict content (e.g. a concrete AZ deal or a first), and only if clearly bigger than IonQ; avoid a 3rd Miami-themed day otherwise.",
+   "Any fresh AZ sport/culture result from 15 Dec (judo veterans worlds Dushanbe — 15 AZ athletes, trend.az 4257708; Premyer Liqa) — check results at 15:23.",
+   "Fallback: animated backup facts[1] (Leyla Məmmədbəyova) in this file."
+  ],
+  "sources": [
+   "https://www.trend.az/azerbaijan/4257010.html",
+   "https://en.apa.az/official-news/several-documents-signed-in-miami-in-presence-of-azerbaijani-president-ilham-aliyev-541905",
+   "https://www.azernews.az/business/269127.html",
+   "https://www.ionq.com/technology",
+   "https://thequantuminsider.com/2024/12/05/ionq-unveils-its-first-quantum-computer-in-europe-online-now-at-a-record-aq-36/",
+   "https://www.businesswire.com/news/home/20251223368200/en/IonQ-and-KISTI-Finalize-Agreement-to-Deliver-100-Qubit-Quantum-System-in-South-Korea",
+   "https://jam-news.net/news-in-azerbaijan-armenia-georgia-14-18-december-2026/"
+  ],
+  "photos": [],
+  "photo_note": "Commons search 'IonQ trapped ion' returned only PDF papers — no usable photo. Code-drawn animation (ions, thermometer, map) is the plan; for a real photo the 15:23 task may use an official IonQ press image (ionq.com newsroom) with credit 'Foto: IonQ' or the signing photo from apa.az/president.az (official, credit) per REAL PHOTOS rule; Baku skyline: fetch/img/2026-12-16_2_baku_from_martyrs.jpg (CC BY 2.0, Flickr) for the Baku pin beat."
  }
 }

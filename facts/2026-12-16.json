@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-16",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-15 09:10 run. Wed 16 Dec. 13:00 static facts[0] = Baku Opera and Ballet Theatre — built in under 10 months (1910–11) for Daniel Mailov, >250 000 roubles, the Mailov–Tağıyev bet legend, opened 1911 — culture/architecture, new. 18:30 animated backup facts[1] = Baku −28 m, the world's lowest-lying national capital and the largest city below sea level; Dead Sea shore ~−430 m; twist Bazardüzü 4 466 m (15 Dec static) → 4 494 m from capital to summit — geography/records, new. Different categories, both AZ (MANDATE DECISION 2026-11-11). Spare still unused: Bülbül (facts/2026-12-14.json facts[1]), Leyla Məmmədbəyova (facts/2026-12-15.json facts[1]) if today's trend reel is used.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (or fact if facts[1] is used)"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Mədəniyyət / Memarlıq (Opera və Balet Teatrı, Bakı)",
+   "subject": "Azerbaijan State Academic Opera and Ballet Theatre, Baku (Nizami St). Built 1910–1911 (azernews) at the request of oil magnate Daniel Mailov, architect Nikolai Bayev; 'All works were completed in less than 10 months', ~200 workers in three shifts, total cost 'exceeded 250,000 rubles' (Wikipedia); azer.com (Azerbaijan International 'Oil Barons'): 'Ten months later the opera house was ready', 'exceeded 250,000 rubles (approximately $30,000)'. Legend (both sources, details differ): a famous singer visiting Baku said she would not come back / would not sing because Baku had no opera house; Mailov promised to build one within a year; Hacı Zeynalabdin Tağıyev doubted it and made a bet with him (Wikipedia: if not finished on time the theatre would go to Tağıyev; if finished, Tağıyev pays the costs; azer.com: 'not clear whether Taghiyev ever made good on his promise'). Wikipedia names the singer Antonina Nezhdanova (opening planned 28 Feb 1911, she was the first to sing there); azer.com says an Italian singer in 1909 → singer identity disputed. Since 1920 the State Opera and Ballet Theatre works in this building (azernews); state theatre of the ADR from 18 Oct 1918 (azernews).",
+   "context_check": "(1) Build time: 'less than 10 months' (Wikipedia) / 'ten months' (azer.com) → say '10 aydan az' / 'təxminən 10 ay', never an exact day count. (2) The singer: Nezhdanova (Wikipedia) vs an unnamed Italian (azer.com) → say 'məşhur bir müğənni', don't name her on screen; the bet is told as 'rəvayətə görə'. (3) Who paid: azernews says 'funded by Taghiyev', azer.com says unclear → don't claim the outcome of the bet; at most 'deyilənə görə xərcləri Tağıyev ödədi' — better leave it as the question in the first comment. (4) Opening date 28 Feb 1911 is 'scheduled' in Wikipedia only → say '1911-ci ildə açıldı', no day. (5) The 1985 fire / 1987 reopening is single-source → keep out. (6) Architect/owner ethnicity not mentioned anywhere (not relevant). (7) Neutral history, no politics.",
+   "hook_options": [
+    "10 AYDA TİKİLƏN TEATR: BAKI OPERASI BİR MƏRCLƏ YARANDI (1911)",
+    "250 000 RUBL VƏ 1 MƏRC: BAKI OPERA TEATRI NECƏ TİKİLDİ?",
+    "MAİLOV VƏ TAĞIYEV MƏRC GƏLDİ — 10 AY SONRA BAKIDA OPERA VAR İDİ",
+    "1 İL VAXT, 10 AY İŞ: BAKININ OPERA TEATRI",
+    "200 FƏHLƏ, 3 NÖVBƏ, 10 AY: BAKI OPERA TEATRI"
+   ],
+   "reel_hook": "10 AYDA TİKİLƏN TEATR: BAKI OPERASI BİR MƏRCLƏ YARANDI (1911)",
+   "hook_pick_reason": "Number + NAME (Bakı operası) + a story word (mərc) on frame 0; everyone in Baku knows the building on Nizami Street, few know the bet; Tağıyev is the famous face of the twist; the open question (did he pay?) drives comments.",
+   "reel_beats": [
+    "Rəvayətə görə, 1910-cu ildə Bakıya gələn məşhur bir müğənni şəhərdə opera binası olmadığı üçün bir daha gəlməyəcəyini dedi.",
+    "Neft milyonçusu Daniel Mailov söz verdi: bir ilə opera teatrı tikdirəcək.",
+    "Hacı Zeynalabdin Tağıyev buna inanmadı və onunla mərc gəldi.",
+    "Təxminən 200 fəhlə üç növbə ilə işlədi — bina 10 aydan az müddətdə tikildi.",
+    "Tikinti 250 000 rubldan çox başa gəldi; teatr 1911-ci ildə açıldı.",
+    "1920-ci ildən bu binada Opera və Balet Teatrı fəaliyyət göstərir."
+   ],
+   "twist": "Mərcin şərti belə idi: teatr vaxtında bitməsə Tağıyevə keçəcək, bitsə xərcləri Tağıyev ödəyəcək.",
+   "payoff": "Bina vaxtında hazır oldu — 115 ildir Nizami küçəsində dayanır.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Teatrsevər dostuna göndər",
+   "caption": "Bakı Opera və Balet Teatrı 10 aydan az müddətdə tikilib — bir mərclə\n\nRəvayətə görə, 1910-cu ildə Bakıya gələn məşhur bir müğənni şəhərdə opera binası olmadığı üçün bir daha gəlməyəcəyini deyib. Neft milyonçusu Daniel Mailov bir ilə teatr tikdirəcəyinə söz verib, Hacı Zeynalabdin Tağıyev isə buna inanmayıb və mərc gəlib. Təxminən 200 fəhlə üç növbə ilə işləyib, bina 10 aydan az müddətdə hazır olub və 1911-ci ildə açılıb. Tikinti 250 000 rubldan çox başa gəlib. 1920-ci ildən bu binada Azərbaycan Dövlət Akademik Opera və Balet Teatrı fəaliyyət göstərir.\n\n📩 Teatrsevər dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Sefer azeri (CC BY-SA 4.0), Interfase (CC BY-SA 4.0), M. Alpert (1954) / Wikimedia Commons\n\n#Bakı #OperaVəBaletTeatrı #Tağıyev #tarix #bilirdinizmi",
+   "first_comment": "Səncə Tağıyev mərci uduzanda xərcləri ödədi? 👇",
+   "youtube_title": "Bakı Opera Teatrı 10 aya tikildi: Mailov və Tağıyevin mərci #Bakı",
+   "photo": {
+    "path": "fetch/img/2026-12-16_1_opera_facade.jpg",
+    "credit": "Azerbaijan State Academic Opera and Ballet Theatre main façade, 2015 — Sefer azeri, CC BY-SA 4.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Azerbaijan_State_Academic_Opera_and_Ballet_Theatre_main_fa%C3%A7ade,_2015.jpg",
+    "cy": 0.45,
+    "full": true,
+    "note": "1920×1311 landscape, HDR look, no watermark — hook frame (crop to 9:16 on the central towers + entrance)."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-16_1_opera_old_alpert.jpg",
+     "credit": "Opera and Ballet Theatre, 1954 — M. Alpert, public domain (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Azerbaijan_State_Academic_Opera_and_Ballet_Theatre.jpg",
+     "note": "758×1108 colour postcard view of the street — 'then' frame; blur-fill if needed."
+    },
+    {
+     "path": "fetch/img/2026-12-16_1_opera_interior.jpg",
+     "credit": "Main hall interior — Sefer azeri, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Opera_ballet_theatre_Baku_main_hall_interior.jpg",
+     "note": "1098×759 gold hall + red seats — payoff frame (crop centre)."
+    },
+    {
+     "path": "fetch/img/2026-12-16_1_opera_portrait6.jpg",
+     "credit": "Façade detail (mask relief) — Interfase, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Baku_opera_and_ballet_theatre_6.jpg",
+     "note": "portrait 1920×2563 — detail frame."
+    },
+    {
+     "path": "fetch/img/2026-12-16_1_opera_portrait8.jpg",
+     "credit": "Putto sculpture on the façade — Interfase, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Baku_opera_and_ballet_theatre_8.jpg",
+     "note": "portrait 1920×2563 — optional detail frame."
+    }
+   ],
+   "photos_not_used": [
+    {
+     "path": "fetch/img/2026-12-16_1_nezhdanova.jpg",
+     "why": "Antonina Nezhdanova (PD, 1911) — the legend's singer per Wikipedia only (azer.com says an Italian) → don't show her as 'the singer'."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Azerbaijan_State_Academic_Opera_and_Ballet_Theater",
+    "https://www.azer.com/aiweb/categories/magazine/64_folder/64_articles/OilBarons/64.operaballet.html",
+    "https://www.azernews.az/culture/166713.html"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Coğrafiya / Rekordlar (Bakı −28 m)",
+   "subject": "Baku lies 28 m (92 ft) below sea level — 'the lowest lying national capital in the world' and 'the largest city in the world below sea level' (Wikipedia 'Baku'; WorldAtlas '10 interesting facts about Baku': 'the world's lowest-lying national capital city … the world's biggest city located below sea-level'). Population: 2 344 900 (2024, city; Wikipedia), 'over two million'. Lowest point on land for comparison: Dead Sea shores ~430 m below sea level (Live Science citing NOAA). Twist: Bazardüzü 4 466 m, highest peak of Azerbaijan (facts/2026-12-15.json facts[0], Wikipedia + summitpost) → from −28 m to 4 466 m = 4 494 m of height inside one country.",
+   "context_check": "(1) −28 m is the usual figure for the city (Caspian surface ~−28/−29 m and falling); parts of the city are higher (hills/plateau) → say 'Bakı dəniz səviyyəsindən 28 metr aşağıdadır' as the sources do; no 'whole city' claims. (2) 'Lowest capital' — 2 sources; other capitals with low parts (e.g. Amsterdam) don't beat it as a whole → keep the superlative as sourced. (3) Don't say Baku is the lowest PLACE — the Dead Sea is far lower (that is the comparison beat). (4) 4 494 = 4 466 + 28 → arithmetic checked. (5) Neutral geography, no politics; Bazardüzü is on the AZ–RU border — don't add border talk.",
+   "hook_options": [
+    "−28 METR: DÜNYANIN ƏN ALÇAQDA YERLƏŞƏN PAYTAXTI — BAKI",
+    "2 MİLYON İNSAN DƏNİZDƏN AŞAĞIDA YAŞAYIR: BAKI",
+    "BAKI DƏNİZDƏN 28 METR AŞAĞIDADIR — DÜNYA REKORDU",
+    "−28 → 4 466: AZƏRBAYCANDA 4 494 METRLİK FƏRQ",
+    "DÜNYADA HEÇ BİR PAYTAXT BAKIDAN ALÇAQDA DEYİL"
+   ],
+   "reel_hook": "−28 METR: DÜNYANIN ƏN ALÇAQDA YERLƏŞƏN PAYTAXTI — BAKI",
+   "hook_pick_reason": "Number first + superlative (dünyanın ən alçaq paytaxtı) + NAME on frame 0; local pride + surprise; the elevation ruler gives a progress bar; the Bazardüzü twist (yesterday's static) links the two posts and makes the 4 494 m payoff screenshot-worthy.",
+   "reel_beats": [
+    "Bakı dəniz səviyyəsindən 28 metr aşağıdadır.",
+    "Bu, onu dünyanın ən alçaqda yerləşən paytaxtı edir.",
+    "2 milyondan çox sakini ilə Bakı dəniz səviyyəsindən aşağıda olan ən böyük şəhərdir.",
+    "Amma quruda ən alçaq yer o deyil: Ölü dənizin sahili təxminən 430 metr aşağıdadır."
+   ],
+   "twist": "Eyni ölkədə Bazardüzü zirvəsi 4 466 metr hündürlükdədir.",
+   "payoff": "Paytaxtdan zirvəyə qədər 4 494 metr fərq — bir ölkənin içində.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Mənfi iyirmi səkkiz metr. Bakı dəniz səviyyəsindən iyirmi səkkiz metr aşağıdadır — dünyanın ən alçaqda yerləşən paytaxtı. İki milyondan çox insan burada dənizdən aşağıda yaşayır. Amma Azərbaycanın Bazardüzü zirvəsi dörd min dörd yüz altmış altı metrdir. Paytaxtdan zirvəyə dörd min dörd yüz doxsan dörd metr! Bəyən və izlə!",
+   "send_line": "📩 Bakılı dostuna göndər",
+   "caption": "Bakı — dünyanın ən alçaqda yerləşən paytaxtı: dəniz səviyyəsindən 28 metr aşağı\n\nBakı dəniz səviyyəsindən 28 metr aşağıda yerləşir və bu, onu dünyanın ən alçaq paytaxtı edir. 2 milyondan çox sakini ilə Bakı həm də dəniz səviyyəsindən aşağıda olan ən böyük şəhərdir. Quruda ən alçaq yer isə Ölü dənizin sahilidir — təxminən 430 metr. Maraqlısı: eyni ölkədə Bazardüzü zirvəsi 4 466 metrdir, yəni paytaxtla zirvə arasında 4 494 metr fərq var.\n\n📩 Bakılı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\n\n#Bakı #Xəzər #Bazardüzü #coğrafiya #bilirdinizmi",
+   "first_comment": "Bakının ən hündür nöqtəsi hansıdır, bilirsən? 👇",
+   "youtube_title": "Bakı: dünyanın ən alçaq paytaxtı (−28 metr) #Bakı",
+   "visual_ideas": [
+    "Frame 0: big '−28 m' on a vertical elevation ruler; a blue 'dəniz səviyyəsi 0 m' line ABOVE a tiny Baku skyline (Flame Towers silhouette) — water line over the city.",
+    "Ruler drops: Baku pin at −28; 'PAYTAXTLAR' leaderboard slides in with Bakı at #1 (only Baku named — no other capital figures unless verified).",
+    "Population counter rolls to '2 000 000+' with little people icons under the 0 m line.",
+    "Dive beat: ruler zooms down to Ölü dəniz −430 m (the 'not the lowest place' honesty beat).",
+    "Twist: whip-pan UP past 0 to Bazardüzü 4 466 m (mountain outline, snow), counter '−28 → 4 466'.",
+    "Payoff: a bracket spans the ruler '4 494 m', stamp 'BİR ÖLKƏDƏ'; CTA; loop back to −28.",
+    "Real photo frames (PHOTO STORY): Baku skyline from the upper park (fetch/img/2026-12-16_2_baku_from_martyrs.jpg, CC BY 2.0), Bazardüzü (fetch/img/2026-12-15_1_bazarduzu_*.jpg) — more Baku seafront/boulevard photos to be fetched by the 15:23/build task if facts[1] is used."
+   ],
+   "photo": {
+    "path": "fetch/img/2026-12-16_2_baku_from_martyrs.jpg",
+    "credit": "Modern Baku seen from the upland park — shankar s., CC BY 2.0 (Wikimedia Commons / Flickr)",
+    "source": "https://commons.wikimedia.org/wiki/File:Modern_Baku_seen_from_the_Martyrs%27_Memorial_(37068871235).jpg",
+    "full": true,
+    "note": "1920×1440, skyline + bay, clean."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-15_1_bazarduzu_detail.jpg",
+     "credit": "Bazardüzü — Freieck, CC BY-SA 3.0 (Wikimedia Commons)",
+     "note": "twist frame (already fetched for 15 Dec)"
+    },
+    {
+     "path": "fetch/img/2026-12-15_1_bazarduzu_aerial.jpg",
+     "credit": "Aerial view of Mount Bazardüzü — Atlasouranospiscium, CC BY 4.0",
+     "note": "payoff frame"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Baku",
+    "https://www.worldatlas.com/articles/10-interesting-and-unique-facts-about-baku.html",
+    "https://www.livescience.com/planet-earth/geology/whats-earths-lowest-point-on-land",
+    "https://en.wikipedia.org/wiki/Mount_Bazard%C3%BCz%C3%BC"
+   ]
+  }
+ ]
+}

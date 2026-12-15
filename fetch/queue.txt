@@ -2262,3 +2262,10 @@ wv1214_h_ethel_wiki.html https://en.wikipedia.org/wiki/Ethel_Caterham
 1216_s_nezhdanova.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|DateTimeOriginal&iiurlwidth=1600&gsrsearch=Antonina%20Nezhdanova
 1216_s_bakuskyline.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|DateTimeOriginal&iiurlwidth=1600&gsrsearch=Baku%20skyline%20Caspian
 1215_s_ionq.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|DateTimeOriginal&iiurlwidth=1600&gsrsearch=IonQ%20trapped%20ion
+2026-12-16_1_opera_facade.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Azerbaijan_State_Academic_Opera_and_Ballet_Theatre_main_fa%C3%A7ade%2C_2015.jpg/1920px-Azerbaijan_State_Academic_Opera_and_Ballet_Theatre_main_fa%C3%A7ade%2C_2015.jpg
+2026-12-16_1_opera_portrait6.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Baku_opera_and_ballet_theatre_6.jpg/1920px-Baku_opera_and_ballet_theatre_6.jpg
+2026-12-16_1_opera_portrait8.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Baku_opera_and_ballet_theatre_8.jpg/1920px-Baku_opera_and_ballet_theatre_8.jpg
+2026-12-16_1_opera_old_alpert.jpg https://upload.wikimedia.org/wikipedia/commons/b/bf/Azerbaijan_State_Academic_Opera_and_Ballet_Theatre.jpg
+2026-12-16_1_opera_interior.jpg https://upload.wikimedia.org/wikipedia/commons/2/2b/Opera_ballet_theatre_Baku_main_hall_interior.jpg
+2026-12-16_1_nezhdanova.jpg https://upload.wikimedia.org/wikipedia/commons/2/2a/Nezhdanova_%28Snegurochka%29.jpg
+2026-12-16_2_baku_from_martyrs.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Modern_Baku_seen_from_the_Martyrs%27_Memorial_%2837068871235%29.jpg/1920px-Modern_Baku_seen_from_the_Martyrs%27_Memorial_%2837068871235%29.jpg

@@ -241,5 +241,33 @@
   ],
   "photos": [],
   "photo_note": "Commons search 'IonQ trapped ion' returned only PDF papers — no usable photo. Code-drawn animation (ions, thermometer, map) is the plan; for a real photo the 15:23 task may use an official IonQ press image (ionq.com newsroom) with credit 'Foto: IonQ' or the signing photo from apa.az/president.az (official, credit) per REAL PHOTOS rule; Baku skyline: fetch/img/2026-12-16_2_baku_from_martyrs.jpg (CC BY 2.0, Flickr) for the Baku pin beat."
+ },
+ "reel_1830": {
+  "topic": "Azerbaijan Ministry of Economy + IonQ memorandum (Miami, 12 Dec 2026) to explore a national quantum computing hub incl. an IonQ quantum computer; twist: IonQ qubits = laser-cooled ytterbium ions ~0.0005 K, >5 000× colder than open space (2.7 K). Non-binding MoU.",
+  "format": "trend",
+  "picked_at": "14:50–15:00 Baku 15 Dec (2nd trend check, 14:47 voice task). No TOPIC OVERRIDE for 15 Dec; 3 NEW FORMATS test ended 2 Dec → trend. Re-scan: 'Azerbaijan news December 15 2026', 'azərbaycanlı qızıl medal 15 dekabr 2026' (only old items), report.az fetch not permitted → nothing fresher with an AZ angle → morning pick stays. 15:23 may still swap (runner_ups in trend).",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "sources": [
+   "https://www.trend.az/azerbaijan/4257010.html",
+   "https://www.azernews.az/business/269127.html",
+   "https://en.apa.az/official-news/several-documents-signed-in-miami-in-presence-of-azerbaijani-president-ilham-aliyev-541905",
+   "https://www.ionq.com/technology"
+  ],
+  "fact_check": "MoU 12 Dec Miami, Ministry of Economy + IonQ, explore national quantum hub + IonQ computer, non-binding: trend.az 4257010 + azernews 269127 (+ apa.az list). 0.0005 K ions: ionq.com/technology; space 2.7 K (CMB) → ~5 400×.",
+  "context_check": "Per trend.context_check: memorandum to EXPLORE ('gələ bilər', 'araşdırılacaq', 'hələlik memorandum'), cold = atoms only, no 'first in region', no praise words, no money. 'IonQ' spelled phonetically 'Ay-On-Kyu' for Arif; on screen/caption 'IonQ'.",
+  "hooks": [
+   "Kosmosdan beş min dəfə soyuq atomlar Azərbaycana gələ bilər!",
+   "Bir kvant kompüteri, beş sahə: Azərbaycan IonQ ilə memorandum imzaladı!",
+   "İsveçrə, Koreya… indi Azərbaycan? IonQ kvant kompüteri!",
+   "Mütləq sıfıra cəmi 0,0005 dərəcə qalır — bu kompüter Bakıya gələ bilər!",
+   "Sıfır və bir eyni anda: Azərbaycan kvant kompüterinə addım atır!"
+  ],
+  "hook": "Kosmosdan beş min dəfə soyuq atomlar Azərbaycana gələ bilər!",
+  "hook_pick_reason": "Number + superlative (colder than space) + wow emotion, true for the ions; the news promise follows; matches morning reel_hook frame 0.",
+  "voice_text": "Kosmosdan beş min dəfə soyuq atomlar Azərbaycana gələ bilər! On iki dekabrda İqtisadiyyat Nazirliyi Ay-On-Kyu şirkəti ilə memorandum imzaladı. Ölkədə kvant kompüteri mərkəzi qurmaq imkanı araşdırılacaq. Bu kompüterin beyni lazerlə soyudulan atomlardır. Hələlik bu, sadəcə memorandumdur. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_word_count": 41,
+  "language_check": "Section L: 6 sentences ≤ 9 words, everyday words; 'imkanı araşdırılacaq' (passive, natural), 'soyudulan', 'sadəcə memorandumdur' checked; numbers written out; no Turkish/Russian calques.",
+  "voice": "pending"
  }
 }

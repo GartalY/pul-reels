@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -44,7 +44,7 @@
    "payoff": "Bina vaxtında hazır oldu — 115 ildir Nizami küçəsində dayanır.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Teatrsevər dostuna göndər",
-   "caption": "Bakı Opera və Balet Teatrı 10 aydan az müddətdə tikilib — bir mərclə\n\nRəvayətə görə, 1910-cu ildə Bakıya gələn məşhur bir müğənni şəhərdə opera binası olmadığı üçün bir daha gəlməyəcəyini deyib. Neft milyonçusu Daniel Mailov bir ilə teatr tikdirəcəyinə söz verib, Hacı Zeynalabdin Tağıyev isə buna inanmayıb və mərc gəlib. Təxminən 200 fəhlə üç növbə ilə işləyib, bina 10 aydan az müddətdə hazır olub və 1911-ci ildə açılıb. Tikinti 250 000 rubldan çox başa gəlib. 1920-ci ildən bu binada Azərbaycan Dövlət Akademik Opera və Balet Teatrı fəaliyyət göstərir.\n\n📩 Teatrsevər dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Sefer azeri (CC BY-SA 4.0), Interfase (CC BY-SA 4.0), M. Alpert (1954) / Wikimedia Commons\n\n#Bakı #OperaVəBaletTeatrı #Tağıyev #tarix #bilirdinizmi",
+   "caption": "Bakı Opera və Balet Teatrı 10 aydan az müddətdə tikilib — bir mərclə\n\nRəvayətə görə, Bakıya gələn məşhur bir müğənni şəhərdə opera binası olmadığı üçün bir daha gəlməyəcəyini deyib. Milyonçu Daniel Mailov bir ilə teatr tikdirəcəyinə söz verib, Hacı Zeynalabdin Tağıyev isə buna inanmayıb və mərc gəlib. Təxminən 200 fəhlə üç növbə ilə işləyib, bina 10 aydan az müddətdə hazır olub və 1911-ci ildə açılıb. Tikinti 250 000 rubldan çox başa gəlib. 1920-ci ildən bu binada Azərbaycan Dövlət Akademik Opera və Balet Teatrı fəaliyyət göstərir.\n\n📩 Teatrsevər dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Sefer azeri (CC BY-SA 4.0), Interfase (CC BY-SA 4.0), M. Alpert (1954) / Wikimedia Commons\n\n#Bakı #OperaVəBaletTeatrı #Tağıyev #tarix #bilirdinizmi",
    "first_comment": "Səncə Tağıyev mərci uduzanda xərcləri ödədi? 👇",
    "youtube_title": "Bakı Opera Teatrı 10 aya tikildi: Mailov və Tağıyevin mərci #Bakı",
    "photo": {
@@ -91,6 +91,14 @@
     "https://en.wikipedia.org/wiki/Azerbaijan_State_Academic_Opera_and_Ballet_Theater",
     "https://www.azer.com/aiweb/categories/magazine/64_folder/64_articles/OilBarons/64.operaballet.html",
     "https://www.azernews.az/culture/166713.html"
+   ],
+   "reel_beats_final": [
+    "Rəvayətə görə, Bakıya məşhur bir müğənni gəldi. Şəhərdə opera binası yox idi və o, bir daha gəlməyəcəyini dedi.",
+    "Milyonçu Daniel Mailov söz verdi: bir il ərzində opera teatrı tikdirəcək.",
+    "Hacı Zeynalabdin Tağıyev buna inanmadı və onunla mərc gəldi.",
+    "Təxminən 200 fəhlə üç növbə ilə işlədi. Bina 10 aydan az müddətdə tikildi.",
+    "Tikinti 250 000 rubldan çox başa gəldi. Teatr 1911-ci ildə açıldı.",
+    "Bina vaxtında hazır oldu. 115 ildir Nizami küçəsində dayanır."
    ]
   },
   {
@@ -162,5 +170,32 @@
     "https://en.wikipedia.org/wiki/Mount_Bazard%C3%BCz%C3%BC"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Bakı Opera Teatrı 10 ay (static, music, IG REEL)": 469791600
+ },
+ "tiktok": {
+  "13:00 Bakı Opera Teatrı 10 ay": 469792226
+ },
+ "youtube": {
+  "13:00 Bakı Opera Teatrı 10 ay": 469792019
+ },
+ "media": {
+  "13:00 Bakı Opera Teatrı 10 ay": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-16_1300_baki_opera_teatri_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-16_1300_baki_opera_teatri_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 54176,
+ "scheduled_check": "15 Dec 20:50: getScheduledPosts 16 Dec was empty, JSON had no IDs, pending_schedule empty in 13–16 Dec JSONs. IG + YT (custom thumb accepted) first try; TikTok first call refused ('TikTok title is required', nothing created) → retried with tiktokData.title, OK.",
+ "build_1300": {
+  "spec": "out/2026-12-16/1_reel_spec.json",
+  "prep": "out/2026-12-16/prep_photos.py",
+  "duration_s": 29.5,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 54176 (crc32 of out path); ebur128 integrated -30.0 LUFS",
+  "photos": "5 Wikimedia images, 7 full-bleed frames: façade (hook + left tower + whole blur-fill payoff), 1954 Alpert view, mask relief, putto, gold hall (blur-fill). Nezhdanova photo not used (singer disputed).",
+  "notes": "2 renders (2nd: NBSP '115 ildir' so the number doesn't split). Beats shortened per section L; year 1910 and 'neft milyonçusu' dropped (1909/1910 disputed; Mailov = 'milyonçu'), same in caption. Hook names Bakı operası on frame 0, CTA last on screen, AZ letters OK, no voice."
+ }
 }

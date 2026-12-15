@@ -1,0 +1,31 @@
+{
+ "hook": "10 AYDA TİKİLƏN TEATR: BAKI OPERASI BİR MƏRCLƏ YARANDI (1911)",
+ "beats": [
+  "Rəvayətə görə, Bakıya məşhur bir müğənni gəldi. Şəhərdə opera binası yox idi və o, bir daha gəlməyəcəyini dedi.",
+  "Milyonçu Daniel Mailov söz verdi: bir il ərzində opera teatrı tikdirəcək.",
+  "Hacı Zeynalabdin Tağıyev buna inanmadı və onunla mərc gəldi.",
+  "Təxminən 200 fəhlə üç növbə ilə işlədi. Bina 10 aydan az müddətdə tikildi.",
+  "Tikinti 250 000 rubldan çox başa gəldi. Teatr 1911-ci ildə açıldı.",
+  "Bina vaxtında hazır oldu. 115 ildir Nizami küçəsində dayanır."
+ ],
+ "pills": [
+  "RƏVAYƏT",
+  "DANIEL MAİLOV",
+  "TAĞIYEV · MƏRC",
+  "200 FƏHLƏ · 3 NÖVBƏ",
+  "250 000 RUBL",
+  "115 İL"
+ ],
+ "photo_beats": {
+  "0": "out/2026-12-16/p1_old.jpg",
+  "1": "out/2026-12-16/p2_mask.jpg",
+  "2": "out/2026-12-16/p3_tower.jpg",
+  "3": "out/2026-12-16/p4_putto.jpg",
+  "4": "out/2026-12-16/p5_hall.jpg",
+  "5": "out/2026-12-16/p6_facade_whole.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

@@ -266,8 +266,14 @@
   "hook": "Kosmosdan beş min dəfə soyuq atomlar Azərbaycana gələ bilər!",
   "hook_pick_reason": "Number + superlative (colder than space) + wow emotion, true for the ions; the news promise follows; matches morning reel_hook frame 0.",
   "voice_text": "Kosmosdan beş min dəfə soyuq atomlar Azərbaycana gələ bilər! On iki dekabrda İqtisadiyyat Nazirliyi Ay-On-Kyu şirkəti ilə memorandum imzaladı. Ölkədə kvant kompüteri mərkəzi qurmaq imkanı araşdırılacaq. Bu kompüterin beyni lazerlə soyudulan atomlardır. Hələlik bu, sadəcə memorandumdur. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-  "voice_word_count": 41,
+  "voice_word_count": 44,
   "language_check": "Section L: 6 sentences ≤ 9 words, everyday words; 'imkanı araşdırılacaq' (passive, natural), 'soyudulan', 'sadəcə memorandumdur' checked; numbers written out; no Turkish/Russian calques.",
-  "voice": "pending"
+  "voice": "none",
+  "arif_credits": {
+   "required": 331,
+   "remaining": 154,
+   "monthly_quota": 10000
+  },
+  "voice_attempt": "15:00 Baku: creative_generate_speech (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take) → failed charging_failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 331 credits are required.' Free credits used up → no retry, voice none (captions only, never Banu). Gartal told once."
  }
 }

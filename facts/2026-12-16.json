@@ -197,5 +197,69 @@
   "audio": "reelgen.quiet_music seed 54176 (crc32 of out path); ebur128 integrated -30.0 LUFS",
   "photos": "5 Wikimedia images, 7 full-bleed frames: façade (hook + left tower + whole blur-fill payoff), 1954 Alpert view, mask relief, putto, gold hall (blur-fill). Nezhdanova photo not used (singer disputed).",
   "notes": "2 renders (2nd: NBSP '115 ildir' so the number doesn't split). Beats shortened per section L; year 1910 and 'neft milyonçusu' dropped (1909/1910 disputed; Mailov = 'milyonçu'), same in caption. Hook names Bakı operası on frame 0, CTA last on screen, AZ letters OK, no voice."
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Dünya / İqtisadiyyat — «Tramp yolu» (TRIPP) bəyannaməsi, Azərbaycan içində (big named world event + AZ)",
+  "picked_at": "09:15–10:00 Baku 16 Dec (1st trend check)",
+  "rule_note": "Wed 16 Dec. The day's biggest AZ-angle story by far: on 15 Dec (~19:30 Baku) at Trump National Doral, Miami (G20 sidelines) six leaders — Trump, Aliyev, Erdoğan, Pashinyan, Tokayev, Mirziyoyev — signed the 'Trump Route Accords Declaration' (TRIPP), turning the route into an international trade corridor (top headline on apa.az/report.az overnight, Al Jazeera explainer, nCa). BIG STORY = BIG TREATMENT + TIE-BREAK 2 both point here (world-famous name + AZ inside). AZ POLITICS RULE: told strictly as a neutral trade-route/infrastructure story — Armenia named only as one of the six signatories; NO war/conflict/peace-deal history, no 'Zəngəzur' dispute framing, no 34-years-of-war quote, no praise words. It is the 4th Miami-related day (13–15 Dec) but a different and much bigger item — biggest story wins (NEVER LOCK A TOPIC). Not sport/space → no quota; not football → no TikTok swap. Rejected: Aliyev G20 energy plenary (speech), AZ–Kazakhstan Zangezur memorandum (folded into TRIPP, dispute-adjacent name), visa waiver with Colombia + Dominican Republic (small → runner-up), Ramiz Rövşən 80 (runner-up), Child Ambassadors Forum, ARGİN robot (14 Dec), Erdoğan–Macron, F-35 Türkiye (weapons → banned).",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch 16 Dec 09:15–09:40: 'Azerbaijan news December 15 2026' (jam-news 14–18 Dec digest, trend.az 4258175/4258266/4258237, apa.az parliament), '\"16 dekabr 2026\" xəbər Azərbaycan' (azertag only old/Vardanyan trial → skip), 'world news December 15 2026', 'Trump Route TRIPP declaration signed Miami …', 'TRIPP Syunik route length km', 'Ramiz Rövşən 80 yaş Şöhrət ordeni'. Fetched: jam-news digest (15 Dec items), report.az/en home (feed 14 Dec → 16 Dec 08:24), aljazeera TRIPP explainer (15 Dec), en.apa.az live 542435, thegulfobserver TRIPP, newscentralasia 16 Dec, railwaygazette TRIPP framework. aa.com.tr honours article not reachable (robots). AZ-angle check: story is AZ by itself. Google Trends AZ not reachable.",
+  "subject": "15 Dec 2026, ~19:30 Baku, Trump National Doral, Miami (G20 sidelines): 'Declaration on the Trump Route Accords' signed by Donald Trump (USA), Ilham Aliyev (Azerbaijan), Recep Tayyip Erdoğan (Türkiye), Nikol Pashinyan (Armenia), Kassym-Jomart Tokayev (Kazakhstan), Shavkat Mirziyoyev (Uzbekistan) (apa.az live 542435; aljazeera 15 Dec; nCa 16 Dec). TRIPP = 'Trump Route for International Peace and Prosperity', first announced in Washington 8 Aug 2025 (gulfobserver; aljazeera: 'grew out of an August 2025 White House deal'). Core: ~42 km across southern Armenia (Syunik), along a derelict former Soviet rail line, linking mainland Azerbaijan with Nakhchivan and on to Türkiye — rail, roads, possibly pipelines and fibre (aljazeera; railwaygazette). TRIPP Development Company: US 74 % / Armenia 26 %, 49-year rights + option of 50 more = up to 99 years (railwaygazette; aljazeera). Miami: Kazakhstan + Uzbekistan pledged 'more than $350 million' for railways/infrastructure (Trump, per aljazeera + apa.az headline + nCa); the declaration itself has no money or construction deadlines (aljazeera, nCa). Trump says it opens in 2027; Armenian Deputy FM: railway construction expected to START in 2027 (aljazeera). Aliyev: 'TRIPP is being expanded today to become an international trade route' (apa.az). Route for Central Asian goods: rail across Kazakhstan → ferry over the Caspian → Azerbaijan → Nakhchivan → Türkiye → Europe (aljazeera). Middle Corridor freight 0.8 Mt (2020) → 4.5 Mt (2024), Kazakh government figures (aljazeera — single source, attribute). Honours to Trump at the ceremony: Azerbaijan's 'Heydər Əliyev' Order (apa.az 19:20/19:24), also Kazakhstan's Golden Eagle (Altyn Qyran), Uzbekistan's 'O'zbekiston Ehtiromi', Armenia's highest honour (gulfobserver; AA headline 'Eurasian leaders announce highest state honors for Trump').",
+  "context_check": "(1) A DECLARATION, not a construction contract: no money/deadlines in the text → never 'tikildi/açıldı'; say 'imzalandı', '2027 — Trampın sözlərinə görə', and that rail construction is expected to START in 2027. (2) $350 M = pledge by Kazakhstan + Uzbekistan together, announced by Trump; no split → say 'Qazaxıstan və Özbəkistan birlikdə 350 milyon dollardan çox söz verdi'. (3) 42 km is the Armenian (Syunik) segment only, not the whole Middle Corridor. (4) Six signatories — Armenia's PM is Pashinyan (prime minister, not president). (5) Armenia's honour unnamed → don't name it; on screen say 'dörd ölkə öz ən yüksək ordenini verdi' only if the 15:23 check confirms all four from a 2nd major source; safe fallback = only the 'Heydər Əliyev' ordeni (apa.az). (6) NO conflict/war/peace-deal history, no 'Zəngəzur dəhlizi' debate, no 34-years quote (AZ POLITICS RULE). (7) No praise words; facts only. (8) Freight 0.8→4.5 Mt is single-source (Kazakh gov via Al Jazeera) → 'Qazaxıstan hökumətinin rəqəmlərinə görə'.",
+  "hook_options": [
+   "6 LİDER, 42 KM, 350 MİLYON DOLLAR: «TRAMP YOLU» MAYAMİDƏ İMZALANDI",
+   "42 KM-LİK YOL 6 ÖLKƏNİ BİRLƏŞDİRİR: «TRAMP YOLU» BƏYANNAMƏSİ",
+   "ÇİNDƏN AVROPAYA YENİ YOL: BAKI VƏ NAXÇIVAN «TRAMP YOLU»NDA",
+   "99 İLLİK YOL: TRIPP NƏDİR VƏ AZƏRBAYCANA NƏ VERİR?",
+   "TRAMPA «HEYDƏR ƏLİYEV» ORDENİ VƏ 6 İMZA: MAYAMİDƏ NƏ OLDU?"
+  ],
+  "reel_hook": "6 LİDER, 42 KM, 350 MİLYON DOLLAR: «TRAMP YOLU» MAYAMİDƏ İMZALANDI",
+  "hook_pick_reason": "Three numbers up front (the 'big story' shape), the famous name (Tramp) + the event name on frame 0; everyone in AZ feeds saw the signing photo, few know what the 42 km is — the reel answers 'what is it and what does it mean for Baku/Nakhchivan'. Name 'TRIPP / Tramp yolu' in the first spoken sentence.",
+  "reel_beats": [
+   "15 dekabrda Mayamidə altı lider — Tramp, İlham Əliyev, Ərdoğan, Paşinyan, Tokayev və Mirziyoyev — «Tramp yolu» bəyannaməsini imzaladı.",
+   "Yolun əsas hissəsi Ermənistanın cənubundan keçən təxminən 42 km-dir: Azərbaycanı Naxçıvanla, oradan da Türkiyə ilə birləşdirəcək dəmir yolu.",
+   "Qazaxıstan və Özbəkistan birlikdə bu yola 350 milyon dollardan çox qoyacağını bildirdi.",
+   "Mərkəzi Asiyanın yükləri Qazaxıstandan Xəzəri keçib Azərbaycana, oradan Naxçıvan və Türkiyə ilə Avropaya gedə biləcək."
+  ],
+  "twist": "Layihə şirkəti 49 il üçün hüquq alır, üstəgəl daha 50 il — yəni bu yol 99 illik planla qurulur.",
+  "payoff": "Tramp yolun 2027-ci ildə açılacağını deyir; dəmir yolunun tikintisinin isə 2027-də başlaması gözlənilir. Hələlik bu, bəyannamədir.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Altı lider, qırx iki kilometr, üç yüz əlli milyon dollar. On beş dekabrda Mayamidə «Tramp yolu» bəyannaməsi imzalandı. Bu yol Azərbaycanı Naxçıvanla, oradan Türkiyə ilə birləşdirəcək. Qazaxıstan və Özbəkistan bu yola üç yüz əlli milyon dollardan çox qoyacaq. Layihə doxsan doqquz illik planla qurulur. Bəyən və izlə!",
+  "send_line": "📩 Xəbərləri izləyən dostuna göndər",
+  "caption": "«Tramp yolu» (TRIPP) Mayamidə imzalandı: 6 lider, 42 km, 350 milyon dollar\n\n15 dekabrda Mayamidə ABŞ, Azərbaycan, Türkiyə, Ermənistan, Qazaxıstan və Özbəkistan liderləri «Tramp yolu» bəyannaməsini imzaladı. Yolun əsas hissəsi Ermənistanın cənubundan keçən təxminən 42 km-lik dəmir yoludur — o, Azərbaycanı Naxçıvanla və Türkiyə ilə birləşdirəcək. Qazaxıstan və Özbəkistan birlikdə 350 milyon dollardan çox sərmayə qoyacağını bildirib. Layihə şirkəti 49 illik hüquq alır, müddət daha 50 il uzadıla bilər. Tramp yolun 2027-ci ildə açılacağını deyir; tikintinin 2027-də başlaması gözlənilir.\n\n📩 Xəbərləri izləyən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nMənbə: apa.az, Al Jazeera, Railway Gazette\n\n#TrampYolu #TRIPP #Naxçıvan #Azərbaycan #bilirdinizmi",
+  "first_comment": "Səncə bu yol ilk olaraq nəyi dəyişəcək — yükləri, yoxsa səfərləri? 👇",
+  "youtube_title": "«Tramp yolu» imzalandı: 6 lider, 42 km, 350 milyon dollar #TRIPP #Naxçıvan",
+  "visual_ideas": [
+   "Frame 0: big counter row '6 · 42 KM · $350 MLN' over a full-bleed signing-ceremony photo (agency photo allowed per REAL PHOTOS rule, ≤ 2–3 s, credited) or a dark map if no clean photo.",
+   "Six name plates / flags slide in one by one with a progress counter 0/6 → 6/6 (ABŞ, Azərbaycan, Türkiyə, Ermənistan, Qazaxıstan, Özbəkistan) — neutral, equal size.",
+   "Map beat: line draws Qazaxıstan → Xəzər (ferry icon) → Bakı → 42 km segment highlighted → Naxçıvan → Türkiyə → Avropa arrow; '42 KM' label pulses on the short segment.",
+   "Money beat: '$350 000 000+' counter rolls, two small flag chips (KZ + UZ).",
+   "Twist: an hourglass/timeline bar '49 İL + 50 İL = 99' fills.",
+   "Payoff: '2027' stamp with honest sub-label 'tikinti başlayır (gözlənilir)'; stamp 'HƏLƏLİK BƏYANNAMƏ'; CTA; loop back to the counter row.",
+   "Photos (6–10, full-bleed): Aliyev at the ceremony (president.az official), Trump (official White House portrait, PD), Nakhchivan landscape / railway (Wikimedia), Caspian ferry Alat port (Wikimedia), Baku port; NO war/border imagery."
+  ],
+  "runner_ups": [
+   "Ramiz Rövşən 80 — the poet (born Dec 1946; verify exact date) awarded the Şöhrət Order (report.az 14 Dec 17:00) and congratulated 15 Dec; culture, positive, famous lines/songs — a good non-political swap if 15:23 wants one.",
+   "Visa-free travel agreed between Azerbaijan, Colombia and the Dominican Republic (jam-news 15 Dec) — check details/date of effect at 15:23.",
+   "Any fresh AZ sport/culture result of 16 Dec (Premyer Liqa, AZ referee in UECL); fallback animated backup facts[1] (Baku −28 m) in this file."
+  ],
+  "sources": [
+   "https://en.apa.az/official-news/declaration-on-trump-route-agreements-signed-in-miami-live-updated-542435",
+   "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20",
+   "https://www.newscentralasia.net/2026/12/16/six-leaders-sign-miami-declaration-to-advance-trump-route-bringing-central-asia-into-new-connectivity-initiative/",
+   "https://www.railwaygazette.com/infrastructure/armenia-and-usa-agree-plan-for-tripp-corridor/70338.article",
+   "https://thegulfobserver.com/trump-route-accords-declaration-signed-miami-tripp-2027/",
+   "https://report.az/en",
+   "https://jam-news.net/news-in-azerbaijan-armenia-georgia-14-18-december-2026/"
+  ],
+  "photos": [],
+  "photo_note": "No photos fetched in the 09:10 run; the 15:23 build fetches 6–10 (official president.az / White House / Wikimedia map & railway / Alat port). Agency photos of the signing allowed per REAL PHOTOS rule (credit, ≤ 3 s, log agency_photos)."
  }
 }

@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-17",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-16 09:10 run. Thu 17 Dec. 13:00 static facts[0] = James Bond «The World Is Not Enough» (1999) — one-week shoot in Azerbaijan, early April 1999, BMW Z8 chase through the Bibiheybət oil fields; twist: the 'Azerbaijan' mountain chase was filmed in Chamonix (France) and the 'Caspian' caviar factory in a water tank at Pinewood (England) — culture/film, new (was on the 'ideas left for later' list). 18:30 animated backup facts[1] = Gəmiqaya petroglyphs, Ordubad (Nakhchivan) — ~1 500 rock images at 3 000+ m, 4th–1st millennia BC, studied since 1968, 'Ship Rock' name legend — history/archaeology, new. Different categories, both AZ (MANDATE DECISION 2026-11-11). Spares still unused: Bülbül (2026-12-14 facts[1]), Leyla Məmmədbəyova (2026-12-15 facts[1]), Baku −28 m (2026-12-16 facts[1]) if today's trend reel is used.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (or fact if facts[1] is used)"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Kino / Mədəniyyət (Ceyms Bond Bakıda, 1999)",
+   "subject": "«The World Is Not Enough» (1999), the 19th James Bond film, 3rd with Pierce Brosnan, dir. Michael Apted; world premiere 8 Nov 1999 (Los Angeles); budget $135 M; box office ≈ $361.7 M worldwide (Wikipedia). Plot: Elektra King (Sophie Marceau) oversees construction of an oil pipeline in Azerbaijan; villain Renard (Robert Carlyle); Valentin Zukovsky (Robbie Coltrane) has a caviar factory on the Caspian (Wikipedia). Real Azerbaijan shoot: 'The one-week shoot in Azerbaijan took place in early April 1999' — Bond's BMW Z8 chase 'through Bibi-Heybat oilfields and part of Baku'; press conference at Azerbaijan Cinema (azer.com Azerbaijan International 7.3; same text azvision.az). Baku oil fields used as a location; now visited by tourists because of the film (In Your Pocket Baku). NOT in Azerbaijan: the snowmobile/parahawk chase 'in the Caucasus' = Chamonix, French Alps (Wikipedia; azer.com); the caviar factory = an outdoor water tank at Pinewood Studios, England (Wikipedia); the Oil Rocks platform destruction = a model built in London (azer.com).",
+   "context_check": "(1) Only ~1 week of filming in Azerbaijan (azer.com/azvision) → never 'film Bakıda çəkilib'; say 'bəzi səhnələr Bakıda çəkilib', 'bir həftə'. (2) Bibiheybət chase: azer.com names Bibi-Heybat; Wikipedia doesn't → keep 'Bibiheybət neft mədənləri' (2 AZ-side sources, In Your Pocket confirms 'Baku oil fields'). (3) Casino scene → NEVER mention (TikTok gambling ban). (4) No guns/weapons on screen or in text; car chase is fine. (5) No film stills/posters (copyright) — only Brosnan portrait (CC) + Baku oil-field photos. (6) Neft Daşları: azer.com says action scenes are 'set' there — set ≠ filmed; keep Neft Daşları out except 'partlayış səhnəsi Londonda maketlə çəkilib' only if Neft Daşları is clearly named as the setting.",
+   "hook_options": [
+    "1 HƏFTƏ BAKIDA: CEYMS BOND BİBİHEYBƏT MƏDƏNLƏRİNDƏ (1999)",
+    "361 MİLYON DOLLARLIQ BOND FİLMİ VƏ BAKI NEFTİ",
+    "CEYMS BOND AZƏRBAYCANDA: 'DÜNYA KİFAYƏT DEYİL' (1999)",
+    "BOND FİLMİNDƏKİ 'AZƏRBAYCAN DAĞLARI' ƏSLİNDƏ FRANSADIR",
+    "1999-DA BAKIDA 007: PİRS BROSNAN NEFT MƏDƏNLƏRİNDƏ"
+   ],
+   "reel_hook": "1 HƏFTƏ BAKIDA: CEYMS BOND BİBİHEYBƏT MƏDƏNLƏRİNDƏ (1999)",
+   "hook_pick_reason": "Number + world-famous name (Ceyms Bond) + an AZ place everyone knows (Bibiheybət) on frame 0; Brosnan's face stops the scroll; the 'Azerbaijan mountains were really France' twist is the screenshot/send moment.",
+   "reel_beats": [
+    "1999-cu ildə çəkilən «The World Is Not Enough» Ceyms Bond seriyasının 19-cu filmidir.",
+    "Filmin süjeti Azərbaycandan keçən neft kəməri ətrafında qurulub.",
+    "1999-cu ilin aprel ayının əvvəlində çəkiliş qrupu bir həftə Azərbaycanda işləyib.",
+    "Pirs Brosnanın Bondunun BMW maşını Bibiheybət neft mədənlərində və Bakı küçələrində qovulub.",
+    "Film dünyada təxminən 361 milyon dollar qazanıb."
+   ],
+   "twist": "Amma filmdəki 'Azərbaycan dağlarında' qovma səhnəsi əslində Fransanın Şamoni kurortunda, Xəzərdəki kürü fabriki isə İngiltərədə, Pinewood studiyasının su hovuzunda çəkilib.",
+   "payoff": "Bibiheybət mədənləri isə həqiqidir — turistlər bu gün də Bondun izi ilə ora gəlir.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Bond fanatı dostuna göndər",
+   "caption": "Ceyms Bond Bakıda: «The World Is Not Enough» (1999) Bibiheybət neft mədənlərində çəkilib\n\nBond seriyasının 19-cu filmi «The World Is Not Enough» Azərbaycandan keçən neft kəməri haqqındadır. 1999-cu ilin aprelində çəkiliş qrupu bir həftə Azərbaycanda işləyib: Bondun BMW maşını Bibiheybət neft mədənlərində və Bakının küçələrində qovulub. Maraqlıdır ki, filmdəki 'Azərbaycan dağlarında' qovma səhnəsi Fransanın Şamoni kurortunda, Xəzər sahilindəki kürü fabriki isə İngiltərədə, Pinewood studiyasının su hovuzunda çəkilib. Film dünyada təxminən 361 milyon dollar qazanıb.\n\n📩 Bond fanatı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Sebaso (CC BY-SA 3.0), Gulustan (CC BY-SA 3.0), Adam Jones (CC BY-SA 2.0) / Wikimedia Commons\n\n#CeymsBond #Bakı #Bibiheybət #kino #bilirdinizmi",
+   "first_comment": "Bu filmi izləmisən? Bakını kadrda tanıdın? 👇",
+   "youtube_title": "Ceyms Bond Bakıda: Bibiheybətdə çəkilən 1999 filmi #Bakı #JamesBond",
+   "photo": {
+    "path": "fetch/img/1217_1_brosnan.jpg",
+    "credit": "Pierce Brosnan, Berlinale 2014 — Sebaso, CC BY-SA 3.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Pierce_Brosnan_Berlinale_2014_-_02.jpg",
+    "cy": 0.4,
+    "full": true,
+    "note": "1840×2656 portrait, no watermark — hook frame (FACES BEAT SYMBOLS)."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1217_1_oilpump_baku.jpg",
+     "credit": "Oil pump in Baku — Gulustan, CC BY-SA 3.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Oil_pump_in_Baku.jpg",
+     "note": "2237×1520 pumpjack with the Baku skyline behind — best 'Bakı neft mədənləri' frame; label 'Bakı neft mədənləri' (not specifically Bibiheybət)."
+    },
+    {
+     "path": "fetch/img/1217_1_oilfields_baku.jpg",
+     "credit": "Oil Fields – Baku – Azerbaijan — Adam Jones, CC BY-SA 2.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Oil_Fields_-_Baku_-_Azerbaijan_(17347158074).jpg",
+     "note": "3648×2736 pumpjack + dirt road — 'chase location' feel."
+    },
+    {
+     "path": "fetch/img/1217_1_baku_oilwells_1903.jpg",
+     "credit": "The Baku Oil Wells, 1903 — public domain (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:1903_Baku_Oil_Wells.jpg",
+     "note": "book print with printed caption at the bottom → crop it off; optional 'old oil fields' frame."
+    }
+   ],
+   "sources": [
+    "https://www.azer.com/aiweb/categories/magazine/73_folder/73_articles/73_bond.html",
+    "https://en.azvision.az/news/75397/news.html",
+    "https://en.wikipedia.org/wiki/The_World_Is_Not_Enough",
+    "https://www.inyourpocket.com/baku/james-bond-in-baku_75905f"
+   ],
+   "photos_not_used": [
+    {
+     "path": "fetch/img/1217_1_bibieibat_1905_derrick.jpg",
+     "why": "newspaper page with a cigarette advert (TikTok banned topic) — do not use."
+    },
+    {
+     "path": "fetch/img/1217_1_bibiheybat_2023_3.jpg",
+     "why": "shows a stone building/book kiosk, not oil fields."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Tarix / Arxeologiya (Gəmiqaya, Ordubad)",
+   "subject": "Gəmiqaya (Gamigaya) petroglyphs, Ordubad district, Nakhchivan AR — on the Lesser Caucasus, NE of Tivi and Nəsirvaz villages, pastures Qaranquş, Gəmişolan, Nəbiyurdu (azertag 2047727). Altitude 3 000–3 500 m (azertag); the nearby Qapıcıq summit is 3 906 m (Wikipedia; azernews gives 'about 3 906 m' for the site — treat as the summit). About 1 500 carved/pecked rock images (Wikipedia; azernews 134986). Dated 4th–1st millennia BC, Bronze and Early Iron Age (Wikipedia; azernews); azertag: 'at least 5–6 thousand years old'. Studied since 1968; expeditions 1970–1987 and 2001–2002 (A. Seyidov, N. Müseyibli, V. Əliyev, V. Baxşəliyev); new images found 2008 (Wikipedia). Subjects: goats, deer, bulls, dogs, leopard, wolf, snakes, birds, fantastic beings, people, hunters with bows, dance scenes, bull carts ('carriages'), circles/triangles/wheel signs (azertag; Wikipedia). Name: 'Gəmiqaya' = 'ship rock'; legend: Noah's ark touched here (azernews — legend only). Azerbaijan stamp series 'Gəmiqaya Petroglyphs' 2019 (Wikimedia Commons).",
+   "context_check": "(1) Altitude: say '3 000 metrdən yüksəkdə' (azertag 3 000–3 500), never '3 906 m' for the carvings (that's the Qapıcıq summit). (2) Age: '4–6 min il' / 'e.ə. IV–I minilliklər' — not 'ən qədim'. (3) ~1 500 is 'about'. (4) Noah = 'rəvayətə görə' only, one line, no religious framing (skip religion) — fine to drop if the build task prefers. (5) Close to the Armenian border (Wikipedia) → do NOT mention borders. (6) Not on UNESCO lists — don't claim it. (7) 'Bull carts' = 'araba' — don't call them the oldest wheels anywhere.",
+   "hook_options": [
+    "3 000 METR YÜKSƏKLİKDƏ 1 500 RƏSM: GƏMİQAYA (ORDUBAD)",
+    "5 000 İLLİK 'İNSTAQRAM': GƏMİQAYA QAYA RƏSMLƏRİ",
+    "BULUDLARIN ÜSTÜNDƏ 1 500 RƏSM: NAXÇIVANIN GƏMİQAYASI",
+    "ORDUBADDA DAĞIN BAŞINDA 5 000 İLLİK RƏQS SƏHNƏSİ",
+    "1968-Cİ İLDƏN AÇILAN SİRR: GƏMİQAYA PETROQLİFLƏRİ"
+   ],
+   "reel_hook": "3 000 METR YÜKSƏKLİKDƏ 1 500 RƏSM: GƏMİQAYA (ORDUBAD)",
+   "hook_pick_reason": "Two numbers (height + count) + the place NAME on frame 0; most viewers know Qobustan, few know Nakhchivan has a high-mountain 'gallery'; the dance scene + bull cart are the visual wow, the 'Gəmiqaya = Gəmi qaya' legend is the loop/payoff.",
+   "reel_beats": [
+    "Naxçıvanın Ordubad rayonunda, 3 000 metrdən yüksəkdə dağ otlaqlarında təxminən 1 500 qaya rəsmi var.",
+    "Onlar eramızdan əvvəl IV–I minilliklərə, Tunc və erkən Dəmir dövrünə aiddir.",
+    "Daşlarda keçilər, maral, öküz, it, bəbir, oxlu ovçular və əl-ələ verib rəqs edən insanlar həkk olunub.",
+    "Bəzi rəsmlərdə öküz qoşulmuş arabalar da görünür. Abidə 1968-ci ildən öyrənilir."
+   ],
+   "twist": "Yerin adı da maraqlıdır: Gəmiqaya — 'gəmi qaya'. Rəvayətə görə, Nuhun gəmisi burada qayaya toxunub.",
+   "payoff": "4 min ildən çox əvvəl çəkilən rəqs bu gün də daşın üstündədir — 2019-cu ildə Azərbaycan bu rəsmlərə poçt markaları həsr edib.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Üç min metr yüksəklikdə min beş yüz rəsm. Naxçıvanın Ordubad rayonunda, dağların başında Gəmiqaya qaya rəsmləri var. Onlar dörd-beş min il əvvəl daşa həkk olunub: keçilər, ovçular, öküz arabaları və rəqs edən insanlar. Rəvayətə görə, Nuhun gəmisi burada qayaya toxunub — adı da buradandır. Bəyən və izlə!",
+   "send_line": "📩 Tarixsevər dostuna göndər",
+   "caption": "Gəmiqaya: Ordubadda 3 000 metr yüksəklikdə təxminən 1 500 qaya rəsmi\n\nNaxçıvanın Ordubad rayonunda, Kiçik Qafqaz dağlarında 3 000 metrdən yüksəkdə Gəmiqaya petroqlifləri yerləşir. Təxminən 1 500 rəsm eramızdan əvvəl IV–I minilliklərə aiddir: keçilər, maral, öküz, bəbir, oxlu ovçular, öküz arabaları və əl-ələ verib rəqs edən insanlar. Abidə 1968-ci ildən öyrənilir. Rəvayətə görə, adı Nuhun gəmisinin bu qayaya toxunmasından gəlir. 2019-cu ildə bu rəsmlərə poçt markaları həsr olunub.\n\n📩 Tarixsevər dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: Rəcəb Həsənbəyov (CC BY-SA 4.0) / Wikimedia Commons, ictimai mülkiyyət\n\n#Gəmiqaya #Ordubad #Naxçıvan #tarix #bilirdinizmi",
+   "first_comment": "Gəmiqayanı görmüsən? Qobustanla müqayisədə hansı daha maraqlıdır? 👇",
+   "youtube_title": "Gəmiqaya: 3 000 metrdə 1 500 qaya rəsmi #Naxçıvan #Ordubad",
+   "visual_ideas": [
+    "Frame 0: full-bleed petroglyph rock (fetch/img/1217_2_gemiqaya_resm*.jpg) with big '1 500' + altitude ruler '3 000 M' climbing on the left.",
+    "Counter in the corner 0/1 500 rolling while photos cut every 1.5–2 s (PHOTO STORY, 6–10 photos).",
+    "Trace-animation: a glowing line redraws a goat, then a hunter with a bow, then the dance chain (hands linked) over the real carvings.",
+    "Timeline bar 'e.ə. 4000 → e.ə. 1000 → 2026' with a 'BU GÜN' marker.",
+    "Bull-cart beat: wheels on the carving start to spin (subtle).",
+    "Twist: the rock outline morphs into a ship silhouette — label 'GƏMİ + QAYA', sub 'rəvayət'.",
+    "Payoff: 2019 stamp sheet slides in; CTA; loop back to '1 500'."
+   ],
+   "photo": {
+    "path": "fetch/img/1217_2_gemiqaya_resm6.jpg",
+    "credit": "Gəmiqaya rəsmləri (6) — Rəcəb Həsənbəyov, CC BY-SA 4.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C9%99miqaya_r%C9%99sml%C9%99ri_(6).jpg",
+    "cy": 0.6,
+    "full": true,
+    "note": "3088×2056, spiral sign + two figures on dark rock — hook frame."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1217_2_gemiqaya_resm45.jpg",
+     "credit": "Gəmiqaya rəsmləri (45) — Rəcəb Həsənbəyov, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:G%C9%99miqaya_r%C9%99sml%C9%99ri_(45).jpg",
+     "note": "3088×2056 rock surface with many carvings."
+    },
+    {
+     "path": "fetch/img/1217_2_gemigaya_1.jpg",
+     "credit": "Gemigaya 1 — public domain (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Gemigaya_1.JPG",
+     "note": "1562×1100 figures in a row (dance/people) — dance beat."
+    },
+    {
+     "path": "fetch/img/1217_2_gemigaya_2.jpg",
+     "credit": "Gemigaya 2 — public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Gemigaya_2.JPG",
+     "note": "1654×1157 horned animal carvings — goat beat."
+    },
+    {
+     "path": "fetch/img/1217_2_gemigaya_4.jpg",
+     "credit": "Gemigaya 4 — public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Gemigaya_4.JPG",
+     "note": "1572×1068 mountain landscape — altitude beat."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gamigaya_Petroglyphs",
+    "https://azertag.az/en/xeber/Gamigaya_rock_petroglyphs___ancient_cultural_and_art_treasures_of_Azerbaijan-2047727",
+    "https://www.azernews.az/culture/134986.html"
+   ],
+   "photos_not_used": [
+    {
+     "path": "fetch/img/1217_2_stone_gemigaya.jpg",
+     "why": "a gravestone from the Gəmiqaya village cemetery, not a petroglyph."
+    },
+    {
+     "why": "2019 stamp sheet download failed (Wikimedia error page) — the build task may re-queue https://upload.wikimedia.org/wikipedia/commons/b/be/Stamp_of_Azerbaijan_-_2019_-_Colnect_922537_-_G%C9%99miqaya_Petroglyphs_-_souvenir_sheet.jpeg if it wants the payoff stamp."
+    }
+   ],
+   "photo_note": "5 usable photos (6–10 wanted for PHOTO STORY): fill the rest with code-drawn trace animations of the carvings, the altitude ruler and the timeline; never reuse the same photo twice."
+  }
+ ]
+}

@@ -2284,3 +2284,14 @@ wv1215_st_mallets.jpg https://images.unsplash.com/photo-1777730917106-354fa013be
 1217_s2_nakhchivanpetro.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|DateTimeOriginal&iiurlwidth=1600&gsrsearch=Nakhchivan%20petroglyph
 1217_1_brosnan.jpg https://upload.wikimedia.org/wikipedia/commons/1/1c/Pierce_Brosnan_Berlinale_2014_-_02.jpg
 1217_1_baku_oilwells_1903.jpg https://upload.wikimedia.org/wikipedia/commons/7/74/1903_Baku_Oil_Wells.jpg
+1217_1_oilfields_baku.jpg https://upload.wikimedia.org/wikipedia/commons/f/f1/Oil_Fields_-_Baku_-_Azerbaijan_%2817347158074%29.jpg
+1217_1_oilpump_baku.jpg https://upload.wikimedia.org/wikipedia/commons/7/7b/Oil_pump_in_Baku.jpg
+1217_1_bibiheybat_2023_3.jpg https://upload.wikimedia.org/wikipedia/commons/1/1f/Bibiheyb%C9%99t_2023_%283%29.jpg
+1217_1_bibieibat_1905_derrick.jpg https://upload.wikimedia.org/wikipedia/commons/a/a0/1905_Fire_Oil_Field_Baku_Bibi-eibat_Mantascheff_Derrick.jpg
+1217_2_gemigaya_1.jpg https://upload.wikimedia.org/wikipedia/commons/b/b1/Gemigaya_1.JPG
+1217_2_gemigaya_2.jpg https://upload.wikimedia.org/wikipedia/commons/a/ad/Gemigaya_2.JPG
+1217_2_gemigaya_4.jpg https://upload.wikimedia.org/wikipedia/commons/0/0c/Gemigaya_4.JPG
+1217_2_gemiqaya_resm6.jpg https://upload.wikimedia.org/wikipedia/commons/e/e1/G%C9%99miqaya_r%C9%99sml%C9%99ri_%286%29.jpg
+1217_2_gemiqaya_resm45.jpg https://upload.wikimedia.org/wikipedia/commons/6/65/G%C9%99miqaya_r%C9%99sml%C9%99ri_%2845%29.jpg
+1217_2_stone_gemigaya.jpg https://upload.wikimedia.org/wikipedia/commons/d/d1/Stone_Gemigaya.jpg
+1217_2_stamp_sheet_2019.jpg https://upload.wikimedia.org/wikipedia/commons/b/be/Stamp_of_Azerbaijan_-_2019_-_Colnect_922537_-_G%C9%99miqaya_Petroglyphs_-_souvenir_sheet.jpeg

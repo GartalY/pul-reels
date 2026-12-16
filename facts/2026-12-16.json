@@ -292,6 +292,37 @@
    "monthly_quota": 10000,
    "charged": 0
   },
-  "voice_error": "15:03 Baku 16 Dec: creative_generate_speech (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take) → failed charging_failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 338 credits are required for this request.' Charged 0. Free credits used up (4th day; 13 Dec reset still not refilled) → no retry, captions only, never Banu. Gartal already told on 15 Dec → not messaged again. Flow 2UiITyYnyLCf8V9mtrDi."
+  "voice_error": "15:03 Baku 16 Dec: creative_generate_speech (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take) → failed charging_failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 338 credits are required for this request.' Charged 0. Free credits used up (4th day; 13 Dec reset still not refilled) → no retry, captions only, never Banu. Gartal already told on 15 Dec → not messaged again. Flow 2UiITyYnyLCf8V9mtrDi.",
+  "status": "scheduled 18:30 (no voice, captions only)",
+  "metricool": {
+   "instagram": 471005348,
+   "tiktok": 471005366,
+   "youtube": 471005387
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-16_1830_tramp_yolu.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-16_1830_tramp_yolu_thumb_yt.jpg",
+  "build": "Motion Reel 60 fps 9x16, 27.0 s, 12 different full-bleed photos (ADY trains x3, Trump National Doral, Miami aerial night, Trump 2025 portrait, Aliyev at G20 plenary 15 Dec 2026 (White House video still, banner cropped out), Pashinyan Astana 2025, Tokayev 2022, Mirziyoyev official, Nakhchivan town, Aras reservoir); hook CƏMİ 42 KM + route drawing BAKI→NAXÇIVAN (schematic, no borders/map); ASİYA⇄AVROPA card; «TRAMP YOLU» stamp + signature; 1/5..5/5 signer counter; BƏYANNAMƏ document with 5 signatures + 5 İMZA stamp; 42 km route; 2026→2027 counter + TİKİNTİ: 2027 stamp; end card BƏYƏN+İZLƏ + 'Naxçıvanlı dostuna göndər'. Fixed subtitle bar 12 chunks (≥0.4 s/word). Soft SFX only, sfx -9 dB, no music, -14.6 LUFS after AAC; CRF 22 = 9.8 MB. 3 critique rounds (reels/2026-12-16_1830/docs/critique.md). Erdoğan not shown/named (not confirmed by 2 sources).",
+  "subtitle_text": [
+   "Cəmi 42 kilometr —",
+   "amma Asiyanı Avropaya bağlaya bilər.",
+   "15 dekabrda Mayamidə",
+   "«Tramp yolu» bəyannaməsi imzalandı.",
+   "Tramp, İlham Əliyev,",
+   "Paşinyan, Tokayev və Mirziyoyev",
+   "imza atdılar.",
+   "Yol Azərbaycanı Naxçıvanla birləşdirəcək.",
+   "Tikintinin 2027-ci ildə",
+   "başlaması gözlənilir.",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "photos": "Wikimedia Commons via fetch-photos Action: White House (PD: Trump 2025 portrait; G20 plenary 15 Dec 2026 video still with Aliyev), Kazakhstan PM press office (CC BY 4.0, Pashinyan Astana Nov 2025), Tatarstan President press service (CC BY 4.0, Tokayev 2022), Uzbekistan President press service (CC BY-SA 4.0, Mirziyoyev), Albert Boneta (CC BY-SA 4.0, Trump National Doral), Murray Foubister (CC BY-SA 2.0, Miami aerial), Svenkaj (CC BY-SA 4.0, Nakhchivan town), Peter in s (CC BY-SA 4.0, Aras reservoir), Plutowiki (CC0, ADY WR), Superalbs (CC BY-SA 4.0, ADY ESh2), shankar s. (CC BY 2.0, ES2-020 Baku).",
+  "agency_photos": [],
+  "caption": "«Tramp yolu» (TRIPP): cəmi 42 km — Azərbaycanı Naxçıvanla birləşdirəcək\n\nDekabrın 15-də ABŞ-ın Mayami şəhərində, G20 sammiti çərçivəsində «Tramp yolu» (TRIPP) bəyannaməsi imzalandı. İmza atanlar: Donald Tramp, İlham Əliyev, Nikol Paşinyan, Qasım-Jomart Tokayev və Şavkat Mirziyoyev. Təxminən 42 kilometrlik dəmir yolu Azərbaycanın əsas hissəsini Naxçıvanla birləşdirəcək və Asiya ilə Avropa arasında yeni ticarət yolunun bir hissəsi ola bilər. Tikintinin 2027-ci ildə başlaması gözlənilir.\n\n📩 Naxçıvanlı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: apa.az, jam-news.net, aljazeera.com, bernama.com\nFoto: Wikimedia Commons — Ağ Ev (ictimai mülkiyyət: Donald Tramp portreti; G20 plenar iclası, 15 dekabr 2026 — İlham Əliyev); Qazaxıstan Baş Nazirinin mətbuat xidməti (CC BY 4.0, Nikol Paşinyan); Tatarıstan Prezidentinin mətbuat xidməti (CC BY 4.0, Qasım-Jomart Tokayev); Özbəkistan Prezidentinin mətbuat xidməti (CC BY-SA 4.0, Şavkat Mirziyoyev); Albert Boneta (CC BY-SA 4.0, Trump National Doral); Murray Foubister (CC BY-SA 2.0, Mayami); Svenkaj (CC BY-SA 4.0, Naxçıvan); Peter in s (CC BY-SA 4.0, Araz su anbarı); Plutowiki (CC0), Superalbs (CC BY-SA 4.0) və shankar s. (CC BY 2.0) — ADY qatarları\n\n#bilirdinizmi #TrampYolu #TRIPP #Naxçıvan #Azərbaycan",
+  "first_comment": "Bu yol açılsa, Naxçıvana qatarla gedərdin? 👇",
+  "youtube_title": "«Tramp yolu» (TRIPP): cəmi 42 km — Azərbaycanı Naxçıvanla birləşdirəcək #shorts",
+  "tiktok_title": "«Tramp yolu»: cəmi 42 km — Bakıdan Naxçıvana",
+  "send_line": "📩 Naxçıvanlı dostuna göndər",
+  "scheduled_check": "15:44 Baku getScheduledPosts 16 Dec 15:00–24:00 was empty → 3 new posts (IG REEL isAiGenerated, TikTok isAigc, YT short isAiGeneratedContent + custom thumb accepted)."
  }
 }

@@ -284,6 +284,14 @@
   "frame0_text": "CƏMİ 42 KM — AMMA ASİYANI AVROPAYA BAĞLAYA BİLƏR",
   "voice_text": "Cəmi qırx iki kilometr — amma Asiyanı Avropaya bağlaya bilər. On beş dekabrda Mayamidə «Tramp yolu» bəyannaməsi imzalandı. Tramp, İlham Əliyev, Paşinyan, Tokayev və Mirziyoyev imza atdılar. Yol Azərbaycanı Naxçıvanla birləşdirəcək. Tikintinin iki min iyirmi yeddinci ildə başlaması gözlənilir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "voice_words": 46,
-  "voice": "pending"
+  "voice": "none",
+  "arif_mp3": null,
+  "arif_credits": {
+   "required": 338,
+   "remaining": 154,
+   "monthly_quota": 10000,
+   "charged": 0
+  },
+  "voice_error": "15:03 Baku 16 Dec: creative_generate_speech (eleven_v4, ZQJv3hwvRAIC7fvWZ1Qr, 1 take) → failed charging_failed: 'This request exceeds your quota of 10000. You have 154 credits remaining, while 338 credits are required for this request.' Charged 0. Free credits used up (4th day; 13 Dec reset still not refilled) → no retry, captions only, never Banu. Gartal already told on 15 Dec → not messaged again. Flow 2UiITyYnyLCf8V9mtrDi."
  }
 }

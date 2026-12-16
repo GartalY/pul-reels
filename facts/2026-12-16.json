@@ -9,7 +9,7 @@
  "planned_note": "Planned in the 2026-12-15 09:10 run. Wed 16 Dec. 13:00 static facts[0] = Baku Opera and Ballet Theatre — built in under 10 months (1910–11) for Daniel Mailov, >250 000 roubles, the Mailov–Tağıyev bet legend, opened 1911 — culture/architecture, new. 18:30 animated backup facts[1] = Baku −28 m, the world's lowest-lying national capital and the largest city below sea level; Dead Sea shore ~−430 m; twist Bazardüzü 4 466 m (15 Dec static) → 4 494 m from capital to summit — geography/records, new. Different categories, both AZ (MANDATE DECISION 2026-11-11). Spare still unused: Bülbül (facts/2026-12-14.json facts[1]), Leyla Məmmədbəyova (facts/2026-12-15.json facts[1]) if today's trend reel is used.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (or fact if facts[1] is used)"
+  "18:30": "trend"
  },
  "pending_schedule": [],
  "facts": [
@@ -261,5 +261,29 @@
   ],
   "photos": [],
   "photo_note": "No photos fetched in the 09:10 run; the 15:23 build fetches 6–10 (official president.az / White House / Wikimedia map & railway / Alat port). Agency photos of the signing allowed per REAL PHOTOS rule (credit, ≤ 3 s, log agency_photos)."
+ },
+ "reel_1830": {
+  "topic": "«Tramp yolu» (TRIPP) bəyannaməsi Mayamidə imzalandı (15 Dec 2026) — ~42 km rail across southern Armenia linking mainland Azerbaijan with Nakhchivan; construction expected to start 2027. Told neutrally as a trade-route story (AZ POLITICS RULE: no war/peace-deal history).",
+  "format": "trend",
+  "picked_by": "09:10 trend pick kept after the 14:49 2nd trend check (no hotter AZ story found in report.az/apa.az/jam-news/world searches; Google Trends AZ not reachable)",
+  "sources": [
+   "https://jam-news.net/tripp-declaration-in-miami/ (42 km, AZ↔Nakhchivan, 15 Dec ceremony with Aliyev/Pashinyan/Tokayev/Mirziyoyev, construction 2027)",
+   "https://bernama.com/tv/news.php?id=2647425 (Trump + leaders of Armenia, Azerbaijan, Uzbekistan, Kazakhstan to sign TRIPP declaration at the G20 in Miami)",
+   "https://en.apa.az/official-news/declaration-on-trump-route-agreements-signed-in-miami-live-updated-542435 (signed, 09:10 run)",
+   "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20 (42 km, Asia–Europe route, construction start 2027; 09:10 run)"
+  ],
+  "context_check": "Declaration only — nothing built yet: voice says 'bağlaya bilər' and 'başlaması gözlənilir'. Signatories named only where 2+ sources agree (Trump, Aliyev, Pashinyan, Tokayev, Mirziyoyev); Erdoğan as a 6th signer was in the 09:10 notes but NOT confirmed by a 2nd source in the 14:49 check → don't say 'altı lider' or show him as a signer on screen unless the build task confirms it. $350 M pledge and 99-year rights left out of the voice (not re-confirmed). No peace-deal/war framing, no 'Zəngəzur' debate, no praise words.",
+  "hooks": [
+   "Cəmi qırx iki kilometr — amma Asiyanı Avropaya bağlaya bilər.",
+   "Qırx iki kilometrlik yol: «Tramp yolu» Mayamidə imzalandı.",
+   "Dünyanın gözü Mayamidə: qırx iki kilometrlik «Tramp yolu».",
+   "İki min iyirmi yeddi: Bakıdan Naxçıvana yeni dəmir yolu.",
+   "Beş lider, bir imza, qırx iki kilometr."
+  ],
+  "hook_pick": "#1 — number + surprise ('cəmi … amma') + a big promise that the reel explains; honest ('bilər').",
+  "frame0_text": "CƏMİ 42 KM — AMMA ASİYANI AVROPAYA BAĞLAYA BİLƏR",
+  "voice_text": "Cəmi qırx iki kilometr — amma Asiyanı Avropaya bağlaya bilər. On beş dekabrda Mayamidə «Tramp yolu» bəyannaməsi imzalandı. Tramp, İlham Əliyev, Paşinyan, Tokayev və Mirziyoyev imza atdılar. Yol Azərbaycanı Naxçıvanla birləşdirəcək. Tikintinin iki min iyirmi yeddinci ildə başlaması gözlənilir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 46,
+  "voice": "pending"
  }
 }

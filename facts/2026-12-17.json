@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -184,5 +184,33 @@
    ],
    "photo_note": "5 usable photos (6–10 wanted for PHOTO STORY): fill the rest with code-drawn trace animations of the carvings, the altitude ruler and the timeline; never reuse the same photo twice."
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Ceyms Bond Bakıda (static, music, IG REEL)": 471487123
+ },
+ "tiktok": {
+  "13:00 Ceyms Bond Bakıda": 471487154
+ },
+ "youtube": {
+  "13:00 Ceyms Bond Bakıda": 471487184
+ },
+ "media": {
+  "13:00 Ceyms Bond Bakıda": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-17_1300_ceyms_bond_baki_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-17_1300_ceyms_bond_baki_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 66195,
+ "scheduled_check": "16 Dec 20:54: getScheduledPosts 17 Dec was empty, JSON had no IDs, pending_schedule empty in 10–17 Dec JSONs. IG, TikTok, YT (custom thumb accepted) all first try.",
+ "build_1300": {
+  "spec": "out/2026-12-17/1_reel_spec.json",
+  "prep": "out/2026-12-17/prep_photos.py",
+  "duration_s": 28.0,
+  "fps": 30,
+  "format": "fact",
+  "format_note": "Thu was MYTH vs FACT in the 19 Nov–2 Dec test; since then Thursdays (3, 10 Dec) run fact, and the 09:10 task planned fact — kept.",
+  "audio": "reelgen.quiet_music seed 66195 (crc32 of out path); ebur128 integrated -30.0 LUFS",
+  "photos": "4 Wikimedia images, 7 full-bleed frames: Brosnan (hook + whole portrait blur-fill), 1903 Baku oil wells (caption cropped, blur-fill), Baku pumpjack+skyline (crop + whole), oil-field road (crop + whole). No film stills/posters.",
+  "notes": "4 renders: beat 5 reworded to \"Fransada çəkilib … İngiltərədədir — studiyada\" (clearer); Brosnan beat-1 crop changed twice so the text box no longer covers his face. Hook names Bond + Bibiheybət on frame 0, CTA last on screen, AZ letters OK, no voice, no casino/weapons."
+ }
 }

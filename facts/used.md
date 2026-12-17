@@ -113,3 +113,4 @@
 - 2026-12-17 13:00: Ceyms Bond «The World Is Not Enough» (1999) Bakıda / Bibiheybət
 - 2026-12-18 (planned): 1 əsrdə 4 əlifba — Arabic → Latin (committee 1922, official 20 Oct 1923, Turkology Congress Baku 1926, full 1 Jan 1929, Agamalioglu) → Cyrillic 1939–40 → Latin law 25 Dec 1991; twist Türkiye 1 Nov 1928 (13:00 static) · Azersky = Airbus SPOT-7 bought in orbit, handed over 2 Dec 2014, launched India 30 Jun 2014, ~695 km, 1.5 m, 25+ engineers trained in France, lost Apr 2023; Azerspace-1 2013 (18:30 animated backup)
 - 2026-12-17 trend (09:10 pick for 18:30): orange wind warning 17–18 Dec — NW wind 20.8–28.4 m/s (≈100 km/h) in Baku/Absheron + 10 areas, yellow in 22 districts, FHN appeal; xəzri (cold N) vs gilavar (warm S); twist 40 m/s (144 km/h) on 5 Aug 2019 → not a record; runner-ups Murad Adıgözəlzadə (pianist, †, sober), population 10 285 489, Haninge siblings from Zəngilan
+- 2026-12-18 13:00: 1 əsrdə 4 əlifba (ərəb → latın → kiril → latın)

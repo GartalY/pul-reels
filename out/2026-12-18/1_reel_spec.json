@@ -1,0 +1,34 @@
+{
+ "hook": "1 ƏSRDƏ 4 ƏLİFBA: ƏRƏB, LATIN, KİRİL, YENİDƏN LATIN",
+ "beats": [
+  "XX əsrdə azərbaycanlılar 4 əlifba ilə yazıb: ərəb, latın, kiril və yenidən latın.",
+  "1922-ci ildə Bakıda Yeni Türk Əlifbası Komitəsi yaradıldı. İlk sədri Səməd ağa Ağamalıoğlu idi.",
+  "1926-cı ildə Bakıda Birinci Türkoloji Qurultay keçirildi.",
+  "1929-cu ildən latın əlifbası ərəb əlifbasını tam əvəz etdi.",
+  "1939-cu ildə, Stalin dövründə, kiril əlifbasına keçid qərarı verildi.",
+  "25 dekabr 1991-ci ildə Milli Məclis latın əlifbasını bərpa etdi.",
+  "Maraqlısı: Türkiyə latın əlifbasına 1928-ci ildə keçib. Azərbaycan isə onu 5 il əvvəl, 1923-cü ildə rəsmi tanımışdı."
+ ],
+ "pills": [
+  "1-Cİ: ƏRƏB",
+  "1922 · BAKI",
+  "1926 · QURULTAY",
+  "2-Cİ: LATIN",
+  "3-CÜ: KİRİL",
+  "4-CÜ: YENİDƏN LATIN",
+  "TÜRKİYƏDƏN 5 İL ƏVVƏL"
+ ],
+ "photo_beats": {
+  "0": "out/2026-12-18/p1_arabic.jpg",
+  "1": "out/2026-12-18/p2_1922.jpg",
+  "2": "out/2026-12-18/p3_1926.jpg",
+  "3": "out/2026-12-18/p4_latin.jpg",
+  "4": "out/2026-12-18/p5_cyrillic.jpg",
+  "5": "out/2026-12-18/p6_latin_today.jpg",
+  "6": "out/2026-12-18/p7_caption1929.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

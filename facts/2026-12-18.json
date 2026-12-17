@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -43,7 +43,7 @@
    "payoff": "Yəni 1920-ci illərdə doğulan bir nəslin ömründə əlifba 3 dəfə dəyişib. İndi 1 avqust Azərbaycan əlifbası və dili günüdür.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Kiril əlifbası ilə oxuyan valideyninə göndər",
-   "caption": "1 əsrdə 4 əlifba: Azərbaycan dili ərəb, latın, kiril və yenidən latın qrafikası ilə yazılıb\n\n1922-ci ildə Bakıda Yeni Türk Əlifbası Komitəsi yaradıldı, ilk sədri Səməd ağa Ağamalıoğlu oldu. Latın əlifbası 1923-cü ildə rəsmi tanındı, 1929-dan isə ərəb əlifbasını tam əvəz etdi. 1939-cu ildə Stalin dövründə kiril əlifbasına keçildi. 25 dekabr 1991-ci ildə Milli Məclis latın əlifbasını bərpa etdi. Maraqlısı: Türkiyə latın əlifbasına 1928-ci ildə keçib — Azərbaycan isə onu 5 il əvvəl rəsmi tanımışdı.\n\n📩 Kiril əlifbası ilə oxuyan valideyninə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: «Molla Nəsrəddin», 1929, №1 (ictimai mülkiyyət, Wikimedia Commons)\n\n#əlifba #Azərbaycandili #tarix #Bakı #bilirdinizmi",
+   "caption": "1 əsrdə 4 əlifba: Azərbaycan dili ərəb, latın, kiril və yenidən latın qrafikası ilə yazılıb\n\n1922-ci ildə Bakıda Yeni Türk Əlifbası Komitəsi yaradıldı, ilk sədri Səməd ağa Ağamalıoğlu oldu. Latın əlifbası 1923-cü ildə rəsmi tanındı, 1929-cu ildən isə ərəb əlifbasını tam əvəz etdi. 1939-cu ildə, Stalin dövründə, kiril əlifbasına keçid qərarı verildi. 25 dekabr 1991-ci ildə Milli Məclis latın əlifbasını bərpa etdi. Maraqlısı: Türkiyə latın əlifbasına 1928-ci ildə keçib — Azərbaycan isə onu 5 il əvvəl rəsmi tanımışdı.\n\n📩 Kiril əlifbası ilə oxuyan valideyninə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: «Molla Nəsrəddin» (1929), «Qızıl qələm» (1924), «Dan ulduzu», «Yeni türk əlifbası» (1922), Birinci Türkoloji Qurultay (1926) — ictimai mülkiyyət, Wikimedia Commons; Zulfugar Karimov / Unsplash\n\n#əlifba #Azərbaycandili #tarix #Bakı #bilirdinizmi",
    "first_comment": "Sənin ailəndə kim kiril, kim latın əlifbası ilə oxuyub? 👇",
    "youtube_title": "1 əsrdə 4 əlifba: ərəb, latın, kiril, latın #əlifba #Azərbaycan",
    "photo": {
@@ -80,7 +80,7 @@
      "note": "3080×2315 group photo — for the 1926 beat."
     }
    ],
-   "photo_note": "Still needed by the 20:45 build (optional): a Cyrillic-era AZ book/sign (1940–1991) and a 1991+ Latin sign — Commons 'Azerbaijani Cyrillic book' / Unsplash 'Baku street sign'; otherwise draw the three letter-sets as typographic cards (Ə in Arabic / Latin / Cyrillic forms).",
+   "photo_note": "Built 17 Dec 20:45 run: see build_1300.photos.",
    "sources": [
     "https://en.wikipedia.org/wiki/Azerbaijani_alphabet",
     "https://preslib.az/en/historical/page/wghajdk",
@@ -157,5 +157,32 @@
     "https://president.az/en/articles/view/7257"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 1 əsrdə 4 əlifba (static, music, IG REEL)": 473183317
+ },
+ "tiktok": {
+  "13:00 1 əsrdə 4 əlifba": 473183544
+ },
+ "youtube": {
+  "13:00 1 əsrdə 4 əlifba": 473183355
+ },
+ "media": {
+  "13:00 1 əsrdə 4 əlifba": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-18_1300_1_esrde_4_elifba_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-18_1300_1_esrde_4_elifba_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 81826,
+ "scheduled_check": "17 Dec 20:53: getScheduledPosts 18 Dec was empty, JSON had no IDs, pending_schedule empty in 10–18 Dec JSONs. IG + YT (custom thumb accepted) first try; TikTok first try rejected 'TikTok title is required' -> retried with tiktokData.title, OK.",
+ "build_1300": {
+  "spec": "out/2026-12-18/1_reel_spec.json",
+  "prep": "out/2026-12-18/prep_photos.py",
+  "duration_s": 32.5,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 81826 (crc32 of out path); ebur128 integrated -30.0 LUFS, peak -14.9 dBFS",
+  "photos": "8 frames, all full-bleed or blur-fill: Ağamalıoğlu (Molla Nəsrəddin 1929, hook + whole page with 1920s Latin caption), Qızıl qələm 1924 Arabic page, Yeni türk əlifbası 1922 chart (new Commons find), Turkological Congress 1926, Dan ulduzu Latin page, Cyrillic typographic card ƏLİFBA/ӘЛИФБА 1939–1991 (no clean Cyrillic-era AZ print found; WWII leaflet on Commons rejected = Nazi propaganda), Baku Latin street signpost (Zulfugar Karimov / Unsplash).",
+  "notes": "2 renders: non-breaking spaces in '4 əlifba' / '5 il' after the first sheet split '4 | əlifba'. Beat 1939 worded 'kiril əlifbasına keçid qərarı verildi' (decree 1939, effective 1940 — context check). Caption updated the same way + full photo credits. Hook on frame 0, CTA last on screen, AZ letters OK, no voice."
+ }
 }

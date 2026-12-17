@@ -280,5 +280,37 @@
   "photos": [],
   "photo_note": "No photos fetched in the 09:10 run (Commons 'Baku wind storm' search returned only scanned books). The 15:23 build fetches 6–10 full-bleed photos: Unsplash 'Baku boulevard', 'Flame Towers Baku', 'Caspian sea waves', 'Baku flag square'; Wikimedia 'Baku Boulevard waves'. No damage/victim photos.",
   "for_1523": "Re-check (2nd trend check): (a) 'faktiki hava' 17 Dec — measured max wind in Baku/Absheron (azertag/report.az/meteo.az); if measured ≥ 28 m/s use the real number in hook/beat 1; (b) any injuries/deaths/damage → tragedy rules (sober mode or runner-up); (c) anything bigger that broke since 10:00."
+ },
+ "reel_1830": {
+  "topic": "Bakı, Abşeron və daha 10 bölgəyə 17–18 dekabr üçün NARINCI külək xəbərdarlığı (Milli Hidrometeorologiya Xidməti, 16 Dec): şimal-qərb küləyi 20,8–28,4 m/s (≈75–102 km/saat); 22 rayona sarı. Twist: rekord deyil — 5 avqust 2019 Bakı/Sumqayıtda 40 m/s.",
+  "format": "trend",
+  "picked_by": "09:10 trend pick kept after the 14:51–15:05 2nd trend check (no hotter AZ story: apa.az/report.az headlines = parking rules, currency rates, Trump Epstein veto; no injuries/damage reported). Measured so far (NHS via operativmedia.az 11:06, 10:00 data): NW wind max 17 m/s in Baku/Absheron, up to 7 mm rain, snow in mountains → 28 m/s stays a FORECAST ('əsə bilər'). Google Trends AZ not checked (not reachable).",
+  "sources": [
+   "https://apa.az/weather-forecast/bakida-ve-bezi-rayonlarda-kulek-guclenecek-xeberdarliq-1023344 (orange 20.8–28.4 m/s Baku+Absheron+10 areas, yellow 22 districts, 17–18 Dec)",
+   "https://report.az/en/ecology/azerbaijan-issues-orange-and-yellow-wind-warnings-for-december-17-18 (same warning)",
+   "https://az.trend.az/azerbaijan/society/4258590.html (same warning)",
+   "https://apa.az/social/fhn-gozlenilen-hava-seraiti-ile-elaqedar-ehaliye-muraciet-edib-1023466 + https://oxu.az/cemiyyet/keskin-hava-seraiti-ile-bagli-daha-bir-qurumdan-ehaliye-xeberdarliq (FHN: stay away from trees, signs, light structures; 112)",
+   "https://operativmedia.az/post/151518/rayonlara-qar-yagir-fakti-ki-hava (measured 17 Dec 10:00: 17 m/s Baku/Absheron)",
+   "https://en.wikipedia.org/wiki/Baku ('City of Winds'; khazri up to 144 km/h) + https://publika.az/news/ekologiya2/634764.html (5 Aug 2019: 40 m/s in Baku and Sumqayıt)"
+  ],
+  "context_check": "Forecast, not measured: 'əsə bilər'. 28.4 m/s ≈ 102 km/h → 'saatda yüz kilometr'. Not a record (40 m/s 2019) — said in the voice. Today's wind not called xəzri. No injuries/damage reported by 15:05 → normal tone; if the 15:23 build finds casualties, switch to sober mode/runner-up (voice has no fun/joke lines). xəzri/gilavar dropped from the voice to keep 40–50 words (can stay on screen/caption).",
+  "hooks": [
+   "Saatda yüz kilometr! Bakıya narıncı külək xəbərdarlığı verilib.",
+   "Saniyədə iyirmi səkkiz metr: Bakıda bu gün niyə belə külək var?",
+   "On iki bölgəyə narıncı xəbərdarlıq: küləklər şəhəri yenə adına layiqdir.",
+   "Saatda yüz kilometr külək — amma rekord deyil.",
+   "Qırx metr saniyədə: Bakının külək rekordu bu gün qırılacaqmı?"
+  ],
+  "hook_pick": "#1 — number + emotion (narıncı xəbərdarlıq = danger), place named at once, what everyone in Baku feels today; #5 rejected (teases a record that won't happen).",
+  "frame0_text": "SAATDA 100 KM: BAKIYA NARINCI KÜLƏK XƏBƏRDARLIĞI",
+  "voice_text": "Saatda yüz kilometr! Bakıya narıncı külək xəbərdarlığı verilib. Bu gün və sabah külək saniyədə iyirmi səkkiz metrə qədər əsə bilər. Bakıya küləklər şəhəri deyirlər. Amma bu, rekord deyil. İki min on doqquzda Bakıda külək saniyədə qırx metrə çatmışdı. Ağaclardan uzaq dur! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_words": 49,
+  "language_check": "Section L read-through: short sentences (≤ 12 words), 'X-a qədər', 'qırx metrə çatmışdı' (not 'qırx metr əsmişdi'), 'Bakıya küləklər şəhəri deyirlər', ı/ə/ü spellings checked.",
+  "voice": "pending",
+  "arif_mp3": null,
+  "arif_credits": {
+   "remaining_before": 10000,
+   "monthly_quota": 10000
+  }
  }
 }

@@ -306,11 +306,24 @@
   "voice_text": "Saatda yüz kilometr! Bakıya narıncı külək xəbərdarlığı verilib. Bu gün və sabah külək saniyədə iyirmi səkkiz metrə qədər əsə bilər. Bakıya küləklər şəhəri deyirlər. Amma bu, rekord deyil. İki min on doqquzda Bakıda külək saniyədə qırx metrə çatmışdı. Ağaclardan uzaq dur! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "voice_words": 49,
   "language_check": "Section L read-through: short sentences (≤ 12 words), 'X-a qədər', 'qırx metrə çatmışdı' (not 'qırx metr əsmişdi'), 'Bakıya küləklər şəhəri deyirlər', ı/ə/ü spellings checked.",
-  "voice": "pending",
-  "arif_mp3": null,
+  "voice": "arif",
+  "arif_mp3": "reels/arif/2026-12-17_1830.mp3",
   "arif_credits": {
+   "charged": 316,
    "remaining_before": 10000,
+   "remaining_after": 9684,
    "monthly_quota": 10000
-  }
+  },
+  "arif_raw_mp3": "reels/arif/2026-12-17_1830_raw.mp3",
+  "words_json": "reels/arif/2026-12-17_1830.words.json",
+  "arif_duration_s": 23.07,
+  "arif_generation": {
+   "flow_id": "SPMH5pl7BQg5jAPphT4I",
+   "generation_id": "0SsdPW0GiUqxkw4RdycH",
+   "model": "eleven_v4",
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "at": "15:07 Baku 17 Dec, 1st attempt"
+  },
+  "words_note": "Word timings taken from the generation's own alignment (no transcription credits spent)."
  }
 }

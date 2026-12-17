@@ -2419,3 +2419,5 @@ search_1218_cyr.json https://commons.wikimedia.org/w/api.php?action=query&format
 search_1218_cyr2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Azerbaijani+newspaper+1950
 search_1218_sign.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Baku+street+sign
 search_1218_alph.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Azerbaijani+Latin+alphabet
+1218_1_alphabet1922.jpg https://upload.wikimedia.org/wikipedia/commons/0/02/Yeni_t%C3%BCrk_%C9%99lifbas%C4%B1_%281922%29.jpg
+1218_1_baku_signpost.jpg https://images.unsplash.com/photo-1766862872179-06c8072e0ab6?crop=entropy&cs=srgb&fm=jpg&q=85&w=2400

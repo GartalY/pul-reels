@@ -2371,3 +2371,12 @@ wv1216_s_rdj6.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 1217s_Absheron_coast.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Absheron%20coast
 1217s_Baku_flag_wind.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Baku%20flag%20square
 1217s_Baku_rain.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Baku%20rain%20street
+1217s_flame_aerial.jpg https://images.unsplash.com/photo-1596306499300-0b7b1689b9f6?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=1500
+1217s_skyline.jpg https://images.unsplash.com/photo-1762351260104-d9c6d2b59e00?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=3000
+1217s_tree.jpg https://images.unsplash.com/photo-1505672678657-cc7037095e60?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=2500
+1217s_tree2.jpg https://images.unsplash.com/photo-1775806313724-5692dd510ff2?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=3000
+1217s_seafoam.jpg https://images.unsplash.com/photo-1565643355044-000fbad87cc5?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=1500
+1217s_oldcity.jpg https://images.unsplash.com/photo-1721071641979-9259530d2ed6?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=1600
+1217s_boulevard.jpg https://images.unsplash.com/photo-1702171148686-92e8ef3d35fa?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=3000
+1217s_bay.jpg https://images.unsplash.com/photo-1744790418559-6bb36ee5d609?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=1500
+1217s_snow.jpg https://images.unsplash.com/photo-1781954173885-1722e507d6f1?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=1500

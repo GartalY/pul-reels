@@ -2380,3 +2380,5 @@ wv1216_s_rdj6.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 1217s_boulevard.jpg https://images.unsplash.com/photo-1702171148686-92e8ef3d35fa?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=3000
 1217s_bay.jpg https://images.unsplash.com/photo-1744790418559-6bb36ee5d609?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=1500
 1217s_snow.jpg https://images.unsplash.com/photo-1781954173885-1722e507d6f1?ixlib=rb-4.1.0&q=82&fm=jpg&crop=entropy&cs=srgb&w=1500
+1217s_flagpole.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Baku_Flagpole%2C_Azerbaijan_%282026%29.jpg?width=1400
+1217s_esa_baku.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Earth_from_Space-_Baku%2C_Azerbaijan_ESA522621.jpg?width=1400

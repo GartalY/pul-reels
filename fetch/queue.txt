@@ -2352,3 +2352,11 @@ wv1216_s_rdj6.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 1218_s2_spot7.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|DateTimeOriginal|ImageDescription&iiurlwidth=1600&gsrsearch=SPOT%207%20satellite
 1218_s2_azersky.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|DateTimeOriginal|ImageDescription&iiurlwidth=1600&gsrsearch=Azersky
 1218_s2_azerspace.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|DateTimeOriginal|ImageDescription&iiurlwidth=1600&gsrsearch=Azerspace
+1218_1_aghamali.jpg https://upload.wikimedia.org/wikipedia/commons/d/d3/S._Aghamali_oghlu.jpg
+1218_1_mollanesreddin1929.jpg https://upload.wikimedia.org/wikipedia/commons/1/17/S%C9%99m%C9%99d_a%C4%9Fa_A%C4%9Famal%C4%B1o%C4%9Flu_%28Molla_N%C9%99sr%C9%99ddin%2C_1929%2C_%E2%84%961%29.jpg
+1218_1_alphabet_initiators.jpg https://upload.wikimedia.org/wikipedia/commons/0/05/New_Turkic_Alphabet_initiators.jpg
+1218_1_turkology1926.jpg https://upload.wikimedia.org/wikipedia/commons/1/19/Participants_of_the_First_All-Union_Turkological_Congress_in_Baku.jpg
+1218_1_gizilgalam1924.jpg https://upload.wikimedia.org/wikipedia/commons/d/db/Gizil_Galam%2C_no._5%2C_1924%2C_p._32%E2%80%9333.jpg
+1218_1_aghamali_portrait.jpg https://upload.wikimedia.org/wikipedia/commons/a/aa/Samad_Aghamalioghlu.jpg
+1218_2_azerspace_stamp2013.jpg https://upload.wikimedia.org/wikipedia/commons/3/30/Stamps_of_Azerbaijan%2C_2013-1070.jpg
+1218_2_azerspace1.jpg https://upload.wikimedia.org/wikipedia/commons/a/a3/Azerspace-1.jpg

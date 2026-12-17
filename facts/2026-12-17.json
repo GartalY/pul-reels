@@ -324,6 +324,31 @@
    "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
    "at": "15:07 Baku 17 Dec, 1st attempt"
   },
-  "words_note": "Word timings taken from the generation's own alignment (no transcription credits spent)."
+  "words_note": "Word timings taken from the generation's own alignment (no transcription credits spent).",
+  "status": "scheduled 18:30 (Arif voice)",
+  "metricool": {
+   "instagram": 472688903,
+   "tiktok": 472688934,
+   "youtube": 472688960
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-17_1830_kulek_100km.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-17_1830_kulek_100km_thumb_yt.jpg",
+  "tiktok_swap": false,
+  "build": "Motion Reel 60 fps 9x16, 26.0 s, 11 different full-bleed photos (stormy B&W skyline hook, grey boulevard, ESA Absheron from space, Bulvar storm clouds, sea foam, wind-bent tree, Baku flagpole, Old City, Flame Towers dusk, Baku bay, fallen windswept tree); persistent wind streaks + camera sway; hook SAATDA 100 KM + speedometer on frame 0; NARINCI stamp; BAKI, ABŞERON label; 17–18 DEKABR stamp; 0→28 m/san counter; ≈100 km/saat · proqnoz; BAKI «Küləklər şəhəri»; 28 m/san struck + REKORD DEYİL; 5 AVQUST 2019 label; bars 28 vs 40; ⚠ AĞACLARDAN UZAQ DUR / FHN · 112; end card BƏYƏN + İZLƏ + 'Bakıda yaşayan dostuna göndər'. Fixed subtitle bar, 11 chunks (≥0.30 s/word). Arif mp3 + 0.21–0.27 s pauses inserted at 6 sentence gaps, 0.15 s lead-in. Soft SFX only (thud/whoosh/impact/tick/click), sfx -9 dB, vo +9 dB, no music; -14.1 LUFS / -1.2 dBTP; CRF 22 = 10.2 MB. 3 critique rounds (reels/2026-12-17_1830/docs/critique.md).",
+  "subtitle_text": [
+   "Saatda 100 kilometr!",
+   "Bakıya narıncı külək xəbərdarlığı verilib.",
+   "Bu gün və sabah külək",
+   "saniyədə 28 metrə qədər əsə bilər.",
+   "Bakıya «küləklər şəhəri» deyirlər.",
+   "Amma bu, rekord deyil.",
+   "2019-da Bakıda külək",
+   "saniyədə 40 metrə çatmışdı.",
+   "Ağaclardan uzaq dur!",
+   "Bəyən və izlə —",
+   "hər gün bilmədiyin bir fakt!"
+  ],
+  "photos": "Unsplash: Zulfugar Karimov (skyline, bay), Nurlan Isazade (boulevard), Ivan Bandura (sea foam), Khamkéo (tree), Agshin Osmanov (Old City), Lloyd Alozie (Flame Towers aerial), Marian Florinel Condruz (windswept tree); Wikimedia Commons: Petar Milošević CC BY-SA 4.0 (Baku Flagpole 2026), Samir Rəsulov PD (Baku Bulvar), ESA/Copernicus Sentinel CC BY-SA 3.0 IGO (Earth from Space: Baku). No people shown. agency_photos: none.",
+  "photo_note": "Snow photo of Baku dropped (today: rain/wind in Baku, snow only in mountains). 40 m/s labelled '5 avqust', not 'record'."
  }
 }

@@ -2360,3 +2360,6 @@ wv1216_s_rdj6.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 1218_1_aghamali_portrait.jpg https://upload.wikimedia.org/wikipedia/commons/a/aa/Samad_Aghamalioghlu.jpg
 1218_2_azerspace_stamp2013.jpg https://upload.wikimedia.org/wikipedia/commons/3/30/Stamps_of_Azerbaijan%2C_2013-1070.jpg
 1218_2_azerspace1.jpg https://upload.wikimedia.org/wikipedia/commons/a/a3/Azerspace-1.jpg
+1217w_p1_phone.jpg https://images.unsplash.com/photo-1600856209923-34372e319a5d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+1217w_p2_screen.jpg https://images.unsplash.com/photo-1665661897184-e61ee20dec8b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+1217w_p3_columns.jpg https://images.unsplash.com/photo-1780445333332-3abb7dde9ad1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600

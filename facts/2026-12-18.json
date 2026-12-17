@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-18",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-17 09:10 run. Fri 18 Dec. 13:00 static facts[0] = '1 əsrdə 4 əlifba' (Arabic → Latin 1920s → Cyrillic 1939–40 → Latin again, law 25 Dec 1991; twist: Azerbaijan recognised Latin in 1923, Türkiye switched in 1928). 18:30 animated backup facts[1] = Azersky: Azerbaijan bought the Airbus SPOT-7 satellite already in orbit (handed over 2 Dec 2014; built in France, launched from India 30 Jun 2014, ~695 km, 1.5 m). Categories: Dil/Tarix vs Kosmos/Texnologiya. Quotas this week (Mon 14–Sun 20): space 0 → Azersky would be the 1st; sports 0. Rejected today: Rustam Ibragimbekov/«White Sun of the Desert» (2013 opposition candidacy → AZ POLITICS RULE risk), Zemfira Meftahatdinova first Olympic gold 2000 (skeet = shotgun → TikTok weapons ban), Namig Abdullayev 'first gold' (FALSE — Meftahatdinova's skeet gold 21 Sep came 9 days earlier), manat/Kalina (used as 20 Nov backup), Yanar Bulaq (too thin to verify).",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend (or fact if facts[1] is used)"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Dil / Tarix (Azərbaycan əlifbası: ərəb → latın → kiril → latın)",
+   "subject": "Azerbaijani alphabet changes in the 20th century. Arabic script in use until the 1920s; Latin and Arabic used side by side in Soviet texts 1922–1929 (Wikipedia 'Azerbaijani alphabet'; azer.com: Latin alongside Arabic after 1920). 1922: Committee for the New Turkic Alphabet (Yeni türk əlifba komitəsi) created in Baku (preslib.az: special commission 6 Mar 1922, committee May 1922; Wikipedia: alphabet created 1922 by the committee). 20 Oct 1923: Central Executive Committee of the Azerbaijan SSR recognised the new (Latin) alphabet as official, in parallel with the old one (preslib.az); azer.com: Narimanov's 1924 resolution required official documents in Latin. 26 Feb – 5/6 Mar 1926: First All-Union Turkological Congress in Baku (131 delegates) set the principles for moving Turkic languages to Latin (Wikipedia 'First All-Union Turkological Congress'; preslib). 1 Jan 1929: Arabic alphabet banned / Latin official (Wikipedia Turkological Congress; preslib: transition officially announced 1 Jan 1929; Wikipedia alphabet: 'In 1929 Latin officially replaced Arabic'). Samad aga Agamalioglu (1867–1930) led the romanisation in the Soviet East and was the committee's first chairman (Wikipedia Samad aga Agamalioglu; 1929 'Jeni türk əlifba qəhrəmanları' page on Commons calls him 'Jeni əlifbanın birinci pioneri və jeni türk əlifba komitəsinin ilk sədri'). 1939: Stalin ordered Latin replaced by Cyrillic (Wikipedia; preslib: 1939; preslib other page: decision effective 1 Jan 1940; azer.com: 1939–1940) → say '1939–1940'. 25 Dec 1991: Milli Məclis law 'On the restoration of the Latin alphabet' (preslib.az; azer.com; Wikipedia). 2001: full official switch; 1 August = Day of the Azerbaijani alphabet and language (decree 9 Aug 2001) (preslib.az; Wikipedia 'official since 2001'). azer.com (1997): this was 'the fourth alphabet change of the century'. Türkiye: Law No. 1353 on the Turkish letters, 1 Nov 1928 (Wikipedia 'Turkish alphabet reform'). Current alphabet: 32 letters (Wikipedia).",
+   "context_check": "(1) '4 əlifba' = Arabic, Latin (1920s), Cyrillic, Latin (1991) — azer.com calls 1991 'the fourth alphabet change of the century'; don't say '4 dəfə dəyişdi' (it changed 3 times: 1929, 1939–40, 1991). (2) Cyrillic year differs (1939 decree vs 1 Jan 1940) → '1939–1940' or 'Stalin dövründə, 1939-da qərar verildi'. (3) 'Türkiyədən əvvəl': Azerbaijan recognised Latin officially 20 Oct 1923 (in parallel) and fully from 1929; Türkiye switched 1 Nov 1928 → say 'latın əlifbasını Türkiyədən 5 il əvvəl, 1923-də rəsmi tanıyıb' — NOT 'Türkiyədən əvvəl tam keçib'. (4) The 1920s Latin alphabet differed from today's (e.g. 'ј', 'ə' with other forms) — the Molla Nəsrəddin 1929 caption shows it; don't claim today's letters were the same. (5) Skip Ä→Ə 1992 (single source). (6) Politics: Soviet-era decisions are history; no modern politics; Agamalioglu's party role not mentioned.",
+   "hook_options": [
+    "1 ƏSRDƏ 4 ƏLİFBA: ƏRƏB, LATIN, KİRİL, YENİDƏN LATIN",
+    "62 İLDƏ 3 DƏFƏ ƏLİFBA DƏYİŞDİ: AZƏRBAYCANIN HEKAYƏSİ",
+    "BABANIN ÖMRÜNDƏ 3 ƏLİFBA: 1929, 1939, 1991",
+    "TÜRKİYƏDƏN 5 İL ƏVVƏL: AZƏRBAYCAN LATIN ƏLİFBASINI 1923-DƏ TANIDI",
+    "25 DEKABR 1991: LATIN ƏLİFBASI NİYƏ GERİ QAYITDI?"
+   ],
+   "reel_hook": "1 ƏSRDƏ 4 ƏLİFBA: ƏRƏB, LATIN, KİRİL, YENİDƏN LATIN",
+   "hook_pick_reason": "Two numbers + the four names on frame 0 — everyone in AZ knows Cyrillic vs Latin from their parents/grandparents, few know the whole chain; the 'Türkiyədən 5 il əvvəl' twist is the send/screenshot moment; 25 Dec (law anniversary, 35 years) is next week.",
+   "reel_beats": [
+    "XX əsrdə azərbaycanlılar 4 əlifba ilə yazıb: ərəb, latın, kiril və yenidən latın.",
+    "1922-ci ildə Bakıda Yeni Türk Əlifbası Komitəsi yaradıldı. İlk sədri Səməd ağa Ağamalıoğlu idi.",
+    "1926-cı ildə Bakıda Birinci Türkoloji Qurultay keçirildi. 1929-dan latın əlifbası tam rəsmi oldu.",
+    "1939-cu ildə Stalin dövründə latın ləğv edildi, kiril əlifbası gəldi.",
+    "25 dekabr 1991-ci ildə Milli Məclis latın əlifbasını bərpa edən qanunu qəbul etdi."
+   ],
+   "twist": "Türkiyə latın əlifbasına 1928-ci ildə keçib. Azərbaycan isə latın əlifbasını ondan 5 il əvvəl, 1923-cü ildə rəsmi tanımışdı.",
+   "payoff": "Yəni 1920-ci illərdə doğulan bir nəslin ömründə əlifba 3 dəfə dəyişib. İndi 1 avqust Azərbaycan əlifbası və dili günüdür.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Kiril əlifbası ilə oxuyan valideyninə göndər",
+   "caption": "1 əsrdə 4 əlifba: Azərbaycan dili ərəb, latın, kiril və yenidən latın qrafikası ilə yazılıb\n\n1922-ci ildə Bakıda Yeni Türk Əlifbası Komitəsi yaradıldı, ilk sədri Səməd ağa Ağamalıoğlu oldu. Latın əlifbası 1923-cü ildə rəsmi tanındı, 1929-dan isə ərəb əlifbasını tam əvəz etdi. 1939-cu ildə Stalin dövründə kiril əlifbasına keçildi. 25 dekabr 1991-ci ildə Milli Məclis latın əlifbasını bərpa etdi. Maraqlısı: Türkiyə latın əlifbasına 1928-ci ildə keçib — Azərbaycan isə onu 5 il əvvəl rəsmi tanımışdı.\n\n📩 Kiril əlifbası ilə oxuyan valideyninə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: «Molla Nəsrəddin», 1929, №1 (ictimai mülkiyyət, Wikimedia Commons)\n\n#əlifba #Azərbaycandili #tarix #Bakı #bilirdinizmi",
+   "first_comment": "Sənin ailəndə kim kiril, kim latın əlifbası ilə oxuyub? 👇",
+   "youtube_title": "1 əsrdə 4 əlifba: ərəb, latın, kiril, latın #əlifba #Azərbaycan",
+   "photo": {
+    "path": "fetch/img/1218_1_mollanesreddin1929.jpg",
+    "credit": "Səməd ağa Ağamalıoğlu — «Molla Nəsrəddin», 1929, №1 (public domain, Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C9%99m%C9%99d_a%C4%9Fa_A%C4%9Famal%C4%B1o%C4%9Flu_(Molla_N%C9%99sr%C9%99ddin,_1929,_%E2%84%961).jpg",
+    "cy": 0.4,
+    "full": true,
+    "note": "3305×3436, looked at it: sepia halftone portrait + 1929 Latin-script caption ('Umum ittifak və Azərbajcan jeni turq əlifbası … sədri: joldaş Agamalı-ogly') — the caption itself shows the 1920s Latin letters (ј, ə). Hook frame: crop 9:16 around the face (cy≈0.4), keep caption for a later beat. No watermark."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1218_1_alphabet_initiators.jpg",
+     "credit": "«Jeni türk əlifba qəhrəmanları» (public domain, Wikimedia Commons: New Turkic Alphabet initiators)",
+     "source": "https://commons.wikimedia.org/wiki/File:New_Turkic_Alphabet_initiators.jpg",
+     "note": "1466×944, 1920s page in Latin script: portraits of M. F. Axundov, S. Ağamalıoğlu, N. Nərimanov, F. Ağayev, Ab. Tağızadə. Right half usable (left half blank) — crop to the page title + portraits for beat 2."
+    },
+    {
+     "path": "fetch/img/1218_1_aghamali.jpg",
+     "credit": "«Dan ulduzu» №11, S. A. Agamalı oglu «Mədəni inkılab və jeni əlifba» (public domain, Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:S._Aghamali_oghlu.jpg",
+     "note": "3415×2315 magazine spread fully in 1920s Latin script with his portrait — good for the Latin beat (pan across the text)."
+    },
+    {
+     "path": "fetch/img/1218_1_gizilgalam1924.jpg",
+     "credit": "«Qızıl qələm», №5, 1924 (public domain, Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Gizil_Galam,_no._5,_1924,_p._32%E2%80%9333.jpg",
+     "note": "3368×2363 1924 magazine in ARABIC script with Baku buildings (Ismailiyya) — use for the 'ərəb əlifbası' beat."
+    },
+    {
+     "path": "fetch/img/1218_1_turkology1926.jpg",
+     "credit": "Birinci Türkoloji Qurultayın iştirakçıları, Bakı 1926 (public domain, Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Participants_of_the_First_All-Union_Turkological_Congress_in_Baku.jpg",
+     "note": "3080×2315 group photo — for the 1926 beat."
+    }
+   ],
+   "photo_note": "Still needed by the 20:45 build (optional): a Cyrillic-era AZ book/sign (1940–1991) and a 1991+ Latin sign — Commons 'Azerbaijani Cyrillic book' / Unsplash 'Baku street sign'; otherwise draw the three letter-sets as typographic cards (Ə in Arabic / Latin / Cyrillic forms).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Azerbaijani_alphabet",
+    "https://preslib.az/en/historical/page/wghajdk",
+    "https://www.preslib.az/en/historical/page/uctfspl",
+    "https://www.azer.com/aiweb/categories/magazine/52_folder/52_articles/52_alphabet.html",
+    "https://en.wikipedia.org/wiki/First_All-Union_Turkological_Congress",
+    "https://en.wikipedia.org/wiki/Samad_aga_Agamalioglu",
+    "https://en.wikipedia.org/wiki/Turkish_alphabet_reform"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Kosmos / Texnologiya (Azersky peyki)",
+   "subject": "Azersky = the former Airbus SPOT-7 Earth-observation satellite. Launched 30 June 2014 on an Indian PSLV from the Satish Dhawan Space Centre (Wikipedia 'Azersky'; SpaceNews: launched in July [UTC/local] — use '2014-cü ilin yayında'). Sun-synchronous orbit ~694.9 km, inclination 98.2°; resolution 1.5 m panchromatic / 6 m multispectral; scenes 60×60 up to 60×600 km; 2-day revisit (Wikipedia). Sold IN ORBIT: deal announced 2 Dec 2014, signed in Baku in the presence of President Ilham Aliyev; handed over to Azercosmos 2 Dec 2014 and renamed Azersky (Wikipedia; SpaceNews 'Airbus Sells In-orbit Spot 7 Imaging Satellite to Azerbaijan'; Via Satellite 2 Dec 2014). Price not disclosed; Airbus spent €300 M building + launching SPOT-6 and SPOT-7 together (SpaceNews). Airbus to build a satellite control centre in Azerbaijan and train 25+ Azerbaijani engineers in France over 18 months; Azercosmos: 'entry into the commercial Earth observation services business' (SpaceNews). Predicted life 12 years; communication lost April 2023, mission declared ended 20 Apr 2023 (Wikipedia — single source; say 'təxminən 9 il orbitdə işlədi'). Context: Azerbaijan's first satellite Azerspace-1 — telecom, built by Orbital Sciences, launched on Ariane 5 from Kourou 7 Feb 2013 (UTC 21:37 = 8 Feb 01:37 Baku), geostationary at 46° E, ~$120 M (Wikipedia 'Azerspace-1/Africasat-1a'; president.az 7257 Aliyev observed the launch).",
+   "context_check": "(1) Not 'the first satellite ever sold in orbit' — SpaceNews only calls the deal 'unusual' → say 'kosmosda, artıq uçan peyki aldı'. (2) Launch day 30 Jun 2014 (Wikipedia) vs 'July' (SpaceNews, time zone) → '2014-cü ilin yayında' in voice, '30 iyun 2014' only in caption with Wikipedia. (3) Price unknown → never give one; €300 M is for TWO satellites (SPOT-6+7) built by Airbus. (4) End: April 2023 from Wikipedia only → 'təxminən 9 il' and 'bildirilir'; 15:23 may verify with eoPortal. (5) 1.5 m = it can tell a car from a bus; do NOT say 'it can read number plates' or 'see faces'. (6) President mentioned only neutrally as 'Bakıda imzalandı' (AZ POLITICS RULE: neutral facts only, no praise).",
+   "hook_options": [
+    "695 KM YÜKSƏKLİKDƏ ALINAN PEYK: AZERSKY",
+    "UÇAN PEYKİ ALDI: AZƏRBAYCANIN «AZERSKY» HEKAYƏSİ",
+    "FRANSADA QURULDU, HİNDİSTANDA UÇDU, AZƏRBAYCANIN OLDU: AZERSKY",
+    "1,5 METRİ GÖRƏN GÖZ: 695 KM-DƏN BAXAN AZERSKY",
+    "5 AY SONRA SAHİBİ DƏYİŞDİ: KOSMOSDA SATILAN PEYK"
+   ],
+   "reel_hook": "695 KM YÜKSƏKLİKDƏ ALINAN PEYK: AZERSKY",
+   "hook_pick_reason": "Number + the surprise verb 'alınan' (bought — in space!) + the name; the 3-country chain (France → India → Azerbaijan) is a natural map animation and the twist; a counter of km/years runs well in the Motion Reel recipe.",
+   "reel_beats": [
+    "Azərbaycan bir peyki kosmosda, artıq uçarkən alıb. Onun adı Azersky-dir.",
+    "Peyk Fransada, Airbus şirkətində SPOT-7 adı ilə qurulub. 2014-cü ilin yayında Hindistandan orbitə buraxılıb.",
+    "Cəmi 5 ay sonra, 2 dekabr 2014-də Bakıda saziş imzalandı: peyk Azərkosmosa keçdi və Azersky adını aldı.",
+    "Azersky Yerdən təxminən 695 km yüksəklikdə uçub və 1,5 metrlik detalları görüb — maşını avtobusdan ayıracaq qədər.",
+    "Saziş üzrə 25-dən çox azərbaycanlı mühəndis Fransada təlim keçməli idi."
+   ],
+   "twist": "Bir peyk, üç ölkə: Fransada qurulub, Hindistanda buraxılıb, Azərbaycanın olub.",
+   "payoff": "Ondan 12 il işləmək gözlənilirdi. Bildirilir ki, Azersky ilə əlaqə 2023-cü ilin aprelində kəsilib — o, orbitdə təxminən 9 il çalışıb. Azərbaycanın ilk peyki isə Azerspace-1 idi — 2013-cü ildə buraxılıb.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Altı yüz doxsan beş kilometr yüksəklikdə alınan peyk. Azərbaycan Azersky peykini kosmosda, uçarkən alıb. Peyk Fransada qurulub, Hindistandan buraxılıb, beş ay sonra isə Azərbaycanın olub. O, bir yarım metrlik detalları görürdü. Bir peyk, üç ölkə. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Kosmosu sevən dostuna göndər",
+   "caption": "Azersky: Azərbaycan bu peyki kosmosda, 695 km yüksəklikdə uçarkən alıb\n\nPeyk Fransada Airbus şirkətində SPOT-7 adı ilə qurulub və 30 iyun 2014-də Hindistandan orbitə buraxılıb. 2 dekabr 2014-də Bakıda imzalanan sazişlə Azərkosmosa keçib və Azersky adını alıb. Təxminən 695 km yüksəklikdən 1,5 metrlik detalları görə bilirdi. Bir peyk, üç ölkə: Fransa, Hindistan, Azərbaycan. Azərbaycanın ilk peyki isə telekommunikasiya peyki Azerspace-1 idi (2013).\n\n📩 Kosmosu sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\n\n#Azersky #Azərkosmos #peyk #kosmos #bilirdinizmi",
+   "first_comment": "Azərbaycanın növbəti peyki nə üçün olmalıdır? 👇",
+   "youtube_title": "Kosmosda alınan peyk: Azersky (695 km) #Azersky #kosmos",
+   "visual_ideas": [
+    "Frame 0: Earth curve from orbit, a satellite gliding; big '695 KM' with an altitude ruler climbing on the left, a price-tag/'SATILDI' stamp swinging onto the satellite.",
+    "Map chain with a progress counter 1/3 → 3/3: France (factory, 'SPOT-7') → India (rocket launch, '2014') → Azerbaijan (Baku, 'AZERSKY', name-plate flips from SPOT-7 to AZERSKY).",
+    "Calendar flip 'İYUN 2014 → 2 DEKABR 2014' with '5 AY' counter.",
+    "Zoom-in beat: view from 695 km down to a Baku street grid; a 1.5 m square highlights a car vs a bus.",
+    "Engineers beat: 25 little figures walk into a 'FRANSA' building (silhouettes, no faces).",
+    "Payoff: lifetime bar '12 il gözlənilirdi' vs '≈9 il' fill; then Azerspace-1 (2013) icon at 36 000 km as the 'big brother' (geostationary).",
+    "Photos (optional): Azerspace-1 stamp 2013 (fetch/img/1218_2_azerspace_stamp2013.jpg, public domain), Azerspace-1 render (fetch/img/1218_2_azerspace1.jpg, 288×399 — too small, blur-fill only), ESA/NASA Earth-from-orbit images; Airbus SPOT-7 press render only if clearly licensed. Code-drawn satellite must be instantly recognisable (body + 2 solar panels)."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1218_2_azerspace_stamp2013.jpg",
+     "credit": "Azərbaycan poçt markası, 2013 — Azerspace-1 (public domain, Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_2013-1070.jpg",
+     "note": "953×668, not yet looked at in detail — check before use."
+    },
+    {
+     "path": "fetch/img/1218_2_azerspace1.jpg",
+     "credit": "Azerspace-1 — CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Azerspace-1.jpg",
+     "note": "288×399 — too small for full-bleed; blurred-fill rule only."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Azersky",
+    "https://spacenews.com/42840airbus-sells-in-orbit-spot-7-imaging-satellite-to-azerbaijan/",
+    "https://www.satellitetoday.com/technology/2014/12/02/azercosmos-to-take-ownership-of-airbus-spot-7-eo-satellite/",
+    "https://en.wikipedia.org/wiki/Azerspace-1/Africasat-1a",
+    "https://president.az/en/articles/view/7257"
+   ]
+  }
+ ]
+}

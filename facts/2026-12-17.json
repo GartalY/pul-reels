@@ -9,7 +9,7 @@
  "planned_note": "Planned in the 2026-12-16 09:10 run. Thu 17 Dec. 13:00 static facts[0] = James Bond «The World Is Not Enough» (1999) — one-week shoot in Azerbaijan, early April 1999, BMW Z8 chase through the Bibiheybət oil fields; twist: the 'Azerbaijan' mountain chase was filmed in Chamonix (France) and the 'Caspian' caviar factory in a water tank at Pinewood (England) — culture/film, new (was on the 'ideas left for later' list). 18:30 animated backup facts[1] = Gəmiqaya petroglyphs, Ordubad (Nakhchivan) — ~1 500 rock images at 3 000+ m, 4th–1st millennia BC, studied since 1968, 'Ship Rock' name legend — history/archaeology, new. Different categories, both AZ (MANDATE DECISION 2026-11-11). Spares still unused: Bülbül (2026-12-14 facts[1]), Leyla Məmmədbəyova (2026-12-15 facts[1]), Baku −28 m (2026-12-16 facts[1]) if today's trend reel is used.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (or fact if facts[1] is used)"
+  "18:30": "trend (wind warning) — or fact if facts[1] is used"
  },
  "pending_schedule": [],
  "facts": [
@@ -212,5 +212,73 @@
   "audio": "reelgen.quiet_music seed 66195 (crc32 of out path); ebur128 integrated -30.0 LUFS",
   "photos": "4 Wikimedia images, 7 full-bleed frames: Brosnan (hook + whole portrait blur-fill), 1903 Baku oil wells (caption cropped, blur-fill), Baku pumpjack+skyline (crop + whole), oil-field road (crop + whole). No film stills/posters.",
   "notes": "4 renders: beat 5 reworded to \"Fransada çəkilib … İngiltərədədir — studiyada\" (clearer); Brosnan beat-1 crop changed twice so the text box no longer covers his face. Hook names Bond + Bibiheybət on frame 0, CTA last on screen, AZ letters OK, no voice, no casino/weapons."
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Hava / Təbiət — Bakıya narıncı külək xəbərdarlığı (17–18 dekabr) + xəzri və gilavar",
+  "picked_at": "09:15–10:05 Baku 17 Dec (1st trend check)",
+  "rule_note": "Thu 17 Dec. Freshest AZ story everyone feels today: on 16 Dec (16:45–18:00) the National Hydrometeorological Service issued ORANGE wind warnings for 17–18 Dec for Baku, Absheron + 10 more regions (NW wind 20.8–28.4 m/s) and YELLOW for 22 regions (W wind 13.9–20.7 m/s); this morning FHN (Emergencies Ministry) issued a public appeal (apa.az 08:09, oxu.az 08:15). TRIPP was yesterday's reel; G20/TRIPP follow-ups are reactions, not new. Not football → no TikTok swap. Quotas this week (Mon 14–): sports 0, space 0. Weather + the evergreen 'City of Winds' angle (xəzri/gilavar) — never used before (only a 20 Nov runner-up idea). Tragedy rule: if the 15:23 check finds injuries/deaths, switch to sober mode (no 'rekord' fun tone, safety line only) or take runner-up.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch/WebFetch 17 Dec 09:12–09:55: report.az/en/latest-news (16 Dec items), en.apa.az feed (17 Dec 08:52 back to 14 Dec), apa.az AZ feed (Xəbər lenti 17 Dec 09:08 back to 16 Dec 20:23), news.az front, oxu.az front + 'Ən çox oxunanlar', virlo.ai trending 16 Dec (world: Avengers: Doomsday/RDJ Walk of Fame, Narnia trailer, BBC licence fee), 'Azerbaijan news December 16 2026', 'Azərbaycan xəbərlər 17 dekabr 2026', 'world news December 16 2026'. AZ-angle checks (AZ ANGLE INSIDE WORLD STORIES): '\"Avengers: Doomsday\" Azərbaycan' (only Baku cinema listings CinemaPlus/CityCinema — no AZ person/place), '\"Dune\" \"Part Three\" Azerbaijani OR Baku OR Azərbaycan' (nothing), Conference League tonight (no AZ club in the 2026–27 league phase per Wikipedia). Skipped: oxu.az most-read crime items (Xırdalan murder, wedding brawl, Bəxtiyar Dali case), 2027 religious holiday dates (religion), Cuba/Iran/Ukraine war items, Nvidia Huang affairs (gossip).",
+  "subject": "Wind warnings for 17–18 Dec 2026 (National Hydrometeorological Service, published 16 Dec ~16:45–18:00; report.az + az.trend.az 4258590): ORANGE — north-west wind 20.8–28.4 m/s in Baku, the Absheron peninsula, Hacıqabul, Xızı, Siyəzən, Qusar, Qobustan, Mingəçevir, Ağstafa, Daşkəsən, Goranboy, Naftalan (12 areas); YELLOW — west wind 13.9–20.7 m/s in 22 districts (Neftçala, Salyan, Yevlax, Tərtər, Bərdə, Qazax, Tovuz, Şəmkir, Samux, Gədəbəy, Göygöl, Gəncə, Quba, Xaçmaz, Şabran, Kəlbəcər, Laçın, Zəngilan, Cəbrayıl, Qubadlı, Lerik, Yardımlı). 28.4 m/s ≈ 102 km/h; 20.8 m/s ≈ 75 km/h. FHN appeal 17 Dec morning (oxu.az 08:15, apa.az 08:09): strong wind, cold, rain and snow today and tomorrow nationwide incl. Baku/Absheron; keep away from light structures, signs, trees; don't take small boats to sea; heaters → fire + carbon-monoxide risk; avalanche risk in mountains; emergencies 112. Background: Baku nickname 'City of Winds' (Küləklər şəhəri), folk etymology Bâd-kube 'wind-pounded city' (Wikipedia 'Baku' — folk etymology only); two main winds: khazri (xəzri) = cold north wind, gilavar = warm south wind (Wikipedia Baku, Khazri, Gilavar; EBSCO Research Starters 'Baku'). Khazri 'sometimes reaches 144 km/h (89 mph)' (Wikipedia Baku) = 40 m/s; 5 Aug 2019 north-west wind in Baku and Sumqayıt reached 40 m/s, trees fell, power lines damaged (publika.az 634764). Absheron: 245–280 days a year with wind (Wikipedia 'Climate resources of Azerbaijan' — single source, say 'təxminən'). Gilavar name from Tat: 'gilə' drop/grain + 'var' wind (Wikipedia Gilavar — single source, optional).",
+  "context_check": "(1) It is a FORECAST/warning: say 'gözlənilir', 'xəbərdarlıq verilib', '28 m/s-ə qədər' — never 'əsdi' for 28 m/s unless the 15:23 check finds measured values (then use actual 'faktiki hava' numbers with source). (2) 100 km/h = rounded 102 (28.4×3.6) → 'təxminən 100'. (3) Today's wind is NOT a record: 40 m/s (144 km/h) has happened (Aug 2019) → the twist says it honestly. (4) Don't call today's wind 'xəzri' as a fact; say 'şimal-qərb küləyi' and explain separately that Baku's cold north wind is called xəzri. (5) Bâd-kube = folk etymology → only 'deyilənə görə' or leave out. (6) If injuries/deaths/major damage are reported by 15:23 → tragedy rules: sober tone, no 'fun record' framing, no damage photos of victims, safety + 112 line; or swap to a runner-up.",
+  "hook_options": [
+   "SAATDA 100 KM: BAKIYA 2 GÜNLÜK NARINCI KÜLƏK XƏBƏRDARLIĞI",
+   "SANİYƏDƏ 28 METR: BAKIDA BU GÜN NİYƏ BELƏ KÜLƏK VAR?",
+   "12 BÖLGƏYƏ NARINCI XƏBƏRDARLIQ: KÜLƏKLƏR ŞƏHƏRİ YENƏ ADINA LAYİQDİR",
+   "XƏZRİ VƏ GİLAVAR: BAKININ 2 KÜLƏYİ VƏ 144 KM/SAAT REKORDU",
+   "100 KM/SAAT KÜLƏK — AMMA REKORD DEYİL: BAKI 40 M/S GÖRÜB"
+  ],
+  "reel_hook": "SAATDA 100 KM: BAKIYA 2 GÜNLÜK NARINCI KÜLƏK XƏBƏRDARLIĞI",
+  "hook_pick_reason": "Number first (100 km/h is felt instantly, 28 m/s is not), place name (Bakı) on frame 0, and it is what everyone in Baku is living through today; the 'but it's not a record — 144 km/h in 2019' twist + xəzri/gilavar explainer are the send/save moments; ends with a useful safety line.",
+  "reel_beats": [
+   "17 və 18 dekabr üçün Bakı və Abşerona narıncı xəbərdarlıq verilib: şimal-qərb küləyi saniyədə 28 metrə qədər əsə bilər.",
+   "Bu, saatda təxminən 100 kilometr deməkdir — magistralda gedən maşının sürəti qədər.",
+   "Narıncı xəbərdarlıq 12 bölgədədir — Bakıdan Qusara, Mingəçevirdən Daşkəsənə. Daha 22 rayona sarı xəbərdarlıq verilib.",
+   "Bakını boş yerə 'Küləklər şəhəri' adlandırmırlar: şəhərin iki məşhur küləyi var — soyuq şimal küləyi xəzri və isti cənub küləyi gilavar."
+  ],
+  "twist": "Amma bu, rekord deyil: xəzri bəzən saatda 144 kilometrə çatır. 2019-cu il avqustun 5-də Bakı və Sumqayıtda külək saniyədə 40 metrlə əsmişdi.",
+  "payoff": "FHN məsləhəti: ağaclardan, reklam lövhələrindən və yüngül tikililərdən uzaq dur. Təcili halda — 112.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Saatda yüz kilometr. Bakı və Abşeron üçün iki günlük narıncı külək xəbərdarlığı verilib. Külək saniyədə iyirmi səkkiz metrə qədər əsə bilər. Bakının iki məşhur küləyi var: soyuq xəzri və isti gilavar. Amma bu, rekord deyil: iki min on doqquzda külək saniyədə qırx metrlə əsmişdi. Ağaclardan uzaq dur. Bəyən və izlə!",
+  "send_line": "📩 Bu gün çölə çıxacaq dostuna göndər",
+  "caption": "Saatda 100 km: Bakı və Abşerona 17–18 dekabr üçün narıncı külək xəbərdarlığı\n\nMilli Hidrometeorologiya Xidmətinin xəbərdarlığına görə, Bakı, Abşeron və daha 10 bölgədə şimal-qərb küləyi saniyədə 20,8–28,4 metr (saatda təxminən 75–100 km) əsə bilər. 22 rayona sarı xəbərdarlıq verilib. Bakının iki məşhur küləyi var: soyuq şimal küləyi xəzri və isti cənub küləyi gilavar. Bu külək güclüdür, amma rekord deyil: 2019-cu il avqustun 5-də Bakıda külək saniyədə 40 metrə çatmışdı. FHN ağaclardan, reklam lövhələrindən və yüngül tikililərdən uzaq durmağı tövsiyə edir; təcili hal — 112.\n\n📩 Bu gün çölə çıxacaq dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\n\n#Bakı #külək #xəzri #hava #bilirdinizmi",
+  "first_comment": "Səncə xəzri daha pisdir, yoxsa gilavar? 👇",
+  "youtube_title": "Bakıda saatda 100 km külək: narıncı xəbərdarlıq #Bakı #xəzri",
+  "visual_ideas": [
+   "Frame 0: full-bleed Baku Boulevard / Flame Towers photo shaking (camera shake + streaking wind lines) with big '100 KM/SAAT' and a speedometer needle sweeping 0 → 100.",
+   "Map beat: AZ outline; 12 orange areas light up one by one with a counter 0/12, then 22 yellow fill in (counter 0/22). Names: Bakı, Qusar, Mingəçevir, Daşkəsən on labels.",
+   "Converter card: '28 m/s = ~100 km/h' — a car icon on a road zipping at the same speed as the wind lines.",
+   "Two winds: compass rose; a cold blue arrow from the north labelled XƏZRİ, a warm orange arrow from the south labelled GİLAVAR — they push a little flag back and forth.",
+   "Twist: speedometer keeps climbing past 100 to 144 KM/SAAT, stamp '5 AVQUST 2019 — 40 M/S'; bar race: today 28 vs 2019 40.",
+   "Payoff: safety icons (tree, billboard, light kiosk) with ✗ and a big '112' — then CTA end card. Loop: last frame speedometer back at 100.",
+   "Photos (PHOTO STORY, 6–10, full-bleed, Wikimedia/Unsplash): Baku Boulevard waves, Flame Towers in wind, Caspian whitecaps, flags straight in wind (Dövlət Bayrağı Meydanı), trees bending, windsock. No damage/victim photos. SFX: whoosh, wind gust (non-melodic), thud, tick."
+  ],
+  "runner_ups": [
+   "Murad Adıgözəlzadə (b. 20 Nov 1973 Baku), pianist, People's Artist (2011), director of the Azerbaijan State Philharmonic from 2006, soloist of the Moscow Philharmonic from 2004 — died (oxu.az 15 Dec), buried in the Second Alley of Honour 16 Dec (apa.az); 3 of oxu.az top-5 most-read. Sober tribute only if 15:23 wants culture; NO family/ex-spouse gossip.",
+   "Azerbaijan's population reached 10 285 489 (azertag; apa.az + report.az + news.az 16 Dec) — DATA format option (births/deaths per day) if the wind story turns tragic.",
+   "Azerbaijani-born siblings Aytac Quliyeva (b. 2000) and Vüsal Quliyev (b. 1998), families from Zəngilan, elected deputy executives (kommunalråd) in Haninge, Stockholm region, 14 Dec (baku.ws citing oxu.az, bakivaxti.az, news24.az) — small, verify more before use."
+  ],
+  "sources": [
+   "https://report.az/en/ecology/azerbaijan-issues-orange-and-yellow-wind-warnings-for-december-17-18",
+   "https://az.trend.az/azerbaijan/society/4258590.html",
+   "https://oxu.az/cemiyyet/keskin-hava-seraiti-ile-bagli-daha-bir-qurumdan-ehaliye-xeberdarliq",
+   "https://apa.az/sosial/fhn-gozlenilen-hava-seraiti-ile-elaqedar-ehaliye-muraciet-edib-1023466",
+   "https://en.wikipedia.org/wiki/Baku",
+   "https://en.wikipedia.org/wiki/Khazri",
+   "https://en.wikipedia.org/wiki/Gilavar",
+   "https://www.ebsco.com/research-starters/geography-and-cartography/baku-azerbaijan",
+   "https://publika.az/news/ekologiya2/634764.html",
+   "https://en.wikipedia.org/wiki/Climate_resources_of_Azerbaijan_Republic"
+  ],
+  "photos": [],
+  "photo_note": "No photos fetched in the 09:10 run (Commons 'Baku wind storm' search returned only scanned books). The 15:23 build fetches 6–10 full-bleed photos: Unsplash 'Baku boulevard', 'Flame Towers Baku', 'Caspian sea waves', 'Baku flag square'; Wikimedia 'Baku Boulevard waves'. No damage/victim photos.",
+  "for_1523": "Re-check (2nd trend check): (a) 'faktiki hava' 17 Dec — measured max wind in Baku/Absheron (azertag/report.az/meteo.az); if measured ≥ 28 m/s use the real number in hook/beat 1; (b) any injuries/deaths/damage → tragedy rules (sober mode or runner-up); (c) anything bigger that broke since 10:00."
  }
 }

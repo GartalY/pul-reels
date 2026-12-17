@@ -2396,3 +2396,8 @@ search_1217w_foodpantryshelves.json https://commons.wikimedia.org/w/api.php?acti
 1217w_u5_timessq.jpg https://images.unsplash.com/photo-1520210599173-ba8e9fc44395?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600
 1217w_u6_flatiron.jpg https://images.unsplash.com/photo-1515693391411-d3b58df942b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600
 1217w_u7_box.jpg https://images.unsplash.com/photo-1568912726541-057b59cd91c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600
+ai_1217w_mackenzie.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=allimages&gailimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gaifrom=MacKenzie&gaito=Mackenzif
+ai_1217w_mackenzie2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=allimages&gailimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gaifrom=Mackenzie_B&gaito=Mackenzie_T
+search_1217w_b_usdafoodbank.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=USDA%20food%20bank
+search_1217w_b_feedingamerica.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=%22Feeding%20America%22
+search_1217w_b_mscott.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=%22MacKenzie%20Scott%22

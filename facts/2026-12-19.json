@@ -43,18 +43,23 @@
    "payoff": "Gəlin xına gecəsində qırmızı kəlağayı örtürdü — yəni bir baxışdan hamı nə baş verdiyini bilirdi.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Kəlağayısı olan birinə göndər",
-   "caption": "Kəlağayı: qırmızı toya, qara yasa — Şəki və Basqalın ipək yaylığı UNESCO siyahısında (2014)\n\nKəlağayı əsasən Şəkidə və İsmayıllının Basqal qəsəbəsində hazırlanır. Ustalar ipək parçanı toxuyur, qaynadıb qurudur, sonra zəfəran, sumaq, soğan qabığı kimi təbii boyalarla rəngləyir. Naxışları qoz və armud ağacından düzəldilən taxta qəliblərlə vururlar. Rəngin də mənası var: toyda qırmızı, adi günlərdə ağ, mavi və ya qəhvəyi, yasda qara kəlağayı örtülür. 2014-cü ilin noyabrında kəlağayı sənəti UNESCO-nun qeyri-maddi mədəni irs siyahısına daxil edilib.\n\n📩 Kəlağayısı olan birinə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Rəcəb Yaxşı (CC BY-SA 4.0) / Wikimedia Commons\n\n#kəlağayı #Şəki #Basqal #UNESCO #bilirdinizmi",
+   "caption": "Kəlağayı: qırmızı toya, qara yasa — Şəki və Basqalın ipək yaylığı UNESCO siyahısında (2014)\n\nKəlağayı əsasən Şəkidə və İsmayıllının Basqal qəsəbəsində hazırlanır. Ustalar ipək parçanı toxuyur, qaynadıb qurudur, sonra zəfəran, sumaq, soğan qabığı kimi təbii boyalarla rəngləyir. Naxışları qoz və armud ağacından düzəldilən taxta qəliblərlə vururlar. Rəngin də mənası var: toyda qırmızı, adi günlərdə ağ, mavi və ya qəhvəyi, yasda qara kəlağayı örtülür. 2014-cü ilin noyabrında kəlağayı sənəti UNESCO-nun qeyri-maddi mədəni irs siyahısına daxil edilib.\n\n📩 Kəlağayısı olan birinə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Urmen19 (CC BY-SA 4.0) / Wikimedia Commons\n\n#kəlağayı #Şəki #Basqal #UNESCO #bilirdinizmi",
    "first_comment": "Sizin evdə hansı rəng kəlağayı var? 👇",
    "youtube_title": "Kəlağayı: qırmızı toya, qara yasa — UNESCO irsi #Şəki #Basqal",
    "photo": {
-    "path": "fetch/img/1219_1_kel_stamps1.jpg",
-    "credit": "Kelaghayi stamps — Rəcəb Yaxşı, CC BY-SA 4.0 (Wikimedia Commons)",
-    "source": "https://commons.wikimedia.org/wiki/File:Kelaghayi_stamps_(1).jpg",
+    "path": "fetch/img/1219_1_kel_scarves.jpg",
+    "credit": "Azərbaycan ipəyindən kəlağayılar — Urmen19, CC BY-SA 4.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Az%C9%99rbaycan_ip%C9%99yind%C9%99n_k%C9%99la%C4%9Fay%C4%B1lar.JPG",
     "cy": 0.5,
     "full": true,
-    "note": "2268×2970 portrait — wooden kəlağayı stamps (check at full size for watermarks before build)."
+    "note": "4752×3168 rack of colourful silk kəlağayılar incl. red ones, no people, no watermark seen at thumbnail — crop centre to 9:16 (hook frame)."
    },
    "photos_extra": [
+    {
+     "path": "fetch/img/1219_1_kel_stamps1.jpg",
+     "credit": "Kelaghayi stamps — Rəcəb Yaxşı, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Kelaghayi_stamps_(1).jpg"
+    },
     {
      "path": "fetch/img/1219_1_kel_stamps7.jpg",
      "credit": "Kelaghayi stamps — Rəcəb Yaxşı, CC BY-SA 4.0 (Wikimedia Commons)",
@@ -64,9 +69,32 @@
      "path": "fetch/img/1219_1_kel_stamps8.jpg",
      "credit": "Kelaghayi stamps — Rəcəb Yaxşı, CC BY-SA 4.0 (Wikimedia Commons)",
      "source": "https://commons.wikimedia.org/wiki/File:Kelaghayi_stamps_(8).jpg"
+    },
+    {
+     "path": "fetch/img/1219_1_kel_museum.jpg",
+     "credit": "Kalaghais in Museum of History of Azerbaijan — Interfase, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Kalaghais_in_Museum_of_History_of_Azerbaijan.jpg",
+     "note": "1832×3264 portrait, museum scarves (dark + light) — fits the colour-code beat; slightly soft."
+    },
+    {
+     "path": "fetch/img/1219_1_kel_making7.jpg",
+     "credit": "Azərbaycan kəlağayısının hazırlanması 7 — Urmen19, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Az%C9%99rbaycan_k%C9%99la%C4%9Fay%C4%B1s%C4%B1n%C4%B1n_haz%C4%B1rlanmas%C4%B1_7.JPG",
+     "note": "making process — check at build (no private faces as main subject)."
+    },
+    {
+     "path": "fetch/img/1219_1_basgal_village.jpg",
+     "credit": "Basgal village, İsmayıllı — Asif Masimov, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Basgal_village_Ismayilli.jpg"
+    },
+    {
+     "path": "fetch/img/1219_1_kel_cc0_2.jpg",
+     "credit": "Kelaghayi (2) — Moses, CC0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Kelaghayi_(2).jpg",
+     "note": "event table with scarves + flags; weak, last resort."
     }
    ],
-   "photo_note": "Queued extra Commons searches (Kəlağayı / Azerbaijani silk scarf / Basqal) — 20:45 build: if a CC photo of the scarf itself (no private person's face) arrived in fetch/img/search_1219_kel4–6.json, prefer it for frame 0; otherwise the stamps photo. No Unsplash portraits of private women.",
+   "photo_note": "Frame 0 = rack of silk kəlağayılar (Urmen19). Static reel uses one photo; stamps photo = 2nd choice. No Unsplash portraits of private women.",
    "sources": [
     "https://ich.unesco.org/en/RL/traditional-art-and-symbolism-of-kelaghayi-making-and-wearing-womens-silk-headscarves-00669",
     "https://azertag.az/en/xeber/kelaghayi___a_traditional_azerbaijani_womens_silk_headwear_recognized_by_unesco_as_worlds_intangible_cultural_heritage-1992041",

@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-19",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-18 09:10 run. Sat 19 Dec. 13:00 static facts[0] = Kəlağayı — Şəki + Basqal silk headscarf, UNESCO Representative List Nov 2014 (9.COM), natural dyes (saffron, sumac, onion peel…), wooden stamps with rosin/paraffin/solid oil, colour code: red = wedding, black = mourning (craft/culture, new). 18:30 animated backup facts[1] = Batabat lake, Şahbuz (Nakhchivan) — ~2 500 m, tarn left by glaciers, ~3 M m³, floating peat-and-grass island not tied to the bottom that drifts through the year, lake freezes completely in winter (nature/geography, new). Different categories, both AZ (MANDATE DECISION 2026-11-11). Spares still unused: Azersky (2026-12-18 facts[1]) if the Stanford trend reel runs today, Gəmiqaya (2026-12-17 facts[1]), Bülbül, Leyla Məmmədbəyova, Baku −28 m. Rejected today: Mingəçevir dam/German POWs (only Wikipedia), Çovqan (too thin + Karabakh-horse wording risk), Clapton/Leyli and Hirkan (already used/planned).",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Sənətkarlıq / Mədəniyyət (Kəlağayı, Şəki–Basqal)",
+   "subject": "Kəlağayı (kelaghayi) — square silk women's headscarf. Made mainly in Şəki (silk) and the Basqal settlement, İsmayıllı district (UNESCO ICH 00669; Wikipedia 'Kelaghayi'; azertag 1992041). Inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in November 2014, 9th session (9.COM) (UNESCO; azertag; Google Arts & Culture). Process: weavers take thin silk threads from sericulture producers, weave square cloths on looms, boil and dry them; masters dye them with vegetable substances and decorate them with wooden stamps coated with rosin, paraffin and solid oil (UNESCO; azertag; Google Arts: stamps mainly walnut or pear wood, 'basmanaxış' technique). Natural dyes: saffron, sumac, onion peel, rose hips (Google Arts); barberry, wild apple, saffron, currant, sumac (euronews 2021); pomegranate peel, saffron, walnut leaves (airport.az). Colours: red at weddings, white/blue/brown on weekdays, black at mourning (azertag); older women darker colours, younger women lighter (Wikipedia; Google Arts); bride wore a red kelaghayi at the henna party (Wikipedia). Passed on only by non-formal apprenticeship, mostly family (UNESCO). Most popular edge ornament = buta (azertag; airport.az). Single-source extras (optional, mark carefully): >1 000 cocoons for one scarf, ~1 000 m of thread per cocoon, a genuine kelaghayi passes through a ring (euronews 2021, sponsored with the Ministry of Culture); Basqal weaver Nasir Abdulaziz silver medal at the London International Exhibition 1862 (azertag only).",
+   "context_check": "(1) UNESCO list = Representative List (not Urgent, not World Heritage) → 'UNESCO-nun qeyri-maddi mədəni irs siyahısı'. (2) Etymology: Wikipedia says borrowed from Armenian k'alałay → DO NOT mention etymology at all (avoid a needless dispute). (3) Iran/Türkiye also have similar scarves — don't claim 'only in Azerbaijan'; UNESCO element is Azerbaijan's. (4) Religion: UNESCO text mentions 'religious tradition' → skip religion; keep it about craft, colour code, weddings. (5) 1 000 cocoons / ring test / 1862 medal are single-source → only 'deyilənə görə' or leave out; NOT on frame 0. (6) No photos of private women wearing it (Unsplash results were private people) → use stamps, scarves, Basqal/Şəki places.",
+   "hook_options": [
+    "QIRMIZI TOYA, QARA YASA: KƏLAĞAYININ RƏNG DİLİ (UNESCO, 2014)",
+    "2014-DƏN UNESCO-DA: ŞƏKİ VƏ BASQALIN İPƏK KƏLAĞAYISI",
+    "ZƏFƏRAN, SUMAQ, SOĞAN QABIĞI: KƏLAĞAYI NECƏ BOYANIR?",
+    "TAXTA MÖHÜRLƏ NAXIŞ: 1 KƏLAĞAYININ 3 MƏRHƏLƏSİ",
+    "1 000-DƏN ÇOX BARAMA = 1 KƏLAĞAYI (deyilənə görə)"
+   ],
+   "reel_hook": "QIRMIZI TOYA, QARA YASA: KƏLAĞAYININ RƏNG DİLİ (UNESCO, 2014)",
+   "hook_pick_reason": "Everyone in AZ owns or has seen a kəlağayı, but few know the colour code; the contrast red/black + year + UNESCO + NAME on frame 0; the 'dyed with saffron and onion peel, stamped with walnut-wood blocks' detail is the screenshot/send moment. 2-source facts only on frame 0.",
+   "reel_beats": [
+    "Kəlağayı ipək baş örtüyüdür və əsasən Şəkidə və İsmayıllının Basqal qəsəbəsində hazırlanır.",
+    "Əvvəlcə ipək saplardan kvadrat parça toxunur, qaynadılır və qurudulur.",
+    "Sonra parça təbii boyalarla — zəfəran, sumaq, soğan qabığı ilə rənglənir.",
+    "Naxışları isə qoz və armud ağacından düzəldilən taxta qəliblərlə vururlar.",
+    "2014-cü ildə kəlağayı sənəti UNESCO-nun qeyri-maddi mədəni irs siyahısına daxil edilib."
+   ],
+   "twist": "Kəlağayının rəngi də danışır: toyda qırmızı, adi günlərdə ağ, mavi və ya qəhvəyi, yasda isə qara kəlağayı örtülür.",
+   "payoff": "Gəlin xına gecəsində qırmızı kəlağayı örtürdü — yəni bir baxışdan hamı nə baş verdiyini bilirdi.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Kəlağayısı olan birinə göndər",
+   "caption": "Kəlağayı: qırmızı toya, qara yasa — Şəki və Basqalın ipək yaylığı UNESCO siyahısında (2014)\n\nKəlağayı əsasən Şəkidə və İsmayıllının Basqal qəsəbəsində hazırlanır. Ustalar ipək parçanı toxuyur, qaynadıb qurudur, sonra zəfəran, sumaq, soğan qabığı kimi təbii boyalarla rəngləyir. Naxışları qoz və armud ağacından düzəldilən taxta qəliblərlə vururlar. Rəngin də mənası var: toyda qırmızı, adi günlərdə ağ, mavi və ya qəhvəyi, yasda qara kəlağayı örtülür. 2014-cü ilin noyabrında kəlağayı sənəti UNESCO-nun qeyri-maddi mədəni irs siyahısına daxil edilib.\n\n📩 Kəlağayısı olan birinə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Rəcəb Yaxşı (CC BY-SA 4.0) / Wikimedia Commons\n\n#kəlağayı #Şəki #Basqal #UNESCO #bilirdinizmi",
+   "first_comment": "Sizin evdə hansı rəng kəlağayı var? 👇",
+   "youtube_title": "Kəlağayı: qırmızı toya, qara yasa — UNESCO irsi #Şəki #Basqal",
+   "photo": {
+    "path": "fetch/img/1219_1_kel_stamps1.jpg",
+    "credit": "Kelaghayi stamps — Rəcəb Yaxşı, CC BY-SA 4.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Kelaghayi_stamps_(1).jpg",
+    "cy": 0.5,
+    "full": true,
+    "note": "2268×2970 portrait — wooden kəlağayı stamps (check at full size for watermarks before build)."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1219_1_kel_stamps7.jpg",
+     "credit": "Kelaghayi stamps — Rəcəb Yaxşı, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Kelaghayi_stamps_(7).jpg"
+    },
+    {
+     "path": "fetch/img/1219_1_kel_stamps8.jpg",
+     "credit": "Kelaghayi stamps — Rəcəb Yaxşı, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Kelaghayi_stamps_(8).jpg"
+    }
+   ],
+   "photo_note": "Queued extra Commons searches (Kəlağayı / Azerbaijani silk scarf / Basqal) — 20:45 build: if a CC photo of the scarf itself (no private person's face) arrived in fetch/img/search_1219_kel4–6.json, prefer it for frame 0; otherwise the stamps photo. No Unsplash portraits of private women.",
+   "sources": [
+    "https://ich.unesco.org/en/RL/traditional-art-and-symbolism-of-kelaghayi-making-and-wearing-womens-silk-headscarves-00669",
+    "https://azertag.az/en/xeber/kelaghayi___a_traditional_azerbaijani_womens_silk_headwear_recognized_by_unesco_as_worlds_intangible_cultural_heritage-1992041",
+    "https://en.wikipedia.org/wiki/Kelaghayi",
+    "https://artsandculture.google.com/story/PgXh0_7krLIPLA",
+    "https://www.euronews.com/2021/05/20/artisans-reveal-the-secrets-of-how-to-make-the-iconic-kelaghayi-head-scarf",
+    "https://airport.az/en/journey-notes/kelaghayi-azerbaijans-identity/"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Təbiət / Coğrafiya (Batabat gölü, Şahbuz)",
+   "subject": "Batabat lake, Şahbuz district, Nakhchivan AR. Altitude about 2 500 m (azertag 2060447; azertag 4003943; azerbaijan.travel; Wikipedia 'Batabat'). About 65 km (≈1–1.5 h drive) from Nakhchivan city (azertag; azerbaijan.travel; eternalarrival). A tarn formed by receding glaciers (azertag; Wikipedia 'tarn'). Water volume about 3 million m³ (azertag 4003943 — single source). Area ~16 ha / 0.16 km², max ~0.6 km (Wikipedia only). Floating island ('Üzən ada') of peat and grass, not attached to the lake bottom, drifts slowly over the year (azertag; azerbaijan.travel; eternalarrival). In winter the lake surface freezes completely, surrounding peaks snow-covered (azertag 4003943). Surrounding mountains: Qonaqgörməz, Səbətkeçməz, Təkəli, Əyriqar, Çaldağ (azertag 4003943). Nearby spring Zorbulaq (azertag).",
+   "context_check": "(1) Altitude: say 'təxminən 2 500 metr'. (2) Island size/speed unknown → never give metres or 'per day' numbers; say 'yavaş-yavaş', 'il boyu yerini dəyişir'. (3) 'Pulled by the sun' (blog) and 'moved by wind' are NOT verified → say only 'dibə bağlı deyil, yerini dəyişir'. (4) Don't say 'the only floating island in the world/Caucasus' (unverified). (5) 3 M m³ = azertag only → 'təxminən 3 milyon kubmetr' or leave out. (6) Nakhchivan borders → don't mention. (7) Winter freeze: we don't know what the island does under ice → don't claim; just 'qışda göl tamamilə donur'.",
+   "hook_options": [
+    "2 500 METR YÜKSƏKLİKDƏ ÜZƏN ADA: BATABAT GÖLÜ",
+    "YERİNİ DƏYİŞƏN ADA: NAXÇIVANIN BATABAT GÖLÜ",
+    "DİBƏ BAĞLI OLMAYAN ADA: BATABAT (2 500 M)",
+    "BULUDLARIN YANINDA 3 MİLYON KUBMETR SU VƏ ÜZƏN ADA",
+    "BUZLAQIN QOYUB GETDİYİ GÖL: BATABAT, ŞAHBUZ"
+   ],
+   "reel_hook": "2 500 METR YÜKSƏKLİKDƏ ÜZƏN ADA: BATABAT GÖLÜ",
+   "hook_pick_reason": "Number + an 'impossible' image (an island that floats and moves) + the place NAME on frame 0; most viewers know Göygöl, few know Batabat; animation can literally move the island across the lake as a running 'position' tracker.",
+   "reel_beats": [
+    "Naxçıvanın Şahbuz rayonunda, təxminən 2 500 metr yüksəklikdə Batabat gölü var.",
+    "Bu göl minilliklər əvvəl geri çəkilən buzlaqlardan qalıb.",
+    "Gölün ortasında torf və otdan ibarət kiçik bir ada var — amma o, gölün dibinə bağlı deyil.",
+    "Ada suyun üzündə üzür və il boyu yavaş-yavaş yerini dəyişir."
+   ],
+   "twist": "Yəni bu gün çəkilən şəkildə ada bir yerdədir, bir neçə ay sonra isə başqa yerdə ola bilər.",
+   "payoff": "Qışda isə Batabat tamamilə donur, ətrafdakı zirvələr qarla örtülür — yayda yenə çiçəklər açanda ada öz səyahətinə davam edir.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "İki min beş yüz metr yüksəklikdə üzən ada. Naxçıvanın Şahbuz rayonunda Batabat gölü var. Gölün ortasındakı torf adası dibə bağlı deyil: suyun üzündə üzür və il boyu yavaş-yavaş yerini dəyişir. Qışda isə göl tamamilə donur. Bəyən və izlə!",
+   "send_line": "📩 Naxçıvana getmək istəyən dostuna göndər",
+   "caption": "Batabat gölü: 2 500 metr yüksəklikdə yerini dəyişən üzən ada (Şahbuz, Naxçıvan)\n\nNaxçıvan şəhərindən təxminən 65 km aralıda, dağların arasında Batabat gölü yerləşir. Göl buzlaqlar geri çəkiləndən sonra yaranıb. Ortasındakı kiçik ada torf və otdan ibarətdir və gölün dibinə bağlı deyil — suyun üzündə üzür və il boyu yavaş-yavaş yerini dəyişir. Qışda göl tamamilə donur.\n\n📩 Naxçıvana getmək istəyən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\nFoto: Firuzə Nəsibli, Urmen19, Araz Yaquboğlu (CC BY-SA 4.0), Sefer azeri (CC0) / Wikimedia Commons\n\n#Batabat #Naxçıvan #Şahbuz #təbiət #bilirdinizmi",
+   "first_comment": "Batabata getmisən? Ada hansı tərəfdə idi? 👇",
+   "youtube_title": "Batabat gölü: 2 500 metrdə üzən ada #Naxçıvan #Batabat",
+   "visual_ideas": [
+    "Frame 0: full-bleed Batabat photo, slow push-in; big '2 500 M' with an altimeter needle; 'ÜZƏN ADA' label pointing at the island.",
+    "Altitude bar: sea level → Baku −28 m → Batabat 2 500 m (counter climbing).",
+    "Glacier beat: a white ice sheet slides back across a mountain outline, leaving a blue lake (code-drawn, simple).",
+    "Island tracker: top-down lake outline; a small green island blob drifts across, a dotted trail + month counter Yan → Dek (no real distance numbers).",
+    "Cut-away: side view showing the island floating with water under it and the lake bottom far below — '✗ dibə bağlı deyil'.",
+    "Winter: snow falls, lake surface turns white/ice texture, mountain peaks get snow caps; spring flowers pop back.",
+    "PHOTO STORY (6–10 full-bleed, Wikimedia CC): 1219_2_batabat_nax, _2024, _urmen, _2018, _araz3 + more from search_1219_bat1.json (Gasimov 2560×1536 set, 'Batabat gölünün yanındakı dağ'). SFX: soft water lap, whoosh, tick; Arif voice, no music."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1219_2_batabat_nax.jpg",
+     "credit": "Batabat gölü Naxçıvan — Firuze Nesibli, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Batabat_g%C3%B6l%C3%BC_Nax%C3%A7%C4%B1van.jpg"
+    },
+    {
+     "path": "fetch/img/1219_2_batabat_2024.jpg",
+     "credit": "Batabat gölü, 2024 — Sefer azeri, CC0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Batabat_g%C3%B6l%C3%BC,_2024-c%C3%BC_il.jpg"
+    },
+    {
+     "path": "fetch/img/1219_2_batabat_urmen.jpg",
+     "credit": "Batabat gölü — Urmen19, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Batabat_g%C3%B6l%C3%BC.JPG"
+    },
+    {
+     "path": "fetch/img/1219_2_batabat_2018.jpg",
+     "credit": "Batabat gölü, iyun 2018 — Sefer azeri, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Batabat_g%C3%B6l%C3%BC_2018-ci_ilin_iyununda.jpg"
+    },
+    {
+     "path": "fetch/img/1219_2_batabat_araz3.jpg",
+     "credit": "Batabat gölü 3 — Araz Yaquboglu, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Batabat_g%C3%B6l%C3%BC_3.jpg"
+    }
+   ],
+   "sources": [
+    "https://azertag.az/en/xeber/Lake_Batabat___pride_of_Nakhchivan-2060447",
+    "https://azertag.az/xeber/mercan_gozlu_batabatin_qis_nagili-4003943",
+    "https://azerbaijan.travel/en/place/170-lake-batabat",
+    "https://en.wikipedia.org/wiki/Batabat",
+    "https://eternalarrival.com/lake-batabat-nakhchivan/"
+   ]
+  }
+ ]
+}

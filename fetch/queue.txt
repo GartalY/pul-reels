@@ -2437,3 +2437,9 @@ search_1219_kel6.json https://commons.wikimedia.org/w/api.php?action=query&forma
 1219_2_batabat_urmen.jpg https://upload.wikimedia.org/wikipedia/commons/4/49/Batabat_g%C3%B6l%C3%BC.JPG
 1219_2_batabat_2018.jpg https://upload.wikimedia.org/wikipedia/commons/7/7c/Batabat_g%C3%B6l%C3%BC_2018-ci_ilin_iyununda.jpg
 1219_2_batabat_araz3.jpg https://upload.wikimedia.org/wikipedia/commons/8/87/Batabat_g%C3%B6l%C3%BC_3.jpg
+1219_1_kel_scarves.jpg https://upload.wikimedia.org/wikipedia/commons/d/d4/Az%C9%99rbaycan_ip%C9%99yind%C9%99n_k%C9%99la%C4%9Fay%C4%B1lar.JPG
+1219_1_kel_cc0.jpg https://upload.wikimedia.org/wikipedia/commons/4/49/Kelaghayi.jpg
+1219_1_kel_cc0_2.jpg https://upload.wikimedia.org/wikipedia/commons/1/1d/Kelaghayi_%282%29.jpg
+1219_1_kel_museum.jpg https://upload.wikimedia.org/wikipedia/commons/9/9e/Kalaghais_in_Museum_of_History_of_Azerbaijan.jpg
+1219_1_kel_making7.jpg https://upload.wikimedia.org/wikipedia/commons/5/5c/Az%C9%99rbaycan_k%C9%99la%C4%9Fay%C4%B1s%C4%B1n%C4%B1n_haz%C4%B1rlanmas%C4%B1_7.JPG
+1219_1_basgal_village.jpg https://upload.wikimedia.org/wikipedia/commons/f/f6/Basgal_village_Ismayilli.jpg

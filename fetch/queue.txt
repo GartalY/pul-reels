@@ -2443,3 +2443,6 @@ search_1219_kel6.json https://commons.wikimedia.org/w/api.php?action=query&forma
 1219_1_kel_museum.jpg https://upload.wikimedia.org/wikipedia/commons/9/9e/Kalaghais_in_Museum_of_History_of_Azerbaijan.jpg
 1219_1_kel_making7.jpg https://upload.wikimedia.org/wikipedia/commons/5/5c/Az%C9%99rbaycan_k%C9%99la%C4%9Fay%C4%B1s%C4%B1n%C4%B1n_haz%C4%B1rlanmas%C4%B1_7.JPG
 1219_1_basgal_village.jpg https://upload.wikimedia.org/wikipedia/commons/f/f6/Basgal_village_Ismayilli.jpg
+wv1218_bigben_dusk.jpg https://images.unsplash.com/photo-1757283199880-4012e2447c11?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+wv1218_westminster_flag.jpg https://images.unsplash.com/photo-1656367251420-e72d3461ab32?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+wv1218_westminster_bridge.jpg https://images.unsplash.com/photo-1765924548439-7ca89a6439f1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000

@@ -270,8 +270,8 @@
    "Landaunun oxuduğu şəhərdən dünyanın ən güclü alimlər siyahısına 45 ad"
   ],
   "hook_pick": "#2 — number (45) + superlative (ən çox istinad olunan) + big name (Stanford) in the first sentence.",
-  "voice_text": "Stanford siyahısı: dünyanın ən çox istinad olunan alimləri arasında qırx beş nəfər Azərbaycanda çalışır. Azərbaycan yüz altmış doqquz ölkə arasında səksən birincidir. Ən çox alim Xəzər Universitetindəndir. Ən güclü sahə fizikadır. Nobel laureatı Lev Landau da on dörd yaşında Bakıda universitetə daxil olub. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
-  "word_count": 52,
+  "voice_text": "Stanford siyahısı: dünyanın ən çox istinad olunan alimləri arasında qırx beş nəfər Azərbaycanda çalışır. Azərbaycan yüz altmış doqquz ölkə arasında səksən birincidir. Ən çox alim Xəzər Universitetindəndir. Fizikadan Nobel alan Lev Landau da on dörd yaşında Bakıda universitetə daxil olub. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 48,
   "language_check": "Section L: short sentences, numbers written out, 'istinad olunan', 'daxil olub', 'səksən birincidir' checked; no Turkish/Russian calques.",
   "voice": "pending"
  }

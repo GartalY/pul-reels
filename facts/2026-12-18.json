@@ -249,5 +249,30 @@
   "photos": [],
   "photo_note": "15:23 task: find full-bleed photos (Wikimedia): BDU main building, Khazar University campus (Neftchilar ave.), Lev Landau portrait (check licence — prefer PD/CC), Baku skyline; generic science (Unsplash lab/atom) between. No photos of the listed living researchers.",
   "for_1523": "Re-check (a) any fresher AZ story since 09:10 (sport results tonight, Premyer Liqa, culture), (b) Dunesday AZ angle, (c) Landau verified 09:10: born Baku 22 Jan 1908 (nobelprize.org), entered Baku University 1922 'about fourteen', maths-physics dept + chemistry, left 1924 for Leningrad (MacTutor St Andrews) — say 'təxminən 14 yaşında' or '14 yaşında'. Keep '45 alim çalışan', never '45 azərbaycanlı'. Sports quota this week 0, space 0."
+ },
+ "reel_1830": {
+  "topic": "Stanford–Elsevier 'World's Top 2% Scientists' 2026 (single-year list): 45 researchers working at Azerbaijani institutions, Azerbaijan 81st of 169 countries; Khazar University the most (15), physics & astronomy the top field (21 of 45); twist: Lev Landau entered Baku University at ~14 (1922), Nobel 1962.",
+  "format": "trend",
+  "picked_by": "09:10 trend pick kept after the 2nd trend check 14:52–15:10 Baku (azertag/apa searches: no hotter fresh AZ story; Dakar-2026 golds are Nov, not fresh; oxu.az/report.az/trend.az pages and Google Trends AZ not reachable from here). Friday GUESS format test ended 2 Dec; recent Fridays use trend.",
+  "sources": [
+   "https://az.trend.az/azerbaijan/society/4259214.html (18 Dec: 45 researchers, 81st of 169, Khazar 15, BSU 7, physics 21)",
+   "https://topcitedscientists.com/countries/ (Azerbaijan 45, 169 countries)",
+   "https://unec.edu.az/en/?p=473413 (Stanford TOP 2% list, AZ institutions)",
+   "https://nobelprize.org/prizes/physics/1962/landau/biographical (born Baku 1908, Nobel 1962)",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Landau_Lev/ (entered Baku University 1922, about 14)"
+  ],
+  "context_check": "Count is by affiliation (some are foreign researchers at AZ universities) → voice says 'Azərbaycanda çalışır', never '45 azərbaycanlı'. 'ən çox istinad olunan', not 'ən yaxşı'. The 2020=5 growth figure had only one source (topscinet) → left out of the voice. No praise words.",
+  "hooks": [
+   "Qırx beş alim, yüz altmış doqquz ölkə: Stanford siyahısında Azərbaycan",
+   "Stanford siyahısı: dünyanın ən çox istinad olunan alimləri arasında qırx beş nəfər Azərbaycanda çalışır",
+   "Dünyanın ən çox istinad olunan 250 min aliminin 45-i Azərbaycanda",
+   "Xəzər 15, BDU 7: dünyanın ən çox istinad olunan alimləri",
+   "Landaunun oxuduğu şəhərdən dünyanın ən güclü alimlər siyahısına 45 ad"
+  ],
+  "hook_pick": "#2 — number (45) + superlative (ən çox istinad olunan) + big name (Stanford) in the first sentence.",
+  "voice_text": "Stanford siyahısı: dünyanın ən çox istinad olunan alimləri arasında qırx beş nəfər Azərbaycanda çalışır. Azərbaycan yüz altmış doqquz ölkə arasında səksən birincidir. Ən çox alim Xəzər Universitetindəndir. Ən güclü sahə fizikadır. Nobel laureatı Lev Landau da on dörd yaşında Bakıda universitetə daxil olub. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 52,
+  "language_check": "Section L: short sentences, numbers written out, 'istinad olunan', 'daxil olub', 'səksən birincidir' checked; no Turkish/Russian calques.",
+  "voice": "pending"
  }
 }

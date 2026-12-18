@@ -273,6 +273,21 @@
   "voice_text": "Stanford siyahısı: dünyanın ən çox istinad olunan alimləri arasında qırx beş nəfər Azərbaycanda çalışır. Azərbaycan yüz altmış doqquz ölkə arasında səksən birincidir. Ən çox alim Xəzər Universitetindəndir. Fizikadan Nobel alan Lev Landau da on dörd yaşında Bakıda universitetə daxil olub. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 48,
   "language_check": "Section L: short sentences, numbers written out, 'istinad olunan', 'daxil olub', 'səksən birincidir' checked; no Turkish/Russian calques.",
-  "voice": "pending"
+  "voice": "arif",
+  "arif_mp3": "reels/arif/2026-12-18_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-18_1830_raw.mp3",
+  "words_json": "reels/arif/2026-12-18_1830.words.json",
+  "arif_credits": {
+   "charged": 333,
+   "remaining_before": 9684,
+   "remaining_after": 9351,
+   "monthly_quota": 10000,
+   "attempts": 1,
+   "generation_id": "fuGUA1an2cB9sj3UIpmL",
+   "flow_id": "rSqJ0tPbpaGNSBjWMQIo",
+   "generated_at": "~15:03 Baku"
+  },
+  "voice_slowdown": "ffmpeg atempo=0.92 (raw 22.0 s → ~23.9 s)",
+  "word_timings_note": "taken from the generation's own word alignment (no separate transcription call)"
  }
 }

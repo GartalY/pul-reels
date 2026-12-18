@@ -2472,3 +2472,6 @@ s1218_khazar2.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 s1218_khazar3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Xəzər%20Universiteti
 s1218_khazar4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Khazar%20University%20building
 s1218_nobel2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Nobel%20medal
+1218s_khazar025.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/X%C9%99z%C9%99r_Universiteti025.jpg/1920px-X%C9%99z%C9%99r_Universiteti025.jpg
+1218s_khazar047.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/X%C9%99z%C9%99r_Universiteti047.jpg/1920px-X%C9%99z%C9%99r_Universiteti047.jpg
+1218s_khazar038.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/X%C9%99z%C9%99r_Universiteti038_BS.jpg/1920px-X%C9%99z%C9%99r_Universiteti038_BS.jpg

@@ -1,0 +1,992 @@
+1
+00:00:01,230 --> 00:00:02,688
+It's one in the morning.
+
+2
+00:00:02,708 --> 00:00:04,007
+You promised yourself:
+
+3
+00:00:04,027 --> 00:00:04,957
+one more video.
+
+4
+00:00:04,977 --> 00:00:05,854
+Then one more.
+
+5
+00:00:05,874 --> 00:00:06,751
+Then one more.
+
+6
+00:00:06,771 --> 00:00:08,426
+And suddenly, it's two.
+
+7
+00:00:09,666 --> 00:00:10,998
+Here's the strange part.
+
+8
+00:00:11,018 --> 00:00:12,250
+Half of those videos,
+
+9
+00:00:12,270 --> 00:00:13,501
+you didn't even enjoy.
+
+10
+00:00:13,521 --> 00:00:15,204
+You weren't really having fun.
+
+11
+00:00:15,224 --> 00:00:17,163
+And you still couldn't stop.
+
+12
+00:00:18,173 --> 00:00:20,403
+This week, that feeling made history.
+
+13
+00:00:20,733 --> 00:00:22,133
+On December seventeenth,
+
+14
+00:00:22,173 --> 00:00:24,568
+the European Union fined TikTok one
+
+15
+00:00:24,588 --> 00:00:26,793
+point nine one billion euros.
+
+16
+00:00:27,023 --> 00:00:28,343
+Not for a data leak.
+
+17
+00:00:28,533 --> 00:00:29,754
+For its design.
+
+18
+00:00:30,974 --> 00:00:33,004
+And this isn't only about one app.
+
+19
+00:00:33,244 --> 00:00:34,837
+The same tricks live in almost
+
+20
+00:00:34,857 --> 00:00:36,414
+every feed on your phone.
+
+21
+00:00:36,644 --> 00:00:38,918
+Maybe even the one you're watching right now.
+
+22
+00:00:39,928 --> 00:00:41,278
+By the end of this video,
+
+23
+00:00:41,298 --> 00:00:42,943
+you'll know why a page with no
+
+24
+00:00:42,963 --> 00:00:44,698
+bottom is so hard to leave,
+
+25
+00:00:44,948 --> 00:00:47,428
+what a hungry pigeon has to do with your thumb,
+
+26
+00:00:47,628 --> 00:00:50,648
+why the pleasure chemical isn't about pleasure at all,
+
+27
+00:00:50,778 --> 00:00:52,554
+and how to put the ending back.
+
+28
+00:00:53,414 --> 00:00:55,437
+So, why can't you stop scrolling?
+
+29
+00:01:02,857 --> 00:01:03,787
+Chapter one.
+
+30
+00:01:03,807 --> 00:01:05,478
+The page with no bottom.
+
+31
+00:01:06,158 --> 00:01:08,618
+Every book you've ever read had a last page.
+
+32
+00:01:08,808 --> 00:01:10,730
+Your feed was built without one.
+
+33
+00:01:11,170 --> 00:01:12,320
+For most of history,
+
+34
+00:01:12,340 --> 00:01:15,150
+the things we read and watched came with an ending.
+
+35
+00:01:15,440 --> 00:01:16,730
+A chapter closed.
+
+36
+00:01:16,890 --> 00:01:18,960
+A newspaper ran out of pages.
+
+37
+00:01:19,190 --> 00:01:21,483
+A TV show rolled its credits.
+
+38
+00:01:22,493 --> 00:01:24,846
+Psychologists call these stopping cues.
+
+39
+00:01:24,866 --> 00:01:27,542
+Tiny moments where your brain gets to ask:
+
+40
+00:01:27,562 --> 00:01:28,566
+do I want more?
+
+41
+00:01:28,586 --> 00:01:29,591
+And quite often,
+
+42
+00:01:29,611 --> 00:01:31,087
+the answer is no.
+
+43
+00:01:31,947 --> 00:01:33,841
+Then, around two thousand six,
+
+44
+00:01:33,861 --> 00:01:35,191
+came infinite scroll.
+
+45
+00:01:35,211 --> 00:01:36,317
+Reach the bottom,
+
+46
+00:01:36,337 --> 00:01:37,893
+and more simply appears.
+
+47
+00:01:37,913 --> 00:01:40,031
+A Microsoft search team filed a
+
+48
+00:01:40,051 --> 00:01:41,663
+patent for it that year,
+
+49
+00:01:41,683 --> 00:01:43,801
+and a designer named Aza Raskin
+
+50
+00:01:43,821 --> 00:01:46,195
+is often credited with it too.
+
+51
+00:01:47,305 --> 00:01:49,295
+Raskin wanted to save you a click.
+
+52
+00:01:49,465 --> 00:01:50,854
+Today he says he was blind
+
+53
+00:01:50,874 --> 00:01:52,405
+to how it would be used.
+
+54
+00:01:52,655 --> 00:01:53,725
+His rough guess?
+
+55
+00:01:53,985 --> 00:01:56,845
+Half a million human lifetimes spent scrolling,
+
+56
+00:01:56,895 --> 00:01:58,267
+every single month.
+
+57
+00:01:59,487 --> 00:02:01,274
+Then came pull to refresh,
+
+58
+00:02:01,294 --> 00:02:04,189
+popularised by app developer Loren Brichter.
+
+59
+00:02:04,209 --> 00:02:06,754
+Years later, he told a reporter, quote:
+
+60
+00:02:06,774 --> 00:02:09,116
+pull to refresh is addictive.
+
+61
+00:02:10,326 --> 00:02:11,866
+So the ending was gone.
+
+62
+00:02:12,096 --> 00:02:15,576
+But a missing ending only explains why nothing stops you.
+
+63
+00:02:15,856 --> 00:02:17,445
+It doesn't explain why you want
+
+64
+00:02:17,465 --> 00:02:18,976
+the next video so badly.
+
+65
+00:02:19,276 --> 00:02:21,139
+For that, we need a pigeon.
+
+66
+00:02:22,769 --> 00:02:23,679
+Chapter two.
+
+67
+00:02:23,699 --> 00:02:25,271
+The pigeon and the maybe.
+
+68
+00:02:25,951 --> 00:02:27,321
+In the nineteen fifties,
+
+69
+00:02:27,391 --> 00:02:28,941
+scientists found the best way to
+
+70
+00:02:28,961 --> 00:02:30,741
+keep an animal pecking a button.
+
+71
+00:02:31,101 --> 00:02:33,595
+Your feed runs on the same idea.
+
+72
+00:02:34,035 --> 00:02:35,505
+The psychologists B.
+
+73
+00:02:35,525 --> 00:02:35,945
+F.
+
+74
+00:02:36,275 --> 00:02:38,418
+Skinner and Charles Ferster put pigeons in
+
+75
+00:02:38,438 --> 00:02:39,985
+a box with a little key.
+
+76
+00:02:40,325 --> 00:02:42,505
+Peck the key, and sometimes,
+
+77
+00:02:42,525 --> 00:02:43,709
+a bit of food drops out.
+
+78
+00:02:44,729 --> 00:02:46,959
+When food came on a fixed count, say,
+
+79
+00:02:46,979 --> 00:02:47,949
+every tenth peck,
+
+80
+00:02:47,969 --> 00:02:49,399
+the birds worked, ate,
+
+81
+00:02:49,519 --> 00:02:50,945
+and then took a little break.
+
+82
+00:02:51,975 --> 00:02:53,533
+But when the reward came after
+
+83
+00:02:53,553 --> 00:02:55,425
+an unpredictable number of pecks,
+
+84
+00:02:55,485 --> 00:02:58,055
+sometimes three, sometimes thirty,
+
+85
+00:02:58,195 --> 00:03:00,715
+the pigeons pecked fast and steadily.
+
+86
+00:03:01,115 --> 00:03:02,580
+And they kept going long after
+
+87
+00:03:02,600 --> 00:03:04,282
+the food had stopped coming.
+
+88
+00:03:05,492 --> 00:03:08,092
+Psychologists call it a variable reward.
+
+89
+00:03:08,292 --> 00:03:09,542
+Now look at your feed.
+
+90
+00:03:09,842 --> 00:03:11,352
+Swipe: boring.
+
+91
+00:03:11,532 --> 00:03:13,042
+Swipe: boring.
+
+92
+00:03:13,192 --> 00:03:15,992
+Swipe: the funniest thing you've seen all week.
+
+93
+00:03:16,102 --> 00:03:17,992
+You never know which swipe pays off.
+
+94
+00:03:18,012 --> 00:03:19,547
+So every swipe might.
+
+95
+00:03:20,857 --> 00:03:23,509
+The European Commission says users can watch more
+
+96
+00:03:23,529 --> 00:03:25,667
+than five hundred videos in a day.
+
+97
+00:03:26,087 --> 00:03:28,027
+That's five hundred little maybes.
+
+98
+00:03:28,227 --> 00:03:30,467
+But why does a maybe feel so powerful?
+
+99
+00:03:30,727 --> 00:03:33,167
+For that, we have to look inside the brain,
+
+100
+00:03:33,187 --> 00:03:34,337
+and bust a myth.
+
+101
+00:03:35,957 --> 00:03:36,887
+Chapter three.
+
+102
+00:03:36,907 --> 00:03:38,363
+The wanting chemical.
+
+103
+00:03:39,063 --> 00:03:42,853
+You've probably heard that dopamine is the brain's pleasure chemical.
+
+104
+00:03:43,133 --> 00:03:44,532
+That's not quite right.
+
+105
+00:03:44,932 --> 00:03:46,872
+In the nineteen eighties and nineties,
+
+106
+00:03:46,972 --> 00:03:49,907
+the neuroscientist Wolfram Schultz listened in
+
+107
+00:03:49,927 --> 00:03:52,072
+on dopamine cells in monkeys.
+
+108
+00:03:52,462 --> 00:03:54,602
+When a surprise drop of juice arrived,
+
+109
+00:03:54,622 --> 00:03:55,792
+the cells fired.
+
+110
+00:03:56,082 --> 00:03:57,035
+A burst.
+
+111
+00:03:58,155 --> 00:03:59,857
+Then the monkeys learned that a light
+
+112
+00:03:59,877 --> 00:04:01,505
+came on just before the juice.
+
+113
+00:04:01,795 --> 00:04:03,795
+Now the cells fired at the light,
+
+114
+00:04:03,905 --> 00:04:05,815
+and barely at the juice itself.
+
+115
+00:04:06,175 --> 00:04:08,275
+The burst had moved to the promise.
+
+116
+00:04:09,525 --> 00:04:11,202
+And if the light came on,
+
+117
+00:04:11,222 --> 00:04:12,625
+but no juice followed?
+
+118
+00:04:12,645 --> 00:04:13,993
+The cells went quiet,
+
+119
+00:04:14,013 --> 00:04:15,690
+for a moment, below normal.
+
+120
+00:04:15,710 --> 00:04:17,715
+Dopamine wasn't tracking pleasure.
+
+121
+00:04:17,735 --> 00:04:19,303
+It was tracking surprise.
+
+122
+00:04:19,323 --> 00:04:20,945
+Was that better, or worse,
+
+123
+00:04:20,965 --> 00:04:22,367
+than I expected?
+
+124
+00:04:23,697 --> 00:04:26,967
+Then the psychologist Kent Berridge found the other half.
+
+125
+00:04:27,327 --> 00:04:31,067
+Mice with extra dopamine worked harder to reach something sweet,
+
+126
+00:04:31,237 --> 00:04:32,760
+but they didn't seem to enjoy the
+
+127
+00:04:32,780 --> 00:04:34,457
+taste any more than other mice.
+
+128
+00:04:34,777 --> 00:04:35,837
+More wanting.
+
+129
+00:04:36,017 --> 00:04:37,220
+Not more liking.
+
+130
+00:04:38,460 --> 00:04:42,191
+That's the strange feeling from one in the morning, explained.
+
+131
+00:04:42,211 --> 00:04:44,441
+Your brain can want the next video,
+
+132
+00:04:44,461 --> 00:04:45,941
+without liking this one.
+
+133
+00:04:45,961 --> 00:04:47,817
+The wanting runs on surprises.
+
+134
+00:04:47,837 --> 00:04:50,309
+And a feed is a surprise machine.
+
+135
+00:04:51,409 --> 00:04:54,309
+So, is all this scrolling wrecking our attention?
+
+136
+00:04:54,579 --> 00:04:56,360
+You've probably heard we now lose
+
+137
+00:04:56,380 --> 00:04:58,264
+focus faster than a goldfish.
+
+138
+00:04:59,894 --> 00:05:00,894
+Chapter four.
+
+139
+00:05:00,954 --> 00:05:02,674
+In defence of the goldfish.
+
+140
+00:05:03,364 --> 00:05:05,774
+Humans have an eight-second attention span,
+
+141
+00:05:05,794 --> 00:05:07,234
+shorter than a goldfish.
+
+142
+00:05:07,514 --> 00:05:08,804
+You've heard it everywhere.
+
+143
+00:05:08,884 --> 00:05:10,273
+Neither half is true.
+
+144
+00:05:10,693 --> 00:05:13,083
+The claim went viral in twenty fifteen,
+
+145
+00:05:13,273 --> 00:05:16,373
+attached to a report by Microsoft Canada.
+
+146
+00:05:16,853 --> 00:05:20,123
+But the numbers came from a website called Statistic Brain,
+
+147
+00:05:20,253 --> 00:05:22,733
+and nobody has found a study behind them.
+
+148
+00:05:23,843 --> 00:05:25,563
+The report itself even said:
+
+149
+00:05:25,833 --> 00:05:28,253
+think digital is killing attention spans?
+
+150
+00:05:28,283 --> 00:05:29,173
+Think again.
+
+151
+00:05:30,333 --> 00:05:31,583
+And the goldfish?
+
+152
+00:05:31,733 --> 00:05:34,123
+In experiments at the University of Plymouth,
+
+153
+00:05:34,313 --> 00:05:36,793
+goldfish learned to push a lever for food,
+
+154
+00:05:36,913 --> 00:05:38,322
+and even learned the one hour
+
+155
+00:05:38,342 --> 00:05:39,863
+of the day when it worked.
+
+156
+00:05:40,303 --> 00:05:42,845
+Goldfish can remember things for months.
+
+157
+00:05:44,075 --> 00:05:45,145
+And so can you.
+
+158
+00:05:45,385 --> 00:05:47,195
+People still finish long books,
+
+159
+00:05:47,215 --> 00:05:48,905
+binge whole seasons,
+
+160
+00:05:48,925 --> 00:05:50,525
+and sit through three-hour films.
+
+161
+00:05:50,815 --> 00:05:52,495
+Your attention isn't broken.
+
+162
+00:05:52,765 --> 00:05:54,045
+It's being competed for,
+
+163
+00:05:54,065 --> 00:05:56,083
+by apps that are designed to win.
+
+164
+00:05:57,203 --> 00:05:59,473
+Which is exactly why, this week,
+
+165
+00:05:59,543 --> 00:06:01,606
+regulators decided to step in.
+
+166
+00:06:03,226 --> 00:06:04,196
+Chapter five.
+
+167
+00:06:04,266 --> 00:06:05,589
+Fined for a design.
+
+168
+00:06:06,269 --> 00:06:09,099
+Big fines usually punish lying, cheating,
+
+169
+00:06:09,119 --> 00:06:10,309
+or hiding something.
+
+170
+00:06:10,649 --> 00:06:12,847
+This one is about the shape of an app.
+
+171
+00:06:13,237 --> 00:06:15,857
+Under a law called the Digital Services Act,
+
+172
+00:06:16,027 --> 00:06:18,156
+Europe's biggest platforms must check how
+
+173
+00:06:18,176 --> 00:06:20,027
+their design could harm users,
+
+174
+00:06:20,197 --> 00:06:21,339
+and then fix it.
+
+175
+00:06:22,189 --> 00:06:24,175
+TikTok has about a hundred and
+
+176
+00:06:24,195 --> 00:06:26,669
+eighty-nine million users in the EU.
+
+177
+00:06:27,209 --> 00:06:29,712
+The Commission says fifteen percent of minors on the
+
+178
+00:06:29,732 --> 00:06:32,099
+app spend more than four hours a day there,
+
+179
+00:06:32,319 --> 00:06:34,419
+and that twenty-nine percent of teens,
+
+180
+00:06:34,469 --> 00:06:35,909
+thirteen to seventeen,
+
+181
+00:06:36,049 --> 00:06:38,349
+spend far more time than they intended,
+
+182
+00:06:38,559 --> 00:06:39,923
+often late at night.
+
+183
+00:06:41,233 --> 00:06:42,040
+So, the fine.
+
+184
+00:06:42,060 --> 00:06:44,190
+One point nine one billion euros,
+
+185
+00:06:44,210 --> 00:06:46,285
+the biggest ever under this law.
+
+186
+00:06:46,305 --> 00:06:48,269
+That's more than double all of
+
+187
+00:06:48,289 --> 00:06:50,638
+its earlier fines put together.
+
+188
+00:06:51,848 --> 00:06:54,098
+By the end of May, twenty twenty-seven,
+
+189
+00:06:54,258 --> 00:06:56,348
+TikTok has to present a plan:
+
+190
+00:06:56,638 --> 00:06:58,458
+real screen-time breaks,
+
+191
+00:06:58,518 --> 00:07:00,978
+limits on night-time use for minors,
+
+192
+00:07:01,098 --> 00:07:03,855
+and changes to features like infinite scroll.
+
+193
+00:07:04,955 --> 00:07:07,055
+TikTok strongly disagrees.
+
+194
+00:07:07,275 --> 00:07:09,015
+It says it acted in good faith,
+
+195
+00:07:09,175 --> 00:07:12,565
+and it will challenge the decision in the EU courts.
+
+196
+00:07:12,785 --> 00:07:14,946
+So the final word could take years.
+
+197
+00:07:15,996 --> 00:07:17,397
+But you don't have to wait for
+
+198
+00:07:17,417 --> 00:07:19,259
+a court to put the ending back.
+
+199
+00:07:20,879 --> 00:07:21,859
+Chapter six.
+
+200
+00:07:21,879 --> 00:07:23,285
+Putting the ending back.
+
+201
+00:07:23,965 --> 00:07:26,385
+If the problem is a page with no bottom,
+
+202
+00:07:26,425 --> 00:07:28,355
+the fix is surprisingly simple.
+
+203
+00:07:28,575 --> 00:07:29,647
+Build your own.
+
+204
+00:07:30,047 --> 00:07:31,171
+In twenty eighteen,
+
+205
+00:07:31,191 --> 00:07:34,605
+psychologist Melissa Hunt and her team at the University
+
+206
+00:07:34,625 --> 00:07:38,142
+of Pennsylvania asked a hundred and forty-three students to
+
+207
+00:07:38,162 --> 00:07:40,743
+cap three social apps at ten minutes each.
+
+208
+00:07:40,763 --> 00:07:42,408
+About thirty minutes a day,
+
+209
+00:07:42,428 --> 00:07:43,749
+for three weeks.
+
+210
+00:07:44,949 --> 00:07:47,539
+Compared with students who scrolled as usual,
+
+211
+00:07:47,659 --> 00:07:50,279
+the limited group reported less loneliness,
+
+212
+00:07:50,369 --> 00:07:52,359
+and fewer symptoms of depression.
+
+213
+00:07:52,769 --> 00:07:54,309
+It was one small study,
+
+214
+00:07:54,399 --> 00:07:56,391
+but it points in a clear direction.
+
+215
+00:07:57,501 --> 00:07:59,599
+So bring the stopping cues back.
+
+216
+00:07:59,619 --> 00:08:01,606
+A timer that ends the session.
+
+217
+00:08:01,626 --> 00:08:02,999
+Autoplay switched off.
+
+218
+00:08:03,019 --> 00:08:06,511
+A number you choose before you start, say, five videos.
+
+219
+00:08:06,531 --> 00:08:09,487
+A phone that sleeps outside the bedroom.
+
+220
+00:08:10,847 --> 00:08:13,437
+None of this is about being weak or strong.
+
+221
+00:08:13,697 --> 00:08:15,202
+It just gives your brain back the
+
+222
+00:08:15,222 --> 00:08:16,887
+moment it used to get for free.
+
+223
+00:08:17,037 --> 00:08:18,267
+The last page.
+
+224
+00:08:18,367 --> 00:08:19,617
+The end credits.
+
+225
+00:08:19,877 --> 00:08:20,947
+The little question:
+
+226
+00:08:20,967 --> 00:08:22,121
+do I want more?
+
+227
+00:08:22,971 --> 00:08:24,785
+So, why can't you stop scrolling?
+
+228
+00:08:24,805 --> 00:08:27,693
+Three reasons, stacked on top of each other.
+
+229
+00:08:28,543 --> 00:08:28,810
+One.
+
+230
+00:08:28,830 --> 00:08:30,416
+The page has no bottom,
+
+231
+00:08:30,436 --> 00:08:32,711
+so nothing ever asks you to stop.
+
+232
+00:08:32,731 --> 00:08:32,998
+Two.
+
+233
+00:08:33,018 --> 00:08:34,605
+Every swipe is a maybe,
+
+234
+00:08:34,625 --> 00:08:36,900
+and a maybe is the hardest thing
+
+235
+00:08:36,920 --> 00:08:39,023
+for a brain to walk away from.
+
+236
+00:08:39,043 --> 00:08:39,425
+Three.
+
+237
+00:08:39,445 --> 00:08:41,720
+Dopamine drives wanting, not liking,
+
+238
+00:08:41,740 --> 00:08:43,613
+so you can keep going long
+
+239
+00:08:43,633 --> 00:08:45,531
+after the fun is gone.
+
+240
+00:08:46,831 --> 00:08:48,961
+It isn't a broken attention span,
+
+241
+00:08:49,031 --> 00:08:50,771
+and it isn't a lack of willpower.
+
+242
+00:08:51,181 --> 00:08:52,441
+It's a clever design,
+
+243
+00:08:52,461 --> 00:08:54,291
+meeting a very old brain.
+
+244
+00:08:54,491 --> 00:08:57,163
+And now, you know where the ending is hiding.
+
+245
+00:08:58,373 --> 00:09:00,563
+If this video was worth stopping for,
+
+246
+00:09:00,603 --> 00:09:02,863
+give it a like and subscribe to Whyverse.
+
+247
+00:09:03,183 --> 00:09:04,613
+And for shorter stories,
+
+248
+00:09:04,743 --> 00:09:06,994
+find us on Instagram and TikTok.
+

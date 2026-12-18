@@ -17,7 +17,7 @@
       else { P.shape(ctx, P.rrect(-110, -150, 220, 300, 10), C.tomato2, { lw: 5, shadow: 0.15 }); P.T(ctx, 'THE END', 0, 12, { size: 36, color: C.white }); } });
     P.chip(ctx, 'A CHAPTER CLOSES', 380, 820, t, ev.c1_closed, { size: 32, color: C.white });
     // newspaper: pages turn until the last one
-    const nk = P.pop(t, ev.c1_s1 + 0.5, 0.45); if (nk > 0) P.at(ctx, 960, 540, nk, 0, () => { const n = Math.max(0, Math.min(4, Math.floor((t - ev.c1_news) * 3))); for (let i = 3; i >= n; i--) P.newspaper(ctx, (3 - i) * -8, (3 - i) * 6, 0.85, { rot: (i - 2) * 0.03 }); });
+    const nk = P.pop(t, ev.c1_s1 + 0.5, 0.45); if (nk > 0) P.at(ctx, 960, 540, nk, 0, () => { const n = Math.max(0, Math.min(4, Math.floor((t - ev.c1_news) * 3))); for (let i = 3; i >= Math.min(n, 3); i--) P.newspaper(ctx, (3 - i) * -8, (3 - i) * 6, 0.85, { rot: (i - 2) * 0.03 }); });
     P.chip(ctx, 'RUNS OUT OF PAGES', 960, 820, t, ev.c1_ran, { size: 32, color: C.white });
     // TV: credits roll up
     const tk = P.pop(t, ev.c1_s1 + 0.7, 0.45); P.tv(ctx, 1540, 540, 0.72, t, { k: tk, screen: (c) => { const r = (t - ev.c1_credits) * 60;

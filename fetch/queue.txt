@@ -2484,3 +2484,12 @@ hp_s_alnwick.json https://commons.wikimedia.org/w/api.php?action=query&format=js
 hp_s_glen.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=8&gsrsearch=Glenfinnan+Viaduct+Jacobite&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600
 hp_s_owl.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=8&gsrsearch=Snowy+owl+Bubo+scandiacus&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600
 hp_s_warwick.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=8&gsrsearch=Warwick+Davis&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600
+hp_owl.jpg https://images.unsplash.com/photo-1555677284-6a6f971638e0?ixlib=rb-4.1.0&w=1400&q=82&fm=jpg
+hp_leicsq.jpg https://images.unsplash.com/photo-1794218366040-6620718b965d?ixlib=rb-4.1.0&w=1400&q=82&fm=jpg
+hp_glen.jpg https://images.unsplash.com/photo-1638990049248-b1e28ae8cc0d?ixlib=rb-4.1.0&w=1400&q=82&fm=jpg
+hp_glen2.jpg https://images.unsplash.com/photo-1571936804022-90d128047136?ixlib=rb-4.1.0&w=1400&q=82&fm=jpg
+hp_books.jpg https://images.unsplash.com/photo-1476081718509-d5d0b661a376?ixlib=rb-4.1.0&w=1400&q=82&fm=jpg
+hp_lamp.jpg https://images.unsplash.com/photo-1531079997448-485eb7235a2b?ixlib=rb-4.1.0&w=1400&q=82&fm=jpg
+hp_tree.jpg https://images.unsplash.com/photo-1612979168796-bcae1575b8c5?ixlib=rb-4.1.0&w=1400&q=82&fm=jpg
+hp_hourglass.jpg https://images.unsplash.com/photo-1518281361980-b26bfd556770?ixlib=rb-4.1.0&w=1400&q=82&fm=jpg
+hp_owl2.jpg https://images.unsplash.com/photo-1531275467514-94da595cf8d7?ixlib=rb-4.1.0&w=1400&q=82&fm=jpg

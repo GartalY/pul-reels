@@ -288,6 +288,21 @@
    "generated_at": "~15:03 Baku"
   },
   "voice_slowdown": "ffmpeg atempo=0.92 (raw 22.0 s → ~23.9 s)",
-  "word_timings_note": "taken from the generation's own word alignment (no separate transcription call)"
+  "word_timings_note": "taken from the generation's own word alignment (no separate transcription call)",
+  "status": "scheduled",
+  "build": "Motion Reel 60 fps, 26.6 s, 9x16, CRF 22, 9.5 MB; full-bleed photos, fixed subtitle bar (9 chunks, ≥0.42 s/word), one decoration at a time; 3 critique rounds (reels/2026-12-18_1830/docs/critique.md). SFX non-melodic (thud/impact/tick/whoosh/click), ducked 13 dB under the voice, mix.mjs --sfx-db -9, master -14.2 LUFS / -1.3 dBTP. No music.",
+  "frame0_text": "STANFORD SİYAHISI / 45 ALİM / dünyanın ən çox istinad olunan alimləri arasında — Azərbaycanda",
+  "photos": "Unsplash: Sheng L (Hoover Tower), Y S (Green Library), Akram Huseyn (lab), National Cancer Institute (lab), Lloyd Alozie (Flame Towers); Wikimedia Commons: Nobel Foundation PD (Landau 1962), «Харьковский рабочий» 1934 PD (Landau + Niels Bohr), Buyerlerdeqalardim CC BY-SA 3.0 (Xəzər Universiteti), Aykhan Zayedzadeh CC BY-SA 4.0 (BDU ×2). 10 different photos, none reused. agency_photos: none. Landau 1938 NKVD photo rejected.",
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-18_1830_stanford_45_alim.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-18_1830_stanford_45_alim_thumb_yt.jpg",
+  "metricool": {
+   "instagram": 474339150,
+   "tiktok": 474339165,
+   "youtube": 474339191
+  },
+  "tiktok_swap": false,
+  "caption_first_line": "Stanford siyahısı: dünyanın ən çox istinad olunan alimləri arasında 45 nəfər Azərbaycanda çalışır",
+  "first_comment": "Siyahıda tanıdığın, dərsini aldığın alim var? Adını yaz 👇",
+  "send_line": "📩 Alim olmaq istəyən dostuna göndər"
  }
 }

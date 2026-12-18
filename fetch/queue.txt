@@ -2475,3 +2475,4 @@ s1218_nobel2.json https://commons.wikimedia.org/w/api.php?action=query&format=js
 1218s_khazar025.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/X%C9%99z%C9%99r_Universiteti025.jpg/1920px-X%C9%99z%C9%99r_Universiteti025.jpg
 1218s_khazar047.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/X%C9%99z%C9%99r_Universiteti047.jpg/1920px-X%C9%99z%C9%99r_Universiteti047.jpg
 1218s_khazar038.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/X%C9%99z%C9%99r_Universiteti038_BS.jpg/1920px-X%C9%99z%C9%99r_Universiteti038_BS.jpg
+1218s_landau_bohr.png https://upload.wikimedia.org/wikipedia/commons/3/3f/Fotografia-karkov-worker-landau-bohr-ronsenfeld-bronstein.png

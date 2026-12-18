@@ -9,7 +9,7 @@
  "planned_note": "Planned in the 2026-12-17 09:10 run. Fri 18 Dec. 13:00 static facts[0] = '1 əsrdə 4 əlifba' (Arabic → Latin 1920s → Cyrillic 1939–40 → Latin again, law 25 Dec 1991; twist: Azerbaijan recognised Latin in 1923, Türkiye switched in 1928). 18:30 animated backup facts[1] = Azersky: Azerbaijan bought the Airbus SPOT-7 satellite already in orbit (handed over 2 Dec 2014; built in France, launched from India 30 Jun 2014, ~695 km, 1.5 m). Categories: Dil/Tarix vs Kosmos/Texnologiya. Quotas this week (Mon 14–Sun 20): space 0 → Azersky would be the 1st; sports 0. Rejected today: Rustam Ibragimbekov/«White Sun of the Desert» (2013 opposition candidacy → AZ POLITICS RULE risk), Zemfira Meftahatdinova first Olympic gold 2000 (skeet = shotgun → TikTok weapons ban), Namig Abdullayev 'first gold' (FALSE — Meftahatdinova's skeet gold 21 Sep came 9 days earlier), manat/Kalina (used as 20 Nov backup), Yanar Bulaq (too thin to verify).",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend (or fact if facts[1] is used)"
+  "18:30": "trend (Stanford Top 2% — 45 alim) — or fact if facts[1] is used"
  },
  "pending_schedule": [],
  "facts": [
@@ -184,5 +184,70 @@
   "audio": "reelgen.quiet_music seed 81826 (crc32 of out path); ebur128 integrated -30.0 LUFS, peak -14.9 dBFS",
   "photos": "8 frames, all full-bleed or blur-fill: Ağamalıoğlu (Molla Nəsrəddin 1929, hook + whole page with 1920s Latin caption), Qızıl qələm 1924 Arabic page, Yeni türk əlifbası 1922 chart (new Commons find), Turkological Congress 1926, Dan ulduzu Latin page, Cyrillic typographic card ƏLİFBA/ӘЛИФБА 1939–1991 (no clean Cyrillic-era AZ print found; WWII leaflet on Commons rejected = Nazi propaganda), Baku Latin street signpost (Zulfugar Karimov / Unsplash).",
   "notes": "2 renders: non-breaking spaces in '4 əlifba' / '5 il' after the first sheet split '4 | əlifba'. Beat 1939 worded 'kiril əlifbasına keçid qərarı verildi' (decree 1939, effective 1940 — context check). Caption updated the same way + full photo credits. Hook on frame 0, CTA last on screen, AZ letters OK, no voice."
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Elm / Təhsil — Stanford–Elsevier 'Top 2%' siyahısında Azərbaycan (45 alim, 2020-də 5)",
+  "picked_at": "09:15–10:20 Baku 18 Dec (1st trend check)",
+  "rule_note": "Fri 18 Dec. No big fresh AZ story with a fun/fact angle in the last 24–48 h: AZ feeds are dominated by foreign-policy/economy items (UN GA resolution on missing persons = conflict-adjacent → skip; White House '$20 bn deals' list = follow-up of the 12–14 Dec Miami story already used; 11-month trade stats = dry). Freshest positive AZ story with a number and a broad audience: trend.az 18 Dec analysis of the 2026 Stanford/Elsevier 'World's Top 2% Scientists' list — 45 researchers at Azerbaijani institutions (rank 81 of 169 countries), 16 in the world top 100 000, Khazar Univ. 15, BSU 7. Growth angle 5 (2020) → 45 (2026) from topscinet (single-year list). Biggest WORLD story today = 'Dunesday' (Avengers: Doomsday + Dune: Part Three open 18 Dec) but AZ ANGLE searches found no AZ person/place → kept as runner-up for 15:23 (SUNDAY DECISIONS 1: world news only with AZ inside). Not football → no TikTok swap. Quotas (Mon 14–Sun 20): sports 0, space 0 (Azersky backup unused).",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch/WebFetch 18 Dec 09:12–10:15: apa.az Xəbər lenti (18 Dec 08:37 back to 17 Dec 18:48), trend.az 'Latest' (17 Dec 00:47 → 18 Dec 06:10), 'Azerbaijan news December 17 2026', 'Azərbaycan xəbərlər 18 dekabr 2026', newscura world timeline 17 Dec (TikTok €1.9 bn EU fine, Samsung $96 bn Texas, EU–India deal, coral bleaching), Premyer Liqa 17 Dec (Sabah–Sumqayıt, Qarabağ–Kəpəz — routine league games), 'Azerbaijani athlete wins gold December 2026' (nothing fresh). AZ ANGLE INSIDE WORLD STORIES: '\"Avengers: Doomsday\" Azərbaycan OR azərbaycanlı OR Bakı' (only Turkish cinema listings), '\"Dune: Part Three\" azərbaycanlı OR Azerbaijani OR Bakı' (only CinemaPlus listing; filmed Budapest + Liwa/Abu Dhabi per Wikipedia), '\"Avengers\" \"Azerbaijani\" artist OR VFX OR actor Doomsday' (nothing). oxu.az/report.az front pages not reachable from here (fetch permission timeout). Skipped: Neftçala shooting, Ağstafa school fire (tragedy), Iran/Ukraine war items, Epstein bill, crypto item (TikTok ban list).",
+  "subject": "Stanford University (team of John P. A. Ioannidis) + Elsevier 'World's Top 2% Scientists' 2026 edition (released 7 Oct 2026, citation data to end-2025; single-year list): 249 310 listed authors, 169 countries (topcitedscientists.com). Azerbaijan: 45 listed researchers, rank 81 of 169; 16 of them in the world top 100 000; 20 institutions; Khazar University 15, Baku State University 7, UNEC 3, Institute of Physics (Ministry of Science and Education) 3; others ADA, ASOIU, AzTU, Azerbaijan Medical Univ., Lənkəran State Univ., Baku Engineering Univ. (trend.az 4259214, 18 Dec; topcitedscientists.com). Fields: physics & astronomy 21 of 45 (~47 %), strategic/enabling tech 7, maths & statistics 4, clinical medicine 3, chemistry 3 (trend.az). Growth (single-year list, topscinet.com): 2020 5 → 2021 8 → 2022 14 → 2023 13 → 2024 18 → 2025 41 → 2026 45. Neighbours 2026 (topcitedscientists): Georgia 21, Kazakhstan 73, Türkiye 1 776. Ranking = citations, h-index, co-authorship, author position (composite c-score) — trend.az notes it is not the only measure of quality. Twist: Lev Landau (born Baku 22 Jan 1908) entered Baku State University in 1922 at 14 (studied in two faculties), Nobel Prize in Physics 1962 (Wikipedia 'Lev Landau'; nobelprize.org biography).",
+  "context_check": "(1) Count is by AFFILIATION: several top names are foreign researchers working at AZ universities (e.g. M. T. Kartal — UNEC, V. K. Oikonomou — Khazar, E. E. Elsayed — AUAC per topscinet) → NEVER say '45 azərbaycanlı alim'; say 'Azərbaycan universitet və institutlarında çalışan 45 alim'. (2) It is the SINGLE-YEAR list (citations in 2025), not career-long (career-long AZ = 21) → say 'bir illik siyahı' if needed, no 'ən yaxşı alimlər' — say 'ən çox istinad olunan'. (3) List itself came out 7 Oct; today's news is the AZ breakdown (trend.az 18 Dec) → don't call the list 'bu gün açıqlandı'; say 'yeni hesablama' / '2026 siyahısı'. (4) 5 → 45: both single-year numbers from topscinet; topscinet = 3rd-party aggregator of the Elsevier data → keep 'təxminən 9 dəfə' only with '2020-ci il siyahısında 5'. (5) No names of living private researchers on screen except as institution counts; no photos of the scientists (no licence). (6) Landau: died 1968 — public figure, PD/CC portraits exist (Wikimedia) — check licence before use; Nobel 1962 for condensed matter / liquid helium theory. (7) No praise words of our own ('möhtəşəm uğur') — numbers only.",
+  "hook_options": [
+   "6 İLDƏ 5-DƏN 45-Ə: DÜNYANIN ƏN ÇOX İSTİNAD OLUNAN ALİMLƏRİ ARASINDA AZƏRBAYCAN",
+   "45 ALİM, 169 ÖLKƏ: AZƏRBAYCAN 'TOP 2%' SİYAHISINDA 81-Cİ",
+   "250 MİN ALİMLİK SİYAHIDA 45 AZƏRBAYCAN ÜNVANI",
+   "16 ALİM DÜNYANIN İLK 100 MİNİNDƏ: STANFORD SİYAHISI",
+   "XƏZƏR UNİVERSİTETİ 15, BDU 7: DÜNYANIN TOP 2% ALİMLƏRİ"
+  ],
+  "reel_hook": "6 İLDƏ 5-DƏN 45-Ə: DÜNYANIN ƏN ÇOX İSTİNAD OLUNAN ALİMLƏRİ ARASINDA AZƏRBAYCAN",
+  "hook_pick_reason": "Growth number (5 → 45) is the most surprising figure and animates perfectly as a counter; 'Stanford' is the big name; the Landau/BDU twist gives the send moment. Big NAME (Stanford) on frame 0 per ALWAYS NAME IT.",
+  "reel_beats": [
+   "Stanford Universiteti və Elsevier hər il dünyanın ən çox istinad olunan alimlərinin siyahısını hazırlayır: 2026-cı il siyahısında 169 ölkədən təxminən 250 min alim var.",
+   "Azərbaycan universitet və institutlarında çalışan 45 alim bu siyahıdadır — 2020-ci il siyahısında cəmi 5 nəfər idi.",
+   "Onlardan 16-sı dünyanın ilk 100 mininə daxildir. Ən çox — 15 alim Xəzər Universitetindən, 7-si Bakı Dövlət Universitetindəndir.",
+   "Sahələr üzrə birinci yer fizika və astronomiyadır: 45 alimdən 21-i."
+  ],
+  "twist": "Fizikanın Bakıda köhnə kökü var: Lev Landau 1922-ci ildə, 14 yaşında Bakı Dövlət Universitetinə daxil olmuşdu — 40 il sonra, 1962-ci ildə fizika üzrə Nobel mükafatı aldı.",
+  "payoff": "Azərbaycan siyahıda 169 ölkə arasında 81-cidir — 6 ildə alimlərin sayı təxminən 9 dəfə artıb.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Altı ildə beşdən qırx beşə. Stanford Universitetinin dünyanın ən çox istinad olunan alimləri siyahısında Azərbaycanda çalışan qırx beş alim var. Altı il əvvəl cəmi beş idi. On altısı dünyanın ilk yüz minindədir, ən çoxu Xəzər Universitetindən. Ən güclü sahə fizikadır. Lev Landau da on dörd yaşında Bakı Universitetində oxuyub. Bəyən və izlə!",
+  "send_line": "📩 Alim dostuna göndər",
+  "caption": "Stanford siyahısı: Azərbaycanda çalışan 45 alim dünyanın ən çox istinad olunan alimləri arasında (2020-də 5 idi)\n\nStanford Universiteti və Elsevier-in 2026-cı il 'Top 2%' siyahısında 169 ölkədən təxminən 250 min alim var. Azərbaycan universitet və institutlarında çalışan 45 alim bu siyahıdadır — ölkə 81-ci yerdədir. 16 alim dünyanın ilk 100 mininə daxildir; ən çox alim Xəzər Universitetindən (15) və Bakı Dövlət Universitetindən (7). Sahələr arasında fizika və astronomiya öndədir (21 alim). Maraqlıdır ki, Lev Landau 1922-ci ildə, 14 yaşında BDU-ya daxil olmuşdu və 1962-ci ildə fizika üzrə Nobel mükafatı aldı.\n\n📩 Alim dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Trend, topcitedscientists.com, topscinet.com\nSəs: elevenlabs.io\n\n#alimlər #Stanford #XəzərUniversiteti #elm #bilirdinizmi",
+  "first_comment": "Sənin universitetin bu siyahıda var? 👇",
+  "youtube_title": "Stanford siyahısında 45 alim: 6 ildə 5-dən 45-ə #Azərbaycan #elm",
+  "visual_ideas": [
+   "Frame 0: big counter '5 → 45' rolling up over a full-bleed photo of a Baku university building (BDU main building or Khazar University, Wikimedia), label 'STANFORD · TOP 2%'.",
+   "Bar race beat (DATA look): 2020 5 · 2021 8 · 2022 14 · 2023 13 · 2024 18 · 2025 41 · 2026 45 — bars grow one per ~0.4 s, a running counter top-right.",
+   "World-map card: 169 countries dots, one pin lights on Azerbaijan with '81-ci'; '≈250 000 alim' counter.",
+   "Ladder: '16 alim — dünyanın ilk 100 mini' — a crowd of 100 000 tiny dots, 16 highlighted gold.",
+   "Institutions as stacked blocks: Xəzər 15, BDU 7, UNEC 3, Fizika İnstitutu 3 (logos NOT needed — names only).",
+   "Fields pie: fizika/astronomiya 21 of 45 (47 %) fills in; an atom icon spins.",
+   "Twist: Landau photo (Wikimedia, check licence) + '1922 · 14 yaş · BDU' stamp → '1962 · NOBEL' medal flip.",
+   "Payoff/loop: back to counter '45' → CTA end card. SFX: soft ticks, pops, whoosh; no music (Arif voice)."
+  ],
+  "runner_ups": [
+   "'Dunesday' — Avengers: Doomsday + Dune: Part Three both open 18 Dec (CinemaPlus Baku lists Dune; boxofficepro/comicbookmovie: possibly the biggest box-office weekend ever, Doomsday forecast $875 M+ global). NO AZ angle found at 09:10 → 15:23: re-run the AZ ANGLE searches (cast/crew/VFX/voice dub, Baku premiere, AZ box office); only swap if an AZ person/place is inside the story.",
+   "White House fact sheet (trend.az 17 Dec 11:45): details of '$20 bn in US commercial deals with Azerbaijan' — follow-up to the 12–15 Dec Miami stories (SOCAR–bp, IonQ, Comstock); neutral economy; use only if a new concrete item appears (no conflict/TRIPP politics).",
+   "Global Tech Weekend 2027 season to launch in Baku 2–4 Apr 2027 (trend.az 17 Dec 16:12) — small; tech/event fallback."
+  ],
+  "sources": [
+   "https://az.trend.az/azerbaijan/society/4259214.html",
+   "https://topcitedscientists.com/countries/",
+   "https://topscinet.com/countries/azerbaijan/",
+   "https://en.wikipedia.org/wiki/Lev_Landau",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Landau_Lev/",
+   "https://nobelprize.org/prizes/physics/1962/landau/biographical"
+  ],
+  "photos": [],
+  "photo_note": "15:23 task: find full-bleed photos (Wikimedia): BDU main building, Khazar University campus (Neftchilar ave.), Lev Landau portrait (check licence — prefer PD/CC), Baku skyline; generic science (Unsplash lab/atom) between. No photos of the listed living researchers.",
+  "for_1523": "Re-check (a) any fresher AZ story since 09:10 (sport results tonight, Premyer Liqa, culture), (b) Dunesday AZ angle, (c) Landau verified 09:10: born Baku 22 Jan 1908 (nobelprize.org), entered Baku University 1922 'about fourteen', maths-physics dept + chemistry, left 1924 for Leningrad (MacTutor St Andrews) — say 'təxminən 14 yaşında' or '14 yaşında'. Keep '45 alim çalışan', never '45 azərbaycanlı'. Sports quota this week 0, space 0."
  }
 }

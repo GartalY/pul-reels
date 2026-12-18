@@ -2426,3 +2426,14 @@ search_1219_kel2.json https://commons.wikimedia.org/w/api.php?action=query&forma
 search_1219_kel3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=kalaghayi+scarf
 search_1219_bat1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Batabat
 search_1219_bat2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Batabat+lake+Nakhchivan
+search_1219_kel4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=K%C9%99la%C4%9Fay%C4%B1
+search_1219_kel5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Azerbaijani+silk+scarf
+search_1219_kel6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Basqal
+1219_1_kel_stamps1.jpg https://upload.wikimedia.org/wikipedia/commons/a/a2/Kelaghayi_stamps_%281%29.jpg
+1219_1_kel_stamps7.jpg https://upload.wikimedia.org/wikipedia/commons/4/42/Kelaghayi_stamps_%287%29.jpg
+1219_1_kel_stamps8.jpg https://upload.wikimedia.org/wikipedia/commons/5/5a/Kelaghayi_stamps_%288%29.jpg
+1219_2_batabat_nax.jpg https://upload.wikimedia.org/wikipedia/commons/5/58/Batabat_g%C3%B6l%C3%BC_Nax%C3%A7%C4%B1van.jpg
+1219_2_batabat_2024.jpg https://upload.wikimedia.org/wikipedia/commons/4/48/Batabat_g%C3%B6l%C3%BC%2C_2024-c%C3%BC_il.jpg
+1219_2_batabat_urmen.jpg https://upload.wikimedia.org/wikipedia/commons/4/49/Batabat_g%C3%B6l%C3%BC.JPG
+1219_2_batabat_2018.jpg https://upload.wikimedia.org/wikipedia/commons/7/7c/Batabat_g%C3%B6l%C3%BC_2018-ci_ilin_iyununda.jpg
+1219_2_batabat_araz3.jpg https://upload.wikimedia.org/wikipedia/commons/8/87/Batabat_g%C3%B6l%C3%BC_3.jpg

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -43,7 +43,7 @@
    "payoff": "Gəlin xına gecəsində qırmızı kəlağayı örtürdü — yəni bir baxışdan hamı nə baş verdiyini bilirdi.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Kəlağayısı olan birinə göndər",
-   "caption": "Kəlağayı: qırmızı toya, qara yasa — Şəki və Basqalın ipək yaylığı UNESCO siyahısında (2014)\n\nKəlağayı əsasən Şəkidə və İsmayıllının Basqal qəsəbəsində hazırlanır. Ustalar ipək parçanı toxuyur, qaynadıb qurudur, sonra zəfəran, sumaq, soğan qabığı kimi təbii boyalarla rəngləyir. Naxışları qoz və armud ağacından düzəldilən taxta qəliblərlə vururlar. Rəngin də mənası var: toyda qırmızı, adi günlərdə ağ, mavi və ya qəhvəyi, yasda qara kəlağayı örtülür. 2014-cü ilin noyabrında kəlağayı sənəti UNESCO-nun qeyri-maddi mədəni irs siyahısına daxil edilib.\n\n📩 Kəlağayısı olan birinə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto: Urmen19 (CC BY-SA 4.0) / Wikimedia Commons\n\n#kəlağayı #Şəki #Basqal #UNESCO #bilirdinizmi",
+   "caption": "Kəlağayı: qırmızı toya, qara yasa — Şəki və Basqalın ipək yaylığı UNESCO siyahısında (2014)\n\nKəlağayı əsasən Şəkidə və İsmayıllının Basqal qəsəbəsində hazırlanır. Ustalar ipək parçanı toxuyur, qaynadıb qurudur, sonra zəfəran, sumaq, soğan qabığı kimi təbii boyalarla rəngləyir. Naxışları qoz və armud ağacından düzəldilən taxta qəliblərlə vururlar. Rəngin də mənası var: toyda qırmızı, adi günlərdə ağ, mavi və ya qəhvəyi, yasda qara kəlağayı örtülür. 2014-cü ilin noyabrında kəlağayı sənəti UNESCO-nun qeyri-maddi mədəni irs siyahısına daxil edilib.\n\n📩 Kəlağayısı olan birinə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto (Wikimedia Commons): Urmen19, Rəcəb Yaxşı, Interfase, Asif Masimov (CC BY-SA 4.0); Moses (CC0)\n\n#kəlağayı #Şəki #Basqal #UNESCO #bilirdinizmi",
    "first_comment": "Sizin evdə hansı rəng kəlağayı var? 👇",
    "youtube_title": "Kəlağayı: qırmızı toya, qara yasa — UNESCO irsi #Şəki #Basqal",
    "photo": {
@@ -182,5 +182,32 @@
     "https://eternalarrival.com/lake-batabat-nakhchivan/"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Kəlağayı (static, music, IG REEL)": 474787573
+ },
+ "tiktok": {
+  "13:00 Kəlağayı": 474787647
+ },
+ "youtube": {
+  "13:00 Kəlağayı": 474787611
+ },
+ "media": {
+  "13:00 Kəlağayı": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-19_1300_kelagayi_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-19_1300_kelagayi_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 58449,
+ "scheduled_check": "18 Dec 20:51: getScheduledPosts 19 Dec was empty, JSON had no IDs, pending_schedule empty in 16–19 Dec JSONs. IG, YT (custom thumb accepted) and TikTok (with tiktokData.title) all OK first try.",
+ "build_1300": {
+  "spec": "out/2026-12-19/1_reel_spec.json",
+  "prep": "out/2026-12-19/prep_photos.py",
+  "duration_s": 30.7,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 58449 (crc32 of out path); ebur128 integrated -30.1 LUFS, peak -14.9 dBFS",
+  "photos": "8 full-bleed frames, all Wikimedia Commons: silk scarf rack (hook, Urmen19), Basqal village (Asif Masimov), museum silk cloths (Interfase), dyed scarves on table (Moses CC0, cropped below the flags), wooden stamp in hand + stamp shelf (Rəcəb Yaxşı), white/red/gold scarves (Moses CC0), red patterned kəlağayı (Urmen19).",
+  "notes": "Hook shortened to 'QIRMIZI TOYA, QARA YASA: KƏLAĞAYININ RƏNG DİLİ' (3 lines on frame 0; UNESCO 2014 is a beat + caption). Payoff kept to the sourced fact (red kəlağayı at the henna night), no inference line. Caption credits widened to every photo author. AZ letters OK, CTA last on screen, no voice."
+ }
 }

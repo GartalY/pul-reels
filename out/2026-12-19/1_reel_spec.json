@@ -1,0 +1,26 @@
+{
+ "hook": "QIRMIZI TOYA, QARA YASA: KƏLAĞAYININ RƏNG DİLİ",
+ "beats": [
+  "Kəlağayı ipək baş örtüyüdür. Əsasən Şəkidə və İsmayıllının Basqal qəsəbəsində hazırlanır.",
+  "Əvvəlcə ipək saplardan kvadrat parça toxunur, qaynadılır və qurudulur.",
+  "Sonra parça təbii boyalarla rənglənir: zəfəran, sumaq, soğan qabığı.",
+  "Naxışları qoz və armud ağacından düzəldilən taxta qəliblərlə vururlar.",
+  "2014-cü ildə kəlağayı sənəti UNESCO-nun qeyri-maddi mədəni irs siyahısına daxil edildi.",
+  "Rəngin də mənası var: toyda qırmızı, adi günlərdə ağ, mavi və ya qəhvəyi, yasda qara kəlağayı örtülür.",
+  "Gəlin isə xına gecəsində qırmızı kəlağayı örtürdü."
+ ],
+ "pills": ["ŞƏKİ · BASQAL", "1: TOXUNUR", "2: BOYANIR", "3: NAXIŞ VURULUR", "UNESCO · 2014", "RƏNGİN DİLİ", "XINA GECƏSİ"],
+ "photo_beats": {
+  "0": "out/2026-12-19/p1_basqal.jpg",
+  "1": "out/2026-12-19/p2_silk.jpg",
+  "2": "out/2026-12-19/p3_dyes.jpg",
+  "3": "out/2026-12-19/p4_stamp.jpg",
+  "4": "out/2026-12-19/p5_stamps.jpg",
+  "5": "out/2026-12-19/p6_colours.jpg",
+  "6": "out/2026-12-19/p7_red.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

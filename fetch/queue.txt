@@ -2529,3 +2529,5 @@ s1219b_samadoglu.json https://commons.wikimedia.org/w/api.php?action=query&forma
 s1219c_glory.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=%C5%9E%C3%B6hr%C9%99t%20ordeni
 s1219c_glory2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Order%20of%20Glory%20Azerbaijan%20medal
 s1219c_rovshan2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Rovshan%20poet
+1219_6_baku_oldtown_silva.jpg https://images.unsplash.com/photo-1708621123772-54f613504e1d?ixlib=rb-4.1.0&w=1600&q=85&fm=jpg
+1219_6_projector_tietze.jpg https://images.unsplash.com/photo-1786656796563-3596833c635e?ixlib=rb-4.1.0&w=1600&q=85&fm=jpg

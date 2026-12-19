@@ -1,6 +1,6 @@
 # Ep16 — Why Can't You Stop Scrolling? — NOTES
 
-status: DONE — scheduled Sat 19 Dec 2026 19:00 London / 23:00 Baku on YouTube; cut Short YouTube/Instagram/TikTok Sun 20 Dec 23:00 London /
+status: DONE — PUBLISHED Sat 19 Dec 2026 19:00 London / 23:00 Baku (https://www.youtube.com/watch?v=AvyKlIPXgk0; thumbnail + .srt sent to Gartal 19:15 London); cut Short YouTube/Instagram/TikTok Sun 20 Dec 23:00 London /
 Mon 21 Dec 03:00 Baku — Metricool YT long 475184719; Short YT 475185045 (with thumb_yt) / IG 475185073 / TT 475185178 (see ../../posts.json, PUBLISH.md)
 
 - **Timing:** the run started Fri 18 Dec 20:23 London (Sat 19 Dec 00:23 Baku; VM clock checked against the pypi.org HTTP Date header = 20:24 GMT).

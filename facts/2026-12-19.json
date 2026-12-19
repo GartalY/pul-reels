@@ -284,5 +284,31 @@
   ],
   "photo_note": "Only 1 free photo of him on Commons (+ its crop). 15:23 task: add AZƏRTAC/azernews event photos under the agency rule (credit, ≤ 3 s, log agency_photos), plus place/book shots.",
   "for_1523": "Re-check freshness: if a bigger AZ story broke after 10:00 (sports result, AZ first/record, AZ person in a world story), swap. Else build this. Check the poetry-evening venue (azertag video page) before saying where it was — currently NOT stated, so don't name a venue."
+ },
+ "reel_1830": {
+  "topic": "Xalq şairi Ramiz Rövşən 80 yaşında (born 15 Dec 1946, Baku): 'Şöhrət' order by decree of 14 Dec 2026, 80th-jubilee poetry evening 18 Dec, AZƏRTAC interview 18 Dec ('80 yaşa çatmağı arzulamışdım və həmin arzuma çatdım'; children's poems began after his grandchildren were born); twist: he wrote the screenplay of the 1981 film «Babamızın babasının babası».",
+  "format": "trend",
+  "picked_by": "09:10 trend pick kept after the 2nd trend check ~14:55–15:10 Baku (WebSearch AZ/EN 'news 19 Dec': nothing fresher/bigger with an AZ angle surfaced; azertag section pages and redaktor.az not fetchable from here). Not football → no TikTok swap. Quotas this week: sports 0, space 0.",
+  "sources": [
+   "https://azertag.az/xeber/ramiz_rovsen_80_yasa_chatmagi_arzulamisdim_ve_hemin_arzuma_chatdim-4559847 (18 Dec interview: quote + children's poems)",
+   "https://redaktor.az/news/culture/354404-ramiz-rovsenden-80-yasinda-semimi-etiraf (19 Dec, repeats the AZƏRTAC interview)",
+   "https://www.azernews.az/culture/269331.html (16 Dec: 'Şöhrət' order by decree of 14 Dec; minister's visit for his 80th)",
+   "https://lent.az/xeber/medeniyyet/80-yasa-gelmek-haqqinda-fikirlesmirdim-ramiz-rovsen-40700605 (15 Dec: order, 80th)",
+   "https://audiovisual.az/en/screenwriters/ramiz-rovshan-eng/ (born 15 Dec 1946 Baku; screenwriter of «Babamızın babasının babası» 1981 — re-checked 19 Dec)",
+   "https://kulis.az/xeber/media/hekime-gedende-de-soze-onun-misrasi-ile-baslayiram-ramiz-rovsen-80-yasinda-71378 (same film list)"
+  ],
+  "context_check": "Living person: positive/neutral facts only, no health details, no poem lines quoted (titles only); his own interview words are a short attributed news quote. Birthday was 15 Dec → 'bu həftə səksən yaşı tamam oldu', not 'bu gün'. Order: neutral 'verildi', no praise words (AZ POLITICS RULE). Film: 'ssenarisini də o yazıb' (2 sources list him as screenwriter), no plot claims. No venue named for the evening.",
+  "hooks": [
+   "Səksən yaşında Ramiz Rövşən: «Səksən yaşa çatmağı arzulamışdım»",
+   "Səksən yaş, bir şair, bir kino sirri: Ramiz Rövşən",
+   "Xalq şairi Ramiz Rövşən səksən yaşında — bu filmi də o yazıb",
+   "Səksən yaşlı şairin üç sirri: Ramiz Rövşən",
+   "1946-dan 2026-ya: Ramiz Rövşənin səksən ili"
+  ],
+  "hook_pick": "#1 — number (80) + NAME + his own fresh emotional words in sentence 1; the film twist is saved for the end as the payoff.",
+  "voice_text": "Səksən yaşında Ramiz Rövşən: «Səksən yaşa çatmağı arzulamışdım». Xalq şairinin bu həftə səksən yaşı tamam oldu. On dörd dekabrda ona «Şöhrət» ordeni verildi. Uşaq şeirlərini nəvələri doğulandan sonra yazmağa başlayıb. Çoxu bilmir: «Babamızın babasının babası» filminin ssenarisini də o yazıb. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 48,
+  "language_check": "Section L: 6 short sentences (≤ 10 words), numbers written out (səksən, on dörd), 'yaşı tamam oldu', 'ordeni verildi', 'yazmağa başlayıb', 'ssenarisini də o yazıb' — natural Baku spoken style, no Turkish/Russian calques; ə/ı/ö/ü/ş spellings checked. Quote kept as his words (80 → 'səksən yaşa').",
+  "voice": "pending"
  }
 }

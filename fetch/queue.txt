@@ -2518,3 +2518,14 @@ s1219b_babamizin.json https://commons.wikimedia.org/w/api.php?action=query&forma
 s1219b_writers.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Azerbaijan%20Writers%20Union%20building
 s1219b_samadoglu.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Vagif%20Samadoglu
 1219_3_samadoglu_grave.jpg https://upload.wikimedia.org/wikipedia/commons/4/46/On_the_grave_of_Vagif_Samadoglu.jpg
+1219_4_az_17973985016333426414.webp https://www.azernews.az/media/2026/12/16/17973985016333426414_1200x630.webp
+1219_4_az_17973985011931356913.webp https://www.azernews.az/media/2026/12/16/17973985011931356913_1200x630.webp
+1219_4_az_17973985016359250194.webp https://www.azernews.az/media/2026/12/16/17973985016359250194_1200x630.webp
+1219_4_az_17973985013059922993.webp https://www.azernews.az/media/2026/12/16/17973985013059922993_1200x630.webp
+1219_4_az_1797398501532404446.webp https://www.azernews.az/media/2026/12/16/1797398501532404446_1200x630.webp
+1219_4_az_17973985013524356354.webp https://www.azernews.az/media/2026/12/16/17973985013524356354_1200x630.webp
+1219_5_azfilm_building.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Az%C9%99rbaycanfilm_binas%C4%B1.jpg/2400px-Az%C9%99rbaycanfilm_binas%C4%B1.jpg
+1219_5_azfilm_entry.jpg https://upload.wikimedia.org/wikipedia/commons/3/35/Azerbaijanfilm_studio_entry.jpg
+s1219c_glory.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=%C5%9E%C3%B6hr%C9%99t%20ordeni
+s1219c_glory2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Order%20of%20Glory%20Azerbaijan%20medal
+s1219c_rovshan2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Rovshan%20poet

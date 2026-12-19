@@ -1,0 +1,24 @@
+{
+ "hook": "BERLİN DİVARINDA ÇALAN BAKILI: ROSTROPOVİÇ (1989)",
+ "beats": [
+  "Mstislav Rostropoviç 1927-ci il martın 27-də Bakıda doğulub.",
+  "Atası Leopold da violonçelçi idi. 10 yaşında ona violonçel çalmağı o öyrətdi.",
+  "1970-ci ildə yazıçı Soljenitsına sığınacaq verdi. 1974-də SSRİ-dən getdi, 1978-də vətəndaşlıqdan məhrum edildi.",
+  "1989-cu ilin noyabrında Berlin divarı yıxılanda o, divarın yanında Baxın violonçel süitalarını çaldı.",
+  "Cəmi bir il sonra, 1990-da, vətəndaşlığı ona geri qaytarıldı.",
+  "Bakıda doğulduğu ev 2002-ci ildən muzeydir. Bakıda onun adına musiqi festivalı da keçirilir."
+ ],
+ "pills": ["BAKI · 1927", "10 YAŞINDA", "1970 · 1974 · 1978", "BERLİN · 1989", "1990", "BAKI · EV-MUZEY"],
+ "photo_beats": {
+  "0": "out/2026-12-20/p1_plaque.jpg",
+  "1": "out/2026-12-20/p2_young.jpg",
+  "2": "out/2026-12-20/p3_strav.jpg",
+  "3": "out/2026-12-20/p4_cello.jpg",
+  "4": "out/2026-12-20/p5_1997.jpg",
+  "5": "out/2026-12-20/p6_festival.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

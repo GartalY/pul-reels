@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -42,7 +42,7 @@
    "payoff": "Bakıda doğulduğu ev isə 2002-ci ildən muzeydir — Leopold və Mstislav Rostropoviçlərin ev-muzeyi.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Musiqini sevən dostuna göndər",
-   "caption": "Rostropoviç: Berlin divarı yıxılanda divarın yanında violonçel çalan musiqiçi Bakıda doğulub\n\nMstislav Rostropoviç 27 mart 1927-də Bakıda doğulub, violonçeli 10 yaşında atası Leopolddan öyrənib. 1970-ci ildə yazıçı Soljenitsına evində sığınacaq verdi, 1974-də SSRİ-dən getdi və 1978-də vətəndaşlıqdan məhrum edildi. 1977–1994-cü illərdə Vaşinqtonda Milli Simfonik Orkestrə rəhbərlik etdi. 11 noyabr 1989-da, Berlin divarı açılandan iki gün sonra, divarın yanında Baxın violonçel süitalarını çaldı. 1990-da vətəndaşlığı geri qaytarıldı. Bakıda doğulduğu ev 2002-ci ildən muzeydir.\n\n📩 Musiqini sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto (Wikimedia Commons): Oleg Makarov / RIA Novosti, С. А. Хевелев (CC BY-SA 3.0); Babək Akifoğlu, Khalilov (CC BY-SA 4.0)\n\n#Rostropoviç #violonçel #Bakı #musiqi #bilirdinizmi",
+   "caption": "Rostropoviç: Berlin divarı yıxılanda divarın yanında violonçel çalan musiqiçi Bakıda doğulub\n\nMstislav Rostropoviç 27 mart 1927-də Bakıda doğulub, violonçeli 10 yaşında atası Leopolddan öyrənib. 1970-ci ildə yazıçı Soljenitsına evində sığınacaq verdi, 1974-də SSRİ-dən getdi və 1978-də vətəndaşlıqdan məhrum edildi. 1977–1994-cü illərdə Vaşinqtonda Milli Simfonik Orkestrə rəhbərlik etdi. 11 noyabr 1989-da, Berlin divarı açılandan iki gün sonra, divarın yanında Baxın violonçel süitalarını çaldı. 1990-da vətəndaşlığı geri qaytarıldı. Bakıda doğulduğu ev 2002-ci ildən muzeydir, Bakıda onun adına beynəlxalq musiqi festivalı da keçirilir.\n\n📩 Musiqini sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto (Wikimedia Commons): Oleg Makarov, Mikhail Ozerskiy / RIA Novosti, S. A. Khevelev, Lear 21 (CC BY-SA 3.0); Babək Akifoğlu, Khalilov (CC BY-SA 4.0)\n\n#Rostropoviç #violonçel #Bakı #musiqi #bilirdinizmi",
    "first_comment": "Bakıda doğulan başqa hansı dünya şöhrətli musiqiçini tanıyırsınız? 👇",
    "youtube_title": "Berlin divarında violonçel çalan bakılı: Rostropoviç (1989) #Bakı #Rostropoviç",
    "photo": {
@@ -155,5 +155,32 @@
    ],
    "spare_from": "2026-12-18 facts[1] (unused: 18 Dec 18:30 ran the Stanford trend). Facts re-checked against the same sources; unchanged."
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Rostropoviç (static, music, IG REEL)": 476076775
+ },
+ "tiktok": {
+  "13:00 Rostropoviç": 476076994
+ },
+ "youtube": {
+  "13:00 Rostropoviç": 476077018
+ },
+ "media": {
+  "13:00 Rostropoviç": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-20_1300_rostropovich_music.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-20_1300_rostropovich_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 33330,
+ "scheduled_check": "19 Dec 20:57: getScheduledPosts 20 Dec was empty, JSON had no IDs, pending_schedule empty in 10–20 Dec JSONs. IG, TikTok (tiktokData.title) and YT (custom thumb accepted) all OK first try.",
+ "build_1300": {
+  "spec": "out/2026-12-20/1_reel_spec.json",
+  "prep": "out/2026-12-20/prep_photos.py",
+  "duration_s": 28.6,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 33330 (crc32 of out path); ebur128 integrated -30.1 LUFS",
+  "photos": "7 frames, all Wikimedia Commons: hook = Brandenburg Gate Nov 1989 (Lear 21 repro, 661 px → blurred fill, below the hook text), Baku plaque (Babək Akifoğlu), young R. with Richter (RIAN 6623, Ozerskiy, cropped to R.), with Stravinsky (RIAN 597702, Ozerskiy), playing the cello (RIAN 66522, O. Makarov) on the Berlin beat, 1997 colour cropped to R. only (Khevelev), Baku Rostropovich festival hall (Khalilov). Kronberg poster skipped (poster photo rights).",
+  "notes": "Hook shortened to 'BERLİN DİVARINDA ÇALAN BAKILI: ROSTROPOVİÇ (1989)' (3 lines, name on frame 0). 1970/1974/1978 in one beat. Payoff adds the Baku Rostropovich international festival (verified: azertag.az, Wikipedia 'Mstislav Rostropovich Baku International Festival'). Caption credits widened to every photo author. AZ letters OK, CTA last on screen, no voice."
+ }
 }

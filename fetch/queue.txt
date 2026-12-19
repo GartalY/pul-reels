@@ -2568,3 +2568,5 @@ c1220_rostro_cello.json https://commons.wikimedia.org/w/api.php?action=query&for
 1220_1_rostro_richter.jpg https://upload.wikimedia.org/wikipedia/commons/b/b2/RIAN_archive_6623_Svyatoslav_Richter_and_Mstislav_Rostropovich.jpg
 1220_1_berlinwall.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Berlinermauer.jpg?width=2000
 c1220_bw_info.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&titles=File:Berlinermauer.jpg
+1220_1_berlinwall89.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Thefalloftheberlinwall1989.JPG?width=2000
+c1220_bw89_info.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&titles=File:Thefalloftheberlinwall1989.JPG

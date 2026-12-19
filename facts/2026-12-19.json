@@ -209,5 +209,80 @@
   "audio": "reelgen.quiet_music seed 58449 (crc32 of out path); ebur128 integrated -30.1 LUFS, peak -14.9 dBFS",
   "photos": "8 full-bleed frames, all Wikimedia Commons: silk scarf rack (hook, Urmen19), Basqal village (Asif Masimov), museum silk cloths (Interfase), dyed scarves on table (Moses CC0, cropped below the flags), wooden stamp in hand + stamp shelf (Rəcəb Yaxşı), white/red/gold scarves (Moses CC0), red patterned kəlağayı (Urmen19).",
   "notes": "Hook shortened to 'QIRMIZI TOYA, QARA YASA: KƏLAĞAYININ RƏNG DİLİ' (3 lines on frame 0; UNESCO 2014 is a beat + caption). Payoff kept to the sourced fact (red kəlağayı at the henna night), no inference line. Caption credits widened to every photo author. AZ letters OK, CTA last on screen, no voice."
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Ədəbiyyat / Mədəniyyət — Xalq şairi Ramiz Rövşən 80 yaşında",
+  "picked_at": "09:15–10:15 Baku 19 Dec (1st trend check)",
+  "rule_note": "Sat 19 Dec. Slow news day in AZ feeds (azertag SON XƏBƏRLƏR 18 Dec 16:00 → 19 Dec 08:44, apa.az feed 18 Dec 16:48 → 19 Dec 07:07, report.az latest 18 Dec): mostly diplomacy, S&P SOCAR upgrade, court items, Iran/Hormuz, Kuril/Japan M7+ quakes. Freshest positive AZ story with a broad, emotional audience: People's Poet Ramiz Rövşən's 80th-jubilee — poetry evening 18 Dec (azertag video 22:15) + his AZƏRTAC interview 18 Dec 22:54 ('80 yaşa çatmağı arzulamışdım və həmin arzuma çatdım'), picked up by redaktor.az 19 Dec 00:51; birthday 15 Dec, 'Şöhrət' order by decree of 14 Dec. It was a runner-up on 16 Dec; the 18 Dec evening + interview make it fresh again. PISA 2025 '2nd biggest growth' looked fresh on azertag but is from 8 Sep → skipped. Not football → no TikTok swap. Quotas Mon 14–Sun 20: sports 0, space 0 (Azersky backup planned for Sun 20 18:30).",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch/WebFetch 19 Dec 09:12–10:15: azertag.az/bolme/society + SON XƏBƏRLƏR feed (18 Dec 16:19 → 19 Dec 08:44), azertag sports p3 (17 Dec), apa.az main feed (to 19 Dec 07:07), report.az/en/latest-news (18 Dec 15:17–17:23), trend.az search, oxu.az Telegram (stale cache), 'Azərbaycan idmançı qızıl medal 18 dekabr 2026' (nothing fresh), Conference League MD6 17 Dec (no AZ club in the league phase per apa.az MD5 list), PISA 2025 (report.az 8 Sep → old). Ramiz Rövşən: azertag 4559847 + 4559823 (18 Dec), redaktor.az 354404 (19 Dec), lent.az 40700605 (15 Dec), kulis.az 71378/71390, azernews 269331 (16 Dec), azertag 4552803 (library exhibition 15 Dec), audiovisual.az, kinobiz.az, festivaldepoesiademedellin.org. Skipped: Japan/Kuril quakes (tragedy rules, no AZ angle), Iran shooting, Hormuz tanker mines, Cuba/US, Zaluzhny, Bitcoin (TikTok ban list), court/embezzlement items.",
+  "subject": "Ramiz Rövşən (pen name; real name Ramiz Məmmədəli oğlu Əliyev per Medellín festival page — don't use), Xalq şairi (People's Poet; azertag, lent.az, redaktor). Born 15 December 1946 in Baku (audiovisual.az: Əmircan village, Baku; kinobiz.az; festivaldepoesiademedellin.org; azertag library exhibition opened 15 Dec 2026 for his 80th). Awarded the 'Şöhrət' order by presidential decree of 14 Dec 2026 (azernews 269331; lent.az 40700605); Culture Minister Adil Kərimli visited him (azernews). 80th-jubilee poetry evening 18 Dec 2026 (azertag video 4559823 'Çatdıq, uzun ömür bu imiş demək'). AZƏRTAC interview 18 Dec 22:54 (repeated by redaktor.az 19 Dec): he had wished to reach 80 and did; readers changed across generations but still accept him; he started writing children's poems after his grandchildren were born. Books named by kulis.az + Medellín: «Göy üzü daş saxlamaz», «Kəpənək qanadları»; «Nəfəs» (kulis + 1000kitap listing). Screenwriter: «Babamızın babasının babası» (1981), «Süd dişinin ağrısı» (1987), «Özgə vaxt» (1996, with H. Mehdiyev), «Məkanın melodiyası» (2004) (audiovisual.az list; kulis.az Sevinc Elsevər lists the same titles). Studied philology at Azerbaijan State University 1964–69 (audiovisual.az only). First book «Bir yağışlı nəğmə» 1970 (kulis.az only). People's Poet 2019 (audiovisual.az only).",
+  "context_check": "(1) Living person, positive/neutral only; NO health details (he mentioned his walking — leave it out). (2) NEVER quote or recite his poems (copyright, living author) — titles only. His spoken interview line ('80 yaşa çatmağı arzulamışdım…') is a short news quote, attributed to AZƏRTAC — OK. (3) 'Şöhrət' order: neutral fact 'Prezidentin sərəncamı ilə', no praise words of our own (AZ POLITICS RULE). (4) Single-source items NOT on screen: first book 1970, People's Poet year 2019, Əmircan, ADU years, Gubadlı roots. (5) «Babamızın babasının babası»: say 'ssenarisini yazıb' — both sources list him as screenwriter; don't describe the plot or claim he was the only writer. (6) Birthday was 15 Dec — don't say 'bu gün 80 yaşı tamam oldu'; say 'bu həftə 80 yaşı tamam oldu' / '80 illik yubiley gecəsi 18 dekabrda'. (7) Songs: kulis says few were successful → don't claim famous songs.",
+  "hook_options": [
+   "80 YAŞINDA RAMİZ RÖVŞƏN: «80-Ə ÇATMAĞI ARZULAMIŞDIM»",
+   "80 YAŞ, 1 ŞAİR, 1 KİNO SİRRİ: RAMİZ RÖVŞƏN",
+   "XALQ ŞAİRİ RAMİZ RÖVŞƏN 80 YAŞINDA: BU FİLMİ DƏ O YAZIB",
+   "80 YAŞLI ŞAİRİN 3 SİRRİ: RAMİZ RÖVŞƏN",
+   "1946 → 2026: RAMİZ RÖVŞƏN 80 YAŞINDA"
+  ],
+  "reel_hook": "80 YAŞINDA RAMİZ RÖVŞƏN: «80-Ə ÇATMAĞI ARZULAMIŞDIM»",
+  "hook_pick_reason": "Number + NAME + his own fresh words (emotion) on frame 0; the payoff (he also wrote the 1981 film «Babamızın babasının babası») is the send/screenshot moment people stay for. Option 3 kept as the 15:23 alternative if a 'film' tease tests stronger in critique.",
+  "reel_beats": [
+   "Xalq şairi Ramiz Rövşən 1946-cı il dekabrın 15-də Bakıda doğulub. Bu həftə onun 80 yaşı tamam oldu.",
+   "Dekabrın 14-də Prezidentin sərəncamı ilə «Şöhrət» ordeni ilə təltif edildi, 18-də isə onun 80 illik yubileyinə həsr olunmuş poeziya gecəsi keçirildi.",
+   "«Göy üzü daş saxlamaz», «Kəpənək qanadları», «Nəfəs» — onun kitabları nəsildən-nəslə oxunur.",
+   "AZƏRTAC-a dediyinə görə, uşaq şeirlərini nəvələri doğulandan sonra yazmağa başlayıb."
+  ],
+  "twist": "Çoxu bilmir: Ramiz Rövşən həm də kino ssenaristidir. 1981-ci il filmi «Babamızın babasının babası»nın ssenarisini də o yazıb.",
+  "payoff": "80 yaşında isə belə dedi: «80 yaşa çatmağı arzulamışdım və həmin arzuma çatdım».",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Səksən yaşında Ramiz Rövşən. Xalq şairinin bu həftə səksən yaşı tamam oldu. On dörd dekabrda «Şöhrət» ordeni aldı, on səkkizində isə onun yubiley gecəsi keçirildi. Uşaq şeirlərini nəvələri doğulandan sonra yazmağa başlayıb. Çoxu bilmir: «Babamızın babasının babası» filminin ssenarisini də o yazıb. Özü isə deyir: səksənə çatmağı arzulamışdım, çatdım. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "send_line": "📩 Ramiz Rövşəni sevən birinə göndər",
+  "caption": "Ramiz Rövşən 80 yaşında: «80 yaşa çatmağı arzulamışdım və həmin arzuma çatdım»\n\nXalq şairi Ramiz Rövşən 15 dekabr 1946-da Bakıda doğulub. Dekabrın 14-də «Şöhrət» ordeni ilə təltif edildi, 18 dekabrda isə 80 illik yubileyinə həsr olunmuş poeziya gecəsi keçirildi. «Göy üzü daş saxlamaz», «Kəpənək qanadları», «Nəfəs» onun ən çox oxunan kitablarındandır. AZƏRTAC-a dediyinə görə, uşaq şeirlərini nəvələri doğulandan sonra yazmağa başlayıb. Maraqlıdır ki, 1981-ci il filmi «Babamızın babasının babası»nın ssenarisini də o yazıb.\n\n📩 Ramiz Rövşəni sevən birinə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: AZƏRTAC, Lent.az, Kulis.az, audiovisual.az\nFoto: Sortilegus / Wikimedia Commons (CC BY-SA 4.0)\nSəs: elevenlabs.io\n\n#RamizRövşən #şeir #ədəbiyyat #XalqŞairi #bilirdinizmi",
+  "first_comment": "Ramiz Rövşənin ən sevdiyiniz kitabı hansıdır? 👇",
+  "youtube_title": "Ramiz Rövşən 80 yaşında: bu filmi də o yazıb #RamizRövşən #şeir",
+  "visual_ideas": [
+   "Frame 0: full-bleed photo of Ramiz Rövşən (fetch/img/1219_T_rovshan.jpg, Sortilegus CC BY-SA 4.0, crop to face) with slow Ken-Burns; big '80' counter rolling 1946 → 2026 in the corner; his quote as the hook text.",
+   "Calendar flip beat: '14 DEKABR — «ŞÖHRƏT» ORDENİ' → '15 DEKABR — 80 YAŞ' → '18 DEKABR — POEZİYA GECƏSİ' (progress counter 1/3 → 3/3).",
+   "Book shelf beat: three book spines slide in with the titles «Göy üzü daş saxlamaz», «Kəpənək qanadları», «Nəfəs» (text only, no cover scans); a paper butterfly flutters off «Kəpənək qanadları».",
+   "Grandchildren beat: a notebook page, child's crayon doodles appear as the line about children's poems is spoken (no real children).",
+   "Twist: film-reel/clapperboard whip — '1981 · «BABAMIZIN BABASININ BABASI» · SSENARİ: RAMİZ RÖVŞƏN'; filmstrip rolls across (no film stills unless licensed).",
+   "Payoff: back to his face, quote on screen, the '80' counter locks → CTA end card. Loop: last word '80' flows into frame-0 '80'.",
+   "More photos for 6–10 (PHOTO STORY): azertag 18 Dec event photos (Azər İbrahimov) and azernews 16 Dec slider are news-agency photos → allowed per REAL PHOTOS rule, ≤ 2–3 s, credit 'Foto: AZƏRTAC', log in agency_photos; Baku Writers' Union / National Library exhibition (azertag 4552803). If fewer than 4 usable, fill with places (Baku, library exhibition) — never the same face twice."
+  ],
+  "runner_ups": [
+   "S&P upgrades SOCAR to BB+ (report.az 18 Dec 16:49; azertag 17:12) + capex up to 4.5 bn manat/yr — neutral economy, dry; only if 15:23 finds a sharper number angle.",
+   "Japan M7.2 (18 Dec 18:03) + Kuril/Shikotan M7.0–7.1 quakes, tsunami alert in Sakhalin — tragedy/sober rules; only as a science angle if damage stays minimal; no AZ angle.",
+   "'Dunesday' opening weekend (Avengers: Doomsday + Dune: Part Three, opened 18 Dec) — first box-office figures due Sat/Sun; NO AZ angle found 18 Dec → 15:23: re-run the AZ ANGLE searches before any swap.",
+   "Athletics federation: Azerbaijani athletes won 44 medals in 2026 (azertag 18 Dec 18:29) — small; sports quota free if needed."
+  ],
+  "sources": [
+   "https://azertag.az/xeber/ramiz_rovsen_80_yasa_chatmagi_arzulamisdim_ve_hemin_arzuma_chatdim-4559847",
+   "https://azertag.az/xeber/ramiz_rovsenin_80_illik_yubileyine_hesr_olunmus_poeziya_gecesi___chatdiq_uzun_omur_bu_imis_demek_video-4559823",
+   "https://redaktor.az/news/culture/354404-ramiz-rovsenden-80-yasinda-semimi-etiraf",
+   "https://lent.az/xeber/medeniyyet/80-yasa-gelmek-haqqinda-fikirlesmirdim-ramiz-rovsen-40700605",
+   "https://www.azernews.az/culture/269331.html",
+   "https://azertag.az/xeber/milli_kitabxanada_xalq_sairi_ramiz_rovsen___80_adli_kitab_sergisi_achilib-4552803",
+   "https://kulis.az/xeber/media/hekime-gedende-de-soze-onun-misrasi-ile-baslayiram-ramiz-rovsen-80-yasinda-71378",
+   "https://audiovisual.az/en/screenwriters/ramiz-rovshan-eng/",
+   "https://www.festivaldepoesiademedellin.org/en/Revista/ultimas_ediciones/74_75/rovshan.html"
+  ],
+  "photos": [
+   {
+    "path": "fetch/img/1219_T_rovshan.jpg",
+    "credit": "Ramiz Rövşən — Sortilegus, CC BY-SA 4.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Ramiz_Rovshan.jpg",
+    "note": "4000×3000; cropped version exists (File:Ramiz_Rovshan_(cropped).jpg, 1415×1605)."
+   }
+  ],
+  "photo_note": "Only 1 free photo of him on Commons (+ its crop). 15:23 task: add AZƏRTAC/azernews event photos under the agency rule (credit, ≤ 3 s, log agency_photos), plus place/book shots.",
+  "for_1523": "Re-check freshness: if a bigger AZ story broke after 10:00 (sports result, AZ first/record, AZ person in a world story), swap. Else build this. Check the poetry-evening venue (azertag video page) before saying where it was — currently NOT stated, so don't name a venue."
  }
 }

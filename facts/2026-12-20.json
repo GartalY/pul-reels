@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-20",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-19 09:10 run. Sun 20 Dec. 13:00 static facts[0] = Mstislav Rostropovich — born Baku 27 Mar 1927, cello from father Leopold at 10, sheltered Solzhenitsyn 1970, left USSR 1974, stripped of citizenship 1978, NSO Washington 1977–94, played Bach at the Berlin Wall 11 Nov 1989, citizenship back 1990, Baku house-museum 2002 (music/famous people, new). 18:30 animated backup facts[1] = Azersky (SPOT-7 bought in orbit, 2 Dec 2014) re-used from 2026-12-18 (space/tech; space quota this week 0). Different categories, both AZ-linked (MANDATE DECISION 2026-11-11). Rejected: Tofiq Bəhramov (already used 11 Nov), Göygöl 1139 (used 30 Oct), Naftalan (medical → TikTok risk). Spares still unused: Gəmiqaya (2026-12-17 facts[1]), Batabat (2026-12-19 facts[1]) if the Ramiz Rövşən trend runs today, Bülbül, Baku −28 m.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Musiqi / Məşhur insanlar (Mstislav Rostropoviç, Bakı)",
+   "subject": "Mstislav Rostropovich, cellist and conductor. Born 27 March 1927 in Baku (NPR 2007; New World Encyclopedia; azertag ru 2544839; Wikipedia 'House-Museum…': born in that house). Father Leopold Rostropovich, a cellist, taught him the cello at 10; piano from his mother at 4 (azertag ru). Family lived in the Baku house 1925–1931 (Wikipedia museum page); left for Orenburg in WWII, Moscow 1943 (NWE; azertag). Sheltered the dissident writer Alexander Solzhenitsyn at his home from 1970 for about four years and protested his treatment (NPR; NWE). Left the USSR in 1974 with his wife Galina Vishnevskaya and children (NPR; NWE); stripped of Soviet citizenship in 1978 (NWE; NPR 'while abroad'); citizenship restored in 1990 (NPR: Gorbachev; NWE). Music director of the National Symphony Orchestra, Washington DC, 1977–1994 (NPR; NWE; azertag). On 11 November 1989, two days after the Berlin Wall opened, he played Bach's cello suites at the Wall (Classic FM; NWE 'impromptu performance during the fall of the Berlin Wall, shown worldwide'; The Strad 'Checkpoint Charlie'). Died 27 April 2007 in Moscow, aged 80 (NWE; azertag; NPR). Baku house-museum of Leopold and Mstislav Rostropovich opened 4 March 2002 (NWE; azertag ru), 5 000+ exhibits (Wikipedia only). Baku memorial plaque photographed on Commons; Baku hosts an international music festival named after him (Commons photo 'Mstislav Rostropoviç adına Beynəlxalq musiqi festivalı').",
+   "context_check": "(1) Soviet-era politics abroad: neutral facts only (sheltered Solzhenitsyn, left 1974, citizenship 1978 → 1990); no opinions on the USSR/Russia today. (2) Berlin date: 11 Nov 1989 = Classic FM; NWE + NPR confirm the performance at the Wall without the date → keep '1989-cu ilin noyabrında' on frame 0, '11 noyabr' only in caption. (3) 'Checkpoint Charlie' and the borrowed-chair story are popular but not double-sourced here → leave out. (4) Uzeyir Hajibeyov inviting Leopold to Baku in 1925 = Wikipedia only → leave out (or 'deyilənə görə' in the caption only). (5) Not 'the greatest cellist ever' — no superlatives of our own. (6) Born in Baku ≠ ethnically Azerbaijani → say 'Bakıda doğulub', never 'azərbaycanlı violonçelçi'.",
+   "hook_options": [
+    "1989, BERLİN DİVARI YIXILANDA: BAKIDA DOĞULAN ROSTROPOVİÇ DİVARIN YANINDA ÇALIRDI",
+    "1978-DƏ VƏTƏNDAŞLIQDAN MƏHRUM, 1989-DA BERLİN DİVARINDA: BAKILI ROSTROPOVİÇ",
+    "BAKIDA DOĞULAN VİOLONÇELÇİ: 4 YAŞDA PİANO, 10 YAŞDA VİOLONÇEL — ROSTROPOVİÇ",
+    "1 VİOLONÇEL, 1 DİVAR: ROSTROPOVİÇİN BERLİN KONSERTİ (1989)",
+    "1927, BAKI: DÜNYANI GƏZƏN VİOLONÇELÇİ BU EVDƏ DOĞULUB"
+   ],
+   "reel_hook": "1989, BERLİN DİVARI YIXILANDA: BAKIDA DOĞULAN ROSTROPOVİÇ DİVARIN YANINDA ÇALIRDI",
+   "hook_pick_reason": "A world-famous moment (fall of the Berlin Wall) + a Baku surprise + the NAME on frame 0; most people know the Wall, few know the cellist playing there was born in Baku. The citizenship 1978 → 1990 turn is the twist; the Baku house-museum is the send line.",
+   "reel_beats": [
+    "Mstislav Rostropoviç 1927-ci il martın 27-də Bakıda doğulub.",
+    "Atası Leopold da violonçelçi idi. Oğluna violonçeli 10 yaşında o öyrədib.",
+    "1970-ci ildə yazıçı Soljenitsına evində sığınacaq verdi. 1974-də SSRİ-dən getdi, 1978-də isə vətəndaşlıqdan məhrum edildi.",
+    "1989-cu ilin noyabrında, Berlin divarı yıxılanda, o, divarın yanında Baxın violonçel süitalarını çaldı."
+   ],
+   "twist": "Cəmi bir il sonra, 1990-da onun vətəndaşlığı geri qaytarıldı.",
+   "payoff": "Bakıda doğulduğu ev isə 2002-ci ildən muzeydir — Leopold və Mstislav Rostropoviçlərin ev-muzeyi.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Musiqini sevən dostuna göndər",
+   "caption": "Rostropoviç: Berlin divarı yıxılanda divarın yanında violonçel çalan musiqiçi Bakıda doğulub\n\nMstislav Rostropoviç 27 mart 1927-də Bakıda doğulub, violonçeli 10 yaşında atası Leopolddan öyrənib. 1970-ci ildə yazıçı Soljenitsına evində sığınacaq verdi, 1974-də SSRİ-dən getdi və 1978-də vətəndaşlıqdan məhrum edildi. 1977–1994-cü illərdə Vaşinqtonda Milli Simfonik Orkestrə rəhbərlik etdi. 11 noyabr 1989-da, Berlin divarı açılandan iki gün sonra, divarın yanında Baxın violonçel süitalarını çaldı. 1990-da vətəndaşlığı geri qaytarıldı. Bakıda doğulduğu ev 2002-ci ildən muzeydir.\n\n📩 Musiqini sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nFoto (Wikimedia Commons): Oleg Makarov / RIA Novosti, С. А. Хевелев (CC BY-SA 3.0); Babək Akifoğlu, Khalilov (CC BY-SA 4.0)\n\n#Rostropoviç #violonçel #Bakı #musiqi #bilirdinizmi",
+   "first_comment": "Bakıda doğulan başqa hansı dünya şöhrətli musiqiçini tanıyırsınız? 👇",
+   "youtube_title": "Berlin divarında violonçel çalan bakılı: Rostropoviç (1989) #Bakı #Rostropoviç",
+   "photo": {
+    "path": "fetch/img/1220_1_rostro_rian66522.jpg",
+    "credit": "Mstislav Rostropoviç violonçel çalır — RIAN archive 66522, Oleg Makarov, CC BY-SA 3.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:RIAN_archive_66522_Mstislav_Rostropovich.jpg",
+    "cx": 0.7,
+    "cy": 0.4,
+    "full": false,
+    "note": "1024×716 B/W, him playing the cello, face right of centre, looking up; too narrow for a 9:16 crop → blurred-fill (full:false). Looked at: clean, no watermark."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1220_1_rostro_baku_plaque.jpg",
+     "credit": "Rostropoviçin Bakıda xatirə lövhəsi — Babək Akifoğlu, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Mstislav_Rostropovi%C3%A7in_Bak%C4%B1da_xatir%C9%99_l%C3%B6vh%C9%99si.jpg",
+     "cy": 0.4,
+     "full": true,
+     "note": "2160×3600 vertical bronze plaque in Baku: 'В этом доме 27 марта 1927 года … родился … Мстислав Ростропович' with his relief portrait — 'born in Baku' proof; full-bleed, crop out the AC unit top-left. Clean."
+    },
+    {
+     "path": "fetch/img/1220_1_rostro_1997.jpg",
+     "credit": "Mstislav Rostropoviç, 1997 — С. А. Хевелев (S. A. Khevelev), CC BY-SA 3.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:1997_Hevelev_Rostropovich.jpg",
+     "cx": 0.7,
+     "cy": 0.4,
+     "full": true,
+     "note": "1834×1463 colour, 1997. A PRIVATE young man stands on the left → ALWAYS crop to Rostropovich only (cx ≈ 0.7, 9:16 crop ≈ 820 px wide). Clean."
+    },
+    {
+     "path": "fetch/img/1220_1_rostro_festival.jpg",
+     "credit": "Mstislav Rostropoviç adına Beynəlxalq musiqi festivalı — Khalilov, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Mstislav_Rostropovi%C3%A7_ad%C4%B1na_Beyn%C9%99lxalq_musiqi_festival%C4%B1.JPG",
+     "note": "3872×2592 concert hall, orchestra + choir at the Rostropovich international music festival — place shot, no close faces. Clean."
+    }
+   ],
+   "photo_note": "All four looked at (19 Dec 09:45). Skip fetch/img/1220_1_rostro_pd.jpg (other people next to him, newspaper-scan quality).",
+   "sources": [
+    "https://www.npr.org/2007/04/27/9870484/master-cellist-conductor-rostropovich-dies-at-80",
+    "https://www.newworldencyclopedia.org/entry/mstislav_rostropovich",
+    "https://azertag.az/ru/xeber/segodnya_den_rozhdeniya_vsemirno_izvestnogo_muzykanta_mstislava_rostropovicha-2544839",
+    "https://www.classicfm.com/discover-music/latest/music-conflict/rostropovich-plays-for-a-united-berlin/",
+    "https://en.wikipedia.org/wiki/House-Museum_of_Leopold_and_Mstislav_Rostropovich"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Kosmos / Texnologiya (Azersky peyki)",
+   "subject": "Azersky = the former Airbus SPOT-7 Earth-observation satellite. Launched 30 June 2014 on an Indian PSLV from the Satish Dhawan Space Centre (Wikipedia 'Azersky'; SpaceNews: launched in July [UTC/local] — use '2014-cü ilin yayında'). Sun-synchronous orbit ~694.9 km, inclination 98.2°; resolution 1.5 m panchromatic / 6 m multispectral; scenes 60×60 up to 60×600 km; 2-day revisit (Wikipedia). Sold IN ORBIT: deal announced 2 Dec 2014, signed in Baku in the presence of President Ilham Aliyev; handed over to Azercosmos 2 Dec 2014 and renamed Azersky (Wikipedia; SpaceNews 'Airbus Sells In-orbit Spot 7 Imaging Satellite to Azerbaijan'; Via Satellite 2 Dec 2014). Price not disclosed; Airbus spent €300 M building + launching SPOT-6 and SPOT-7 together (SpaceNews). Airbus to build a satellite control centre in Azerbaijan and train 25+ Azerbaijani engineers in France over 18 months; Azercosmos: 'entry into the commercial Earth observation services business' (SpaceNews). Predicted life 12 years; communication lost April 2023, mission declared ended 20 Apr 2023 (Wikipedia — single source; say 'təxminən 9 il orbitdə işlədi'). Context: Azerbaijan's first satellite Azerspace-1 — telecom, built by Orbital Sciences, launched on Ariane 5 from Kourou 7 Feb 2013 (UTC 21:37 = 8 Feb 01:37 Baku), geostationary at 46° E, ~$120 M (Wikipedia 'Azerspace-1/Africasat-1a'; president.az 7257 Aliyev observed the launch).",
+   "context_check": "(1) Not 'the first satellite ever sold in orbit' — SpaceNews only calls the deal 'unusual' → say 'kosmosda, artıq uçan peyki aldı'. (2) Launch day 30 Jun 2014 (Wikipedia) vs 'July' (SpaceNews, time zone) → '2014-cü ilin yayında' in voice, '30 iyun 2014' only in caption with Wikipedia. (3) Price unknown → never give one; €300 M is for TWO satellites (SPOT-6+7) built by Airbus. (4) End: April 2023 from Wikipedia only → 'təxminən 9 il' and 'bildirilir'; 15:23 may verify with eoPortal. (5) 1.5 m = it can tell a car from a bus; do NOT say 'it can read number plates' or 'see faces'. (6) President mentioned only neutrally as 'Bakıda imzalandı' (AZ POLITICS RULE: neutral facts only, no praise).",
+   "hook_options": [
+    "695 KM YÜKSƏKLİKDƏ ALINAN PEYK: AZERSKY",
+    "UÇAN PEYKİ ALDI: AZƏRBAYCANIN «AZERSKY» HEKAYƏSİ",
+    "FRANSADA QURULDU, HİNDİSTANDA UÇDU, AZƏRBAYCANIN OLDU: AZERSKY",
+    "1,5 METRİ GÖRƏN GÖZ: 695 KM-DƏN BAXAN AZERSKY",
+    "5 AY SONRA SAHİBİ DƏYİŞDİ: KOSMOSDA SATILAN PEYK"
+   ],
+   "reel_hook": "695 KM YÜKSƏKLİKDƏ ALINAN PEYK: AZERSKY",
+   "hook_pick_reason": "Number + the surprise verb 'alınan' (bought — in space!) + the name; the 3-country chain (France → India → Azerbaijan) is a natural map animation and the twist; a counter of km/years runs well in the Motion Reel recipe.",
+   "reel_beats": [
+    "Azərbaycan bir peyki kosmosda, artıq uçarkən alıb. Onun adı Azersky-dir.",
+    "Peyk Fransada, Airbus şirkətində SPOT-7 adı ilə qurulub. 2014-cü ilin yayında Hindistandan orbitə buraxılıb.",
+    "Cəmi 5 ay sonra, 2 dekabr 2014-də Bakıda saziş imzalandı: peyk Azərkosmosa keçdi və Azersky adını aldı.",
+    "Azersky Yerdən təxminən 695 km yüksəklikdə uçub və 1,5 metrlik detalları görüb — maşını avtobusdan ayıracaq qədər.",
+    "Saziş üzrə 25-dən çox azərbaycanlı mühəndis Fransada təlim keçməli idi."
+   ],
+   "twist": "Bir peyk, üç ölkə: Fransada qurulub, Hindistanda buraxılıb, Azərbaycanın olub.",
+   "payoff": "Ondan 12 il işləmək gözlənilirdi. Bildirilir ki, Azersky ilə əlaqə 2023-cü ilin aprelində kəsilib — o, orbitdə təxminən 9 il çalışıb. Azərbaycanın ilk peyki isə Azerspace-1 idi — 2013-cü ildə buraxılıb.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Altı yüz doxsan beş kilometr yüksəklikdə alınan peyk. Azərbaycan Azersky peykini kosmosda, uçarkən alıb. Peyk Fransada qurulub, Hindistandan buraxılıb, beş ay sonra isə Azərbaycanın olub. O, bir yarım metrlik detalları görürdü. Bir peyk, üç ölkə. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Kosmosu sevən dostuna göndər",
+   "caption": "Azersky: Azərbaycan bu peyki kosmosda, 695 km yüksəklikdə uçarkən alıb\n\nPeyk Fransada Airbus şirkətində SPOT-7 adı ilə qurulub və 30 iyun 2014-də Hindistandan orbitə buraxılıb. 2 dekabr 2014-də Bakıda imzalanan sazişlə Azərkosmosa keçib və Azersky adını alıb. Təxminən 695 km yüksəklikdən 1,5 metrlik detalları görə bilirdi. Bir peyk, üç ölkə: Fransa, Hindistan, Azərbaycan. Azərbaycanın ilk peyki isə telekommunikasiya peyki Azerspace-1 idi (2013).\n\n📩 Kosmosu sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nSəs: elevenlabs.io\n\n#Azersky #Azərkosmos #peyk #kosmos #bilirdinizmi",
+   "first_comment": "Azərbaycanın növbəti peyki nə üçün olmalıdır? 👇",
+   "youtube_title": "Kosmosda alınan peyk: Azersky (695 km) #Azersky #kosmos",
+   "visual_ideas": [
+    "Frame 0: Earth curve from orbit, a satellite gliding; big '695 KM' with an altitude ruler climbing on the left, a price-tag/'SATILDI' stamp swinging onto the satellite.",
+    "Map chain with a progress counter 1/3 → 3/3: France (factory, 'SPOT-7') → India (rocket launch, '2014') → Azerbaijan (Baku, 'AZERSKY', name-plate flips from SPOT-7 to AZERSKY).",
+    "Calendar flip 'İYUN 2014 → 2 DEKABR 2014' with '5 AY' counter.",
+    "Zoom-in beat: view from 695 km down to a Baku street grid; a 1.5 m square highlights a car vs a bus.",
+    "Engineers beat: 25 little figures walk into a 'FRANSA' building (silhouettes, no faces).",
+    "Payoff: lifetime bar '12 il gözlənilirdi' vs '≈9 il' fill; then Azerspace-1 (2013) icon at 36 000 km as the 'big brother' (geostationary).",
+    "Photos (optional): Azerspace-1 stamp 2013 (fetch/img/1218_2_azerspace_stamp2013.jpg, public domain), Azerspace-1 render (fetch/img/1218_2_azerspace1.jpg, 288×399 — too small, blur-fill only), ESA/NASA Earth-from-orbit images; Airbus SPOT-7 press render only if clearly licensed. Code-drawn satellite must be instantly recognisable (body + 2 solar panels)."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1218_2_azerspace_stamp2013.jpg",
+     "credit": "Azərbaycan poçt markası, 2013 — Azerspace-1 (public domain, Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_2013-1070.jpg",
+     "note": "953×668, not yet looked at in detail — check before use."
+    },
+    {
+     "path": "fetch/img/1218_2_azerspace1.jpg",
+     "credit": "Azerspace-1 — CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Azerspace-1.jpg",
+     "note": "288×399 — too small for full-bleed; blurred-fill rule only."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Azersky",
+    "https://spacenews.com/42840airbus-sells-in-orbit-spot-7-imaging-satellite-to-azerbaijan/",
+    "https://www.satellitetoday.com/technology/2014/12/02/azercosmos-to-take-ownership-of-airbus-spot-7-eo-satellite/",
+    "https://en.wikipedia.org/wiki/Azerspace-1/Africasat-1a",
+    "https://president.az/en/articles/view/7257"
+   ],
+   "spare_from": "2026-12-18 facts[1] (unused: 18 Dec 18:30 ran the Stanford trend). Facts re-checked against the same sources; unchanged."
+  }
+ ]
+}

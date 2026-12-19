@@ -309,6 +309,21 @@
   "voice_text": "Səksən yaşında Ramiz Rövşən: «Səksən yaşa çatmağı arzulamışdım». Xalq şairinin bu həftə səksən yaşı tamam oldu. On dörd dekabrda ona «Şöhrət» ordeni verildi. Uşaq şeirlərini nəvələri doğulandan sonra yazmağa başlayıb. Çoxu bilmir: «Babamızın babasının babası» filminin ssenarisini də o yazıb. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 48,
   "language_check": "Section L: 6 short sentences (≤ 10 words), numbers written out (səksən, on dörd), 'yaşı tamam oldu', 'ordeni verildi', 'yazmağa başlayıb', 'ssenarisini də o yazıb' — natural Baku spoken style, no Turkish/Russian calques; ə/ı/ö/ü/ş spellings checked. Quote kept as his words (80 → 'səksən yaşa').",
-  "voice": "pending"
+  "voice": "arif",
+  "arif_mp3": "reels/arif/2026-12-19_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-19_1830_raw.mp3",
+  "words_json": "reels/arif/2026-12-19_1830.words.json",
+  "arif_credits": {
+   "charged": 337,
+   "remaining_before": 9351,
+   "remaining_after": 9014,
+   "monthly_quota": 10000,
+   "attempts": 1,
+   "generation_id": "fd25vlrRdVlHuFhGBnXP",
+   "flow_id": "pDY5e04cnGuWD0n30YeH",
+   "generated_at": "~15:02 Baku"
+  },
+  "voice_slowdown": "ffmpeg atempo=0.92 (raw 22.36 s → 24.29 s)",
+  "words_note": "Word timings taken from the generation's own alignment (no extra transcription charge), scaled by 1/0.92."
  }
 }

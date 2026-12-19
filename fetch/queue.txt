@@ -2561,3 +2561,6 @@ w1219_corona.jpg https://upload.wikimedia.org/wikipedia/commons/6/63/Gloria_Arro
 w1219_cj1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Chiefjusticejf.JPG/1920px-Chiefjusticejf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 w1219_cj3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Justicejf.JPG/1920px-Justicejf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 w1219_cj2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Sc3jf.JPG/1920px-Sc3jf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+c1220_berlinwall89.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Berlin%20Wall%20November%201989
+c1220_rostro_museum.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Rostropovich%20house%20museum%20Baku
+c1220_rostro_cello.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Rostropovich%20cello%20concert

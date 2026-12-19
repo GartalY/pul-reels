@@ -2543,3 +2543,15 @@ w1219_u_flagmuseum.jpg https://images.unsplash.com/photo-1782555252604-0f546934d
 w1219_u_flagwave.jpg https://images.unsplash.com/photo-1678371270802-24596a4de23f?ixlib=rb-4.1.0&w=1600&q=85&fm=jpg
 w1219_u_justice.jpg https://images.unsplash.com/photo-1788784519586-0a14c5b55f0a?ixlib=rb-4.1.0&w=1600&q=85&fm=jpg
 w1219_u_peso.jpg https://images.unsplash.com/photo-1624533006406-154d86bd3497?ixlib=rb-4.1.0&w=1600&q=85&fm=jpg
+w1219_sd_2009.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sara_Duterte_interview.jpg/1920px-Sara_Duterte_interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+w1219_sd_ovp.jpg https://upload.wikimedia.org/wikipedia/commons/3/3d/Vice_President_Sara_Duterte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+w1219_sd_dfa.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/VPSDPortrait.jpg/1920px-VPSDPortrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+w1219_sd_inaug.jpg https://upload.wikimedia.org/wikipedia/commons/1/11/Bongbong_Marcos_at_his_inauguration_with_Sara_Duterte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+w1219_sd_oath2.jpg https://upload.wikimedia.org/wikipedia/commons/0/0e/Sara_Duterte_oath_taking_6.19.22_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+w1219_sd_oath3.jpg https://upload.wikimedia.org/wikipedia/commons/8/8c/Sara_Duterte_oath_taking_6.19.22_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+w1219_sd_oath4.jpg https://upload.wikimedia.org/wikipedia/commons/0/0e/Sara_Duterte_oath_taking_6.19.22_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+w1219_senatecat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Senate_of_the_Philippines
+w1219_gsiscat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:GSIS_Building
+w1219_malaccat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Malaca%C3%B1an_Palace
+w1219_coronacat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Renato_Corona
+w1219_sessioncat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Session_hall_of_the_Senate_of_the_Philippines

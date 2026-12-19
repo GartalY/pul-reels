@@ -2564,3 +2564,7 @@ w1219_cj2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Sc3jf.JPG
 c1220_berlinwall89.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Berlin%20Wall%20November%201989
 c1220_rostro_museum.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Rostropovich%20house%20museum%20Baku
 c1220_rostro_cello.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Rostropovich%20cello%20concert
+1220_1_rostro_stravinsky.jpg https://upload.wikimedia.org/wikipedia/commons/b/bd/RIAN_archive_597702_Composer_Igor_Stravinsky_and_cellist_Mstislav_Rostropovich.jpg
+1220_1_rostro_richter.jpg https://upload.wikimedia.org/wikipedia/commons/b/b2/RIAN_archive_6623_Svyatoslav_Richter_and_Mstislav_Rostropovich.jpg
+1220_1_berlinwall.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Berlinermauer.jpg?width=2000
+c1220_bw_info.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&titles=File:Berlinermauer.jpg

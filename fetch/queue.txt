@@ -2531,3 +2531,10 @@ s1219c_glory2.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 s1219c_rovshan2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Rovshan%20poet
 1219_6_baku_oldtown_silva.jpg https://images.unsplash.com/photo-1708621123772-54f613504e1d?ixlib=rb-4.1.0&w=1600&q=85&fm=jpg
 1219_6_projector_tietze.jpg https://images.unsplash.com/photo-1786656796563-3596833c635e?ixlib=rb-4.1.0&w=1600&q=85&fm=jpg
+w1219_sd_cat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=categorymembers&gcmtype=file&gcmlimit=100&gcmtitle=Category:Sara_Duterte
+w1219_sd_s.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Sara%20Duterte
+w1219_senate.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch=Senate%20of%20the%20Philippines%20session%20hall
+w1219_gsis.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch=GSIS%20Building%20Pasay
+w1219_davao.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch=Davao%20City%20skyline
+w1219_malac.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch=Malaca%C3%B1an%20Palace
+w1219_vpinaug.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch=Sara%20Duterte%20inauguration%202022

@@ -2570,3 +2570,4 @@ c1220_rostro_cello.json https://commons.wikimedia.org/w/api.php?action=query&for
 c1220_bw_info.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&titles=File:Berlinermauer.jpg
 1220_1_berlinwall89.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Thefalloftheberlinwall1989.JPG?width=2000
 c1220_bw89_info.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&titles=File:Thefalloftheberlinwall1989.JPG
+1220_1_rostro_kronberg.jpg https://upload.wikimedia.org/wikipedia/commons/c/c2/Rostropowitsch-plakat-kronberg001.jpg

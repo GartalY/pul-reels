@@ -324,6 +324,24 @@
    "generated_at": "~15:02 Baku"
   },
   "voice_slowdown": "ffmpeg atempo=0.92 (raw 22.36 s → 24.29 s)",
-  "words_note": "Word timings taken from the generation's own alignment (no extra transcription charge), scaled by 1/0.92."
+  "words_note": "Word timings taken from the generation's own alignment (no extra transcription charge), scaled by 1/0.92.",
+  "status": "scheduled",
+  "build": "Motion Reel 60 fps, 27.4 s, 9x16, CRF 22, 6.9 MB; full-bleed / blur-fill photos, fixed subtitle bar (13 chunks, ≥0.38 s/word), one decoration at a time; 3 critique rounds (reels/2026-12-19_1830/docs/critique.md). SFX non-melodic (thud/impact/tick/whoosh/click), ducked 17 dB under the voice (voice ≥ 6.5 dB above SFX), mix.mjs --sfx-db -9, master -14.1 LUFS / -1.3 dBTP. No music.",
+  "frame0_text": "80 / YAŞINDA / RAMİZ RÖVŞƏN",
+  "photos": "Wikimedia Commons: Sortilegus CC BY-SA 4.0 (Ramiz Rovshan.jpg), Interfase PD (Azərbaycanfilm entrance); AzerNews 16 Dec 2026 ×6 (Culture Minister visit, 945×630 → blur fill + sharp copy); Unsplash: Daniel Silva (Old City + Flame Towers), Theodor Tietze (projector). 10 different photos, none reused. Only 1 free photo of him on Commons (+ its crop).",
+  "agency_photos": [
+   "AzerNews 2026-12-16 visit gallery ×6 (credited «AzerNews»)"
+  ],
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-19_1830_ramiz_rovsen_80.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-19_1830_ramiz_rovsen_80_thumb_yt.jpg",
+  "metricool": {
+   "instagram": 475771486,
+   "tiktok": 475771503,
+   "youtube": 475771520
+  },
+  "tiktok_swap": false,
+  "caption_first_line": "Ramiz Rövşən 80 yaşında: «Babamızın babasının babası» filminin ssenarisini də o yazıb 🎬",
+  "first_comment": "Ramiz Rövşənin hansı şeirini əzbər bilirsən? Yaz 👇",
+  "send_line": "📩 Bu filmi sevən dostuna göndər (end card: Şeir sevən dostuna göndər)"
  }
 }

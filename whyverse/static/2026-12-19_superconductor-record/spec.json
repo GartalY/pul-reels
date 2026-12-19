@@ -1,0 +1,42 @@
+{
+  "hook": "−3°C",
+  "hook_sub": "A new superconductivity record: electricity with zero loss, almost at room temperature.",
+  "first_pill": "PHYSICS · NATURE",
+  "beats": [
+    "3 labs in China and Germany reported it in Nature: lanthanum, scandium and hydrogen.",
+    "The catch: it works only between diamonds, at about 2 million times our air pressure.",
+    "The previous record, set in 2019: about −23°C. Lossless power lines just got closer."
+  ],
+  "credit": "Sources: Nature papers 16 Dec 2026 via ScienceAlert, Particle · Photos: Amin Moshrefi, Galina Bogdanova, Eliott Erta / Unsplash",
+  "cta": "Send to the friend who loves physics",
+  "seed": 1219,
+  "out_dur": 1.5,
+  "preview_at": [
+    0,
+    1.5,
+    6.0,
+    10.5,
+    13.0,
+    14.6
+  ],
+  "photos": [
+    {
+      "file": "fetch/img/wv1219_pylons_snow.jpg",
+      "from_beat": 0,
+      "cx": 0.5,
+      "cy": 0.5
+    },
+    {
+      "file": "fetch/img/wv1219_tesla_coil.jpg",
+      "from_beat": 1,
+      "cx": 0.5,
+      "cy": 0.45
+    },
+    {
+      "file": "fetch/img/wv1219_transformer.jpg",
+      "from_beat": 2,
+      "cx": 0.5,
+      "cy": 0.5
+    }
+  ]
+}

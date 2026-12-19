@@ -2507,3 +2507,6 @@ c1219_rovshan.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 1220_1_rostro_rian66522.jpg https://upload.wikimedia.org/wikipedia/commons/2/2a/RIAN_archive_66522_Mstislav_Rostropovich.jpg
 1220_1_rostro_pd.jpg https://upload.wikimedia.org/wikipedia/commons/4/44/Rostropovich.jpg
 1219_T_rovshan.jpg https://upload.wikimedia.org/wikipedia/commons/c/cf/Ramiz_Rovshan.jpg
+wv1219_pylons_snow.jpg https://images.unsplash.com/photo-1797537836454-25e918047772?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2400
+wv1219_tesla_coil.jpg https://images.unsplash.com/photo-1789391347992-fd64be402db8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2400
+wv1219_crystal.jpg https://images.unsplash.com/photo-1590570894869-f6947be08e16?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2400

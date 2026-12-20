@@ -2617,3 +2617,15 @@ w1220u_unhq_river.jpg https://images.unsplash.com/photo-1727221167365-d365e63e7e
 w1220u_unhq_flags.jpg https://images.unsplash.com/photo-1761301643716-1cf7a6ffb6fe?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600
 w1220u_delegates.jpg https://images.unsplash.com/photo-1607037183811-2a54d746cd35?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600
 w1220u_flags_sky.jpg https://images.unsplash.com/photo-1772110148205-e0993f63c91f?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600
+w1220_sc0.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/United_Nations_Headquarters_-_Security_Council_chamber_wallpaper.jpg/1920px-United_Nations_Headquarters_-_Security_Council_chamber_wallpaper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+w1220_sc1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/United_Nations_Headquarters_-_Security_Council_chamber%2C_angled_view.jpg/1920px-United_Nations_Headquarters_-_Security_Council_chamber%2C_angled_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+w1220_sc7.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/United_Nations_Security_Council_in_New_York_City.JPG/1920px-United_Nations_Security_Council_in_New_York_City.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+w1220_sc8.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/United_Nations_Security_Council_in_New_York_City_2.JPG/1920px-United_Nations_Security_Council_in_New_York_City_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+w1220_sc6.jpg https://upload.wikimedia.org/wikipedia/commons/f/ff/United_Nations_Security_Council_-_Meeting_about_DPRK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+c1220p_guterres.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|images&piprop=original&imlimit=60&titles=Ant%C3%B3nio_Guterres
+c1220p_pollard.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|images&piprop=original&imlimit=60&titles=Catherine_Pollard
+c1220p_uthant.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|images&piprop=original&imlimit=60&titles=U_Thant
+c1220p_hamm.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|images&piprop=original&imlimit=60&titles=Dag_Hammarskj%C3%B6ld
+c1220p_ga.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|images&piprop=original&imlimit=60&titles=United_Nations_General_Assembly_Hall
+c1220p_sg.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|images&piprop=original&imlimit=60&titles=Secretary-General_of_the_United_Nations
+c1220p_sgsel.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|images&piprop=original&imlimit=60&titles=2026_United_Nations_Secretary-General_selection

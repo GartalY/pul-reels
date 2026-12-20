@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -38,7 +38,7 @@
    "payoff": "Yaxşı xəbər: sabahdan günlər yenidən uzanmağa başlayır.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Çillə qarpızını birlikdə kəsəcəyin dostuna göndər",
-   "caption": "Çillə gecəsi: bu gecə ilin ən uzun gecəsidir — Bakıda 14 saat 44 dəqiqə\n\nBu gün Bakıda gün təxminən 9 saat 16 dəqiqə çəkir. Qış gündönümü Bakı vaxtı ilə 22 dekabr saat 00:50-də baş verir. Xalq təqvimində bu gecə Çillə gecəsidir: ardınca 40 günlük Böyük çillə, sonra isə daha sərt keçən 20 günlük Kiçik çillə gəlir. Adətə görə süfrəyə yaydan saxlanılan «çillə qarpızı», qoz-fındıq və quru meyvə qoyulur; cənub bölgələrində bəy evi bəzən nişanlı qıza xonçada qarpız göndərir. İyunda Bakıda gün 15 saat 3 dəqiqə olur. Sabahdan isə günlər yenidən uzanır.\n\n📩 Çillə qarpızını birlikdə kəsəcəyin dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Report.az, EarthSky, time.now, folklor.az\nFoto: Tanalee Youngblood / Unsplash\n\n#ÇilləGecəsi #Çillə #qarpız #Bakı #bilirdinizmi",
+   "caption": "Çillə gecəsi: bu gecə ilin ən uzun gecəsidir — Bakıda 14 saat 44 dəqiqə\n\nBu gün Bakıda gün təxminən 9 saat 16 dəqiqə çəkir. Qış gündönümü Bakı vaxtı ilə 22 dekabr saat 00:50-də baş verir. Xalq təqvimində bu gecə Çillə gecəsidir: ardınca 40 günlük Böyük çillə, sonra isə daha sərt keçən 20 günlük Kiçik çillə gəlir. Adətə görə süfrəyə yaydan saxlanılan «çillə qarpızı», qoz-fındıq və quru meyvə qoyulur; cənub bölgələrində bəy evi bəzən nişanlı qıza xonçada qarpız göndərir. İyunda Bakıda gün 15 saat 3 dəqiqə olur. Sabahdan isə günlər yenidən uzanır.\n\n📩 Çillə qarpızını birlikdə kəsəcəyin dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Report.az, EarthSky, time.now, folklor.az\nFoto (Unsplash): Orkhan Farmanli, Samuel Girven, Simon Spring, Milada Vigerova, Tanalee Youngblood, Zulfugar Karimov, Dmitrii Shirnin\n\n#ÇilləGecəsi #Çillə #qarpız #Bakı #bilirdinizmi",
    "first_comment": "Sizdə Çillə gecəsi süfrəyə nə qoyulur? 👇",
    "youtube_title": "Çillə gecəsi: Bakıda ilin ən uzun gecəsi — 14 saat 44 dəqiqə #Çillə #Bakı",
    "photo": {
@@ -122,5 +122,36 @@
     "https://snl.no/Garri_Kasparov"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Çillə gecəsi (static, custom, IG REEL)": 477223860
+ },
+ "tiktok": {
+  "13:00 Çillə gecəsi": 477223879
+ },
+ "youtube": {
+  "13:00 Çillə gecəsi": 477223898
+ },
+ "media": {
+  "13:00 Çillə gecəsi": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-21_1300_cille_gecesi.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-21_1300_cille_gecesi_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "music_seed": 66049,
+ "scheduled_check": "20 Dec 20:53: getScheduledPosts 21 Dec was empty, JSON had no IDs, pending_schedule empty in 16–21 Dec JSONs. IG, TikTok, YT (custom thumb accepted) all OK first try.",
+ "build_1300": {
+  "spec": "out/2026-12-21/1_reel_spec.json",
+  "prep": "out/2026-12-21/prep_photos.py",
+  "duration_s": 30.7,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 66049 (crc32 of out path); ebur128 integrated -30.0 LUFS",
+  "photos": "7 full-bleed frames, all Unsplash: hook = Baku skyline at dusk (Orkhan Farmanli), snowy field + moon (Samuel Girven), snowy road at dusk (Simon Spring), pomegranates (Milada Vigerova, recomposed above the text), çillə qarpızı (Tanalee Youngblood, recomposed), Baku sea in sunlight (Zulfugar Karimov), sun through snowy pines (Dmitrii Shirnin). 'Baku nights' photo skipped: a private person in it.",
+  "notes": "Hook shortened, name first: 'ÇİLLƏ GECƏSİ: İLİN ƏN UZUN GECƏSİ — 14 SAAT 44 DƏQİQƏ' (3 lines). Böyük + Kiçik çillə merged in one beat; twist (June 15 h 3 min, ~6 h longer) and payoff (days grow from tomorrow) as beats 5–6. AZ letters OK, CTA last on screen, no voice."
+ }
 }

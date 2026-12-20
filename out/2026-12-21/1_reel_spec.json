@@ -1,0 +1,32 @@
+{
+ "hook": "ÇİLLƏ GECƏSİ: İLİN ƏN UZUN GECƏSİ — 14 SAAT 44 DƏQİQƏ",
+ "beats": [
+  "Bu gün Bakıda gün cəmi təxminən 9 saat 16 dəqiqədir. Gecə isə 14 saat 44 dəqiqə çəkir.",
+  "Qış gündönümü bu gecə, Bakı vaxtı ilə saat 00:50-də olur.",
+  "Xalq təqvimində bu, Çillə gecəsidir. Ardınca 40 günlük Böyük çillə, sonra 20 günlük Kiçik çillə gəlir.",
+  "Adətə görə bu gecə süfrəyə yaydan saxlanılan «çillə qarpızı» qoyulur.",
+  "İyunda isə Bakıda gün 15 saat 3 dəqiqə olur. Bu gündən təxminən 6 saat uzun!",
+  "Yaxşı xəbər: sabahdan günlər yenidən uzanmağa başlayır."
+ ],
+ "pills": [
+  "BAKI · 21 DEKABR",
+  "SAAT 00:50",
+  "40 + 20 GÜN",
+  "ÇİLLƏ QARPIZI",
+  "İYUN · 15 SAAT",
+  "SABAHDAN"
+ ],
+ "cy": 0.5,
+ "photo_beats": {
+  "0": "fetch/img/1221_1_snow_moon.jpg",
+  "1": "fetch/img/1221_1_snow_road.jpg",
+  "2": "out/2026-12-21/p2_nar.jpg",
+  "3": "out/2026-12-21/p3_qarpiz.jpg",
+  "4": "fetch/img/1221_1_baku_sea.jpg",
+  "5": "fetch/img/1221_1_pines_light.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

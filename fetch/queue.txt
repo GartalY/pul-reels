@@ -2651,3 +2651,9 @@ w1220_guterres3_orig.jpg https://upload.wikimedia.org/wikipedia/commons/0/05/21.
 w1220_hamm2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Dag_Hammarskj%C3%B6ld.jpg/1600px-Dag_Hammarskj%C3%B6ld.jpg
 w1220_hamm2_orig.jpg https://upload.wikimedia.org/wikipedia/commons/c/c3/Dag_Hammarskj%C3%B6ld.jpg
 c1220p_info2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|Credit&titles=File%3ACatherine%20Pollard.jpg%7CFile%3AU%20Thant%20%281963%29.jpg%7CFile%3ACOP30%20-%20Ant%C3%B3nio%20Guterres%2006.jpg%7CFile%3ADag%20Hammarskjold%20outside%20the%20UN%20building.jpg%7CFile%3AUNO%20New%20York.JPG%7CFile%3AU-Thant%202.jpg%7CFile%3AAnt%C3%B3nio%20Guterres%202021%20%283x4%20cropped%29.jpg%7CFile%3A21.05.2023%20-%20Encontro%20com%20o%20Secret%C3%A1rio-Geral%20da%20Organiza%C3%A7%C3%A3o%20das%20Na%C3%A7%C3%B5es%20Unidas%2C%20Ant%C3%B3nio%20Guterres%20-%2052914132153.jpg%7CFile%3ADag%20Hammarskj%C3%B6ld.jpg
+1221_1_baku_skyline.jpg https://images.unsplash.com/photo-1570075469301-8ed550e8034b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+1221_1_baku_nights.jpg https://images.unsplash.com/photo-1589661987925-113d34453d89?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+1221_1_snow_moon.jpg https://images.unsplash.com/photo-1669820509956-0dbae3b237b2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+1221_1_snow_road.jpg https://images.unsplash.com/photo-1765047625874-4dfd2f9c7ad7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+1221_1_baku_sea.jpg https://images.unsplash.com/photo-1744699193886-fe969fd8b9d2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+1221_1_pines_light.jpg https://images.unsplash.com/photo-1767978918959-3a68a4a57d1b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000

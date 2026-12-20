@@ -54,3 +54,8 @@ Running next week: bilirdinizmi E2 (→18 Nov), E7 (→22 Nov), E8 · Whyverse E
 - **E14 · custom YouTube Shorts thumbnail (30 Nov 18:30 → 13 Dec) — RESULT:** bilirdinizmi: YouTube accepted only 3 of ~27 (2 Dec 13:00, both 7 Dec) → 1 033 / 1 026 / 1 024 views vs ~1 180 median of the rejected ones = no lift. Whyverse: accepted on every Short that had one; with thumbnail median 317.5 (n 12) vs 03:00 statics without one 377 (n 7) = no lift (slot-confounded). **No measurable lift from the thumbnail.** Rule stays as set; result only.
 - Not an experiment, noted: TikTok football swap (E11 rule) was logged `tiktok_swap: true` on 6, 7, 8 Dec but TikTok received the football reel each day (Avro püşkü 227, Avro qrup 158, Sabah–Vilyarreal 47).
 - No experiment is running after 13 Dec. Proposals only (Gartal decides) — see reviews/2026-12-13.md.
+
+## 2026-12-20 Sunday review (REPORT only — nothing started/stopped by the review; WHO DECIDES)
+- No experiment had an end date this week: E12, E13, E14 ended 13 Dec and Gartal approved no new one → no result to write.
+- Noted, not an experiment: Arif voice back from 17 Dec (3 reels ≥ 1 d: IG 171 / 135 / 132 vs 131–150 voiceless 13–16 Dec) → no IG recovery from the voice alone so far.
+- Proposals only (Gartal decides) — see reviews/2026-12-20.md: Whyverse nature/sky/animal tie-break over money headlines; bilirdinizmi TikTok tie-break for "named person wins at world level"; a $2 IG boost test on one evening reel (Gartal's choice).

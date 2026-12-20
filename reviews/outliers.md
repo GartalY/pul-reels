@@ -296,3 +296,27 @@ Note: IG for this slot has collapsed to 128–157 on 10 of 11 reels since 3 Dec 
 | 40 quadrillion years to crack RSA | tech (cut) | 10 Dec 03:04 | YouTube | 13 | 0.08× | – | first sync only — not counted as a flop yet |
 → Pattern (≥ 2): **Whyverse 03:00 photo statics with a history / discovery / nature-record story are outliers on YouTube** (Alexander 1 170, Navajo 930, El Niño 482, wildlife 377; before: Estonia 306). The same pieces are flat or flops on IG. Note these 03:00 statics had NO custom YouTube thumbnail (logged "none").
 → Whyverse IG: 6 flops this week across both slots, sends 0 everywhere — IG is weakening for the brand as a whole, not one topic.
+
+## 2026-12-20 review (pieces 11 Dec – 17 Dec, now ≥ 72 h; medians 16 Nov – 17 Dec, pieces ≥ 72 h)
+YouTube per-video synced only through 16 Dec 18:30 (bilirdinizmi) / 18 Dec 03:00 (Whyverse). † = bilirdinizmi IG/TikTok include the 15 Nov paid promo. 15 Dec evening slots missed on both brands.
+### bilirdinizmi — 13:00 STATIC — medians IG 153 · TikTok 151.5 · YouTube 1 011 (n 32 / 32 / 31)
+No outlier, no flop (IG 0.94–1.09×, YT 0.92–1.72×; Şəkər əsası YT 1 740 = 1.7×). TikTok 13:00 0.57–0.81× all week, shares 7–15 per static.
+### bilirdinizmi — 18:30 ANIMATED (no voice 11–16 Dec, Arif from 17 Dec) — medians IG 158 · TikTok 179 · YouTube 1 130 (n 31 / 31 / 30)
+| Piece | Topic · hook | Posted (Baku) | Platform | Views | × median | Sends / view | Verdict |
+|---|---|---|---|---|---|---|---|
+| Cavohir Sindarov, 21, world chess champion | named person wins world title | 11 Dec 18:30 | TikTok † | 1 282 | 7.2× | 13 / 1 282 (1.0 %) | OUTLIER (YT 1 834 = 1.6×, IG 145 = 0.92×) |
+→ Pattern (≥ 2, with Babək Rzazadə 10 Dec TikTok 587 / 21 shares): **named person at world level (title/final) = TikTok outlier**; IG unaffected. Arif voice back on 17 Dec: IG 171 / 135 / 132 = median → voice alone not an IG lever this week.
+### Whyverse — 19:00 TREND — medians IG 142 · TikTok 145 · YouTube 190 (n 31 / 31 / 31)
+| Geminids: 60 shooting stars an hour | sky event tonight + number | 13 Dec 19:00 | IG | 1 253 | 8.8× | 10 / 1 253 (0.8 %) | OUTLIER (YT 123 = 0.65×) |
+| Eisenkot, first Mizrahi PM | named person + "first" | 11 Dec 19:00 | YouTube / IG | 1 823 / 13 | 9.6× / 0.09× | 0 | YT OUTLIER, IG FLOP |
+| Naomi Whitehead, 116, world's oldest | named person + record | 14 Dec 19:00 | YouTube | 952 | 5.0× | – | OUTLIER |
+| GTA 6 Game of the Year | games award | 12 Dec 19:00 | IG | 41 | 0.29× | 0 | FLOP |
+| Avengers: Doomsday $160 M presale | box-office money record | 16 Dec 19:00 | IG / YouTube | 34 / 89 | 0.24× / 0.47× | 0 | FLOP |
+| MacKenzie Scott $1 B gift | money headline | 17 Dec 19:00 | IG / YouTube | 9 / 63 | 0.06× / 0.33× | 0 | FLOP |
+### Whyverse — 03:00 — medians IG 144 · TikTok 143 · YouTube 270 (n 31 / 30 / 31)
+| Snow monkeys survive −20 °C | animals + extreme number (static) | 15 Dec 03:00 | IG / YouTube | 1 234 / 1 351 | 8.6× / 5.0× | 1 send, 7 saves | OUTLIER on both |
+| Pharaoh Sahure's real burial chamber | discovery + "4,500 years" | 13 Dec 03:00 | YouTube | 1 089 | 4.0× | – | OUTLIER |
+| London's darkest evening | calendar/astronomy explainer | 14 Dec 03:00 | YouTube | 53 | 0.20× | – | FLOP (IG 161 = 1.1×) |
+| Gotye 1967 guitar sample | music trivia | 16 Dec 03:00 | IG | 57 | 0.40× | 0 | FLOP |
+→ Patterns (≥ 2): (a) **Whyverse IG breakouts = nature / sky / animals** (Geminids, snow monkeys) — nothing else above 200 on IG for 2 weeks. (b) **Whyverse YouTube = named person + first/oldest record** (Eisenkot, Naomi Whitehead) **and discovery** (Pharaoh, snow monkeys; before Alexander, Navajo). (c) **Money/business headline numbers flop on IG + YouTube** (Avengers presale, MacKenzie Scott; before Tesla, Bitcoin, Iran rial) — 4th week running.
+→ Whyverse TikTok: every post since 11 Dec at 380–600 (old median ~143) = account-level shift, not content outliers; 0 shares, 0 new followers.

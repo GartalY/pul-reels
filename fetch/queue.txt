@@ -2629,3 +2629,12 @@ c1220p_hamm.json https://en.wikipedia.org/w/api.php?action=query&format=json&pro
 c1220p_ga.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|images&piprop=original&imlimit=60&titles=United_Nations_General_Assembly_Hall
 c1220p_sg.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|images&piprop=original&imlimit=60&titles=Secretary-General_of_the_United_Nations
 c1220p_sgsel.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|images&piprop=original&imlimit=60&titles=2026_United_Nations_Secretary-General_selection
+w1220_guterres1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Ant%C3%B3nio%20Guterres%20-%202019%20%28cropped%29.jpg?width=1600
+w1220_guterres2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/COP30%20-%20Ant%C3%B3nio%20Guterres%2006.jpg?width=1600
+w1220_pollard.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Catherine%20Pollard.jpg?width=1600
+w1220_uthant1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/U%20Thant%20%281963%29.jpg?width=1600
+w1220_uthant2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/U-Thant%202.jpg?width=1600
+w1220_hamm.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Dag%20Hammarskjold%20outside%20the%20UN%20building.jpg?width=1600
+w1220_unhq.jpg https://commons.wikimedia.org/wiki/Special:FilePath/UNO%20New%20York.JPG?width=1600
+w1220_uthantjfk.jpg https://commons.wikimedia.org/wiki/Special:FilePath/U%20Thant%20and%20John%20F.%20Kennedy.PNG?width=1600
+c1220p_info.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=size|extmetadata&titles=File%3AAnt%C3%B3nio%20Guterres%20-%202019%20%28cropped%29.jpg%7CFile%3ACOP30%20-%20Ant%C3%B3nio%20Guterres%2006.jpg%7CFile%3ACatherine%20Pollard.jpg%7CFile%3AU%20Thant%20%281963%29.jpg%7CFile%3AU-Thant%202.jpg%7CFile%3ADag%20Hammarskjold%20outside%20the%20UN%20building.jpg%7CFile%3AUNO%20New%20York.JPG%7CFile%3AU%20Thant%20and%20John%20F.%20Kennedy.PNG

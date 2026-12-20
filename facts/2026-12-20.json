@@ -248,5 +248,31 @@
   "photos": [],
   "photo_note": "No free-licence photo of Mammadaliyev found yet; use the AZERTAC photo from trend.az (agency photo, ≤ 2–3 s, credited) or silhouettes only. 15:23: search Commons 'Rashid Mammadaliyev' once.",
   "for_1523": "Re-check: (a) Masters day-3 results for more AZ medals (report.az / trend.az 'Masters'); (b) anything bigger in AZ feeds since 10:00. Keep the CONTEXT CHECK lines in the reel."
+ },
+ "reel_1830": {
+  "topic": "Rəşid Məmmədəliyev — IJF World Judo Masters, −73 kg, Dushanbe, 19 Dec 2026: gold, final vs Kazbek Naguchev (UAE) decided by one yuko; previous AZ −73 kg Masters winner Rüstəm Orucov 2018 (8 years); bronze at the Baku World Championships in Oct 2026.",
+  "format": "trend",
+  "picked_at": "14:55–15:05 Baku 20 Dec (2nd trend check: no fresher AZ story; no new AZ medal found for Masters day 3; this week's 18:30 sports count = 0 → quota OK)",
+  "sources": [
+   "https://www.euronews.com/2026/12/19/spectacular-judo-and-golden-moments-at-the-dushanbe-world-judo-masters",
+   "https://tafs.uz/en/2026/12/19/dushanbe-world-judo-masters-champions-decided-on-lightweight-day",
+   "https://www.trend.az/azerbaijan/4259785.html",
+   "https://judoinside.com/news/top-seeds-fall-and-old-rivals-answer-back-on-masters-day-two-in-dushanbe-100099/",
+   "https://en.wikipedia.org/wiki/Judo_World_Masters",
+   "https://www.azernews.az/sports/265118.html"
+  ],
+  "context_check": "Masters ≠ World Championships: never 'dünya çempionu'. The 8-year gap is ONLY the −73 kg Masters title (Orucov 2018; judoinside + Wikipedia list) — voice says 'Yetmiş üç kiloqramda Masters qızılı', not 'Azerbaijan's first gold in 8 years' (Heydarov is Olympic champion at 73 kg, Paris 2024). Oct Baku bronze: azernews + judoinside. No betting/prize mentions.",
+  "hooks": [
+   "Səkkiz illik gözləmə bitdi!",
+   "Bircə yuko — və dünya Masters qızılı Azərbaycanın!",
+   "İki ayda bürüncdən qızıla: Rəşid Məmmədəliyev!",
+   "Otuz altı ən güclüdən biri: Rəşid Məmmədəliyev!",
+   "Səkkiz il sonra yenə qızıl: Düşənbədə tarixi qələbə!"
+  ],
+  "hook_pick": "Səkkiz illik gözləmə bitdi! — number (8) + emotion (the wait is over), short and calm to say; the name follows in sentence 2 and the bronze→gold turn is the payoff.",
+  "voice_text": "Səkkiz illik gözləmə bitdi! Rəşid Məmmədəliyev cüdo üzrə Dünya Masters turnirini qazandı. Yetmiş üç kiloqramda Masters qızılı Azərbaycana son dəfə iki min on səkkizdə gəlmişdi. Finalı cəmi bir yuko həll etdi. İki ay əvvəl Bakıda bürünc almışdı. İndi isə Düşənbədə qızıl! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 49,
+  "language_check": "Section L read aloud sentence by sentence: all ≤ 13 words, everyday words, numbers spelled out, 'X üzrə turnir', 'həll etdi', 'bürünc almışdı' — natural Baku speech; no Turkish forms.",
+  "voice": "pending"
  }
 }

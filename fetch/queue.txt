@@ -2638,3 +2638,16 @@ w1220_hamm.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Dag%20Hammars
 w1220_unhq.jpg https://commons.wikimedia.org/wiki/Special:FilePath/UNO%20New%20York.JPG?width=1600
 w1220_uthantjfk.jpg https://commons.wikimedia.org/wiki/Special:FilePath/U%20Thant%20and%20John%20F.%20Kennedy.PNG?width=1600
 c1220p_info.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=size|extmetadata&titles=File%3AAnt%C3%B3nio%20Guterres%20-%202019%20%28cropped%29.jpg%7CFile%3ACOP30%20-%20Ant%C3%B3nio%20Guterres%2006.jpg%7CFile%3ACatherine%20Pollard.jpg%7CFile%3AU%20Thant%20%281963%29.jpg%7CFile%3AU-Thant%202.jpg%7CFile%3ADag%20Hammarskjold%20outside%20the%20UN%20building.jpg%7CFile%3AUNO%20New%20York.JPG%7CFile%3AU%20Thant%20and%20John%20F.%20Kennedy.PNG
+w1220_hamm.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Dag_Hammarskjold_outside_the_UN_building.jpg/1600px-Dag_Hammarskjold_outside_the_UN_building.jpg
+w1220_hamm_orig.jpg https://upload.wikimedia.org/wikipedia/commons/c/c2/Dag_Hammarskjold_outside_the_UN_building.jpg
+w1220_unhq.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/UNO_New_York.JPG/1600px-UNO_New_York.JPG
+w1220_unhq_orig.jpg https://upload.wikimedia.org/wikipedia/commons/1/14/UNO_New_York.JPG
+w1220_uthant2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/U-Thant_2.jpg/1600px-U-Thant_2.jpg
+w1220_uthant2_orig.jpg https://upload.wikimedia.org/wikipedia/commons/2/25/U-Thant_2.jpg
+w1220_guterres1.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Ant%C3%B3nio_Guterres_2021_%283x4_cropped%29.jpg/1600px-Ant%C3%B3nio_Guterres_2021_%283x4_cropped%29.jpg
+w1220_guterres1_orig.jpg https://upload.wikimedia.org/wikipedia/commons/1/17/Ant%C3%B3nio_Guterres_2021_%283x4_cropped%29.jpg
+w1220_guterres3.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/21.05.2023_-_Encontro_com_o_Secret%C3%A1rio-Geral_da_Organiza%C3%A7%C3%A3o_das_Na%C3%A7%C3%B5es_Unidas%2C_Ant%C3%B3nio_Guterres_-_52914132153.jpg/1600px-21.05.2023_-_Encontro_com_o_Secret%C3%A1rio-Geral_da_Organiza%C3%A7%C3%A3o_das_Na%C3%A7%C3%B5es_Unidas%2C_Ant%C3%B3nio_Guterres_-_52914132153.jpg
+w1220_guterres3_orig.jpg https://upload.wikimedia.org/wikipedia/commons/0/05/21.05.2023_-_Encontro_com_o_Secret%C3%A1rio-Geral_da_Organiza%C3%A7%C3%A3o_das_Na%C3%A7%C3%B5es_Unidas%2C_Ant%C3%B3nio_Guterres_-_52914132153.jpg
+w1220_hamm2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Dag_Hammarskj%C3%B6ld.jpg/1600px-Dag_Hammarskj%C3%B6ld.jpg
+w1220_hamm2_orig.jpg https://upload.wikimedia.org/wikipedia/commons/c/c3/Dag_Hammarskj%C3%B6ld.jpg
+c1220p_info2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|Credit&titles=File%3ACatherine%20Pollard.jpg%7CFile%3AU%20Thant%20%281963%29.jpg%7CFile%3ACOP30%20-%20Ant%C3%B3nio%20Guterres%2006.jpg%7CFile%3ADag%20Hammarskjold%20outside%20the%20UN%20building.jpg%7CFile%3AUNO%20New%20York.JPG%7CFile%3AU-Thant%202.jpg%7CFile%3AAnt%C3%B3nio%20Guterres%202021%20%283x4%20cropped%29.jpg%7CFile%3A21.05.2023%20-%20Encontro%20com%20o%20Secret%C3%A1rio-Geral%20da%20Organiza%C3%A7%C3%A3o%20das%20Na%C3%A7%C3%B5es%20Unidas%2C%20Ant%C3%B3nio%20Guterres%20-%2052914132153.jpg%7CFile%3ADag%20Hammarskj%C3%B6ld.jpg

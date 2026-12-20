@@ -288,6 +288,27 @@
    "flow_id": "080MlewYUCMsxJiVHjOa",
    "generated_at": "~14:59 Baku"
   },
-  "caption_note": "Add 'Səs: elevenlabs.io' to the caption (free plan)."
+  "caption_note": "Add 'Səs: elevenlabs.io' to the caption (free plan).",
+  "status": "scheduled",
+  "build": "Motion Reel 60 fps, 26.0 s, 9x16, CRF 22, 6.6 MB; full-bleed / blur-fill photos, fixed subtitle bar (11 chunks, ≥0.43 s/word, max 2 lines), one decoration at a time; 3 critique rounds (reels/2026-12-20_1830/docs/critique.md). SFX non-melodic (thud/tick/whoosh/click, no impacts), ducked 21 dB under the voice, mix.mjs --sfx-db -9, master -14.0 LUFS / -1.2 dBTP. No music.",
+  "frame0_text": "8 İL / GÖZLƏMƏ BİTDİ! / RƏŞİD MƏMMƏDƏLİYEV",
+  "photos": "9 different photos, none reused: AZERTAC Masters photo via Trend (text-free crop, hook); IJF profile; FISU/Wikimedia CC BY 3.0 ×2 (Universiade 2021 hug + fight, blurred behind scoreboard); Astro medya/Wikimedia CC BY 2.0 (Konya 2021 AZ team); Ilgar Jafarov/Wikimedia CC BY-SA 4.0 (Rüstəm Orucov 2016); Шухрат Саъдиев/Wikimedia CC BY-SA 4.0 (Dushanbe evening); Prince Roy/Wikimedia CC BY 2.0 (Dushanbe fountain); Zulfugar Karimov/Unsplash (Baku skyline). Graphics: gold/bronze medal, 2018→2026 timeline, final scoreboard (yuko 1–0).",
+  "agency_photos": [
+   "AZERTAC (Nijat Ismiyev) via trend.az 2026-12-19, cropped to remove the printed 'QIZIL MEDAL' text",
+   "IJF judoka profile photo 30188"
+  ],
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-20_1830_rashid_mammadaliyev_masters.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-20_1830_rashid_mammadaliyev_masters_thumb_yt.jpg",
+  "metricool": {
+   "instagram": 476910726,
+   "tiktok": 476910864,
+   "youtube": 476910743
+  },
+  "tiktok_swap": false,
+  "caption_first_line": "Rəşid Məmmədəliyev cüdo üzrə Dünya Masters turnirini qazandı 🥇 Səkkiz illik gözləmə bitdi!",
+  "first_comment": "Azərbaycanın ən sevdiyin cüdoçusu kimdir? Yaz 👇",
+  "send_line": "📩 Cüdo sevən dostuna göndər (caption + end card)",
+  "yt_title": "Rəşid Məmmədəliyev Dünya Masters qızılı: 8 illik gözləmə bitdi 🥇",
+  "scheduled_at": "~15:57 Baku 20 Dec (getScheduledPosts showed no 18:30 posts before)"
  }
 }

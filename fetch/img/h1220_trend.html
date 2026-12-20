@@ -1,0 +1,2822 @@
+    <!DOCTYPE html>
+<html lang="en" >
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, user-scalable=yes, initial-scale=1.0, maximum-scale=2.0, minimum-scale=1.0">
+        <script>
+            /* RUM INP, 07.12.2026: Search Console reports INP > 200 ms on mobile. This measures the visit's slowest
+               tap/keypress (the INP the way Chrome counts it) and what ran at that moment (Long Animation Frames:
+               which script, how long). One beacon to /rum when the page is hidden; nginx writes it to
+               /var/log/nginx/rum.log without the IP (conf.d/_01-rum-log-format.conf). Chrome/Edge/Android only,
+               elsewhere it does nothing. Remove together with the nginx location when the measurement is over. */
+            (function () {
+                var P = window.PerformanceObserver, T = P && P.supportedEntryTypes;
+                if (!T || T.indexOf('event') < 0 || !navigator.sendBeacon) return;
+                var acts = {}, frames = [], sent = false, eo, fo;
+                function sel(el) {
+                    var out = [], k = 0, s, c;
+                    while (el && el.nodeType === 1 && k < 3) {
+                        s = el.tagName.toLowerCase();
+                        if (el.id) { out.unshift(s + '#' + el.id); break; }
+                        c = typeof el.className === 'string' ? el.className.replace(/^\s+|\s+$/g, '').split(/\s+/).slice(0, 2).join('.') : '';
+                        out.unshift(c ? s + '.' + c : s);
+                        el = el.parentElement; k++;
+                    }
+                    return out.join('>').slice(0, 150);
+                }
+                function src(u) {
+                    if (!u) return '-';
+                    var m = u.split('?')[0].split('#')[0].match(/^https?:\/\/([^\/]+)(\/.*)?$/), p;
+                    if (!m) return u.slice(0, 60);
+                    p = (m[2] || '/').split('/');
+                    return ((m[1] === location.host ? '' : m[1]) + '/' + p[p.length - 1]).slice(0, 80);
+                }
+                try {
+                    eo = new P(function (list) {
+                        onEvents(list.getEntries());
+                    });
+                    eo.observe({type: 'event', buffered: true, durationThreshold: 16});
+                    if (T.indexOf('long-animation-frame') >= 0) {
+                        fo = new P(function (list) {
+                            onFrames(list.getEntries());
+                        });
+                        fo.observe({type: 'long-animation-frame', buffered: true});
+                    }
+                } catch (x) { return; }
+                function onEvents(entries) {
+                    entries.forEach(function (e) {
+                        // One tap gives several entries (pointerdown, pointerup, click). Chrome's INP is the longest of
+                        // them, not the span between them (that would count the finger held on the screen). The
+                        // breakdown joins the entries painted in the same frame as the longest (as web-vitals does).
+                        if (!e.interactionId) return;
+                        var a = acts[e.interactionId] || (acts[e.interactionId] = {d: 0, list: [], g: ''});
+                        a.list.push({s: e.startTime, e: e.startTime + e.duration, ps: e.processingStart, pe: e.processingEnd, t: e.name});
+                        if (e.duration > a.d) { a.d = e.duration; a.t = e.name; a.s = e.startTime; a.end = e.startTime + e.duration; }
+                        if (e.target && (!a.g || e.name === 'click')) a.g = sel(e.target);
+                    });
+                }
+                function breakdown(a) {
+                    var i, x, ps = Infinity, pe = 0, run = 0;
+                    for (i = 0; i < a.list.length; i++) {
+                        x = a.list[i];
+                        if (Math.abs(x.e - a.end) > 8) continue;
+                        ps = Math.min(ps, x.ps); pe = Math.max(pe, x.pe);
+                        if (x.pe - x.ps > run) { run = x.pe - x.ps; a.t = x.t; }
+                    }
+                    a.i = ps - a.s; a.p = pe - ps; a.r = a.end - pe;
+                }
+                function onFrames(entries) {
+                    entries.forEach(function (f) {
+                        frames.push(f);
+                        if (frames.length > 300) frames.shift();
+                    });
+                }
+                function send() {
+                    if (sent) return;
+                    // A tap on a link hides the page before the observers' callbacks ran: take what is pending.
+                    try { onEvents(eo.takeRecords()); if (fo) onFrames(fo.takeRecords()); } catch (x) {}
+                    var list = [], id, w, n, by = {}, keys, i, j, f, s, k, bl = 0, q, parts = [], nav, path = location.pathname;
+                    for (id in acts) list.push(acts[id]);
+                    n = list.length;
+                    if (!n) return;
+                    sent = true;
+                    list.sort(function (a, b) { return b.d - a.d; });
+                    w = list[Math.min(n - 1, Math.floor(n / 50))];
+                    breakdown(w);
+                    for (i = 0; i < frames.length; i++) {
+                        f = frames[i];
+                        if (f.startTime < w.s + w.d && f.startTime + f.duration > w.s) {
+                            bl += f.blockingDuration || 0;
+                            for (j = 0; j < f.scripts.length; j++) {
+                                s = f.scripts[j];
+                                k = src(s.sourceURL) + ' ' + String(s.invoker || '').slice(0, 40);
+                                by[k] = (by[k] || 0) + s.duration;
+                            }
+                        }
+                    }
+                    keys = Object.keys(by).sort(function (a, b) { return by[b] - by[a]; }).slice(0, 4);
+                    nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+                    q = {v: 2, inp: Math.round(w.d), ty: w.t, id: Math.round(w.i), pr: Math.round(w.p), ps: Math.round(w.r),
+                        at: Math.round(w.s), le: nav ? Math.round(nav.loadEventEnd) : '', n: n, bl: Math.round(bl),
+                        pg: path === '/' ? 'home' : (/\/\d+\.html$/.test(path) ? 'news' : 'c:' + path.split('/')[1]),
+                        vw: window.innerWidth, dm: navigator.deviceMemory || '', hc: navigator.hardwareConcurrency || '',
+                        tg: w.g, sc: keys.map(function (x) { return x + ':' + Math.round(by[x]); }).join('|')};
+                    for (k in q) parts.push(k + '=' + encodeURIComponent(q[k]));
+                    navigator.sendBeacon('/rum?' + parts.join('&').slice(0, 1800));
+                }
+                addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') send(); });
+                addEventListener('pagehide', send);
+            })();
+        </script>
+                <script>(function(d){if(navigator.share)d.documentElement.classList.add('has-native-share');})(document);</script>
+        <title>Azerbaijani judoka claims World Masters title - Trend.Az</title>
+
+                    <meta name="description" content="BAKU, Azerbaijan, December 19. Azerbaijani judoka Rashid Mammadaliyev has won the gold medal at the World Masters tournament held in Tajikistan. In the final, he defeated Emirati judoka Kazbek…">
+                
+                <meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+        <!-- #FAVICONS -->
+        <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png?v=2022011801">
+        <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png?v=2022011801">
+        <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon/android-chrome-192x192.png?v=2022011801">
+        <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png?v=2022011801">
+        <link rel="manifest" href="/assets/favicon/site.webmanifest?v=2022011801">
+        <link rel="mask-icon" href="/assets/favicon/safari-pinned-tab.svg?v=2022011801" color="#87080e">
+        <link rel="shortcut icon" href="/assets/favicon/favicon.ico?v=2022011801">
+        <meta name="msapplication-TileColor" content="#87080e">
+        <meta name="msapplication-TileImage" content="/assets/favicon/mstile-144x144.png?v=2022011801">
+        <meta name="msapplication-config" content="/assets/favicon/browserconfig.xml?v=2022011801">
+        <meta name="theme-color" content="#87080e">
+
+        <meta name="yandex-verification" content="1e2cf2d477210d96"/>
+
+        <link rel="stylesheet" href="/assets/css/style.min.css?v=1794667848">
+        <link rel="stylesheet" href="/assets/css/search_modal_v2.css?v=1794667848">
+        <link rel="stylesheet" href="/assets/css/header_v2.css?v=1794667848">
+        <link rel="stylesheet" href="/assets/css/trial_popup.css?v=1794667848">
+        <link rel="stylesheet" href="/assets/css/promo_popup.css?v=1796804961">
+        <link rel="stylesheet" href="/assets/css/premium_badge.css?v=1794667848">
+        <!-- Print stylesheet — media="print" so the file is fetched/parsed
+             only when the user actually prints. Hides ads, sidebars,
+             popups, and AJAX-loaded sibling articles; renders just the
+             article tagged .is-printing (set by social_share.js when
+             the Print button is clicked). -->
+        <link rel="stylesheet" href="/assets/css/print.css?v=1794667848" media="print">
+
+        <script>
+            var trend_lang = 'en';
+            var trend_site = 'news';
+            var trend_cat = 'azerbaijan';
+            var trend_cat_list = ["azerbaijan","society","topic-sport"];
+            var trend_front_page = 'no';
+            // Popups, one counter for all three: 1st close — no popup for 7 days, 2nd — 30 days, 3rd — never;
+            // a click on the offer — 30 days. Sent to GAM as show_popup_ad on the popup slot.
+            window.trendPopupLadder = (function () {
+                var KEY = 'trend_popup_ladder', DAY = 864e5;
+                function read() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+                function write(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
+                return {
+                    allowed: function () { var s = read(); return (s.c || 0) < 3 && (s.u || 0) <= Date.now(); },
+                    closed: function () { var s = read(); s.c = Math.min((s.c || 0) + 1, 3); s.u = Date.now() + (s.c === 1 ? 7 : 30) * DAY; write(s); },
+                    clicked: function () { var s = read(); s.u = Date.now() + 30 * DAY; write(s); }
+                };
+            })();
+        </script>
+
+                        <script async="async" src='https://www.googletagservices.com/tag/js/gpt.js'></script>
+        <script>
+            var googletag = googletag || {};
+            googletag.cmd = googletag.cmd || [];
+
+            var slotUIDs = {};
+            var slotTIMERS = {};
+            var TREND_Slots = [];
+        </script>
+                            <script>
+                googletag.cmd.push(function () {
+                    googletag.defineSlot("/4895143/TREND_slot_top_980x120", [[980, 120], [1000, 120], [1320, 120], [1330, 120]], "TREND_slot_top_980x120").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_news_top_980x120", [[980, 120], [1000, 120], [1320, 120], [1330, 120]], "TREND_slot_news_top_980x120").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_news_bottom_980x120", [[980, 120], [1000, 120], [1320, 120], [1330, 120]], "TREND_slot_news_bottom_980x120").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_horizontal_top_728x90", [[728, 90], [1320, 120], [1330, 120]], "TREND_slot_horizontal_top_728x90").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_horizontal_02_728x90", [[728, 90], [1320, 120], [1330, 120]], "TREND_slot_horizontal_02_728x90").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_horizontal_01_left_362x80", [362, 80], "TREND_slot_horizontal_01_left_362x80").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_horizontal_01_right_362x80", [362, 80], "TREND_slot_horizontal_01_right_362x80").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_right_top_240x400", [[300, 600], [240, 400]], "TREND_slot_right_top_240x400").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_right_top_240x400_02", [[300, 600], [240, 400]], "TREND_slot_right_top_240x400_02").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_right_bottom_240x400", [[300, 600], [240, 400]], "TREND_slot_right_bottom_240x400").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_Slot_240x200_01", [[300, 300], [240, 200]], "TREND_Slot_240x200_01").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_Slot_240x200_02", [[300, 300], [240, 200]], "TREND_Slot_240x200_02").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_right_news_top_240x400", [[300, 600], [240, 400]], "TREND_slot_right_news_top_240x400").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_right_news_bottom_240x400", [[300, 600], [240, 400]], "TREND_slot_right_news_bottom_240x400").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_news_bottom_468x60", [468, 60], "TREND_slot_news_bottom_468x60").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_horizontal_news_01_728x90", [728, 90], "TREND_slot_horizontal_news_01_728x90").addService(googletag.pubads());
+                    googletag.defineSlot('/4895143/TREND_slot_horizontal_down_728x90', [728, 90], 'TREND_slot_horizontal_down_728x90').addService(googletag.pubads());
+                    googletag.defineSlot('/4895143/TREND_Slot_250x250_01', [[300, 300], [250, 250]], 'div-gpt-ad-1408342069117-0').addService(googletag.pubads());
+                    googletag.defineSlot('/4895143/TREND_Slot_250x250_news_01', [[300, 300], [250, 250]], 'div-gpt-ad-1408342069117-2').addService(googletag.pubads());
+                    googletag.defineSlot('/4895143/TREND_Slot_250x250_02', [[300, 300], [250, 250]], 'div-gpt-ad-1408342069117-1').addService(googletag.pubads());
+                    googletag.defineSlot('/4895143/TREND_slot_horizontal_01_240x80', [240, 80], 'TREND_slot_horizontal_01_240x80').addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_END_HTML", [1, 1], "TREND_slot_END_HTML").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_END_HTML_Richmedia", [1, 1], "TREND_slot_END_HTML_Richmedia").addService(googletag.pubads());
+                    googletag.defineSlot("/4895143/TREND_slot_NEWS_END_HTML", [1, 1], "TREND_slot_NEWS_END_HTML").addService(googletag.pubads());
+                    // creative calls window.showTrialPopup().
+                    googletag.defineSlot("/4895143/TREND_slot_trial_popup", [1, 1], "TREND_slot_trial_popup").addService(googletag.pubads()).setConfig({targeting: {show_popup_ad: [window.trendPopupLadder.allowed() ? 'true' : 'false']}});
+                    googletag.setConfig({targeting: {trend_site: [trend_site], trend_lang: [trend_lang], trend_cat: trend_cat_list, trend_front_page: [trend_front_page]}});
+                    //googletag.setConfig({singleRequest: true});
+                    googletag.setConfig({collapseDiv: 'ON_NO_FILL'});
+                    googletag.enableServices();
+                });
+
+                function displayGPTSlot(slotId, divId) {
+                    googletag.cmd.push(function () {
+                        // Slot.setTargeting() is deprecated — GPT 2024+ prefers
+                        // setConfig({targeting: ...}) for per-slot targeting.
+                        // See https://goo.gle/gpt-message#171
+                        var slot = googletag.defineSlot("/4895143/" + slotId, [[300, 600], [240, 400]], divId)
+                            .addService(googletag.pubads());
+                        slot.setConfig({
+                            targeting: {
+                                trend_site: [trend_site],
+                                trend_lang: [trend_lang],
+                                trend_cat: trend_cat_list,
+                                trend_front_page: [trend_front_page]
+                            }
+                        });
+                        googletag.display(slot);
+                    });
+                }
+            </script>
+        
+                
+                <script>window.yaContextCb = window.yaContextCb || []</script>
+        <script src="https://yandex.ru/ads/system/context.js" async></script>
+        
+        <link rel="canonical" href="https://www.trend.az/azerbaijan/4259785.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@trend_en">
+<meta name="twitter:description" content="BAKU, Azerbaijan, December 19. Azerbaijani judoka Rashid Mammadaliyev has won the gold medal at the World Masters tournament held in Tajikistan. In the final, he defeated Emirati judoka Kazbek…">
+<meta name="twitter:title" content="Azerbaijani judoka claims World Masters title">
+<meta name="lastmod" content="2026-12-19T19:18:50+04:00">
+<meta name="pubdate" content="2026-12-19T19:18:50+04:00">
+<meta property="fb:app_id" content="2741694992818354">
+<meta property="og:title" content="Azerbaijani judoka claims World Masters title">
+<meta property="og:description" content="BAKU, Azerbaijan, December 19. Azerbaijani judoka Rashid Mammadaliyev has won the gold medal at the World Masters tournament held in Tajikistan. In the final, he defeated Emirati judoka Kazbek…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.trend.az/azerbaijan/4259785.html">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Trend.Az">
+<meta property="article:section" content="Azerbaijan">
+<meta property="article:published_time" content="2026-12-19T19:18:50+04:00">
+<meta property="article:modified_time" content="2026-12-19T19:18:50+04:00">
+<meta property="og:updated_time" content="2026-12-19T19:18:50+04:00">
+<meta property="article:tag" content="judo">
+<meta name="twitter:image" content="https://www.trend.az/media/2026/12/19/1797685072409079210_1200x630.jpg">
+<meta property="og:image" content="https://www.trend.az/media/2026/12/19/1797685072409079210_1200x630.jpg">
+<meta property="og:image:width" content="922">
+<meta property="og:image:height" content="630">
+<link rel="image_src" href="https://www.trend.az/media/2026/12/19/1797685072409079210_1200x630.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.trend.az/azerbaijan/4259785.html"},"headline":"Azerbaijani judoka claims World Masters title","description":"BAKU, Azerbaijan, December 19. Azerbaijani judoka Rashid Mammadaliyev has won the gold medal at the World Masters tournament held in Tajikistan. In the final, he defeated Emirati judoka Kazbek…","image":{"@type":"ImageObject","url":"https://www.trend.az/media/2026/12/19/1797685072409079210_1200x630.jpg","width":922,"height":630},"datePublished":"2026-12-19T19:18:50+04:00","dateModified":"2026-12-19T19:18:50+04:00","author":{"@type":"Person","@id":"https://www.trend.az/authors/nijat_ismiyev/#person","name":"Nijat Ismiyev","url":"https://www.trend.az/authors/nijat_ismiyev/","worksFor":{"@id":"https://www.trend.az/#organization"}},"publisher":{"@type":"NewsMediaOrganization","@id":"https://www.trend.az/#organization","name":"Trend.Az","url":"https://www.trend.az/","logo":{"@type":"ImageObject","url":"https://www.trend.az/assets/img/logo.png"},"sameAs":["https://www.facebook.com/en.trend.az","https://twitter.com/trend_en","https://t.me/TrendNewsAgency","https://www.whatsapp.com/channel/0029VaDeZSSD8SE3IQQJrJ3z","https://news.google.com/publications/CAAqIQgKIhtDQklTRGdnTWFnb0tDSFJ5Wlc1a0xtRjZLQUFQAQ"],"ethicsPolicy":"https://www.trend.az/editorial-standards","correctionsPolicy":"https://www.trend.az/corrections","masthead":"https://www.trend.az/masthead","missionCoveragePrioritiesPolicy":"https://www.trend.az/about","ownershipFundingInfo":"https://www.trend.az/masthead","verificationFactCheckingPolicy":"https://www.trend.az/editorial-standards","unnamedSourcesPolicy":"https://www.trend.az/editorial-standards","actionableFeedbackPolicy":"https://www.trend.az/corrections","foundingDate":"1995","address":{"@type":"PostalAddress","streetAddress":"14 Bakhtiyar Vahabzade str.","addressLocality":"Baku","postalCode":"AZ1141","addressCountry":"AZ"}},"inLanguage":"en","articleSection":"Azerbaijan","isAccessibleForFree":true,"keywords":"judo","about":[{"@type":"Thing","name":"judo","url":"https://www.trend.az/tags/27242/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trend.az/"},{"@type":"ListItem","position":2,"name":"Azerbaijan","item":"https://www.trend.az/azerbaijan/"},{"@type":"ListItem","position":3,"name":"Azerbaijani judoka claims World Masters title","item":"https://www.trend.az/azerbaijan/4259785.html"}]}</script>
+<script>var openedNews={};</script>
+<link rel="stylesheet" href="/assets/css/swiper.min.css?v1794667848">
+<link rel="stylesheet" href="/assets/css/jquery.fancybox.min.css?v1794667848">
+
+        <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3L3QD46P5N"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-3L3QD46P5N');
+</script>        <!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=5765395', 'ym');
+
+    ym(5765395, 'init', {ssr:true, clickmap:true, referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true, lang: 'en'});
+</script>
+<!-- /Yandex.Metrika counter -->        <!--LiveInternet counter-->
+<script>
+    new Image().src = "https://counter.yadro.ru/hit?r"+
+        escape(document.referrer)+((typeof(screen)=="undefined")?"":
+            ";s"+screen.width+"*"+screen.height+"*"+(screen.colorDepth?
+                screen.colorDepth:screen.pixelDepth))+";u"+escape(document.URL)+
+        ";h"+escape(document.title.substring(0,150))+
+        ";"+Math.random();</script>
+<!--/LiveInternet-->        
+    </head>
+    <body>
+<!-- Yandex.Metrika counter -->
+<noscript><div><img src="https://mc.yandex.ru/watch/5765395" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->        <div id="masthead-strip" class="masthead-strip" data-banner-mode="hide-delayed">
+        <div class="container">
+                                                <div id="TREND_slot_news_top_980x120" style="aspect-ratio: 1330/120; width: 100%; overflow: hidden;">
+    <script>
+        googletag.cmd.push(function () {
+            googletag.display('TREND_slot_news_top_980x120');
+        });
+    </script>
+</div>                                    </div>
+    </div>
+<header class="header-wrapper header-v2" id="header-v2" role="banner">
+
+    <div class="header-v2-bar">
+        <div class="container">
+            <div class="header-v2-row">
+
+                                <a href="/" class="header-v2-logo" aria-label="Trend.az">
+                    <img class="header-v2-logo-img" src="/assets/img/logo30.svg?v558" alt="Trend.az">
+                                            <img src="/assets/img/flower_icon.png?v3" class="header-v2-logo-icon" alt="">
+                                    </a>
+
+                                <div class="header-v2-right">
+
+                                        <button type="button" class="header-v2-icon-btn search-modal-btn" aria-label="Search">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <path d="M21 21l-4.35-4.35"></path>
+                        </svg>
+                    </button>
+
+                                        <div class="header-v2-dropdown header-v2-lang-dd" data-dd>
+                        <button type="button" class="header-v2-lang-toggle" data-dd-toggle aria-haspopup="true" aria-expanded="false">
+                            <span>EN</span>
+                            <svg class="header-v2-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="header-v2-dd-menu lang-wrapper" role="menu">
+                                                            <a href="https://az.trend.az/"
+                                   class="header-v2-dd-item lang-link"
+                                   data-lang="az"
+                                   role="menuitem">
+                                    <span class="header-v2-lang-code">AZ</span>
+                                    <span class="header-v2-lang-title">Azərbaycan</span>
+                                </a>
+                                                            <a href="https://ru.trend.az/"
+                                   class="header-v2-dd-item lang-link"
+                                   data-lang="ru"
+                                   role="menuitem">
+                                    <span class="header-v2-lang-code">RU</span>
+                                    <span class="header-v2-lang-title">Русский</span>
+                                </a>
+                                                    </div>
+                    </div>
+
+                                                                    <a href="https://www.trend.az/login?ret=%2Fazerbaijan%2F4259785.html"
+                           class="header-v2-signin">
+                            <svg class="header-v2-signin-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+                                <polyline points="10 17 15 12 10 7"></polyline>
+                                <line x1="15" y1="12" x2="3" y2="12"></line>
+                            </svg>
+                            <span>Sign In</span>
+                        </a>
+                    
+                                        <a href="/pricing/"
+                       class="header-v2-cta">
+                        <span>Subscribe</span>
+                    </a>
+                    
+
+                                        <button type="button" class="header-v2-burger" id="header-v2-burger"
+                            aria-label="Menu"
+                            aria-expanded="false"
+                            aria-controls="header-v2-menu">
+                        <span class="header-v2-burger-label">Menu</span>
+                        <span class="header-v2-burger-icon" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <div class="header-v2-menu-backdrop" id="header-v2-menu-backdrop" aria-hidden="true"></div>
+    <div class="header-v2-menu" id="header-v2-menu" aria-hidden="true">
+        <div class="container">
+
+                        <div class="header-v2-menu-langs-wrap">
+                <div class="header-v2-menu-langs lang-wrapper" role="group" aria-label="Language">
+                                                                        <span class="header-v2-menu-lang-item header-v2-menu-lang-item--active"
+                                  aria-current="true">EN</span>
+                                                                                                <a class="header-v2-menu-lang-item lang-link"
+                               href="https://az.trend.az/"
+                               data-lang="az"
+                               hreflang="az">AZ</a>
+                                                                                                <a class="header-v2-menu-lang-item lang-link"
+                               href="https://ru.trend.az/"
+                               data-lang="ru"
+                               hreflang="ru">RU</a>
+                                                            </div>
+
+                                <button type="button"
+                        class="header-v2-icon-btn search-modal-btn header-v2-menu-search"
+                        aria-label="Search">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="M21 21l-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <nav class="nav-v2"><ul class="bold nav-v2-service"><li><a href="https://www.trend.az/latest/">Latest</a></li><li><a href="https://www.trend.az/latest-premium/">Latest Premium</a></li><li><a href="https://www.trend.az/genres/analysis/">Analysis</a></li><li><a href="https://www.trend.az/genres/interview/">Interviews</a></li><li><a href="https://www.trend.az/business/tenders/">Tenders</a></li></ul><div class="nav-v2-caption nav-v2-caption--regions">Regions</div><ul class="categories nav-v2-regions"><li><a href="https://www.trend.az/azerbaijan/">Azerbaijan</a></li><li class="nav-v2-group"><a href="https://www.trend.az/casia/">Central Asia</a><ul><li class="menu-item"><a href="https://www.trend.az/casia/kazakhstan/" class="menu-link">Kazakhstan</a></li><li class="menu-item"><a href="https://www.trend.az/casia/uzbekistan/" class="menu-link">Uzbekistan</a></li><li class="menu-item"><a href="https://www.trend.az/casia/turkmenistan/" class="menu-link">Turkmenistan</a></li><li class="menu-item"><a href="https://www.trend.az/casia/kyrgyzstan/" class="menu-link">Kyrgyzstan</a></li><li class="menu-item"><a href="https://www.trend.az/casia/tajikistan/" class="menu-link">Tajikistan</a></li></ul></li><li><a href="https://www.trend.az/iran/">Iran</a></li><li class="nav-v2-group"><a href="https://www.trend.az/scaucasus/">South Caucasus</a><ul><li class="menu-item"><a href="https://www.trend.az/scaucasus/georgia/" class="menu-link">Georgia</a></li><li class="menu-item"><a href="https://www.trend.az/scaucasus/armenia/" class="menu-link">Armenia</a></li></ul></li><li class="nav-v2-group"><a href="https://www.trend.az/world/">World</a><ul><li class="menu-item"><a href="https://www.trend.az/world/turkey/" class="menu-link">Türkiye</a></li><li class="menu-item"><a href="https://www.trend.az/world/europe/" class="menu-link">Europe</a></li><li class="menu-item"><a href="https://www.trend.az/world/us/" class="menu-link">US</a></li><li class="menu-item"><a href="https://www.trend.az/world/russia/" class="menu-link">Russia</a></li><li class="menu-item"><a href="https://www.trend.az/world/china/" class="menu-link">China</a></li><li class="menu-item"><a href="https://www.trend.az/world/arab/" class="menu-link">Middle East</a></li><li class="menu-item"><a href="https://www.trend.az/world/other/" class="menu-link">Other</a></li></ul></li></ul><div class="nav-v2-caption nav-v2-caption--topics">Topics</div><ul class="categories nav-v2-topics"><li class="nav-v2-group"><a href="https://www.trend.az/business/">Business</a><ul><li class="menu-item"><a href="https://www.trend.az/business/economy/" class="menu-link">Economy</a></li><li class="menu-item"><a href="https://www.trend.az/business/energy/" class="menu-link">Energy</a></li><li class="menu-item"><a href="https://www.trend.az/business/finance/" class="menu-link">Finance</a></li><li class="menu-item"><a href="https://www.trend.az/business/transport/" class="menu-link">Transport &amp; Logistics</a></li><li class="menu-item"><a href="https://www.trend.az/business/it/" class="menu-link">Technology</a></li><li class="menu-item"><a href="https://www.trend.az/business/agriculture/" class="menu-link">Agriculture</a></li></ul></li><li><a href="https://www.trend.az/politics/">Politics &amp; Diplomacy</a></li><li><a href="https://www.trend.az/security/">Security &amp; Defence</a></li><li><a href="https://www.trend.az/azerbaijan/karabakh/">Karabakh &amp; Peace</a></li><li><a href="https://www.trend.az/society/">Society</a></li><li><a href="https://www.trend.az/environment/">Climate &amp; Environment</a></li><li><a href="https://www.trend.az/culture/">Culture</a></li><li><a href="https://www.trend.az/sport/">Sport</a></li></ul><ul class="bold nav-v2-partners"><li><a href="https://www.azernews.az/">Azernews.az</a></li><li><a href="https://www.idman.biz/en/">İDMAN.BİZ</a></li><li><a href="https://www.dhapress.com/en/">DHA Press</a></li></ul></nav>
+                    </div>
+    </div>
+
+            <div class="news-scroll-indicator">
+            <div class="container">
+                <span id="current-news-title">...</span>
+            </div>
+            <div class="indicator"></div>
+        </div>
+    </header>
+
+<div class="container">
+    <main class="news">
+        <div class="grid">
+            <div class="left-column ov">
+                                <ol class="breadcrumbs">
+                    <li>
+                        <a class="breadcrumb-link" href="/">
+                            <span>Home</span>
+                        </a>
+                    </li>
+                                            <li>
+                            <a class="breadcrumb-link" href="https://www.trend.az/azerbaijan/">
+                                <span>Azerbaijan</span>
+                            </a>
+                        </li>
+                                    </ol>
+                                                
+<div class="article" data-url="https://www.trend.az/azerbaijan/4259785.html">
+        <div class="print-branding-header" style="display: none;" aria-hidden="true">
+        <img src="/assets/img/logo.svg" alt="Trend News Agency" class="print-branding-logo">
+    </div>
+
+    <div class="top-part">
+                    <h1 class=""
+                data-title="Azerbaijani judoka claims World Masters title">Azerbaijani judoka claims World Masters title</h1>
+            <div class="meta">
+                <span class="categories">Azerbaijan</span>
+                <span class="genres">News</span>
+                <span class="date-time">19 December 2026 19:18 (UTC +04:00)</span>
+            </div>
+            <div class="meta">
+                                                                <!--                <ul class="social-info">-->
+                <!--                    <li><i class="icon-eye"></i> --><!--</li>-->
+                <!--                </ul>-->
+            </div>
+                        </div>
+    <div class="left-part">
+        <div class="sticky-content">
+            <div class="social">
+                <ul class="social-sharing">
+    
+        <li class="native">
+        <a role="button"
+           data-share="native"
+           data-url="https://www.trend.az/azerbaijan/4259785.html"
+           data-title="Azerbaijani judoka claims World Masters title"
+           aria-label="Share"><i class="icon-share"></i></a>
+    </li>
+
+    <li class="facebook">
+        <a role="button"
+           data-share="facebook"
+           data-url="https://www.trend.az/azerbaijan/4259785.html"
+           aria-label="Share on Facebook"><i class="icon-facebook"></i></a>
+    </li>
+
+        <li class="twitter">
+        <a role="button"
+           data-share="x"
+           data-url="https://www.trend.az/azerbaijan/4259785.html"
+           data-title="Azerbaijani judoka claims World Masters title"
+           aria-label="Share on X">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+        </a>
+    </li>
+
+    <li class="linkedin">
+        <a role="button"
+           data-share="linkedin"
+           data-url="https://www.trend.az/azerbaijan/4259785.html"
+           aria-label="Share on LinkedIn"><i class="icon-linkedin"></i></a>
+    </li>
+
+            <li class="reddit">
+            <a role="button"
+               data-share="reddit"
+               data-url="https://www.trend.az/azerbaijan/4259785.html"
+               data-title="Azerbaijani judoka claims World Masters title"
+               aria-label="Share on Reddit">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20">
+                    <path d="M22 11.5a2.5 2.5 0 0 0-4.24-1.79c-1.45-.95-3.4-1.55-5.55-1.63l1.04-3.27 2.84.66a1.75 1.75 0 1 0 .2-.97l-3.16-.74a.5.5 0 0 0-.59.34l-1.21 3.81c-2.27.04-4.32.65-5.84 1.62A2.5 2.5 0 1 0 3.4 13.4c-.05.27-.07.55-.07.82 0 3.04 3.86 5.5 8.62 5.5s8.62-2.46 8.62-5.5c0-.27-.02-.55-.07-.82A2.5 2.5 0 0 0 22 11.5zM7 13.25a1.25 1.25 0 1 1 2.5 0 1.25 1.25 0 0 1-2.5 0zm8.45 3.92c-1 .67-2.39 1.03-3.5 1.03s-2.5-.36-3.5-1.03a.5.5 0 0 1 .55-.83c.78.52 1.96.86 2.95.86s2.17-.34 2.95-.86a.5.5 0 1 1 .55.83zm-.7-2.67a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/>
+                </svg>
+            </a>
+        </li>
+    
+    
+    <li class="whatsapp">
+        <a role="button"
+           data-share="whatsapp"
+           data-url="https://www.trend.az/azerbaijan/4259785.html"
+           data-title="Azerbaijani judoka claims World Masters title"
+           aria-label="Share on WhatsApp"><i class="icon-whatsapp"></i></a>
+    </li>
+
+    <li class="telegram">
+        <a role="button"
+           data-share="telegram"
+           data-url="https://www.trend.az/azerbaijan/4259785.html"
+           data-title="Azerbaijani judoka claims World Masters title"
+           aria-label="Share on Telegram"><i class="icon-telegram"></i></a>
+    </li>
+
+    <li class="email">
+        <a role="button"
+           data-share="email"
+           data-url="https://www.trend.az/azerbaijan/4259785.html"
+           data-title="Azerbaijani judoka claims World Masters title"
+           aria-label="Share by email"><i class="icon-envelope-open"></i></a>
+    </li>
+
+    <li class="print">
+        <a role="button"
+           data-share="print"
+           aria-label="Print article"><i class="icon-print"></i></a>
+    </li>
+</ul>
+            </div>
+        </div>
+    </div>
+    <div class="right-part">
+                    
+
+            <div class="image-wrapper">
+                <img src="https://www.trend.az/media/2026/12/19/1797685072409079210_1200x630.jpg" fetchpriority="high"                     alt="Azerbaijani judoka claims World Masters title" style="aspect-ratio: 922 / 630;">
+                                    <div class="image-copyright">Photo: AZERTAC</div>
+                            </div>
+                <div class="article-paddings">
+            
+                <div class="author">
+                    <figure><img src="https://ru.trend.az/media/2024/05/17/trend_logo.jpg" alt="Nijat Ismiyev"></figure>
+                    <div>
+                        <h6>Nijat Ismiyev</h6>
+                                                <a class="read-more" href="https://www.trend.az/authors/nijat_ismiyev/">Read more</a>
+                    </div>
+                </div>
+
+                    </div>
+
+
+                <div class="article-content article-paddings">
+            <p><strong>BAKU, Azerbaijan, December 19.</strong> Azerbaijani
+judoka Rashid Mammadaliyev has won the gold medal at the World
+Masters tournament held in Tajikistan.</p>
+<p>In the final, he defeated Emirati judoka Kazbek Naguchev to
+claim the tournament's top prize.</p><!-- inPage/Inpage/ -->
+<!--<script async src="//code.ainsyndication.com/v2/js/slot.js?01092020"></script>-->
+<!--<ins class="ainsyndication" style="display:block; width: 100%; z-index: -1;" data-ad-slot="4246"></ins>-->
+<!-- inPage/Inpage/ -->
+
+<div id="ad-video-container-6b27bdf7c4329" style="position: relative; width: 100%; height: 0;"></div>
+<script>
+    (function(containerId) {
+        if (typeof window.loadAdVideoZL === 'undefined') {
+            window.loadAdVideoZL = new Promise((resolve, reject) => {
+                import('/vast_test/main.js?20260507001')
+                    .then(module => {
+                        window.initAdVideoZL = module.default;
+                        resolve(window.initAdVideoZL);
+                    })
+                    .catch(reject);
+            });
+        }
+
+        window.loadAdVideoZL.then((initAdVideoZL) => {
+            initAdVideoZL(containerId);
+        });
+    })('ad-video-container-6b27bdf7c4329');
+</script>
+        </div>
+        
+        
+                    <section class="tags article-paddings" aria-labelledby="article-tags-heading">
+                <h2 id="article-tags-heading" class="tag-title">Tags:</h2>
+                <ul>
+                                            <li class="tag-item">
+                            <a href="https://www.trend.az/tags/27242/" rel="tag">judo</a>
+                        </li>
+                                    </ul>
+            </section>
+        
+
+
+                <div class="article-paddings">
+            <div class="read-news-on">
+    <h4>Follow Trend on</h4>
+    <ul>
+                    <li class="whatsapp">
+                <a href="https://www.whatsapp.com/channel/0029VaDeZSSD8SE3IQQJrJ3z" target="_blank"><img src="/assets/img/whatsapp_btn.svg?v5" alt="Whatsapp"> <span>Whatsapp</span></a>
+            </li>
+                            <li class="telegram">
+                <a href="https://t.me/TrendNewsAgency" target="_blank"><img src="/assets/img/telegram_btn.svg?v4" alt="Telegram"> <span>Telegram</span></a>
+            </li>
+                            <li class="facebook">
+                <a href="https://www.facebook.com/en.trend.az" target="_blank"><img src="/assets/img/facebook_btn.svg?v4" alt="Facebook"> <span>Facebook</span></a>
+            </li>
+                            <li class="twitter">
+                <a href="https://twitter.com/trend_en" target="_blank"><img src="/assets/img/twitter_btn.svg?v5" alt="Twitter"> <span>Twitter</span></a>
+            </li>
+                
+                            <li class="google-news">
+                <a href="https://news.google.com/publications/CAAqIQgKIhtDQklTRGdnTWFnb0tDSFJ5Wlc1a0xtRjZLQUFQAQ" target="_blank"><img src="/assets/img/googlenews_btn.svg?v3" alt="Google News"> <span>News</span></a>
+            </li>
+            </ul>
+            <div class="google-preferred-source" style="margin-top: 12px;">
+            <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+            <div google-add-preferred-source-btn data-lang="en"></div>
+        </div>
+    </div>        </div>
+
+        <div class="article-paddings article-content article-paddings">
+                            <a href="/pricing/" style="font-weight: bold;"><i class="icon-angle-double-right"></i> Try Trend Premium for 1$</a>
+                                </div>
+
+                <link rel="stylesheet" href="/assets/css/related_news.css?v=1793708586">
+<section class="related-news article-paddings" aria-labelledby="related-news-h-4259785" data-related-for="4259785">
+    <h2 id="related-news-h-4259785" class="related-news-title">Related articles</h2>
+    <ul class="related-news-list">
+                    <li class="related-news-item">
+                <a href="https://www.trend.az/azerbaijan/4259804.html" data-related-pos="1">
+                    <span class="related-news-image">
+                                                    <img src="https://www.trend.az/media/2026/12/20/320x220/8e608071-d2d9-483c-9969-29f408d3034c.jpg" srcset="https://www.trend.az/media/2026/12/20/320x220/8e608071-d2d9-483c-9969-29f408d3034c.jpg 320w, https://www.trend.az/media/2026/12/20/600x410/8e608071-d2d9-483c-9969-29f408d3034c.jpg 600w" sizes="(max-width: 800px) 50vw, 240px" width="320" height="220" loading="lazy" decoding="async" alt="">
+                                            </span>
+                    <div class="related-news-text">
+                        <h3 class="related-news-headline">Azerbaijani snow polo team takes second place at tournament in US</h3>
+                        <span class="related-news-date">01:11</span>
+                    </div>
+                </a>
+            </li>
+                    <li class="related-news-item">
+                <a href="https://www.trend.az/azerbaijan/4258698.html" data-related-pos="2">
+                    <span class="related-news-image">
+                                                    <img src="https://www.trend.az/media/2026/12/16/320x220/17974412106394013777_1200x630.jpg" srcset="https://www.trend.az/media/2026/12/16/320x220/17974412106394013777_1200x630.jpg 320w, https://www.trend.az/media/2026/12/16/600x410/17974412106394013777_1200x630.jpg 600w" sizes="(max-width: 800px) 50vw, 240px" width="320" height="220" loading="lazy" decoding="async" alt="">
+                                            </span>
+                    <div class="related-news-text">
+                        <h3 class="related-news-headline">FIFA sets new date for Azerbaijan-hosted 2027 U20 World Cup</h3>
+                        <span class="related-news-date">16 Dec. 23:08</span>
+                    </div>
+                </a>
+            </li>
+                    <li class="related-news-item">
+                <a href="https://www.trend.az/azerbaijan/4259769.html" data-related-pos="3">
+                    <span class="related-news-image">
+                                                    <img src="https://www.trend.az/media/2026/12/19/320x220/zakir_h_kollegiya.jpg" srcset="https://www.trend.az/media/2026/12/19/320x220/zakir_h_kollegiya.jpg 320w, https://www.trend.az/media/2026/12/19/600x410/zakir_h_kollegiya.jpg 600w" sizes="(max-width: 800px) 50vw, 240px" width="320" height="220" loading="lazy" decoding="async" alt="">
+                                            </span>
+                    <div class="related-news-text">
+                        <h3 class="related-news-headline">Azerbaijan’s Defense Ministry outlines army priorities for 2027</h3>
+                        <span class="related-news-date">19 Dec. 17:41</span>
+                    </div>
+                </a>
+            </li>
+                    <li class="related-news-item">
+                <a href="https://www.trend.az/azerbaijan/4259561.html" data-related-pos="4">
+                    <span class="related-news-image">
+                                                    <img src="https://www.trend.az/media/2026/12/18/320x220/tanker_fire_hucum.png" srcset="https://www.trend.az/media/2026/12/18/320x220/tanker_fire_hucum.png 320w, https://www.trend.az/media/2026/12/18/600x410/tanker_fire_hucum.png 600w" sizes="(max-width: 800px) 50vw, 240px" width="320" height="220" loading="lazy" decoding="async" alt="">
+                                            </span>
+                    <div class="related-news-text">
+                        <h3 class="related-news-headline">Azerbaijani citizen among crew of burning tanker in Black Sea</h3>
+                        <span class="related-news-date">18 Dec. 23:59</span>
+                    </div>
+                </a>
+            </li>
+            </ul>
+</section>
+<span class="rp-data" hidden data-rp-id="4259785" data-rp="t27242:0.684,p3109:0.264,g1000:0.052"></span>
+<link rel="stylesheet" href="/assets/css/related_news.css?v=1793708586">
+<section class="personal-news" data-personal-for="4259785" data-lang="en" data-title="You may also like"></section>
+<script src="/assets/js/personal_news.js?v=1796977569" defer></script>
+
+    </div>
+
+        <div class="print-branding-footer" style="display: none;" aria-hidden="true">
+        <p class="print-source"><strong>Source:</strong> https://www.trend.az/azerbaijan/4259785.html</p>
+        <p class="print-copyright">&copy; 2026 Trend News Agency. All rights reserved.</p>
+    </div>
+</div>
+
+<div class="banner-on-visible" data-slot-id="TREND_slot_Mobile_news_320x50_under_article" style="margin-left: auto; margin-right: auto; height: 100px;">
+            <div id="TREND_slot_Mobile_news_320x50_under_article" style="height: 100px; margin: 0 auto;">
+    <script>
+        googletag.cmd.push(function () {
+            googletag.display('TREND_slot_Mobile_news_320x50_under_article');
+        });
+    </script>
+</div>    </div>
+
+
+<!--<div class="adv-wrapper-horizontal">-->
+<!--    <div style="width: 100%; text-align: center;">-->
+<!--        <ins class="adsbygoogle"-->
+<!--             style="display:block"-->
+<!--             data-ad-client="ca-pub-4269329097479836"-->
+<!--             data-ad-slot="1324310422"-->
+<!--             data-ad-format="auto"-->
+<!--             data-full-width-responsive="true"-->
+            <!--</ins>-->
+<!--        <script>-->
+<!--            (adsbygoogle = window.adsbygoogle || []).push({});-->
+<!--        </script>-->
+<!--    </div>-->
+<!--</div>-->
+<script>
+    openedNews.lang = "en";
+    openedNews.id = 4259785;
+    openedNews.date = 1797693530;
+    openedNews.category_id = 1000;
+    openedNews.genre_id = 20;
+</script>
+
+            </div>
+            <div class="right-column">
+                <div class="sticky-content">
+                        <div class="adv-wrapper">
+                    <div id="TREND_slot_right_news_top_240x400_1797766647" style="min-width: 240px; min-height: 400px;">
+    <script>
+        displayGPTSlot('TREND_slot_right_news_top_240x400', 'TREND_slot_right_news_top_240x400_1797766647');
+    </script>
+</div>            </div>
+                </div>
+            </div>
+
+                            <div class="column-span-2">
+                    <div class="adv-wrapper-horizontal">
+                        <div id="TREND_slot_news_bottom_980x120">
+    <script>
+        googletag.cmd.push(function () {
+            googletag.display('TREND_slot_news_bottom_980x120');
+        });
+    </script>
+</div>                    </div>
+                </div>
+            
+            <div id="more_news_loader" class="lds-ellipsis column-span-2" aria-hidden="true">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+    </main>
+</div>
+
+
+<div class="side-news-list-btn">
+    Latest <i class="icon-angle-double-right"></i>
+</div>
+
+<div class="side-news-list">
+    <div class="section-title"><h3>Latest</h3></div>
+    <div class="btn-close"><i class="icon-cancel"></i></div>
+    <div class="news-list-scroll">
+        <ul class="news-list">
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259718.html">
+                        <h4 class="paid-news">Kyrgyzstan–Finland trade rises 59.4% to $15M in nine months</h4>
+                        <div class="meta">
+                            <span class="date-time">15:11 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259736.html">
+                        <h4 class="">Weekly review of prices for Azeri Light, Dated Brent, and Urals</h4>
+                        <div class="meta">
+                            <span class="date-time">14:00 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">Round-up</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259743.html">
+                        <h4 class="paid-news">Uzbekistan's electrical equipment output rises 11.1% to $2.1B in ten months</h4>
+                        <div class="meta">
+                            <span class="date-time">13:10 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">Analysis</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259848.html">
+                        <h4 class="">Azerbaijani People's Artist highlights importance of exhibition dedicated to destroyed cities</h4>
+                        <div class="meta">
+                            <span class="date-time">12:46 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259850.html">
+                        <h4 class="">“Urbicide – Destroyed Cities” exhibition: Damage to Karabakh’s cultural heritage must not be forgotten (PHOTO)</h4>
+                        <div class="meta">
+                            <span class="date-time">12:44 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259713.html">
+                        <h4 class="paid-news">Kyrgyzstan's trade with Slovenia rises 5.5% to $16.8M in nine months</h4>
+                        <div class="meta">
+                            <span class="date-time">12:12 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259846.html">
+                        <h4 class="">Exhibition &quot;Urbicide – Destroyed Cities&quot; is demonstration of historical truth</h4>
+                        <div class="meta">
+                            <span class="date-time">12:10 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259844.html">
+                        <h4 class="">Historical monuments destroyed in Karabakh and East Zangezur showcased through archival materials</h4>
+                        <div class="meta">
+                            <span class="date-time">12:03 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259852.html">
+                        <h4 class="">Morocco appoints new ambassador to Azerbaijan</h4>
+                        <div class="meta">
+                            <span class="date-time">11:56 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/4259832.html">
+                        <h4 class="">Former Google engineer warns of potential AI ‘Chernobyl’ moment</h4>
+                        <div class="meta">
+                            <span class="date-time">11:30 (UTC+04)</span>
+                            <span class="categories">World</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259752.html">
+                        <h4 class="paid-news">Turkmenistan's ATM cash withdrawals rise 1.7% in 10 months</h4>
+                        <div class="meta">
+                            <span class="date-time">11:29 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259838.html">
+                        <h4 class="">Exhibition dedicated to cities destroyed in Karabakh and East Zangezur opens in Baku (PHOTO)</h4>
+                        <div class="meta">
+                            <span class="date-time">11:21 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259836.html">
+                        <h4 class="">7.0-magnitude earthquake strikes eastern Türkiye</h4>
+                        <div class="meta">
+                            <span class="date-time">10:36 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259730.html">
+                        <h4 class="">Weekly review of Azerbaijan’s precious metals market</h4>
+                        <div class="meta">
+                            <span class="date-time">10:00 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">Round-up</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259710.html">
+                        <h4 class="paid-news">Kyrgyzstan–Slovakia trade falls 44.9% to $2.5M in nine months</h4>
+                        <div class="meta">
+                            <span class="date-time">09:09 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259701.html">
+                        <h4 class="">Weekly review of Azerbaijan's foreign exchange market</h4>
+                        <div class="meta">
+                            <span class="date-time">08:00 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">Round-up</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259825.html">
+                        <h4 class="">Uzbekistan's solar power generation surges 627.3% year over year</h4>
+                        <div class="meta">
+                            <span class="date-time">07:57 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">Analysis</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259757.html">
+                        <h4 class="paid-news">Uzbekistan tops Eurasia with $11.2B in accumulated mutual investments</h4>
+                        <div class="meta">
+                            <span class="date-time">07:00 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">Analysis</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259755.html">
+                        <h4 class="paid-news">Kyrgyzstan–Croatia trade increases 24.3% to nearly $1.6M in nine months</h4>
+                        <div class="meta">
+                            <span class="date-time">06:00 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259818.html">
+                        <h4 class="">Kazakhstan-Turkmenistan trade turnover rises 9.2% to $448.2M in ten months</h4>
+                        <div class="meta">
+                            <span class="date-time">05:29 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/azerbaijan/4259740.html">
+                        <h4 class="paid-news">Azerbaijan's Central Bank announces tender for software license purchase</h4>
+                        <div class="meta">
+                            <span class="date-time">05:05 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">Tender</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259731.html">
+                        <h4 class="paid-news">Uzbekistan's avocado imports rise 38.4% to nearly 610 tons in ten months</h4>
+                        <div class="meta">
+                            <span class="date-time">04:08 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">Analysis</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259726.html">
+                        <h4 class="paid-news">Uzbekistan's electricity generation rises 11% year-on-year to 293.9 mln kWh</h4>
+                        <div class="meta">
+                            <span class="date-time">03:09 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">Analysis</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259724.html">
+                        <h4 class="paid-news">Kazakhstan's exports to China rise 14.4% to $14.11B in ten months</h4>
+                        <div class="meta">
+                            <span class="date-time">02:11 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/turkey/4259809.html">
+                        <h4 class="">Earthquake hits Türkiye</h4>
+                        <div class="meta">
+                            <span class="date-time">02:07 (UTC+04)</span>
+                            <span class="categories">Türkiye</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259705.html">
+                        <h4 class="">Kyrgyzstan's trade with Serbia rises 25.8% to $14.6M in nine months</h4>
+                        <div class="meta">
+                            <span class="date-time">01:13 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259804.html">
+                        <h4 class="">Azerbaijani snow polo team takes second place at tournament in US</h4>
+                        <div class="meta">
+                            <span class="date-time">01:11 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259698.html">
+                        <h4 class="paid-news">EFSD forecasts Kazakhstan's budget deficit to rise to 3.1% of GDP in 2027</h4>
+                        <div class="meta">
+                            <span class="date-time">00:12 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259691.html">
+                        <h4 class="paid-news">Kazakhstan's trade with Romania declines to $1.71B in ten months</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 23:14 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259795.html">
+                        <h4 class="">Azerbaijan, Pakistan explore cooperation opportunities in digital technologies for agriculture</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 22:38 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259695.html">
+                        <h4 class="paid-news">Kyrgyzstan's trade with San Marino rises 54.7% to $37,900 in nine months</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 22:05 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/4259792.html">
+                        <h4 class="">Denmark tightens oversight of social media</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 21:29 (UTC+04)</span>
+                            <span class="categories">World</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/iran/4259657.html">
+                        <h4 class="paid-news">Iran brings 86 oil and gas wells into operation since March 21</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 21:09 (UTC+04)</span>
+                            <span class="categories">Iran</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259667.html">
+                        <h4 class="paid-news">Turkmenistan's external quotations rise 1.6% to $90.5M on Dec. 11</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 20:14 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259785.html">
+                        <h4 class="">Azerbaijani judoka claims World Masters title</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 19:18 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259712.html">
+                        <h4 class="paid-news">Kazakhstan's trade with the UK rises 23.5% to $1.62B in ten months</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 19:09 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259663.html">
+                        <h4 class="paid-news">Turkmenistan's external quotations rise 0.3% to $89M on Dec. 10</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 18:12 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259769.html">
+                        <h4 class="">Azerbaijan’s Defense Ministry outlines army priorities for 2027</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 17:41 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/iran/4259643.html">
+                        <h4 class="paid-news">Iran's renewable energy capacity rises 6.86% to 6,700 MW in one month</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 17:11 (UTC+04)</span>
+                            <span class="categories">Iran</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259644.html">
+                        <h4 class="paid-news">Kazakhstan-Greece trade turnover rises 17.4% to $2.51B in ten months</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 16:10 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/iran/4259619.html">
+                        <h4 class="paid-news">Iran's gas production rises 0.6% to 792 million cubic meters on Dec. 18</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 15:15 (UTC+04)</span>
+                            <span class="categories">Iran</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259767.html">
+                        <h4 class="paid-news">Turkmenistan extends tender deadline for Ashgabat street works to Jan. 11</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 14:56 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">Tender</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259756.html">
+                        <h4 class="">Kazakhstan, Hong Kong and Macao extend visa-free visits to 30 days</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 14:41 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/azerbaijan/4259751.html">
+                        <h4 class="paid-news">Azerbaijan's Finance Ministry opens accounting system services tender</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 14:33 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">Tender</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259734.html">
+                        <h4 class="">Turkmenistan exchange records four deals worth $658,000 on Dec. 16</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 13:59 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259717.html">
+                        <h4 class="paid-news">Kazakhstan's crude exports fall 5.4% in ten months, Italy top buyer</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 13:11 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259716.html">
+                        <h4 class="paid-news">Kyrgyzstan–France trade rises 19.5% to $58.5M in nine months</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 13:07 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259704.html">
+                        <h4 class="">EFSD raises Kazakhstan's tenge forecast against dollar through 2029</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:48 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259702.html">
+                        <h4 class="">South Korea and Central Asia seek to expand trade and investment ties</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:44 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/iran/4259685.html">
+                        <h4 class="paid-news">Iran completes drilling on six of nine wells at Reshadat field's W0 platform</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:42 (UTC+04)</span>
+                            <span class="categories">Iran</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259693.html">
+                        <h4 class="">Azerbaijan adds Water Resources Agency to border commission with Armenia</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:33 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259692.html">
+                        <h4 class="">Turkmenistan introduces digital services to simplify migration procedures</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:28 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259688.html">
+                        <h4 class="">Azerbaijan clarifies personal data shared with State Statistics Committee</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:26 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259684.html">
+                        <h4 class="">Kazakhstan builds dairy complex with 60-ton daily processing capacity</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:13 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259680.html">
+                        <h4 class="">President Ilham Aliyev approves amendments to Customs Code</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:12 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">Document</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259682.html">
+                        <h4 class="">Turkmenistan, Uzbekistan discuss boosting Farap-Alat crossing capacity</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:11 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259673.html">
+                        <h4 class="">Azerbaijan grants new powers to State Water Resources Agency</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:08 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259670.html">
+                        <h4 class="">President Ilham Aliyev approves amendments law on electronic commerce</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:00 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/europe/4259627.html">
+                        <h4 class="">Equinor, partners select development concept for Wisting project</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 12:00 (UTC+04)</span>
+                            <span class="categories">Europe</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259668.html">
+                        <h4 class="">Kyrgyzstan outlines plans for space industry development through 2031</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 11:57 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259665.html">
+                        <h4 class="">Azerbaijan approves international road transport agreement with China</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 11:54 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">Document</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259662.html">
+                        <h4 class="">Kyrgyzstan opens 75 industrial plants in 2026, attracting over $2B</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 11:51 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259660.html">
+                        <h4 class="">Kyrgyzstan's GDP grows 10.2%, fixed investment rises 65.6% in Jan-Nov</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 11:46 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259659.html">
+                        <h4 class="">Turkmenistan plans railway modernization to increase network capacity</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 11:42 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259656.html">
+                        <h4 class="">Turkmenistan approves 2027-2029 plan for international cooperation</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 11:29 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259655.html">
+                        <h4 class="">Uzbekneftegaz, Condor Energies and SLB sign preliminary oil and gas deal</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 11:24 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259649.html">
+                        <h4 class="">Kyrgyzstan reviews progress on 2025–2027 trade facilitation plan</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 11:18 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259647.html">
+                        <h4 class="">Azerbaijan, Russia sign 2027–2029 economic cooperation action plan (PHOTO)</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 11:15 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">Press release</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259646.html">
+                        <h4 class="">Turkmenistan to hold 11th economic commission meeting with Germany</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 11:03 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259639.html">
+                        <h4 class="">Kyrgyzstan, World Bank discuss agriculture investment and AgriConnect</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 10:48 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259636.html">
+                        <h4 class="">Uzbekistan plans $350M special industrial zone with Türkiye in Fergana</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 10:45 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259635.html">
+                        <h4 class="">Turkmenistan discovers new underground drinking water deposit in Lebap</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 10:39 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/other/4259634.html">
+                        <h4 class="">Petrobras to invest about $9M in nine recycling projects across Brazil</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 10:35 (UTC+04)</span>
+                            <span class="categories">Other News</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259629.html">
+                        <h4 class="">Uzbekistan, AMEA Power discuss localization for $1.35B energy projects</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 10:25 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259623.html">
+                        <h4 class="">Turkmen president approves annual IFRS audits of credit institutions</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 10:17 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/europe/4259622.html">
+                        <h4 class="">Equinor selected to supply LNG cargo to Greece in January 2027</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 10:15 (UTC+04)</span>
+                            <span class="categories">Europe</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259621.html">
+                        <h4 class="">Uzbekistan, UAE's Masdar explore localization of renewable energy equipment</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 10:13 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/iran/4259617.html">
+                        <h4 class="">Iran's CBI releases official foreign exchange rates for December 19</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 09:56 (UTC+04)</span>
+                            <span class="categories">Iran</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259615.html">
+                        <h4 class="">UEFA fines Armenia 53,250 euros over Cyprus match incidents</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 09:56 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259610.html">
+                        <h4 class="">Tokayev signs decree to strengthen Kazakhstan's cybersecurity</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 09:29 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259607.html">
+                        <h4 class="">S&amp;P: ABB Davr Bank loan growth to accelerate to 30%-35% in 2027-28</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 09:06 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259606.html">
+                        <h4 class="">S&amp;P expects ABB Davr Bank to maintain adequate capital buffers</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 08:59 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/iran/4259608.html">
+                        <h4 class="">Iran's Bank Keshavarzi production loans up 60% to $1.16B since March 21</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 08:57 (UTC+04)</span>
+                            <span class="categories">Iran</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259596.html">
+                        <h4 class="">Kyrgyzstan-Norway trade turnover rises 7.4% to $1.62M in Jan-Sept</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 08:17 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/iran/4259592.html">
+                        <h4 class="">Bank Mellat's operating balance increases by $418M in eight months</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 07:48 (UTC+04)</span>
+                            <span class="categories">Iran</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/iran/4259589.html">
+                        <h4 class="">Iran's East Azerbaijan point-to-point inflation at 100.8% in eighth month</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 06:42 (UTC+04)</span>
+                            <span class="categories">Iran</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259585.html">
+                        <h4 class="">Kazakhstan's GDP rises 4.7% in Jan-Nov, non-resource sector up 5.7%</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 05:47 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/turkey/4259581.html">
+                        <h4 class="">Conflicts create new sources of tension — Turkish FM</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 04:43 (UTC+04)</span>
+                            <span class="categories">Türkiye</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/4259580.html">
+                        <h4 class="">Iran reports another oil tanker striking sea mine in Strait of Hormuz</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 03:41 (UTC+04)</span>
+                            <span class="categories">World</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259575.html">
+                        <h4 class="">Uzbekistan's ICT services reach $7.14 billion in January-October</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 02:46 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">Analysis</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/4259569.html">
+                        <h4 class="">Foreign ministers call for de-escalation and safe navigation in Persian Gulf</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 01:43 (UTC+04)</span>
+                            <span class="categories">World</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/iran/4259568.html">
+                        <h4 class="">Iranian banks raise housing sector lending by 79.7% in eight months</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 01:27 (UTC+04)</span>
+                            <span class="categories">Iran</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259486.html">
+                        <h4 class="paid-news">Uzbekistan's rental services market up 9.2% to about $1.07B in ten months</h4>
+                        <div class="meta">
+                            <span class="date-time">19 December 00:24 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">Analysis</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259561.html">
+                        <h4 class="">Azerbaijani citizen among crew of burning tanker in Black Sea</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 23:59 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/us/4259557.html">
+                        <h4 class="">US expands Iran sanctions list</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 23:40 (UTC+04)</span>
+                            <span class="categories">US</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259554.html">
+                        <h4 class="">Azerbaijan and Belarus discuss prospects for development of partnership</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 22:55 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259313.html">
+                        <h4 class="paid-news">Kazakhstan-Netherlands trade turnover falls 2.2% to $5.21B in ten months</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 22:17 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259548.html">
+                        <h4 class="">Kyrgyzstan-Germany trade rises 15.6% to $159.12M in nine months</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 21:54 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259542.html">
+                        <h4 class="">Azerbaijan, Kazakhstan discuss Middle Corridor, TRIPP and digital connectivity (PHOTO)</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 20:36 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259341.html">
+                        <h4 class="paid-news">Kazakhstan-Germany trade turnover declines 7.6% in January-October</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 20:09 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/azerbaijan/4259538.html">
+                        <h4 class="paid-news">AzInTelecom orders new NVIDIA chips as demand for supercomputing grows</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 20:06 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259535.html">
+                        <h4 class="">President Ilham Aliyev receives Deputy Prime Minister of the Russian Federation (PHOTO/VIDEO)</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 19:50 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259378.html">
+                        <h4 class="paid-news">RON-92 accounts for 90.1% of Uzbekistan's daily gasoline exchange sales</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 19:05 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">Analysis</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259529.html">
+                        <h4 class="">Kyrgyzstan inaugurates 61 social facilities nationwide</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 18:33 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259527.html">
+                        <h4 class="">Kyrgyzstan develops space monitoring center to expand satellite data use</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 18:25 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259526.html">
+                        <h4 class="">Kyrgyzstan launches 42 industrial projects, including energy facilities</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 18:22 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259528.html">
+                        <h4 class="">Turkmenistan, EBRD discuss prospects for expanding cooperation</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 18:10 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259524.html">
+                        <h4 class="">Kyrgyzstan plans presidential lyceums in all seven regional centres</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 18:09 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259304.html">
+                        <h4 class="paid-news">Kazakhstan-France trade turnover rises 31.8% to $5.43B in Jan-Oct</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 18:09 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259519.html">
+                        <h4 class="">Kyrgyzstan expects tourist arrivals to exceed 12M in 2026</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 18:04 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259523.html">
+                        <h4 class="">Kazakhstan's Nomapay to challenge its inclusion on EU sanctions list</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:58 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259515.html">
+                        <h4 class="">EFSD lowers Kazakhstan's 2026 GDP growth forecast to 4.8%</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:53 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259522.html">
+                        <h4 class="">EFSD raises Kazakhstan's 2027 inflation forecast to 8.9%</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:51 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259507.html">
+                        <h4 class="">SOCAR views S&amp;P's BB+ rating upgrade as sign of financial stability</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:47 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259512.html">
+                        <h4 class="">Moody’s: SGC’s integrated operations support its business profile</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:44 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259510.html">
+                        <h4 class="">Moody’s: Higher oil and gas prices to support SGC upstream revenue in 2026</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:43 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259511.html">
+                        <h4 class="">Kyrgyzstan's GDP set to reach $26.9 billion, nearly 3.7 times 2020 level</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:40 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259509.html">
+                        <h4 class="">Uzbekistan set to allocate 54.5% of 2027 state budget to social spending</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:39 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259514.html">
+                        <h4 class="">Kyrgyzstan seeks to boost investment and public-private partnerships</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:36 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259505.html">
+                        <h4 class="">Moody’s: SGC’s debt/EBITDA ratio to decline to around 0.5x in 2026-27</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:33 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259504.html">
+                        <h4 class="">Moody’s: SGC’s liquidity to remain strong over next 12-18 months</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:33 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259500.html">
+                        <h4 class="paid-news">Kazakhstan-Spain trade rises 66.1% to $2.77B in ten months</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:25 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259503.html">
+                        <h4 class="">Kyrgyzstan targets energy independence and electricity exports, Japarov says</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:24 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259497.html">
+                        <h4 class="paid-news">Kazakhstan's Alatau City sees Central Asian business ties as promising (Exclusive)</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:21 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259459.html">
+                        <h4 class="">Azerbaijan's Karabakh, Gazakh-Tovuz regions attract $35M in farm investment</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:19 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/4259463.html">
+                        <h4 class="">Competition for AI infrastructure reshapes economic strategies – DCO</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:19 (UTC+04)</span>
+                            <span class="categories">World</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/turkmenistan/4259492.html">
+                        <h4 class="">Turkmenistan discusses drafting Global Security Strategy initiative</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:14 (UTC+04)</span>
+                            <span class="categories">Turkmenistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/4259448.html">
+                        <h4 class="">DCO report sees AI and robots boosting global economic productivity</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:11 (UTC+04)</span>
+                            <span class="categories">World</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259485.html">
+                        <h4 class="">Kazakhstan, Israel discuss expanding cooperation in key sectors</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 17:00 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259470.html">
+                        <h4 class="">Azerbaijan's ABADA to chair Turkic States' Road Carriers Union in 2027–2028</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:58 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/europe/4259467.html">
+                        <h4 class="">TotalEnergies, NextDecade to jointly develop three new LNG trains in Texas</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:54 (UTC+04)</span>
+                            <span class="categories">Europe</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259434.html">
+                        <h4 class="">Azerbaijan, Russia discuss Samur River water allocation (PHOTO)</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:51 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259478.html">
+                        <h4 class="">“Building the Future Together” social project concludes with the support of PASHA Bank (PHOTO)</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:47 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259442.html">
+                        <h4 class="">S&amp;P upgrades SOCAR's long-term credit rating to BB+</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:46 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/4259466.html">
+                        <h4 class="">Fitch upgrades News Corp rating to BBB+ on strong cash flow outlook</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:40 (UTC+04)</span>
+                            <span class="categories">World</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259465.html">
+                        <h4 class="">Kyrgyz parliament and People’s Kurultai sign cooperation memorandum</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:37 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="bg-shade">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259458.html">
+                        <h4 class="paid-news">Uzbekistan's foreign-invested enterprises rise 37.8% to 24,670</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:35 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">Analysis</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259451.html">
+                        <h4 class="">Kazakhstan leads Central Asia in intra-regional FDI with 78% share — EDB</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:32 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/europe/4259450.html">
+                        <h4 class="">Ørsted starts power generation at 2.9-GW Hornsea 3 offshore wind farm</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:29 (UTC+04)</span>
+                            <span class="categories">Europe</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/4259423.html">
+                        <h4 class="">AI in global supply chains can generate $3.49T in economic value – DCO</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:24 (UTC+04)</span>
+                            <span class="categories">World</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259428.html">
+                        <h4 class="">Moody’s assigns “aaa” assessment to Azerbaijan’s fiscal strength</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:22 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259453.html">
+                        <h4 class="">Up to 50 AZN bonus for the first 100 customers to open a “Yelo Hədəf” deposit!</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:19 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259440.html">
+                        <h4 class="">Uzbek Uzatom, Germany's NUKEM establish nuclear engineering joint venture</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:16 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259425.html">
+                        <h4 class="">Moody’s: SOCAR's expansion could diversify Azerbaijan’s hydrocarbon income</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:14 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/europe/4259438.html">
+                        <h4 class="">Ørsted wins rights to develop UK's 1.5-GW Morgan wind farm</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:07 (UTC+04)</span>
+                            <span class="categories">Europe</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259427.html">
+                        <h4 class="">Moody’s: Azerbaijan’s current account surplus may hit 9% of GDP in 2026</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:07 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259426.html">
+                        <h4 class="">Moody's: SOFAZ's assets set to continue increasing over medium term</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:04 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kyrgyzstan/4259436.html">
+                        <h4 class="">Kyrgyz energy minister reviews regional power supply issues with delegates</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 16:02 (UTC+04)</span>
+                            <span class="categories">Kyrgyzstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/4259413.html">
+                        <h4 class="">Vardanyan-linked associate faces up to 20 years in US sanctions case</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 15:58 (UTC+04)</span>
+                            <span class="categories">World</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259420.html">
+                        <h4 class="">Azerbaijan ranks third globally in business AI adoption, DCO report says</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 15:47 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/world/4259408.html">
+                        <h4 class="">Digital economy to grow 9.3% in 2027, worth about $32 trillion — DCO</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 15:47 (UTC+04)</span>
+                            <span class="categories">World</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259410.html">
+                        <h4 class="">Azerbaijan raises $106M from state property privatization, leasing in 11 months</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 15:37 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259406.html">
+                        <h4 class="">Azerbaijan invested nearly $264.6M in agriculture — Presidential aide</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 15:27 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/uzbekistan/4259405.html">
+                        <h4 class="">Uzbekistan, EU explore industrial partnerships and procurement reforms</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 15:11 (UTC+04)</span>
+                            <span class="categories">Uzbekistan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259402.html">
+                        <h4 class="">Azerbaijanism as a strategic foundation of national statehood, security and social cohesion</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 15:05 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259395.html">
+                        <h4 class="">Tokayev instructs Samruk-Kazyna to boost transparency and accountability</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 14:48 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259392.html">
+                        <h4 class="">Azerbaijan, Russia account for 95% of Eurasian FDI in Asian countries - EDB</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 14:47 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259386.html">
+                        <h4 class="">Azerbaijan’s electricity imports from Georgia jump 61.8% in 10 months</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 14:44 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/casia/kazakhstan/4259388.html">
+                        <h4 class="">Kazakhstan's accumulated FDI in Eurasia rises over 60% since 2020 - EDB</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 14:37 (UTC+04)</span>
+                            <span class="categories">Kazakhstan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                            <li class="">
+                    <a href="https://www.trend.az/azerbaijan/4259384.html">
+                        <h4 class="">Azerbaijan’s accumulated FDI grows by 9.4% annually through mid-2026</h4>
+                        <div class="meta">
+                            <span class="date-time">18 December 14:33 (UTC+04)</span>
+                            <span class="categories">Azerbaijan</span>
+                            <span class="genres">News</span>
+                        </div>
+                    </a>
+                </li>
+                    </ul>
+        <div class="read-more-link top-line"><a href="/latest/">Read more</a></div>
+    </div>
+
+</div>
+
+<link rel="stylesheet" href="/assets/css/footer_v2.css?v=1794667848">
+
+<footer class="footer-v2">
+    <div class="footer-v2-container">
+
+        <!-- Main column grid: brand + DB-driven nav columns. -->
+        <div class="footer-v2-grid">
+
+            <!-- Brand column — logo + tagline + address + phone + email.
+                 Contents come from $lang['footer_v2'][...] so they can
+                 be localized per language without touching markup. -->
+            <div class="footer-v2-col footer-v2-brand">
+                <a class="footer-v2-brand-logo" href="https://www.trend.az/" aria-label="Trend News Agency">
+                    <img src="/assets/img/logo.svg" alt="Trend News Agency">
+                </a>
+                <p class="footer-v2-brand-tagline">News provider from the South Caucasus, Caspian region and Central Asia, reporting from Baku since 1995.</p>
+                <address class="footer-v2-contacts">
+                                        <a href="https://www.trend.az/contacts">Trend News Agency editorial office: contacts</a><br>
+                    <a href="/cdn-cgi/l/email-protection#0667616368657f46727463686228677c"><span class="__cf_email__" data-cfemail="ddbcbab8b3bea49da9afb8b3b9f3bca7">[email&#160;protected]</span></a>
+                </address>
+            </div>
+
+            <!-- Nav columns (Read / About Trend / Products / Legal).
+                 Pre-rendered HTML cached per language by update_cache.php
+                 from templates/footer/footer_navigation_v2.tpl.php
+                 which iterates $menu_list['footer_menu'] parent-child. -->
+                <div class="footer-v2-col">
+        <h3 class="footer-v2-col-title">READ</h3>
+        <ul>
+                            <li>
+                    <a href="https://www.trend.az/latest/">Latest</a>
+                </li>
+                            <li>
+                    <a href="https://www.trend.az/latest-premium/">Latest Premium</a>
+                </li>
+                    </ul>
+    </div>
+    <div class="footer-v2-col">
+        <h3 class="footer-v2-col-title">ABOUT TREND</h3>
+        <ul>
+                            <li>
+                    <a href="https://www.trend.az/about">About</a>
+                </li>
+                            <li>
+                    <a href="https://www.trend.az/masthead">Masthead</a>
+                </li>
+                            <li>
+                    <a href="https://www.trend.az/contacts">Contacts</a>
+                </li>
+                            <li>
+                    <a href="https://www.trend.az/editorial-standards">Editorial Standards</a>
+                </li>
+                            <li>
+                    <a href="https://www.trend.az/corrections">Corrections</a>
+                </li>
+                    </ul>
+    </div>
+    <div class="footer-v2-col">
+        <h3 class="footer-v2-col-title">PRODUCTS</h3>
+        <ul>
+                            <li>
+                    <a href="https://www.trend.az/pricing/">Pricing</a>
+                </li>
+                            <li>
+                    <a href="https://terminal.trend.az/en/products/" target="_blank" rel="noopener">Information Products</a>
+                </li>
+                    </ul>
+    </div>
+    <div class="footer-v2-col">
+        <h3 class="footer-v2-col-title">LEGAL</h3>
+        <ul>
+                            <li>
+                    <a href="https://www.trend.az/terms-of-service">Terms of Service</a>
+                </li>
+                            <li>
+                    <a href="https://www.trend.az/privacy-policy">Privacy Policy</a>
+                </li>
+                            <li>
+                    <a href="https://www.trend.az/copyright">Copyright Policy</a>
+                </li>
+                            <li>
+                    <a href="https://www.trend.az/cookie-policy">Cookie Policy</a>
+                </li>
+                    </ul>
+    </div>
+
+        </div>
+
+        <!-- ============================================================
+             Social + Apps strip — between the column grid and the
+             bottom bar. Social row on the left, app badges on the
+             right; stacks vertically below 960px.
+             ============================================================ -->
+        <div class="footer-v2-strip">
+
+            <!-- Social row. Pre-rendered HTML from
+                 templates/footer/footer_social_icons_v2.tpl.php
+                 cached as {lang}/footer_social_icons_v2.html. The
+                 cache is necessary because $menu_list is NOT loaded
+                 on most main page entry points (index.php, category.php,
+                 etc.) — only the cache pipeline has it. To remove a
+                 platform from the strip, set enable=0 in admin and
+                 re-run update_cache.php. -->
+            <div class="footer-v2-strip-social">
+                <h4 class="footer-v2-strip-title">Follow us</h4>
+                <ul class="footer-v2-social">
+                    <li>
+            <a href="https://www.whatsapp.com/channel/0029VaDeZSSD8SE3IQQJrJ3z" aria-label="Whatsapp"><i class="icon-whatsapp"></i></a>
+        </li>
+                    <li>
+            <a href="https://www.facebook.com/en.trend.az" aria-label="Facebook" target="_blank" rel="noopener"><i class="icon-facebook"></i></a>
+        </li>
+                    <li>
+            <a href="https://x.com/trend_en" aria-label="X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20">                 <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg></a>
+        </li>
+                    <li>
+            <a href="https://www.youtube.com/user/TRENDNews2011" aria-label="Youtube" target="_blank" rel="noopener"><i class="icon-youtube"></i></a>
+        </li>
+                    <li>
+            <a href="https://t.me/TrendNewsAgency" aria-label="Telegram" target="_blank" rel="noopener"><i class="icon-telegram"></i></a>
+        </li>
+                    <li>
+            <a href="https://www.linkedin.com/company/trend-news-agency" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="icon-linkedin"></i></a>
+        </li>
+                    <li>
+            <a href="feeds/index.rss" aria-label="RSS Feed" target="_blank" rel="noopener"><i class="icon-rss"></i></a>
+        </li>
+    </ul>
+            </div>
+
+            <!-- App-store badges — official Apple / Google artwork.
+                 URLs are the canonical store pages (hardcoded — these
+                 don't belong in the menu because they identify the
+                 product, not a navigation destination). Badge artwork
+                 itself is localized per $db_lang via $__fv2_badge. -->
+            <div class="footer-v2-strip-apps">
+                <h4 class="footer-v2-strip-title">Get the app</h4>
+                <div class="footer-v2-apps">
+                    <a class="footer-v2-app-badge"
+                       href="https://apps.apple.com/us/app/trend-az/id6480114250"
+                       target="_blank" rel="noopener"
+                       aria-label="Download on the App Store">
+                        <img src="/assets/img/app/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="Download on the App Store">
+                    </a>
+                    <a class="footer-v2-app-badge"
+                       href="https://play.google.com/store/apps/details?id=az.zeroline.trendaz"
+                       target="_blank" rel="noopener"
+                       aria-label="Get it on Google Play">
+                        <img src="/assets/img/app/GetItOnGooglePlay_Badge_Web_color_English.svg" alt="Get it on Google Play">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom bar: copyright + LiveInternet (left), language
+             switcher (right). Language switcher iterates $languages_list
+             so adding/removing a language is a config change, not a
+             template change. -->
+        <div class="footer-v2-bottom">
+            <div class="footer-v2-bottom-left">
+                <span>© 2026 Trend News Agency. All rights reserved.</span>
+                <span class="footer-v2-bottom-sep" aria-hidden="true">·</span>
+                <div class="liveinternet">
+    <!--LiveInternet logo-->
+    <a href="https://www.liveinternet.ru/click" target="_blank">
+        <img src="https://counter.yadro.ru/logo?15.2"
+             title="LiveInternet: number of pageviews for 24 hours, of visitors for 24 hours and for today is shown"
+             alt="" style="border:0" width="88" height="31"/>
+    </a>
+    <!--/LiveInternet-->
+</div>
+
+
+
+
+
+            </div>
+            <div class="footer-v2-bottom-right">
+                <div class="footer-v2-lang-group" role="group" aria-label="Change language">
+                                                                        <span class="footer-v2-lang-item footer-v2-lang-item--active" aria-current="true">EN</span>
+                                                                                                <a class="footer-v2-lang-item" href="https://az.trend.az/" hreflang="az">AZ</a>
+                                                                                                <a class="footer-v2-lang-item" href="https://ru.trend.az/" hreflang="ru">RU</a>
+                                                            </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Back-to-top. Fixed to viewport, fades in past 600px scroll.
+         Hidden again when within 200px of document end so it doesn't
+         overlap the language-switcher row. -->
+    <button type="button" class="footer-v2-back-to-top" aria-label="Back to top" id="footer-v2-back-to-top">
+        <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+(function () {
+    var btn = document.getElementById('footer-v2-back-to-top');
+    if (!btn) return;
+    var ticking = false;
+    var NEAR_BOTTOM_PX = 200;
+
+    function update() {
+        var scrolled  = window.pageYOffset || document.documentElement.scrollTop;
+        var viewport  = window.innerHeight || document.documentElement.clientHeight;
+        var docHeight = Math.max(
+            document.body.scrollHeight,
+            document.documentElement.scrollHeight,
+            document.body.offsetHeight,
+            document.documentElement.offsetHeight
+        );
+        var nearBottom = (scrolled + viewport) > (docHeight - NEAR_BOTTOM_PX);
+
+        if (scrolled > 600 && !nearBottom) {
+            btn.classList.add('is-visible');
+        } else {
+            btn.classList.remove('is-visible');
+        }
+        ticking = false;
+    }
+
+    window.addEventListener('scroll', function () {
+        if (!ticking) { window.requestAnimationFrame(update); ticking = true; }
+    }, { passive: true });
+    window.addEventListener('resize', function () {
+        if (!ticking) { window.requestAnimationFrame(update); ticking = true; }
+    }, { passive: true });
+
+    btn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    update();
+})();
+</script>
+    <div id="TREND_slot_END_HTML" style="height:0; width:0; overflow: hidden;">
+        <script>googletag.cmd.push(function () {
+                googletag.display("TREND_slot_END_HTML");
+            });</script>
+    </div>
+
+    <div id="TREND_slot_END_HTML_Richmedia" style="height:0; width:0; overflow: hidden;">
+        <script>googletag.cmd.push(function () {
+                googletag.display("TREND_slot_END_HTML_Richmedia");
+            });</script>
+    </div>
+
+<div class="modal search-modal search-v2" role="dialog" aria-modal="true" aria-labelledby="search-v2-title">
+    <div class="modal-box" id="seach-box">
+        <button type="button" class="modal-close" aria-label="Close">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <div class="modal-body">
+            <h2 class="search-v2-title" id="search-v2-title">Search</h2>
+
+            <form action="/search" method="get" id="modal-search-form" class="search-v2-form">
+                <div class="search-v2-input-group">
+                    <div class="search-v2-field">
+                        <svg class="search-v2-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="search" id="search-input" name="query"
+                               placeholder="Search..."
+                               minlength="3" required autocomplete="off" spellcheck="false">
+                    </div>
+                    <!-- id="do-search-btn" preserves the existing main.js hook
+                         ($('body').on('click','#do-search-btn', submitForm)). -->
+                    <button type="submit" id="do-search-btn" class="search-v2-submit">
+                        Search                    </button>
+                </div>
+            </form>
+
+            <div id="search_news_loader_indicator" class="search-v2-loader" style="display: none;" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </div>
+
+            <div class="modalSearchResults" role="region" aria-live="polite"></div>
+        </div>
+    </div>
+</div>
+
+<div class="trend-trial-popup-root" id="trendTrialPopup" hidden aria-hidden="true">
+    <div class="trend-trial-popup-container">
+        <aside class="trend-trial-popup"
+               role="dialog"
+               aria-modal="false"
+               aria-labelledby="trendTrialPopupTitle">
+
+            <button type="button"
+                    class="trend-trial-popup-close"
+                    id="trendTrialPopupClose"
+                    aria-label="Close">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none"
+                     stroke="currentColor" stroke-width="2.2"
+                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="5" x2="19" y2="19"/>
+                    <line x1="19" y1="5" x2="5" y2="19"/>
+                </svg>
+            </button>
+
+            <h3 class="trend-trial-popup-title" id="trendTrialPopupTitle">
+                Your Free Gift: 3 Premium Articles            </h3>
+
+                        <div class="trend-trial-popup-accent" aria-hidden="true"></div>
+
+            <p class="trend-trial-popup-body">
+                Read premium Trend journalism &mdash; no payment needed.                            </p>
+
+                        <a href="/gift/"
+               class="trend-trial-popup-cta">
+                CLAIM MY FREE GIFT            </a>
+        </aside>
+    </div>
+</div>
+
+    <div id="TREND_slot_trial_popup"
+         role="presentation"
+         aria-hidden="true"
+         style="position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden;">
+        <script>
+            // Defensive: if gpt.js failed to load (ad blocker, network),
+            // googletag.cmd queue is undefined and we'd throw. Bail
+            // gracefully — manual showTrialPopup() still works for QA.
+            if (typeof googletag !== 'undefined' && googletag.cmd) {
+                googletag.cmd.push(function () {
+                    googletag.display('TREND_slot_trial_popup');
+                });
+            }
+        </script>
+    </div>
+<div class="trend-promo-popup-root" id="trendPromoPopupV1" data-variant="v1" hidden aria-hidden="true">
+    <div class="trend-promo-popup-container">
+        <aside class="trend-promo-popup"
+               role="dialog"
+               aria-modal="false"
+               aria-labelledby="trendPromoPopupV1Title">
+
+            <button type="button"
+                    class="trend-promo-popup-close"
+                    id="trendPromoPopupV1Close"
+                    aria-label="Close">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none"
+                     stroke="currentColor" stroke-width="2.2"
+                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="5" x2="19" y2="19"/>
+                    <line x1="19" y1="5" x2="5" y2="19"/>
+                </svg>
+            </button>
+
+            <div class="trend-promo-popup-content">
+                <h3 class="trend-promo-popup-title" id="trendPromoPopupV1Title">
+                    Unlock Trend Premium                </h3>
+                <p class="trend-promo-popup-body">
+                    Get full access for just $1 in your first month. Then $10/month.                </p>
+            </div>
+
+            <a href="/pricing/" class="trend-promo-popup-cta">
+                Start for $1            </a>
+        </aside>
+    </div>
+</div>
+<div class="trend-promo-popup-root" id="trendPromoPopupV2" data-variant="v2" hidden aria-hidden="true">
+    <div class="trend-promo-popup-container">
+        <aside class="trend-promo-popup"
+               role="dialog"
+               aria-modal="false"
+               aria-labelledby="trendPromoPopupV2Title">
+
+            <button type="button"
+                    class="trend-promo-popup-close"
+                    id="trendPromoPopupV2Close"
+                    aria-label="Close">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none"
+                     stroke="currentColor" stroke-width="2.2"
+                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="5" x2="19" y2="19"/>
+                    <line x1="19" y1="5" x2="5" y2="19"/>
+                </svg>
+            </button>
+
+            <div class="trend-promo-popup-content">
+                                    <p class="trend-promo-popup-kicker">Trend Premium</p>
+                                <h3 class="trend-promo-popup-title" id="trendPromoPopupV2Title">
+                    What&rsquo;s behind the Trend Premium paywall?                </h3>
+                <p class="trend-promo-popup-body">
+                    25+ daily briefings: energy &amp; company data, bank rankings, tenders and exclusive interviews.                </p>
+            </div>
+
+                        <div class="trend-promo-popup-action">
+                <a href="/pricing/" class="trend-promo-popup-cta">
+                    Try 1 month for $1                </a>
+                                    <p class="trend-promo-popup-note">Then $10/mo &middot; Cancel anytime</p>
+                            </div>
+        </aside>
+    </div>
+</div>
+
+<form action="/en/order/" method="get" class="hidden-form" id="order_process">
+    <input type="hidden" name="currency" value="azn">
+    <input type="hidden" name="product_code" value="">
+    <input type="hidden" name="lang" value="en">
+</form>
+
+<script src="/assets/js/jquery-3.6.0.min.js?v=1794667848"></script>
+<script src="/assets/js/jquery.marquee.min.js?v=1794667848"></script>
+<script src="/assets/js/owl.carousel.min.js?v=1794667848"></script>
+<script src="/assets/js/jquery.overlayScrollbars.min.js?v=1794667848"></script>
+<script src="/assets/js/validator/jquery.validate.min.js?v=1794667848"></script>
+
+<script src="/assets/js/messages_en.min.js?v=1794667848"></script>
+<script src="/assets/js/main.js?v=1796795974"></script>
+<script src="/assets/js/header_v2.js?v=1778066415"></script>
+<script src="/assets/js/social_share.js?v=1794667848"></script>
+<script src="/assets/js/auth_return.js?v=1794667848"></script>
+<script src="/assets/js/trial_popup.js?v=1794667848"></script>
+<script src="/assets/js/promo_popup.js?v=1796804961"></script>
+
+
+<script>
+    currentCurrency = 'usd';
+</script>
+
+<script src="/assets/js/swiper.min.js?v1794667848"></script>
+<script src="/assets/js/jquery.fancybox.min.js?v1794667848"></script>
+
+<script>
+    window.digitalks=window.digitalks||new function(){var t=this;t._e=[],t._c={},t.config=function(c){var i;t._c=c,t._c.script_id?((i=document.createElement("script")).src="//data.digitalks.az/v1/scripts/"+t._c.script_id+"/track.js?&cb="+Math.random(),i.async=!0,document.head.appendChild(i)):console.error("digitalks: script_id cannot be empty!")};["track","identify"].forEach(function(c){t[c]=function(){t._e.push([c].concat(Array.prototype.slice.call(arguments,0)))}})};
+
+    digitalks.config({
+        script_id: "405f898c-66d2-4fc0-b579-0afe33254516",
+        page_url: location.href,
+        referrer: document.referrer
+    })
+</script>
+
+<!--<script>window.ckySettings = window.ckySettings || {}; window.ckySettings.iframeSupport = true;</script>-->
+<!--    <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/9b6cd155530f34d6fe279db3be4c4929/script.js"></script>-->
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6ce5aec3d1ead94',t:'MTc5Nzc2NjY0Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6ce5aec3d1ead94',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

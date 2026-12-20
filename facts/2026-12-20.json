@@ -182,5 +182,71 @@
   "audio": "reelgen.quiet_music seed 33330 (crc32 of out path); ebur128 integrated -30.1 LUFS",
   "photos": "7 frames, all Wikimedia Commons: hook = Brandenburg Gate Nov 1989 (Lear 21 repro, 661 px → blurred fill, below the hook text), Baku plaque (Babək Akifoğlu), young R. with Richter (RIAN 6623, Ozerskiy, cropped to R.), with Stravinsky (RIAN 597702, Ozerskiy), playing the cello (RIAN 66522, O. Makarov) on the Berlin beat, 1997 colour cropped to R. only (Khevelev), Baku Rostropovich festival hall (Khalilov). Kronberg poster skipped (poster photo rights).",
   "notes": "Hook shortened to 'BERLİN DİVARINDA ÇALAN BAKILI: ROSTROPOVİÇ (1989)' (3 lines, name on frame 0). 1970/1974/1978 in one beat. Payoff adds the Baku Rostropovich international festival (verified: azertag.az, Wikipedia 'Mstislav Rostropovich Baku International Festival'). Caption credits widened to every photo author. AZ letters OK, CTA last on screen, no voice."
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "İdman — cüdo (Rəşid Məmmədəliyev, Dünya Masters, Düşənbə)",
+  "picked_at": "09:11–10:00 Baku 20 Dec (1st trend check)",
+  "rule_note": "Sun 20 Dec. Quiet AZ news night (trend.az feed 18 Dec 12:40 → 20 Dec 05:05: decrees/Customs Code, Russia 2027–29 action plan, China road transport, S&P/Moody's, Black Sea tanker crew member (conflict → skip), snow polo 2nd in USA). Freshest positive AZ story with a clear number + name: Rəşid Məmmədəliyev won the IJF World Masters −73 kg in Dushanbe on 19 Dec (trend.az 19:18, euronews, judoinside) — first AZ Masters title in this weight since Rüstəm Orucov 2018 (judoinside 'eight-year wait'; Wikipedia Masters list). Not football → no TikTok swap. Day 3 (20 Dec, heavyweights) still running with AZ judoka → 15:23 re-checks for more AZ medals / a team tally.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "WebSearch/WebFetch 20 Dec 09:11–10:00: 'Azerbaijan news 19 December 2026' (trend.az items), trend.az sidebar (≈175 items 18 Dec 12:40 → 20 Dec 05:05), azertag 'Bu saata olan əsas xəbərlər' (fetch failed), apa.az / report.az latest (fetch not allowed — reached via search results), nationsmap 'this week 20 biggest stories' (13–19 Dec: POW swap, Gansu quake, Mangione, TikTok €1.9 bn EU fine, Huang, France protests — none with an AZ angle; several conflict/tragedy), 'Azerbaijani athlete wins gold December 2026', 'World Masters judo Dushanbe 2026 Azerbaijan Mammadaliyev', 'FIFA U-20 World Cup 2027 Azerbaijan new date', 'Türkiye earthquake 20 December 2026' (Malatya M4.8, minor → skip). AZ ANGLE searches not needed (story is AZ itself).",
+  "subject": "Rəşid Məmmədəliyev (Rashid Mammadaliyev), born 21 Apr 2000 (judoinside), −73 kg. Won the IJF World Judo Masters, Dushanbe, Tajikistan, on 19 Dec 2026 (trend.az 4259785 19:18; euronews 19 Dec; judoinside day-2 report; azernews sidebar 19 Dec). Final: beat Kazbek Naguchev (UAE) by one yuko (euronews + judoinside). judoinside only: all four earlier contests went to golden score; he was the only seed left in the semis; they met at the 2025 Worlds, he won then too; 'ended Azerbaijan's eight-year wait in the category'. Previous AZ −73 kg Masters winner: Rüstəm Orucov 2018 (Wikipedia 'Judo World Masters') → 8 years. Masters = invite-only, top 36 of the world ranking per weight since 2019; winner gets 1 800 ranking points (Wikipedia). Points count toward LA 2028 qualification (report.az 'Seven Azerbaijani judoka open World Masters campaign'). Masters 18–20 Dec 2026, Dushanbe (Wikipedia); first edition 2010 Suwon, 2nd 2011 Baku (Wikipedia). Azerbaijan sent 15 judoka (13 men, 2 women) (report.az). Oct 2026 World Championships in Baku: he won bronze at 73 kg (azernews 265118, 7 Oct 2026; judoinside).",
+  "context_check": "(1) Catch check: the Masters is NOT the World Championships and not the Olympics — never call him 'dünya çempionu'; say 'Dünya Masters turnirinin qalibi'. (2) 'Eight-year wait' is about the −73 kg Masters title only (Orucov 2018); Hidayat Heydarov is Olympic champion at 73 kg (Paris 2024) — don't imply nobody from AZ won anything big at 73 kg since 2018. (3) Field: top-36 invite format (Wikipedia) — don't claim 'the world's best all came'; not every top judoka enters. (4) Golden-score path, 'only seed in semis', 2025 Worlds meeting = judoinside only → caption 'bildirilir' at most, not on frame 0. (5) Naguchev = 'BƏƏ idmançısı' (no comment on his background). (6) No prize money / betting mention (TikTok ban list). (7) The 2011 Masters in Baku = Wikipedia only → visual aside, not spoken.",
+  "hook_options": [
+   "8 İL SONRA: 73 KQ-DA DÜNYA MASTERS QIZILI YENİDƏN AZƏRBAYCANDA — RƏŞİD MƏMMƏDƏLİYEV",
+   "1 YUKO = 1 QIZIL: RƏŞİD MƏMMƏDƏLİYEV DÜNYA MASTERS QALİBİ",
+   "36 ƏN YAXŞIDAN 1-İ: RƏŞİD MƏMMƏDƏLİYEV DÜŞƏNBƏDƏ QIZIL QAZANDI",
+   "OKTYABRDA BÜRÜNC, DEKABRDA QIZIL: RƏŞİD MƏMMƏDƏLİYEV",
+   "2018 → 2026: AZƏRBAYCAN 73 KQ-DA MASTERS QIZILINI GERİ ALDI"
+  ],
+  "reel_hook": "8 İL SONRA: 73 KQ-DA DÜNYA MASTERS QIZILI YENİDƏN AZƏRBAYCANDA — RƏŞİD MƏMMƏDƏLİYEV",
+  "hook_pick_reason": "Number first (8 years) + the event + the NAME; the bronze→gold comeback (Oct Baku → Dec Dushanbe) is the payoff people stay for. Option 4 is the 15:23 alternative if critique prefers the comeback as the hook.",
+  "reel_beats": [
+   "Rəşid Məmmədəliyev dekabrın 19-da Düşənbədə cüdo üzrə Dünya Masters turnirinin qalibi oldu — 73 kiloqram.",
+   "Masters-ə hamı gedə bilmir: hər çəkidə dünya reytinqinin yalnız ilk 36 idmançısı dəvət olunur.",
+   "Finalda o, BƏƏ idmançısı Kazbek Naquçevi cəmi bir yuko ilə məğlub etdi.",
+   "Bu çəkidə Azərbaycana son Masters qızılını 2018-ci ildə Rüstəm Orucov gətirmişdi — 8 il əvvəl."
+  ],
+  "twist": "Cəmi iki ay əvvəl, oktyabrda Bakıdakı dünya çempionatında Rəşid bürünc almışdı. Dekabrda isə — qızıl.",
+  "payoff": "Bu qələbə ona 1800 reytinq xalı qazandırdı — Los-Anceles 2028 Olimpiadasına gedən yolda.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Səkkiz il sonra! Rəşid Məmmədəliyev Düşənbədə Dünya Masters turnirini qazandı — yetmiş üç kiloqram. Bu turnirə hər çəkidə dünyanın yalnız ilk otuz altı idmançısı dəvət olunur. Finalda bircə yuko qərar verdi. Bu çəkidə son Masters qızılı iki min on səkkizdə idi. İki ay əvvəl Bakıda bürünc, indi isə qızıl! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "send_line": "📩 Cüdonu sevən dostuna göndər",
+  "caption": "Rəşid Məmmədəliyev — cüdo üzrə Dünya Masters qalibi: 73 kq-da qızıl 8 il sonra yenidən Azərbaycanda\n\n26 yaşlı Rəşid Məmmədəliyev dekabrın 19-da Tacikistanın paytaxtı Düşənbədə keçirilən Dünya Masters turnirində 73 kq çəkidə qalib gəldi. Finalda BƏƏ idmançısı Kazbek Naquçevi bir yuko ilə məğlub etdi. Masters-ə hər çəkidə dünya reytinqinin yalnız ilk 36 idmançısı dəvət olunur. Bu çəkidə Azərbaycana son Masters qızılını 2018-ci ildə Rüstəm Orucov qazanmışdı. Oktyabrda Bakıdakı dünya çempionatında bürünc alan Rəşid indi qızılla qayıdır və 1800 reytinq xalı qazanır.\n\n📩 Cüdonu sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Trend, Euronews, JudoInside, Report.az\nSəs: elevenlabs.io\n\n#RəşidMəmmədəliyev #cüdo #Masters #Azərbaycan #bilirdinizmi",
+  "first_comment": "Azərbaycan cüdoçularından kimi ən çox izləyirsiniz? 👇",
+  "youtube_title": "Rəşid Məmmədəliyev Dünya Masters qalibi: 73 kq-da qızıl 8 il sonra #cüdo #Azərbaycan",
+  "visual_ideas": [
+   "Frame 0: big '8' counter rolling 2018 → 2026 over a tatami-mat world (red/blue mat squares), hook text word-by-word; NAME on screen in the first 2 s.",
+   "Invite beat: 36 small judogi icons in a grid; 35 fade, one gold-belted figure stays (silhouette, Azerbaijani flag patch) — counter '1/36'.",
+   "Final beat: scoreboard 'MƏMMƏDƏLİYEV (AZE) 1 YUKO — 0 NAQUÇEV (UAE)', clock ticking, the yuko light flashes; silhouettes, no faces drawn.",
+   "History beat: timeline 2018 (Orucov, gold dot) → 8 empty years → 2026 (gold dot) — progress bar fills.",
+   "Twist: map hop Bakı (Oct, bronze medal drops in) → Düşənbə (Dec, medal flips bronze → gold).",
+   "Payoff: points counter 0 → 1800 racing toward an 'LA 2028' sign on the horizon; then CTA end card; loop back to the '8'.",
+   "PHOTO STORY (real photos): AZERTAC photo from the trend.az article (agency photo, ≤ 2–3 s, credit 'Foto: AZƏRTAC', log in agency_photos) + IJF judoka page photos only if licensed; otherwise silhouettes only. Never show the opponent's face."
+  ],
+  "runner_ups": [
+   "World Masters day 3 (20 Dec, heavyweights) — AZ still has judoka entered (15 in total per report.az); if another AZ medal comes today, 15:23 can widen the reel to 'Azerbaijan's Masters tally'.",
+   "FIFA U-20 World Cup 2027 (Azerbaijan + Uzbekistan co-hosts): FIFA Council in Doha 16 Dec moved the dates — now 17 Sep → 10 Oct 2027, final one day later (caspianpost 16 Dec; trend.az headline 16 Dec 23:08). 4 days old; only if nothing fresher.",
+   "Azerbaijani snow polo team 2nd at a US tournament (trend.az 20 Dec 01:11) — small; check details only if Masters reel falls through."
+  ],
+  "sources": [
+   "https://www.trend.az/azerbaijan/4259785.html",
+   "https://www.euronews.com/2026/12/19/spectacular-judo-and-golden-moments-at-the-dushanbe-world-judo-masters",
+   "https://judoinside.com/news/top-seeds-fall-and-old-rivals-answer-back-on-masters-day-two-in-dushanbe-100099/",
+   "https://judoinside.com/judoka/rashid-mammadaliyev-112220/",
+   "https://en.wikipedia.org/wiki/Judo_World_Masters",
+   "https://report.az/en/individual/seven-azerbaijani-judoka-open-world-masters-campaign-in-dushanbe",
+   "https://www.azernews.az/sports/265118.html",
+   "https://caspianpost.com/sport/fifa-revises-dates-for-2027-u20-world-cup-in-azerbaijan-uzbekistan"
+  ],
+  "photos": [],
+  "photo_note": "No free-licence photo of Mammadaliyev found yet; use the AZERTAC photo from trend.az (agency photo, ≤ 2–3 s, credited) or silhouettes only. 15:23: search Commons 'Rashid Mammadaliyev' once.",
+  "for_1523": "Re-check: (a) Masters day-3 results for more AZ medals (report.az / trend.az 'Masters'); (b) anything bigger in AZ feeds since 10:00. Keep the CONTEXT CHECK lines in the reel."
  }
 }

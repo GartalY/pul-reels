@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-21",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-20 09:10 run. Mon 21 Dec. 13:00 static facts[0] = Çillə gecəsi / winter solstice ON the day — Baku 9 h 16 min of daylight, 14 h 44 min night, solstice 00:50 Baku 22 Dec, Böyük çillə 40 d + Kiçik çillə 20 d, 'çillə qarpızı', June 15 h 03 min (custom/astronomy, new). 18:30 animated backup facts[1] = Kasparov (born Baku 1963) vs IBM Deep Blue — 1996 4–2, 100 M → 200 M positions/s, 1997 3½–2½ on 11 May, youngest-champion record 39 years until Gukesh 2024 (technology/famous people, new). Different categories, both AZ-linked (MANDATE DECISION 2026-11-11).",
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Adət-ənənə / Astronomiya (Çillə gecəsi, qış gündönümü)",
+   "subject": "Winter solstice 2026: 21 Dec 20:50 UTC (EarthSky; timedate.org) = 22 Dec 00:50 Baku time → the night of 21→22 Dec is the longest night of the year. Baku day length on 21 Dec 2026: 9 h 16 min (time.now/baku 'shortest day: December 21, 2026, 9h 16m'); report.az 2023 gave 9 h 17 min 22 s for the solstice day → say 'təxminən 9 saat 16 dəqiqə'. Night ≈ 14 h 44 min. Longest day: 22 Jun 2026, 15 h 03 min (time.now) → difference ≈ 5 h 47 min. Çillə gecəsi = the longest night, start of winter in the folk calendar (report.az Lənkəran 20 Dec 2023; Wikipedia 'Azerbaijani calendar beliefs'). Böyük çillə = 40 days, begins on the night of 21–22 Dec (report.az 'Bu gecədən Kiçik çillə başlayır'; report.az Lənkəran gives 21 Dec–29 Jan, 40 days). Kiçik çillə = 20 days, harsher (report.az both; folklor.az 346). Then Boz ay → Novruz (report.az). 'Çillə qarpızı': most households cut a watermelon kept from summer; symbol of abundance; in the south the groom's family still sometimes sends a watermelon on a xonça to the bride-to-be (report.az Lənkəran); 'Çillə qarpızı' also named by folklor.az 346. Nuts and dried fruit on the table (report.az Lənkəran). Also celebrated in Iran, Türkiye, Afghanistan (report.az) — Yalda.",
+   "context_check": "(1) Exact dates of Böyük/Kiçik çillə differ by source (21 Dec–29 Jan vs 22 Dec–31 Jan) → only say '40 gün' and '20 gün'. (2) Solstice is at 00:50 on 22 Dec Baku time → say 'bu gecə', not 'bu gün saat …'. (3) Day length differs by ~1 min between sources → '9 saat 16 dəqiqə' with 'təxminən' in the caption. (4) Yalda UNESCO 2022 listing was Iran + Afghanistan, not Azerbaijan → don't mention UNESCO. (5) No religion angle; folk custom only. (6) Watermelon 'symbol of the sun' meanings = single source → caption only, 'deyilənə görə'.",
+   "hook_options": [
+    "9 SAAT 16 DƏQİQƏ: BU GÜN BAKIDA İLİN ƏN QISA GÜNÜDÜR",
+    "14 SAAT 44 DƏQİQƏ: BU GECƏ İLİN ƏN UZUN GECƏSİDİR — ÇİLLƏ GECƏSİ",
+    "40 + 20 GÜN: ÇİLLƏ BU GECƏ BAŞLAYIR",
+    "QIŞDA QARPIZ? ÇİLLƏ GECƏSİNİN SİRRİ",
+    "İYUNDA 15 SAAT, BU GÜN 9 SAAT: BAKIDA ƏN QISA GÜN"
+   ],
+   "reel_hook": "14 SAAT 44 DƏQİQƏ: BU GECƏ İLİN ƏN UZUN GECƏSİDİR — ÇİLLƏ GECƏSİ",
+   "hook_pick_reason": "Posted on the day itself: a precise number + 'bu gecə' urgency + the NAME (Çillə gecəsi) everyone recognises; the summer comparison (≈6 h more light) and 'from tomorrow days grow' are the payoff/send moments.",
+   "reel_beats": [
+    "Bu gün Bakıda gün cəmi təxminən 9 saat 16 dəqiqə çəkir. Gecə isə 14 saat 44 dəqiqə.",
+    "Qış gündönümü bu gecə, Bakı vaxtı ilə saat 00:50-də baş verir.",
+    "Xalq təqvimində bu, Çillə gecəsidir: ardınca 40 günlük Böyük çillə, sonra 20 günlük Kiçik çillə gəlir.",
+    "Adətə görə bu gecə süfrəyə yaydan saxlanılan «çillə qarpızı» qoyulur."
+   ],
+   "twist": "İyunda isə Bakıda gün 15 saat 3 dəqiqə olur — bu gündən təxminən 6 saat uzun.",
+   "payoff": "Yaxşı xəbər: sabahdan günlər yenidən uzanmağa başlayır.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Çillə qarpızını birlikdə kəsəcəyin dostuna göndər",
+   "caption": "Çillə gecəsi: bu gecə ilin ən uzun gecəsidir — Bakıda 14 saat 44 dəqiqə\n\nBu gün Bakıda gün təxminən 9 saat 16 dəqiqə çəkir. Qış gündönümü Bakı vaxtı ilə 22 dekabr saat 00:50-də baş verir. Xalq təqvimində bu gecə Çillə gecəsidir: ardınca 40 günlük Böyük çillə, sonra isə daha sərt keçən 20 günlük Kiçik çillə gəlir. Adətə görə süfrəyə yaydan saxlanılan «çillə qarpızı», qoz-fındıq və quru meyvə qoyulur; cənub bölgələrində bəy evi bəzən nişanlı qıza xonçada qarpız göndərir. İyunda Bakıda gün 15 saat 3 dəqiqə olur. Sabahdan isə günlər yenidən uzanır.\n\n📩 Çillə qarpızını birlikdə kəsəcəyin dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Report.az, EarthSky, time.now, folklor.az\nFoto: Tanalee Youngblood / Unsplash\n\n#ÇilləGecəsi #Çillə #qarpız #Bakı #bilirdinizmi",
+   "first_comment": "Sizdə Çillə gecəsi süfrəyə nə qoyulur? 👇",
+   "youtube_title": "Çillə gecəsi: Bakıda ilin ən uzun gecəsi — 14 saat 44 dəqiqə #Çillə #Bakı",
+   "photo": {
+    "path": "fetch/img/1221_1_cille_qarpiz.jpg",
+    "credit": "Foto: Tanalee Youngblood / Unsplash",
+    "source": "https://unsplash.com/photos/sliced-water-melon-ZTAhoW9W3ms",
+    "cx": 0.5,
+    "cy": 0.5,
+    "full": true,
+    "note": "PENDING_LOOK"
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1221_1_cille_nar.jpg",
+     "credit": "Foto: Milada Vigerova / Unsplash",
+     "source": "https://unsplash.com/photos/pomegranate-fruit-sliced-into-half-on-white-plate-_it6XRP82CU",
+     "cy": 0.5,
+     "full": true,
+     "note": "PENDING_LOOK"
+    }
+   ],
+   "photo_note": "No person central (custom/astronomy) → the watermelon is the subject (FACES BEAT SYMBOLS doesn't apply). 2nd frame: pomegranate (common on the Çillə table, not claimed in text).",
+   "sources": [
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/",
+    "https://timedate.org/events/december-solstice-2026",
+    "https://time.now/baku/sun/",
+    "https://report.az/en/education-and-science/astronomical-winter-to-start-in-azerbaijan-tomorrow",
+    "https://report.az/sosial-mudafie/lenkeranda-cille-gecesi-qeyd-olunub",
+    "https://report.az/ekologiya/bu-gunden-qisin-kicik-cillesi-baslayir",
+    "https://folklor.az/en/news/346"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Texnologiya / Məşhur insanlar (Kasparov vs Deep Blue)",
+   "subject": "Garry Kasparov, born 13 April 1963 in Baku (chess.com; snl.no; history.com 'Azerbaijan'). World champion 1985 at 22 by beating Anatoly Karpov, youngest ever at the time (chess.com '22 years, 7 months'; history.com; snl.no). 1996: six-game match v IBM Deep Blue, Philadelphia (Pennsylvania Convention Center), from 10 Feb; Deep Blue won game 1, Kasparov won the match 4–2, final game 17 Feb (IBM; history.com; chess.com; snl.no). Upgrade: 100 million positions/s (1996) → 200 million (1997) (history.com; IBM: 200 million). 1997 rematch, Equitable Center New York, from 3 May; Kasparov won game 1, Deep Blue game 2, games 3–5 drawn, Deep Blue won game 6 on 11 May → 3½–2½ (IBM; history.com; snl.no). Kasparov suspected human help; never resolved (snl.no). IBM retired Deep Blue after 1997 (chess.com; IBM: to the Smithsonian). 32 processors (IBM). Gukesh became world champion at 18 on 12 Dec 2024, breaking Kasparov's youngest record (already verified in facts/used.md 2026-12-11 trend).",
+   "context_check": "(1) Kasparov is today a political figure in Russia — NOTHING about politics; chess + computer only. (2) Say 'Bakıda doğulub', not 'azərbaycanlı'. (3) 'Positions', not 'moves' (mövqe, not gediş). (4) 'First computer to beat a reigning world champion in a classical game' is widely said but not double-sourced here → say only 'ilk oyunu maşın uddu'. (5) Cheating: only 'Kasparov şübhələndi, sübut olunmadı' — no accusation of IBM. (6) Smithsonian = IBM page only → caption 'IBM-ə görə'. (7) Youngest-record years: 1985 → 2024 = 39 years.",
+   "hook_options": [
+    "SANİYƏDƏ 200 MİLYON MÖVQE: BAKIDA DOĞULAN KASPAROV MAŞINA UDUZDU (1997)",
+    "3½ – 2½: KOMPÜTER KASPAROVU UDDU",
+    "1996-DA 4–2 UDDU, 1997-DƏ UDUZDU: KASPAROV vs DEEP BLUE",
+    "22 YAŞDA ÇEMPİON, 34 YAŞDA MAŞINA MƏĞLUB: KASPAROV",
+    "6 OYUN, 1 MAŞIN: BAKILI KASPAROVUN ƏN MƏŞHUR MƏĞLUBİYYƏTİ"
+   ],
+   "reel_hook": "SANİYƏDƏ 200 MİLYON MÖVQE: BAKIDA DOĞULAN KASPAROV MAŞINA UDUZDU (1997)",
+   "hook_pick_reason": "Shocking number first + world-famous NAME + Baku surprise; the 1996 win → 1997 loss reversal and the 39-year record are the payoffs.",
+   "reel_beats": [
+    "Harri Kasparov 1963-cü il aprelin 13-də Bakıda doğulub. 1985-də, 22 yaşında, Anatoli Karpovu udub tarixin ən gənc dünya çempionu oldu.",
+    "1996-cı ilin fevralında Filadelfiyada IBM-in «Deep Blue» kompüteri ilə 6 oyun oynadı. İlk oyunu maşın uddu, amma matçı Kasparov 4–2 qazandı.",
+    "IBM maşını gücləndirdi: saniyədə 100 milyon mövqedən 200 milyon mövqeyə.",
+    "1997-ci ilin mayında Nyu-Yorkda revanş: 11 mayda 6-cı oyunu da maşın uddu. Hesab 3½–2½ — kompüterin xeyrinə."
+   ],
+   "twist": "Kasparov maşına insanların kömək etdiyindən şübhələndi — bu heç vaxt sübut olunmadı. IBM isə Deep Blue-nu bir daha oynatmadı və təqaüdə göndərdi.",
+   "payoff": "Kasparovun «ən gənc çempion» rekordu isə 39 il yaşadı: 2024-də onu 18 yaşlı Qukeş qırdı.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Saniyədə iki yüz milyon mövqe! Bakıda doğulan Harri Kasparov iyirmi iki yaşında tarixin ən gənc dünya çempionu oldu. Min doqquz yüz doxsan altıda IBM-in Deep Blue kompüterini dörd-iki hesabı ilə uddu. Bir il sonra maşın iki dəfə gücləndi və revanşda üç yarım — iki yarım qalib gəldi. Kasparov insan köməyindən şübhələndi, amma sübut olunmadı. Onun ən gənc çempion rekordu isə otuz doqquz il yaşadı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Şahmat oynayan dostuna göndər",
+   "caption": "Kasparov vs Deep Blue: Bakıda doğulan dünya çempionu saniyədə 200 milyon mövqe hesablayan kompüterə uduzdu (1997)\n\nHarri Kasparov 13 aprel 1963-də Bakıda doğulub və 1985-də, 22 yaşında, tarixin ən gənc dünya çempionu olub. 1996-cı ilin fevralında Filadelfiyada IBM-in Deep Blue kompüteri ilə 6 oyunluq matçda ilk oyunu uduzsa da, matçı 4–2 qazandı. IBM maşını gücləndirdi: saniyədə 100 milyon mövqedən 200 milyona. 1997-ci ilin mayında Nyu-Yorkda revanşda Deep Blue 11 mayda 6-cı oyunu udaraq matçı 3½–2½ qazandı. Kasparov insan köməyindən şübhələndi, bu sübut olunmadı. IBM-ə görə, Deep Blue sonra Smitson muzeyinə verildi. Kasparovun ən gənc çempion rekordunu isə 2024-də 18 yaşlı Qukeş qırdı.\n\n📩 Şahmat oynayan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: IBM, History.com, Chess.com, SNL\nSəs: elevenlabs.io\n\n#Kasparov #DeepBlue #şahmat #Bakı #bilirdinizmi",
+   "first_comment": "Sizcə bu gün hansısa insan ən güclü şahmat proqramını uda bilərmi? 👇",
+   "youtube_title": "Kasparov vs Deep Blue: kompüter Bakıda doğulan çempionu necə uddu (1997) #Kasparov #şahmat",
+   "visual_ideas": [
+    "Frame 0: '200 000 000' counter racing up beside a chessboard; hook text word-by-word; Kasparov silhouette (curly hair outline, suit) on one side, a tall black server cabinet with blinking lights on the other.",
+    "Baku beat: map pin 'BAKI 1963' → calendar '1985 · 22 YAŞ' with a crown dropping onto the silhouette.",
+    "1996 scoreboard: 6 game slots fill (0-1, then Kasparov wins) → '4–2 KASPAROV'.",
+    "Upgrade beat: server cabinet doubles in size, counter 100 M → 200 M with a spring pop.",
+    "1997 scoreboard: games 1–6 fill (1-0, 0-1, ½, ½, ½, 0-1) → '3½–2½ DEEP BLUE', date '11 MAY 1997' stamps in.",
+    "Twist: a question mark over the server; then the server is wheeled into a museum case ('TƏQAÜD').",
+    "Payoff: record bar 1985 → 2024 grows to '39 İL', a new young silhouette takes the crown; CTA end card; loop back to the counter."
+   ],
+   "photos_extra": [],
+   "sources": [
+    "https://ibm.com/history/deep-blue",
+    "https://www.history.com/this-day-in-history/February-17/kasparov-defeats-chess-playing-computer",
+    "https://www.chess.com/players/garry-kasparov",
+    "https://snl.no/Garri_Kasparov"
+   ]
+  }
+ ]
+}

@@ -2573,3 +2573,10 @@ c1220_bw89_info.json https://commons.wikimedia.org/w/api.php?action=query&format
 1220_1_rostro_kronberg.jpg https://upload.wikimedia.org/wikipedia/commons/c/c2/Rostropowitsch-plakat-kronberg001.jpg
 1221_1_cille_qarpiz.jpg https://images.unsplash.com/photo-1502975631699-c937e68715ec?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
 1221_1_cille_nar.jpg https://images.unsplash.com/photo-1549828486-8152cf903d13?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+c1220r_rashid.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Rashid%20Mammadaliyev
+c1220r_rashid2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Mammadaliyev%20judo
+c1220r_orujov.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Rustam%20Orujov%20judo
+c1220r_dushanbe.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Dushanbe%20city
+c1220r_judo73.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=judo%2073%20kg%20final
+c1220r_judobaku.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=World%20Judo%20Championships%20Baku
+c1220r_judoaz.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Azerbaijan%20judo%20team

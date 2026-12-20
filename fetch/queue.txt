@@ -2613,3 +2613,7 @@ c1220w_grynspan.json https://commons.wikimedia.org/w/api.php?action=query&format
 c1220w_unflags.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=flags%20United%20Nations%20Headquarters
 c1220w_ndola.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Hammarskj%C3%B6ld%20crash%20Ndola
 c1220w_vote.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch=Security%20Council%20vote%20hands
+w1220u_unhq_river.jpg https://images.unsplash.com/photo-1727221167365-d365e63e7ebc?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600
+w1220u_unhq_flags.jpg https://images.unsplash.com/photo-1761301643716-1cf7a6ffb6fe?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600
+w1220u_delegates.jpg https://images.unsplash.com/photo-1607037183811-2a54d746cd35?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600
+w1220u_flags_sky.jpg https://images.unsplash.com/photo-1772110148205-e0993f63c91f?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600

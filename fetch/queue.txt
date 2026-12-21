@@ -2684,3 +2684,16 @@ search_1221b_seis.json https://commons.wikimedia.org/w/api.php?action=query&form
 search_1221b_nax.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Nakhchivan+city
 search_1221b_vanc.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Van+castle+Turkey
 search_1221b_2011.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=2011+Van+earthquake
+1222_2_alinja1.jpg https://upload.wikimedia.org/wikipedia/commons/7/7c/Alinja_Tower_-_1.jpg
+1222_2_alinja2.jpg https://upload.wikimedia.org/wikipedia/commons/3/32/Alinja_Tower_-_2.jpg
+1222_2_alinja3.jpg https://upload.wikimedia.org/wikipedia/commons/a/a8/Alinja_Tower_-_3.jpg
+1222_2_alinja_etraf.jpg https://upload.wikimedia.org/wikipedia/commons/2/21/%C6%8Flinc%C9%99_qala_%C9%99traf%C4%B1.jpg
+1222_2_alinja_river.jpg https://upload.wikimedia.org/wikipedia/commons/2/2c/Alinja_River.jpg
+1221_T_van_castle.jpg https://upload.wikimedia.org/wikipedia/commons/b/b0/Van_Castle_1.jpg
+1221_T_van_lake.jpg https://upload.wikimedia.org/wikipedia/commons/5/59/View_over_Lake_Van_from_Van_Castle_%28Van_Kalesi%29_-_Van_-_Turkey_%285794471382%29.jpg
+1221_T_van_city.jpg https://upload.wikimedia.org/wikipedia/commons/f/f8/View_from_Van_Castle_%28Van_Kalesi%29_-_Van_-_Turkey_-_01_%285794466392%29.jpg
+1221_T_seismogram.jpg https://upload.wikimedia.org/wikipedia/commons/e/eb/Seismogram_at_Weston_Observatory.JPG
+1221_T_seismograph.jpg https://upload.wikimedia.org/wikipedia/commons/6/67/Portable_Seismograph_2026_%281%29.jpg
+1221_T_seismograph2.jpg https://upload.wikimedia.org/wikipedia/commons/6/60/Historischer_Seismograph.jpg
+search_1221c_nax.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Nakhchivan+city+view
+search_1221c_2011.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Van+earthquake+rescue+2011

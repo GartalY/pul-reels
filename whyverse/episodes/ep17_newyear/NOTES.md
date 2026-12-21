@@ -1,6 +1,6 @@
 # Ep17 — Why Does the Year Start on January 1? — NOTES
 
-status: DONE — see PUBLISH.md / ../../posts.json for the Metricool ids
+status: DONE — scheduled: YouTube long Tue 22 Dec 19:00 London / 23:00 Baku (Metricool 479456962); cut Short Wed 23 Dec 23:00 London / Thu 24 Dec 03:00 Baku (YT 479457219 with thumb_yt / IG 479457229 / TT 479457244). Media: whyverse-media/ep17/
 
 - **Timing:** run started Tue 22 Dec 00:23 Baku (checked against the pypi.org HTTP Date header) → long video Tue 22 Dec 19:00 London / 23:00 Baku; cut Short Wed 23 Dec 23:00 London / Thu 24 Dec 03:00 Baku.
 - **Topic choice (trend first):** stories of the last days checked (trend scouts 19–21 Dec, inkl/Euronews bulletin 21 Dec, sci.news, web searches): OpenAI's agent wedding
@@ -40,3 +40,10 @@ RESEARCH.md (every number with its link).
 - The 6,000 dead come from Appian (labelled "by the ancient account"). Cicero's and Janus's lines are paraphrases, labelled so.
 - France 1564 / Spain 1556 are official new-year dates; some regions differed.
 - Music is synthesised and measured, not listened to; pronunciation was checked in phonemes, not by ear.
+
+## Render + checks
+- Resumable 22.5 s chunks (tools/render_chunks.sh), 27 chunks, ≈ 185–210 s each with 2 Chromium workers, ≈ 87 min. Final: film/out/ep17_newyear.mp4 (not in git), libx264 medium CRF 29 -r 60, AAC 160k, +faststart.
+  ffprobe: h264 1920×1080, 60/1 fps, 35,842 frames, 597.4 s, 64.3 MB.
+- verify: title_1/2 in sync; title_3 picture +2 f (the plaque lands with a squash-in; same cosmetic pattern as ep13–16); logo −15 f because the iris transition into the end card is detected as the onset — the chime is on the logo pop. Not re-rendered.
+- Frames checked from every chapter in the final mp4 (film/out/final_tiles.png). The cold open was re-built after a first look (camera pull-back out of the clock, crowd walking in, heads turning up, ticking second hand) and the render restarted.
+- Cut Short: shorts_out/ep17_s1_calendar_off_by_two.mp4 (28.3 s, 1080×1920, 60 fps), thumb_yt = its frame at 0.3 s.

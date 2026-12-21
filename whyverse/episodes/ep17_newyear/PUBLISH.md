@@ -1,6 +1,6 @@
 # Ep17 — publishing kit
 
-## YouTube (long video) — Tue 22 Dec 2026, 19:00 Europe/London (23:00 Baku, 14:00 New York) — Metricool ID_LONG
+## YouTube (long video) — Tue 22 Dec 2026, 19:00 Europe/London (23:00 Baku, 14:00 New York) — Metricool 479456962
 
 **Title:** Why Does the Year Start on January 1? Blame a War
 
@@ -40,7 +40,7 @@ Whyverse — big questions, visual answers.
 ## Cut Short (burned-in captions, tools/make_shorts.py, 9:16, 60 fps)
 | file | London time | networks | hook |
 |---|---|---|---|
-| ep17_s1_calendar_off_by_two.mp4 | Wed 23 Dec 23:00 (Thu 24 Dec 03:00 Baku) | YouTube short + Instagram REEL + TikTok | YOUR CALENDAR IS OFF BY TWO MONTHS (Metricool IDS_SHORT) |
+| ep17_s1_calendar_off_by_two.mp4 | Wed 23 Dec 23:00 (Thu 24 Dec 03:00 Baku) | YouTube short + Instagram REEL + TikTok | YOUR CALENDAR IS OFF BY TWO MONTHS (Metricool YT 479457219 with thumb_yt / IG 479457229 / TT 479457244) |
 
 Short caption:
 December means ten. So why is it month twelve? 📅

@@ -251,5 +251,35 @@
    "https://en.wikipedia.org/wiki/2011_Van_earthquakes",
    "https://en.apa.az/incident/-158497"
   ]
+ },
+ "reel_1830": {
+  "topic": "Van (Muradiyə) zəlzələsi, 20 Dec 2026 01:36 Bakı: maqnituda 5,7 (AFAD) vs 7 bal (AZ seismologists, epicentre); felt in Naxçıvan, Şərur, Sədərək, Heydərabad at 3–4 bal; 2011: AZ rescuers saved 12 people in Van",
+  "format": "trend",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "sober_mode": true,
+  "picked_at": "14:55–15:03 Baku 21 Dec (2nd trend check: nothing bigger with an AZ angle. Chess cup Dubai — Elmar Atakişiyev — is a small open event, not world level; Eurasian League table tennis and World Masters smaller/already used; rest = conflict/crime/birthday greetings). Updated status: 0 deaths, 5 injured, 248 aftershocks (Euronews TR 21 Dec).",
+  "sources": [
+   "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi",
+   "https://apa.az/asia/turkiyede-bas-veren-zelzele-naxcivanda-da-hiss-olunub-aftersoklar-qeyde-alinir-yenilenib-1-1024288",
+   "https://bakues.az/turkiyedeki-zelzele-naxcivan-serur-ve-sederekde-3-4-bala-qeder-hiss-olunub",
+   "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+   "https://sia.az/az/news/social/192324.html",
+   "https://en.apa.az/incident/-158497"
+  ],
+  "context_check": "Never 'maqnituda 7'. 7 bal = intensity at the epicentre area. 3–4 bal = 'up to'. 2011: 12 saved (sia.az + APA); team size: sia.az '200-dən çox', APA 213 → on screen '200-dən çox xilasedici'. An AA report of 9 saved was an interim count. No forecasts, no damage/victim photos, no emoji. Re-check deaths/new quake before scheduling (last check ~15:00: none). The 09:10 pick suggested no follow CTA; the task requires the fixed CTA line and there are no deaths, so it is kept — show it calmly.",
+  "hooks": [
+   "Van zəlzələsi: yeddi, yoxsa beş tam onda yeddi?",
+   "Van zəlzələsi haqqında hamının qarışdırdığı iki rəqəm!",
+   "Gecə saat ikiyə iyirmi dörd dəqiqə qalmış Naxçıvan silkələndi!",
+   "Vanda yeddi bal, Naxçıvanda dörd: fərq nədir?",
+   "Bir zəlzələ, iki rəqəm — hansı düzdür?"
+  ],
+  "hook_pick": "Van zəlzələsi: yeddi, yoxsa beş tam onda yeddi? — names the subject at once, both numbers people saw in their feeds, open question whose answer ('both') is the payoff.",
+  "voice_text": "Van zəlzələsi: yeddi, yoxsa beş tam onda yeddi? Əslində ikisi də düzdür! Maqnituda zəlzələnin öz gücüdür: beş tam onda yeddi. Bal isə yerin necə silkələndiyini göstərir. Mərkəzdə yeddi, Naxçıvanda üç-dörd bal. İki min on birdə azərbaycanlı xilasedicilər Vanda on iki nəfəri xilas etmişdi. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 51,
+  "language_check": "Section L, read sentence by sentence: all ≤ 10 words, everyday words, numbers spelled out, 'X-ı xilas etmək', 'silkələnmək' — natural Baku speech, no Turkish forms.",
+  "caption_note": "Add 'Səs: elevenlabs.io' to the caption (free plan).",
+  "voice": "pending"
  }
 }

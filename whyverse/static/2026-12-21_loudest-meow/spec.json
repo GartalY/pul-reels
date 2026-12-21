@@ -1,0 +1,42 @@
+{
+ "hook": "82.7 dB",
+ "hook_sub": "The world's loudest meow belongs to a cat who can't hear it.",
+ "first_pill": "GUINNESS WORLD RECORD",
+ "beats": [
+  "Donut is a 4-year-old Siberian cat from Nottingham, England. And he is deaf.",
+  "His meow is about as loud as a vacuum cleaner a few feet away.",
+  "When the Guinness judge visited, he stayed silent. Home recordings won him the record."
+ ],
+ "credit": "Sources: Guinness World Records 18 Dec 2026, Daily Beast, IBTimes · Cats shown are not Donut. Photos: Dollar Gill, Steffi Pereira, Mona Magnussen / Unsplash",
+ "cta": "Send to the friend whose cat never shuts up",
+ "seed": 1221,
+ "out_dur": 1.5,
+ "preview_at": [
+  0,
+  1.6,
+  6.2,
+  9.5,
+  13.0,
+  14.5
+ ],
+ "photos": [
+  {
+   "file": "fetch/img/wv1221_meow_orange.jpg",
+   "from_beat": 0,
+   "cx": 0.45,
+   "cy": 0.4
+  },
+  {
+   "file": "whyverse/static/2026-12-21_loudest-meow/p2.jpg",
+   "from_beat": 1,
+   "cx": 0.5,
+   "cy": 0.3
+  },
+  {
+   "file": "fetch/img/wv1221_longhair_eyes.jpg",
+   "from_beat": 2,
+   "cx": 0.4,
+   "cy": 0.4
+  }
+ ]
+}

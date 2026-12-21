@@ -10,7 +10,7 @@ os.makedirs(OUT, exist_ok=True)
 s = open(TLF).read(); TL = json.loads(s[s.index('=') + 1:s.index(';if(')]); LINES = {l['id']: l for l in TL['lines']}
 
 SHORTS = [
-    ('ep17_s1_pigeon_trick_in_your_feed', 'c2_4', 'c2_5', ['A 1950s PIGEON TRICK', 'IS HIDING IN', 'YOUR FEED'], 'when'),
+    ('ep17_s1_calendar_off_by_two', 'c1_1h', 'c1_3', ['YOUR CALENDAR', 'IS OFF BY', 'TWO MONTHS']),
 ]
 
 def ass_for(t0, t1, path):
@@ -19,7 +19,7 @@ def ass_for(t0, t1, path):
     import re
     words = [w for l in TL['lines'] for w in l['words'] if w['t'] >= t0 - 0.05 and w['t'] < t1 - 1.45]
     # captions read better with digits: merge spelled-out numbers into one token (keeps the first word's start, the last word's end)
-    NUM = [('three,', '3,'), ('thirty,', '30,')]
+    NUM = [('nine, ten, eleven and twelve.', '9, 10, 11 and 12.'), ('seven.', '7.'), ('eight.', '8.'), ('nine.', '9.'), ('ten.', '10.')]
     i = 0; out = []
     while i < len(words):
         hit = None
@@ -55,11 +55,11 @@ def overlay(title, path):
         while d.textlength(line, font=f) > 960: sz -= 4; f = ImageFont.truetype(os.path.join(FONTS, 'Bungee-Regular.ttf'), sz)
         w = d.textlength(line, font=f); x = (W - w) / 2
         pad = 26; box = [x - pad, y - 12, x + w + pad, y + 112]
-        d.rounded_rectangle(box, 18, fill=(232, 96, 76, 255) if i % 2 == 0 else (255, 252, 244, 255), outline=(36, 48, 79, 255), width=6)
-        d.text((x, y + (92 - sz) * 0.5), line, font=f, fill=(255, 252, 244, 255) if i % 2 == 0 else (36, 48, 79, 255)); y += 136
+        d.rounded_rectangle(box, 18, fill=(178, 58, 38, 255) if i % 2 == 0 else (255, 252, 244, 255), outline=(28, 22, 19, 255), width=6)
+        d.text((x, y + (92 - sz) * 0.5), line, font=f, fill=(255, 252, 244, 255) if i % 2 == 0 else (28, 22, 19, 255)); y += 136
     cta = 'Full video on our YouTube: Whyverse'
     w = d.textlength(cta, font=hand); x = (W - w) / 2; yb = 662
-    d.rounded_rectangle([x - 26, yb - 2, x + w + 26, yb + 66], 18, fill=(27, 43, 107, 235))
+    d.rounded_rectangle([x - 26, yb - 2, x + w + 26, yb + 66], 18, fill=(28, 22, 19, 235))
     d.text((x, yb), cta, font=hand, fill=(255, 248, 232, 255))
     im.save(path)
 

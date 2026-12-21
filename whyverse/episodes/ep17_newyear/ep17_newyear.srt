@@ -1,0 +1,1080 @@
+1
+00:00:01,230 --> 00:00:03,615
+Every year, on the last night of December,
+
+2
+00:00:03,635 --> 00:00:06,020
+billions of people stop what they're doing,
+
+3
+00:00:06,040 --> 00:00:07,051
+stare at a clock,
+
+4
+00:00:07,071 --> 00:00:09,087
+and count backwards from ten.
+
+5
+00:00:09,587 --> 00:00:11,487
+But if you look up at that exact moment,
+
+6
+00:00:11,507 --> 00:00:12,697
+nothing happens.
+
+7
+00:00:12,947 --> 00:00:14,947
+The solstice was ten days ago.
+
+8
+00:00:15,077 --> 00:00:16,527
+No season begins.
+
+9
+00:00:16,577 --> 00:00:18,027
+No star lines up.
+
+10
+00:00:18,247 --> 00:00:20,741
+Earth just keeps rolling along its orbit.
+
+11
+00:00:21,241 --> 00:00:23,600
+So who decided that this ordinary midnight
+
+12
+00:00:23,620 --> 00:00:25,313
+is the edge of a year?
+
+13
+00:00:26,353 --> 00:00:28,653
+The trail leads to a war in Spain,
+
+14
+00:00:28,673 --> 00:00:30,663
+a Roman dictator, a pope,
+
+15
+00:00:30,703 --> 00:00:32,703
+and ten days that never existed.
+
+16
+00:00:33,043 --> 00:00:34,648
+And the first clue is hiding in
+
+17
+00:00:34,668 --> 00:00:36,543
+a word you've used all your life.
+
+18
+00:00:36,903 --> 00:00:37,693
+December.
+
+19
+00:00:37,833 --> 00:00:39,000
+It means ten.
+
+20
+00:00:39,500 --> 00:00:40,800
+By the end of this video,
+
+21
+00:00:40,820 --> 00:00:43,350
+you'll know why the twelfth month is called ten,
+
+22
+00:00:43,590 --> 00:00:46,660
+how one year got four hundred and forty-five days,
+
+23
+00:00:46,820 --> 00:00:49,330
+how George Washington was born twice,
+
+24
+00:00:49,530 --> 00:00:51,166
+and what a two-faced god said
+
+25
+00:00:51,186 --> 00:00:53,555
+when somebody asked him our question.
+
+26
+00:00:54,055 --> 00:00:57,017
+So, why does the year start on January first?
+
+27
+00:01:03,797 --> 00:01:04,747
+Chapter one.
+
+28
+00:01:04,767 --> 00:01:06,225
+The year with a hole in it.
+
+29
+00:01:06,915 --> 00:01:09,295
+Your calendar has been miscounting by two,
+
+30
+00:01:09,405 --> 00:01:10,715
+every single year,
+
+31
+00:01:10,805 --> 00:01:12,437
+and nobody ever fixed it.
+
+32
+00:01:12,757 --> 00:01:14,237
+Count along in Latin.
+
+33
+00:01:14,257 --> 00:01:15,317
+September, seven.
+
+34
+00:01:15,337 --> 00:01:16,277
+October, eight.
+
+35
+00:01:16,297 --> 00:01:17,237
+November, nine.
+
+36
+00:01:17,257 --> 00:01:18,137
+December, ten.
+
+37
+00:01:18,157 --> 00:01:19,397
+But on your wall,
+
+38
+00:01:19,417 --> 00:01:21,017
+they're months nine, ten,
+
+39
+00:01:21,037 --> 00:01:22,629
+eleven and twelve.
+
+40
+00:01:23,129 --> 00:01:25,389
+That's because, as the Romans told it,
+
+41
+00:01:25,409 --> 00:01:27,934
+their first calendar had only ten months.
+
+42
+00:01:27,954 --> 00:01:29,153
+It opened in March,
+
+43
+00:01:29,173 --> 00:01:30,160
+with the spring,
+
+44
+00:01:30,180 --> 00:01:32,122
+and March was named after Mars,
+
+45
+00:01:32,142 --> 00:01:33,515
+the god of war.
+
+46
+00:01:34,015 --> 00:01:34,686
+Ten months.
+
+47
+00:01:34,706 --> 00:01:36,441
+Three hundred and four days.
+
+48
+00:01:36,461 --> 00:01:37,397
+And after that?
+
+49
+00:01:37,417 --> 00:01:37,823
+Winter.
+
+50
+00:01:37,843 --> 00:01:39,258
+The fields were asleep,
+
+51
+00:01:39,278 --> 00:01:41,916
+so nobody gave those days a month at all.
+
+52
+00:01:41,936 --> 00:01:44,465
+The year simply had a hole in it.
+
+53
+00:01:45,325 --> 00:01:48,081
+Legend says the second king of Rome, Numa,
+
+54
+00:01:48,101 --> 00:01:50,517
+filled the hole with two new months:
+
+55
+00:01:50,537 --> 00:01:51,877
+January and February.
+
+56
+00:01:51,897 --> 00:01:54,313
+And January got its name from Janus,
+
+57
+00:01:54,333 --> 00:01:55,503
+the god of doors.
+
+58
+00:01:55,523 --> 00:01:56,862
+One face looks back.
+
+59
+00:01:56,882 --> 00:01:58,721
+The other looks ahead.
+
+60
+00:01:59,201 --> 00:02:01,475
+A perfect host for a new year, right?
+
+61
+00:02:01,495 --> 00:02:02,570
+But for centuries,
+
+62
+00:02:02,590 --> 00:02:05,751
+the most important day of the Roman year wasn't his.
+
+63
+00:02:05,771 --> 00:02:06,481
+To move it,
+
+64
+00:02:06,501 --> 00:02:08,775
+somebody had to be in a hurry.
+
+65
+00:02:10,125 --> 00:02:11,035
+Chapter two.
+
+66
+00:02:11,055 --> 00:02:12,425
+The war that couldn't wait.
+
+67
+00:02:13,105 --> 00:02:15,533
+January first became a starting line because
+
+68
+00:02:15,553 --> 00:02:17,635
+an army didn't want to be late.
+
+69
+00:02:17,975 --> 00:02:20,425
+Romans usually didn't number their years.
+
+70
+00:02:20,705 --> 00:02:23,375
+They named each one after its two consuls,
+
+71
+00:02:23,475 --> 00:02:26,415
+the leaders elected to run Rome for twelve months.
+
+72
+00:02:26,765 --> 00:02:27,945
+And in those days,
+
+73
+00:02:27,975 --> 00:02:30,985
+new consuls took office on the fifteenth of March.
+
+74
+00:02:31,495 --> 00:02:32,778
+Then came trouble.
+
+75
+00:02:32,798 --> 00:02:33,460
+In Spain,
+
+76
+00:02:33,480 --> 00:02:37,493
+a town called Segeda was building itself a bigger wall.
+
+77
+00:02:37,513 --> 00:02:38,610
+Rome said: stop.
+
+78
+00:02:38,630 --> 00:02:39,727
+Segeda said: no.
+
+79
+00:02:39,747 --> 00:02:42,148
+And Rome got ready for war.
+
+80
+00:02:42,658 --> 00:02:43,878
+But the new commander,
+
+81
+00:02:43,908 --> 00:02:45,928
+Quintus Fulvius Nobilior,
+
+82
+00:02:45,958 --> 00:02:47,938
+couldn't take office until March.
+
+83
+00:02:48,248 --> 00:02:50,218
+The senate didn't feel like waiting.
+
+84
+00:02:50,408 --> 00:02:52,968
+So for the year one fifty-three B.C.,
+
+85
+00:02:53,038 --> 00:02:55,808
+it moved the start forward by about ten weeks.
+
+86
+00:02:56,128 --> 00:02:57,557
+To January first.
+
+87
+00:02:58,057 --> 00:02:59,519
+Did the hurry pay off?
+
+88
+00:02:59,539 --> 00:03:00,288
+Not at all.
+
+89
+00:03:00,308 --> 00:03:03,143
+That summer, his army marched into an ambush,
+
+90
+00:03:03,163 --> 00:03:05,449
+and six thousand Romans were killed.
+
+91
+00:03:05,469 --> 00:03:07,700
+Then, outside the walls of Numantia,
+
+92
+00:03:07,720 --> 00:03:10,280
+his own elephants panicked, turned around,
+
+93
+00:03:10,300 --> 00:03:12,816
+and charged through his own lines.
+
+94
+00:03:13,656 --> 00:03:15,526
+The campaign was a disaster.
+
+95
+00:03:15,776 --> 00:03:16,876
+But the date stayed.
+
+96
+00:03:17,206 --> 00:03:19,146
+More than two thousand years later,
+
+97
+00:03:19,176 --> 00:03:20,782
+you still count down to the day
+
+98
+00:03:20,802 --> 00:03:22,485
+one consul was in a hurry.
+
+99
+00:03:23,025 --> 00:03:24,545
+There was just one problem.
+
+100
+00:03:24,755 --> 00:03:27,611
+The calendar around that date was falling apart.
+
+101
+00:03:28,941 --> 00:03:29,881
+Chapter three.
+
+102
+00:03:29,911 --> 00:03:31,603
+The longest year in history.
+
+103
+00:03:32,283 --> 00:03:35,093
+One year had four hundred and forty-five days.
+
+104
+00:03:35,283 --> 00:03:37,452
+And people really had to live through it.
+
+105
+00:03:37,772 --> 00:03:41,232
+A normal Roman year was three hundred and fifty-five days.
+
+106
+00:03:41,512 --> 00:03:43,632
+That's ten days shorter than the Sun's.
+
+107
+00:03:43,932 --> 00:03:45,252
+So every now and then,
+
+108
+00:03:45,292 --> 00:03:48,114
+the priests were supposed to slip in an extra month.
+
+109
+00:03:48,604 --> 00:03:51,184
+But those priests were often politicians.
+
+110
+00:03:51,534 --> 00:03:52,574
+Stretch the year,
+
+111
+00:03:52,594 --> 00:03:54,604
+and a friend stays in office longer.
+
+112
+00:03:54,914 --> 00:03:56,284
+Skip the extra month,
+
+113
+00:03:56,324 --> 00:03:58,044
+and a rival is out sooner.
+
+114
+00:03:58,434 --> 00:04:00,284
+By the time of Julius Caesar,
+
+115
+00:04:00,364 --> 00:04:02,514
+the calendar was about three months off,
+
+116
+00:04:02,624 --> 00:04:05,933
+and the harvest festival no longer came at harvest time.
+
+117
+00:04:06,433 --> 00:04:08,283
+So in forty-six B.C.,
+
+118
+00:04:08,403 --> 00:04:11,843
+Caesar took advice from an astronomer named Sosigenes,
+
+119
+00:04:11,983 --> 00:04:13,753
+and fixed everything at once.
+
+120
+00:04:14,143 --> 00:04:17,433
+He poured about ninety extra days into a single year.
+
+121
+00:04:17,663 --> 00:04:19,673
+Four hundred and forty-five days.
+
+122
+00:04:19,933 --> 00:04:23,113
+One Roman writer called it the last year of confusion.
+
+123
+00:04:23,613 --> 00:04:25,383
+Then the new calendar began.
+
+124
+00:04:25,653 --> 00:04:27,743
+Three hundred and sixty-five days,
+
+125
+00:04:27,763 --> 00:04:29,833
+plus a leap day every fourth year.
+
+126
+00:04:30,173 --> 00:04:34,639
+And its very first morning was January first, forty-five B.C.
+
+127
+00:04:35,159 --> 00:04:37,069
+Not everyone was impressed.
+
+128
+00:04:37,399 --> 00:04:39,521
+When somebody mentioned that a constellation
+
+129
+00:04:39,541 --> 00:04:41,009
+would rise the next day,
+
+130
+00:04:41,079 --> 00:04:45,029
+the great speaker Cicero supposedly answered: of course.
+
+131
+00:04:45,219 --> 00:04:46,762
+It has been ordered to.
+
+132
+00:04:47,712 --> 00:04:50,832
+Caesar enjoyed his calendar for about fourteen months.
+
+133
+00:04:51,072 --> 00:04:53,212
+He was killed on the fifteenth of March.
+
+134
+00:04:53,502 --> 00:04:55,124
+The very day the Roman year
+
+135
+00:04:55,144 --> 00:04:56,936
+of consuls used to begin.
+
+136
+00:04:58,816 --> 00:04:59,786
+Chapter four.
+
+137
+00:04:59,866 --> 00:05:01,532
+Three years in one spring.
+
+138
+00:05:02,212 --> 00:05:03,942
+In the year twelve forty-five,
+
+139
+00:05:04,022 --> 00:05:05,982
+you could walk from Venice to Pisa,
+
+140
+00:05:06,142 --> 00:05:08,213
+and pass through three different years.
+
+141
+00:05:08,603 --> 00:05:09,803
+In medieval Europe,
+
+142
+00:05:09,823 --> 00:05:12,453
+a January party looked a little too pagan.
+
+143
+00:05:12,693 --> 00:05:14,533
+So the new year started to wander.
+
+144
+00:05:14,813 --> 00:05:16,953
+Some places began it at Christmas.
+
+145
+00:05:17,133 --> 00:05:18,243
+Some in March.
+
+146
+00:05:18,433 --> 00:05:19,433
+Some at Easter,
+
+147
+00:05:19,453 --> 00:05:21,755
+which doesn't even stay on the same date.
+
+148
+00:05:22,255 --> 00:05:24,072
+So picture a merchant leaving Venice
+
+149
+00:05:24,092 --> 00:05:25,495
+on the first of March.
+
+150
+00:05:25,725 --> 00:05:27,735
+In Venice, that's New Year's Day.
+
+151
+00:05:27,915 --> 00:05:29,676
+Happy twelve forty-five!
+
+152
+00:05:30,216 --> 00:05:31,636
+He reaches Florence.
+
+153
+00:05:31,816 --> 00:05:32,546
+But here,
+
+154
+00:05:32,566 --> 00:05:35,506
+the year only changes on the twenty-fifth of March.
+
+155
+00:05:35,736 --> 00:05:37,666
+So it's still twelve forty-four.
+
+156
+00:05:37,776 --> 00:05:39,453
+He has walked into last year.
+
+157
+00:05:39,993 --> 00:05:41,733
+He rests for a few weeks,
+
+158
+00:05:41,753 --> 00:05:43,323
+and carries on to Pisa.
+
+159
+00:05:43,343 --> 00:05:45,765
+Pisa also changes on the twenty-fifth,
+
+160
+00:05:45,785 --> 00:05:48,888
+but it counts one full year ahead of Florence.
+
+161
+00:05:48,908 --> 00:05:51,619
+So here, it's already twelve forty-six.
+
+162
+00:05:52,159 --> 00:05:53,010
+Three cities.
+
+163
+00:05:53,030 --> 00:05:53,765
+One spring.
+
+164
+00:05:53,785 --> 00:05:55,217
+Three different years.
+
+165
+00:05:55,237 --> 00:05:56,785
+No time machine needed,
+
+166
+00:05:56,805 --> 00:05:58,259
+just tired feet.
+
+167
+00:05:59,099 --> 00:06:02,215
+Slowly, countries came back to January first.
+
+168
+00:06:02,235 --> 00:06:04,060
+Spain in fifteen fifty-six.
+
+169
+00:06:04,080 --> 00:06:06,028
+France in fifteen sixty-four.
+
+170
+00:06:06,048 --> 00:06:07,995
+Scotland in sixteen hundred.
+
+171
+00:06:08,015 --> 00:06:08,918
+But by then,
+
+172
+00:06:08,938 --> 00:06:13,345
+a much quieter mistake had been growing for sixteen centuries.
+
+173
+00:06:13,365 --> 00:06:15,544
+Eleven minutes at a time.
+
+174
+00:06:16,884 --> 00:06:17,864
+Chapter five.
+
+175
+00:06:17,894 --> 00:06:19,408
+The ten missing days.
+
+176
+00:06:20,118 --> 00:06:23,379
+Nobody in Rome was born on the tenth of October,
+
+177
+00:06:23,399 --> 00:06:24,510
+fifteen eighty-two.
+
+178
+00:06:24,530 --> 00:06:25,754
+Nobody died, either.
+
+179
+00:06:25,774 --> 00:06:27,689
+That day never happened.
+
+180
+00:06:28,029 --> 00:06:29,983
+Caesar's year was three hundred and
+
+181
+00:06:30,003 --> 00:06:32,179
+sixty-five and a quarter days long.
+
+182
+00:06:32,529 --> 00:06:34,949
+The real one is about eleven minutes shorter.
+
+183
+00:06:35,209 --> 00:06:36,629
+That sounds like nothing.
+
+184
+00:06:36,929 --> 00:06:38,749
+But it adds up to a whole day,
+
+185
+00:06:38,799 --> 00:06:41,317
+roughly every hundred and twenty-eight years.
+
+186
+00:06:41,817 --> 00:06:43,107
+By the fifteen hundreds,
+
+187
+00:06:43,127 --> 00:06:45,637
+spring was arriving ten days too early.
+
+188
+00:06:45,977 --> 00:06:47,897
+And Easter depends on spring,
+
+189
+00:06:47,937 --> 00:06:50,112
+so the Church had a serious problem.
+
+190
+00:06:50,602 --> 00:06:53,782
+Pope Gregory the Thirteenth had a very blunt solution.
+
+191
+00:06:54,032 --> 00:06:55,262
+Go to bed on Thursday,
+
+192
+00:06:55,282 --> 00:06:56,562
+the fourth of October.
+
+193
+00:06:56,852 --> 00:06:58,993
+Wake up on Friday, the fifteenth.
+
+194
+00:06:59,833 --> 00:07:00,929
+Ten dates, deleted.
+
+195
+00:07:00,949 --> 00:07:01,939
+And a new rule,
+
+196
+00:07:01,959 --> 00:07:03,640
+so it wouldn't happen again:
+
+197
+00:07:03,660 --> 00:07:05,713
+a century year only gets a leap
+
+198
+00:07:05,733 --> 00:07:07,893
+day if it divides by four hundred.
+
+199
+00:07:07,913 --> 00:07:10,445
+That's why the year two thousand had one,
+
+200
+00:07:10,465 --> 00:07:12,437
+and twenty-one hundred won't.
+
+201
+00:07:12,927 --> 00:07:14,157
+It works beautifully.
+
+202
+00:07:14,467 --> 00:07:15,147
+Today,
+
+203
+00:07:15,167 --> 00:07:16,935
+our calendar slips by only about
+
+204
+00:07:16,955 --> 00:07:19,014
+one day in three thousand years.
+
+205
+00:07:19,514 --> 00:07:23,814
+Spain, Portugal, Poland and much of Italy switched right away.
+
+206
+00:07:24,194 --> 00:07:26,354
+But Britain looked at this elegant fix,
+
+207
+00:07:26,424 --> 00:07:28,084
+noticed that it came from a pope,
+
+208
+00:07:28,134 --> 00:07:30,391
+and waited a hundred and seventy years.
+
+209
+00:07:31,731 --> 00:07:32,731
+Chapter six.
+
+210
+00:07:32,751 --> 00:07:34,511
+The man who was born twice.
+
+211
+00:07:35,191 --> 00:07:38,251
+George Washington was born in seventeen thirty-one.
+
+212
+00:07:38,561 --> 00:07:41,021
+He was also born in seventeen thirty-two.
+
+213
+00:07:41,141 --> 00:07:42,493
+And both are true.
+
+214
+00:07:42,893 --> 00:07:43,693
+On the day he was born,
+
+215
+00:07:43,713 --> 00:07:46,133
+in the British colony of Virginia,
+
+216
+00:07:46,303 --> 00:07:50,103
+the calendar said the eleventh of February, seventeen thirty-one.
+
+217
+00:07:50,523 --> 00:07:51,633
+Because in Britain,
+
+218
+00:07:51,733 --> 00:07:53,172
+the number of the year still
+
+219
+00:07:53,192 --> 00:07:55,267
+changed on the twenty-fifth of March.
+
+220
+00:07:55,767 --> 00:07:57,556
+Then, in seventeen fifty-two,
+
+221
+00:07:57,576 --> 00:08:00,357
+Britain and its colonies finally gave in.
+
+222
+00:08:00,377 --> 00:08:02,924
+New Year's Day moved to January first,
+
+223
+00:08:02,944 --> 00:08:05,608
+and eleven days vanished from September.
+
+224
+00:08:05,628 --> 00:08:11,295
+And Washington's birthday became the twenty-second of February, seventeen thirty-two.
+
+225
+00:08:11,795 --> 00:08:14,555
+You may have heard that crowds rioted in the streets,
+
+226
+00:08:14,575 --> 00:08:17,055
+shouting: give us our eleven days!
+
+227
+00:08:17,325 --> 00:08:19,385
+But when a historian checked the records,
+
+228
+00:08:19,465 --> 00:08:21,255
+he found no riots at all.
+
+229
+00:08:21,675 --> 00:08:23,096
+The legend grew out of a
+
+230
+00:08:23,116 --> 00:08:25,573
+satirical painting by William Hogarth.
+
+231
+00:08:26,063 --> 00:08:28,023
+One by one, others followed.
+
+232
+00:08:28,243 --> 00:08:30,343
+Japan in eighteen seventy-three.
+
+233
+00:08:30,543 --> 00:08:32,283
+Russia in nineteen eighteen.
+
+234
+00:08:32,463 --> 00:08:34,475
+Greece in nineteen twenty-three.
+
+235
+00:08:34,965 --> 00:08:38,265
+But January first never became the only new year.
+
+236
+00:08:38,685 --> 00:08:40,374
+Lunar New Year comes with a
+
+237
+00:08:40,394 --> 00:08:42,555
+new moon in January or February.
+
+238
+00:08:42,835 --> 00:08:44,726
+And hundreds of millions of people
+
+239
+00:08:44,746 --> 00:08:47,055
+celebrate Nowruz at the spring equinox,
+
+240
+00:08:47,075 --> 00:08:47,885
+in March.
+
+241
+00:08:48,205 --> 00:08:50,779
+Right around where the Romans say they started.
+
+242
+00:08:51,279 --> 00:08:54,209
+So, why does the year start on January first?
+
+243
+00:08:54,399 --> 00:08:56,460
+Not because of anything in the sky.
+
+244
+00:08:56,970 --> 00:08:57,227
+One:
+
+245
+00:08:57,247 --> 00:08:59,163
+a consul in a hurry made it
+
+246
+00:08:59,183 --> 00:09:01,322
+the day that power changed hands.
+
+247
+00:09:01,342 --> 00:09:04,365
+Two: a dictator built a new calendar around it.
+
+248
+00:09:04,385 --> 00:09:06,689
+Three: a pope repaired that calendar,
+
+249
+00:09:06,709 --> 00:09:09,650
+and most of the world, slowly, copied it.
+
+250
+00:09:10,150 --> 00:09:11,060
+And Janus?
+
+251
+00:09:11,090 --> 00:09:12,490
+Two thousand years ago,
+
+252
+00:09:12,530 --> 00:09:15,980
+the poet Ovid imagined asking him our exact question.
+
+253
+00:09:16,390 --> 00:09:18,320
+Why begin the year in the cold,
+
+254
+00:09:18,370 --> 00:09:19,390
+and not in spring,
+
+255
+00:09:19,410 --> 00:09:20,700
+when everything wakes up?
+
+256
+00:09:21,070 --> 00:09:24,620
+Janus replied that midwinter is where the old sun ends,
+
+257
+00:09:24,700 --> 00:09:26,275
+and the new sun begins.
+
+258
+00:09:27,305 --> 00:09:28,765
+It's a lovely answer.
+
+259
+00:09:28,935 --> 00:09:30,835
+It's also about ten days late.
+
+260
+00:09:30,985 --> 00:09:32,835
+But maybe that's the best part.
+
+261
+00:09:33,115 --> 00:09:35,825
+The sky never drew a line between two years.
+
+262
+00:09:35,885 --> 00:09:36,655
+We did.
+
+263
+00:09:36,905 --> 00:09:38,622
+Which means any ordinary morning is
+
+264
+00:09:38,642 --> 00:09:40,282
+allowed to be a beginning.
+
+265
+00:09:41,532 --> 00:09:43,894
+If this changed how you see midnight,
+
+266
+00:09:43,914 --> 00:09:44,868
+like the video,
+
+267
+00:09:44,888 --> 00:09:46,492
+and subscribe to Whyverse.
+
+268
+00:09:46,512 --> 00:09:49,957
+You'll find our shorter stories on Instagram and TikTok.
+
+269
+00:09:49,977 --> 00:09:51,852
+And whenever your year begins:
+
+270
+00:09:51,872 --> 00:09:52,895
+happy new one.
+

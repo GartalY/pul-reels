@@ -1,4 +1,8 @@
 {
+ "source": "ElevenLabs generation word timings, scaled by 1/0.92 (H2CDMEq6UKlIskadlX8V)",
+ "audio": "reels/arif/2026-12-21_1830.mp3",
+ "scale": 1.086957,
+ "duration": 25.339,
  "words": [
   {
    "text": "Van",
@@ -255,8 +259,5 @@
    "start": 24.783,
    "end": 25.339
   }
- ],
- "duration_s": 25.338776,
- "atempo": 0.92,
- "source": "ElevenLabs generation word timings, scaled by 1/0.92"
+ ]
 }

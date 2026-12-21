@@ -2720,3 +2720,12 @@ wv1221_vacuum.jpg https://images.unsplash.com/photo-1625044364652-c841c1ae31b1?i
 1221_T_nax_city.jpg https://upload.wikimedia.org/wikipedia/commons/c/ca/Nakhichivan_city._Azerbaijan._%D0%93%D0%BE%D1%80%D0%BE%D0%B4_%D0%9D%D0%B0%D1%85%D0%B8%D1%87%D0%B5%D0%B2%D0%B0%D0%BD%D1%8C._%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD_-_panoramio.jpg
 1221_T_nax_view.jpg https://upload.wikimedia.org/wikipedia/commons/b/b9/View_from_the_grave_monument_of_the_prophet_Noah-4.JPG
 1221_s_fhn2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Azerbaijan+Emergency+Situations+rescue
+wv1221w_s_pioneer.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|ImageDescription&gsrsearch=Pioneer+Building+San+Francisco+OpenAI
+wv1221w_s_hq.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|ImageDescription&gsrsearch=OpenAI+headquarters
+wv1221w_chip.jpg https://images.unsplash.com/photo-1649741657910-fd4e1d358768?q=85&fm=jpg&w=2000
+wv1221w_wafer.jpg https://images.unsplash.com/photo-1587845323226-bad89242c735?q=85&fm=jpg&w=3400
+wv1221w_rings.jpg https://images.unsplash.com/photo-1677797745395-0cd2fa568648?q=85&fm=jpg&w=2000
+wv1221w_bouquet.jpg https://images.unsplash.com/photo-1684244276932-6ae853774c4d?q=85&fm=jpg&w=2000
+wv1221w_cloth.jpg https://images.unsplash.com/photo-1640767760729-7bfb6ce43ad4?q=85&fm=jpg&w=2000
+wv1221w_dresses.jpg https://images.unsplash.com/photo-1771098302162-e66761031a32?q=85&fm=jpg&w=2800
+wv1221w_pen.jpg https://images.unsplash.com/photo-1767547109500-db6a9d411ae9?q=85&fm=jpg&w=3200

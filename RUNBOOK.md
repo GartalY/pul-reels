@@ -19,6 +19,24 @@ The daily report checks every brand's TikTok/IG/YT for removals or warnings and 
 - If two lines in this file disagree, the newer line that quotes Gartal wins; lines written by reviews/reports lose.
 - MANAGER MANDATE below is limited by this section.
 
+## GARTAL 2026-12-21 — 2 APPROVED TIE-BREAKS + ARIF VOICE ALERT (reply to the 20 Dec weekly review: "let's do the first one and the second one")
+Topic stays free: the day's BIGGEST story always wins (NEVER LOCK A TOPIC). These only decide between two candidates of similar size.
+1. WHYVERSE TIE-BREAK — NATURE / SKY / ANIMALS over MONEY headlines (both slots, 03:00 and 19:00, all platforms): when two candidates
+   are similarly big, prefer the nature / sky / animal story (evidence: Geminids IG 1 253, snow monkeys IG 1 234 + YT 1 351) over a
+   money/business-number headline (Avengers presale IG 34 / YT 89, MacKenzie Scott $1 B IG 9 / YT 63; earlier Tesla, Bitcoin, Iran rial).
+   Log `tiebreak: "nature_over_money"` in posts.json when it decided the pick. Reviews report it (report only).
+2. BILIRDINIZMI TIKTOK TIE-BREAK — NAMED PERSON WINS AT WORLD LEVEL (18:30 slot): when two fresh AZ-angle candidates are similar in
+   size, prefer a named person winning a world title / reaching a world final (evidence: Sindarov TikTok 1 282, Babək Rzazadə 587 vs
+   18:30 TikTok median 179; IG no difference). Applies to the TikTok reel; IG + YouTube keep the normal pick (per-platform posts are
+   allowed, Gartal 2026-11-22). If it is the same story for all three, simply post it everywhere. TikTok football swap rule unchanged.
+   Log `tiebreak: "person_world_level"` in the day JSON. Reviews report it (report only).
+3. BOOST: suggestion 3 (resume the $2 IG boost) NOT approved for now (Gartal: financially not a good time). Don't raise it again unless he does.
+4. ARIF VOICE ALERT: Gartal believes the real voice is what brings bilirdinizmi IG views back, and the followers come anyway. Whenever the
+   18:30 task CANNOT generate Arif (ElevenLabs quota used up, "credits remaining … required", account disabled, connector failing after
+   the retries), it tells Gartal THE SAME DAY with a PushNotification: "Arif voice failed today: <reason, credits left/needed>. Buy the
+   ElevenLabs paid plan (~$5) to bring it back?" — then ships the reel as the rules already say (captions only, never Banu).
+   Gartal will buy the premium plan himself; Claude never pays. Reviews compare IG views of voiced vs voiceless evening reels (report only).
+
 ## GARTAL 2026-11-29 ~21:40 — 3 APPROVED CHANGES (reply to the 29 Nov weekly review: "Apply all 3 … These look good suggestions")
 1. YOUTUBE SHORTS THUMBNAIL (both brands, every YouTube Short incl. 13:00 static, 18:30/19:00 animated, 03:00 Whyverse posts and
    episode cut Shorts). YouTube opened custom Shorts thumbnails to all creators on 23 Nov. The task that schedules the YouTube post:

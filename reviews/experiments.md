@@ -59,3 +59,7 @@ Running next week: bilirdinizmi E2 (→18 Nov), E7 (→22 Nov), E8 · Whyverse E
 - No experiment had an end date this week: E12, E13, E14 ended 13 Dec and Gartal approved no new one → no result to write.
 - Noted, not an experiment: Arif voice back from 17 Dec (3 reels ≥ 1 d: IG 171 / 135 / 132 vs 131–150 voiceless 13–16 Dec) → no IG recovery from the voice alone so far.
 - Proposals only (Gartal decides) — see reviews/2026-12-20.md: Whyverse nature/sky/animal tie-break over money headlines; bilirdinizmi TikTok tie-break for "named person wins at world level"; a $2 IG boost test on one evening reel (Gartal's choice).
+- 2026-12-21 Gartal reply to the 20 Dec review: suggestions 1 + 2 APPROVED as tie-breaks (RUNBOOK "GARTAL 2026-12-21"); suggestion 3 (boost) not now. Tracking, report only:
+## E15 · Whyverse · 21 Dec → 3 Jan | between similar-size stories, nature/sky/animals beat money headlines | TIE-BREAK only | IG + YouTube views of `tiebreak: "nature_over_money"` picks vs slot medians (IG 03:00 144 / 19:00 142; YT 270 / 190) | — | report Sun 3 Jan
+## E16 · bilirdinizmi · 21 Dec → 3 Jan | on TikTok, "named person wins at world level" beats other AZ stories of similar size | TikTok 18:30 TIE-BREAK only | TikTok views + shares of `tiebreak: "person_world_level"` picks vs 18:30 TikTok median 179 | — | report Sun 3 Jan
+- Also tracked: Arif voice vs IG views of the 18:30 reel (Gartal expects IG to recover with the voice back since 17 Dec).

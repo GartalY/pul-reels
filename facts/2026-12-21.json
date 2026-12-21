@@ -124,23 +124,27 @@
   }
  ],
  "metricool": {
-  "13:00 Çillə gecəsi (static, custom, IG REEL)": 477223860
+  "13:00 Çillə gecəsi (static, custom, IG REEL)": 477223860,
+  "18:30 Van zəlzələsi (animated, Arif)": 478377675
  },
  "tiktok": {
-  "13:00 Çillə gecəsi": 477223879
+  "13:00 Çillə gecəsi": 477223879,
+  "18:30 Van zəlzələsi (animated, Arif)": 478377698
  },
  "youtube": {
-  "13:00 Çillə gecəsi": 477223898
+  "13:00 Çillə gecəsi": 477223898,
+  "18:30 Van zəlzələsi (animated, Arif)": 478377730
  },
  "media": {
-  "13:00 Çillə gecəsi": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-21_1300_cille_gecesi.mp4"
+  "13:00 Çillə gecəsi": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-21_1300_cille_gecesi.mp4",
+  "18:30 Van zəlzələsi (animated, Arif)": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-21_1830_van_zelzelesi.mp4"
  },
  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-21_1300_cille_gecesi_thumb_yt.jpg",
  "ig_type": "REEL (trial reels suspended until 200 IG followers)",
  "format_13": "fact",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend — or fact if facts[1] is used"
+  "18:30": "trend"
  },
  "music_seed": 66049,
  "scheduled_check": "20 Dec 20:53: getScheduledPosts 21 Dec was empty, JSON had no IDs, pending_schedule empty in 16–21 Dec JSONs. IG, TikTok, YT (custom thumb accepted) all OK first try.",
@@ -294,6 +298,22 @@
    "generated_at": "~15:03 Baku",
    "remaining_before": 8699,
    "monthly_quota": 10000
-  }
+  },
+  "status": "scheduled",
+  "build": "Motion Reel 60 fps, 27.4 s, 9x16, CRF 22, 29 MB; full-bleed photos, fixed subtitle bar (12 chunks, >=0.40 s/word, max 2 lines), map from Natural Earth water (no borders); 3 critique rounds (reels/2026-12-21_1830/docs/critique.md). SFX non-melodic (thud/tick/click/whoosh/sub), ducked, voice >= 7 dB above SFX, mix.mjs --sfx-db -9, master -14.1 LUFS / -1.1 dBTP. No music.",
+  "frame0_text": "VAN ZƏLZƏLƏSİ / 7 yoxsa 5,7? / Naxçıvanda da hiss olundu",
+  "photos": "10 different, none reused: seismogram (Z22, CC BY-SA 3.0), portable seismograph (ChristchurchHistorian, CC BY-SA 4.0), Van castle (Leon Petrosyan, CC BY-SA 4.0), Van city + Lake Van (Adam Jones, CC BY-SA 2.0), Muradiyə falls (Seksen iki yüz kırk beş, PD), Möminə Xatun (Sefer azeri, CC BY-SA 4.0) — Wikimedia; snowy Lake Van (Hakam Magdea Fardana Ansie), bulb (Alessandro Bianchi), bokeh bulb (Jonathan Borba) — Unsplash. AKUT 2011 photos fetched but NOT used (wreckage, a victim visible).",
+  "agency_photos": [],
+  "status_recheck": "15:41 Baku: 0 deaths, 5 injured, 248 aftershocks (AFAD via Euronews TR, Haberton)",
+  "emoji": "none (sober mode), send line without the envelope emoji",
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-21_1830_van_zelzelesi.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-21_1830_van_zelzelesi_thumb_yt.jpg",
+  "metricool": {
+   "instagram": 478377675,
+   "tiktok": 478377698,
+   "youtube": 478377730
+  },
+  "caption_first_line": "Van zəlzələsi: 7, yoxsa 5,7? Əslində ikisi də düzdür",
+  "first_comment": "Naxçıvanda olanlar, təkanı hiss etdiniz?"
  }
 }

@@ -54,7 +54,7 @@
     if (skirt) { const hem = robe === 'gown' ? -4 : -34; sh(ctx, (c) => { c.beginPath(); c.moveTo(-54, -334); c.quadraticCurveTo(0, -346, 54, -334); c.lineTo(48, -220); c.lineTo(70 + sway, hem); c.quadraticCurveTo(0, hem + 12, -66 + sway, hem); c.lineTo(-46, -220); c.closePath(); }, col, { lw: 2.8, line: ic === col ? C.ink : P.isDark(col) ? ic : C.ink }); const fl = P.isDark(col) ? ic : C.ink2;
       for (let i = 0; i < 4; i++) inc(ctx, [[-30 + i * 20, -210], [-40 + i * 25, -120, -46 + i * 30 + sway, hem - 12]], fl, 2.2); inc(ctx, [[48, -330], [-10, -270, -44, -214], [0, -170, 62, -190]], trim, 10); inc(ctx, [[34, -322], [-18, -268, -36, -232]], fl, 2.2); if (robe === 'gown') inc(ctx, [[-66 + sway, hem - 12], [0, hem - 2, 70 + sway, hem - 12]], trim, 9); }
     if (robe === 'coat') { sh(ctx, (c) => { c.beginPath(); c.moveTo(-54, -334); c.quadraticCurveTo(0, -346, 54, -334); c.lineTo(40, -226); c.lineTo(52 + sway, -110); c.lineTo(8, -196); c.lineTo(-62 + sway, -96); c.lineTo(-40, -226); c.closePath(); }, col, { lw: 2.8, line: ic }); sh(ctx, P.path([[-8, -336], [26, -336], [24, -220], [2, -214]]), C.white, { lw: 2 }); for (let i = 0; i < 4; i++) P.circ(ctx, 34, -312 + i * 26, 4.2, C.gold); }
-    ctx.save(); ctx.translate(2, -340); ctx.rotate(o.nod || 0); P.head(ctx, Object.assign({}, o, { t, fg, ic })); ctx.restore();
+    ctx.save(); ctx.translate(2, -340); ctx.rotate(o.nod || 0); P.head(ctx, Object.assign({ hairCol: fg === C.clay ? (o.beard === C.white ? C.white : [C.black2, C.black3, C.ox3][(o.seed || 0) % 3]) : undefined }, o, { t, fg, ic })); ctx.restore();
     armD(38, arm, 34, hold, true);
     ctx.restore(); };
   // things to hold (drawn at the hand)

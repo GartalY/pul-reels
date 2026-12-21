@@ -30,19 +30,24 @@
   }, Object.assign({ in: { type: 'wipe', dir: 'left', dur: 0.6 } }, o));
 
   // crowd seen from behind/profile, arms up on the beat
-  P.crowd = (ctx, t, y, n, { up = 0, s = 0.55, seed = 1, x0 = 60, x1 = W - 60, k = 1, robes = ['tunic', 'toga', 'tunic', 'gown'], cols = [C.ox, C.cream2, C.sea2, C.gold3, C.ox2], hold } = {}) => { for (let i = 0; i < n; i++) { const q = clamp(k * (n + 4) / 4 - i / 4); if (q <= 0) continue; const h = P.H(i, seed), x = lerp(x0, x1, (i + 0.5) / n) + (h - 0.5) * 40; const j = up * Math.abs(Math.sin(t * (4.5 + h * 2) + i)) * 18; const u = up; const wv = Math.sin(t * 5 + i * 1.7) * 0.2 * up;
-      P.man(ctx, { x, y: y - j + (P.H(i, seed + 3)) * 18, s: s * (0.9 + 0.2 * P.H(i, seed + 1)), t: t + i, seed: i, dir: i % 2 ? 1 : -1, robe: robes[i % robes.length], col: cols[i % cols.length], trim: C.gold, arm: [lerp(1.2, -1.1, u) + wv, lerp(0.6, -1.4, u)], arm2: [lerp(1.9, -2.0, u) - wv, lerp(1.5, -1.7, u)], beard: i % 5 === 0 ? C.black3 : null, mouth: u * (0.4 + 0.4 * Math.sin(t * 9 + i)), k: q, hold: hold ? hold(i) : null }); } };
+  P.crowd = (ctx, t, y, n, { up = 0, s = 0.55, seed = 1, x0 = 60, x1 = W - 60, k = 1, robes = ['tunic', 'toga', 'tunic', 'gown'], cols = [C.ox, C.cream2, C.sea2, C.gold3, C.ox2], hold, enter = 1, nod = 0, lift = 0 } = {}) => { for (let i = 0; i < n; i++) { const q = clamp(k * (n + 4) / 4 - i / 4); if (q <= 0) continue; const h = P.H(i, seed), x = lerp(x0, x1, (i + 0.5) / n) + (h - 0.5) * 40; const j = up * Math.abs(Math.sin(t * (4.5 + h * 2) + i)) * 18; const u = up; const wv = Math.sin(t * 5 + i * 1.7) * 0.2 * up; const en = P.oc(clamp(enter * 1.5 - (i % 4) * 0.12)), side = i < n / 2 ? -1 : 1, moving = en < 0.97;
+      P.man(ctx, { x: x + side * (1 - en) * 900, walk: moving ? 1.5 : 0, nod: nod * (i % 2 ? 1 : 1), y: y - j - lift + (P.H(i, seed + 3)) * 18, s: s * (0.9 + 0.2 * P.H(i, seed + 1)), t: t + i, seed: i, dir: moving || nod ? -side : i % 2 ? 1 : -1, robe: robes[i % robes.length], col: cols[i % cols.length], trim: C.gold, arm: [lerp(1.2, -1.1, u) + wv, lerp(0.6, -1.4, u)], arm2: [lerp(1.9, -2.0, u) - wv, lerp(1.5, -1.7, u)], beard: i % 5 === 0 ? C.black3 : null, mouth: u * (0.4 + 0.4 * Math.sin(t * 9 + i)), k: q, hold: hold ? hold(i) : null }); } };
   // the orbit seen from above: sun, ellipse with month ticks, Earth at angle a
   P.orbit = (ctx, cx, cy, rx, ry, a, t, { er = 40, label = true, trail = 0 } = {}) => { P.stroke(ctx, P.ell(cx, cy, rx, ry), C.clay2, 4, 0.75, [4, 16]); if (trail) P.stroke(ctx, (c) => { c.beginPath(); c.ellipse(cx, cy, rx, ry, 0, a - trail, a); }, C.gold, 7); P.sun(ctx, cx, cy, 78, t); if (label) for (let i = 0; i < 12; i++) { const q = -Math.PI / 2 + i * Math.PI / 6; P.circ(ctx, cx + Math.cos(q) * rx, cy + Math.sin(q) * ry, 6, C.cream2); } P.earth(ctx, cx + Math.cos(a) * rx, cy + Math.sin(a) * ry, er, t); return [cx + Math.cos(a) * rx, cy + Math.sin(a) * ry]; };
 
   // S1 — midnight, a crowd, a clock, the countdown
   P.shot(ev.c0_s1, (ctx, t) => {
-    P.bg(ctx, t, { color: C.ink, stars: 16, seed: 2, floor: 958 }); const m = 59 + clamp((t - 0.3) / (ev.c0_ten - 0.3));
-    ctx.save(); P.push(ctx, t / ev.c0_s2, 960, 420, 0.035);
-    for (let i = 0; i < 5; i++) { const x = 130 + i * 415; P.column(ctx, x + (i > 2 ? 40 : -10), 958, 520 + (i % 2) * 60, 86, C.black3, 1); }
-    P.clock(ctx, 960, 385, 270, 11, m, { k: P.fin(t, -0.4, 0.4) }); P.ring(ctx, 960, 385, t, ev.c0_ten, { r: 420, lw: 12, color: C.gold });
-    ctx.restore();
-    P.crowd(ctx, t, 950, 15, { up: P.fin(t, ev.c0_count - 0.2, 0.4), s: 0.68, k: P.fin(t, -0.8, 1.2) });
+    P.bg(ctx, t, { color: C.ink, stars: 16, seed: 2, floor: 958 }); const m = 59 + clamp((t - 0.3) / (ev.c0_ten - 0.3)); const look = P.eio((t - ev.c0_clock + 0.55) / 0.45), back = P.fin(t, ev.c0_bil - 0.15, 0.9);
+    // camera: starts inside the clock face, pulls back to the crowd, then leans in for the countdown
+    const z = lerp(3.4, 1, P.eio((t + 0.25) / 2.3)) * (1 + 0.06 * P.eio((t - ev.c0_clock) / 2.6)); ctx.save(); ctx.translate(960, 385); ctx.scale(z, z); ctx.translate(-960, -385);
+    P.floor(ctx, 958, C.clay); for (let i = 0; i < 5; i++) { const x = 130 + i * 415; P.column(ctx, x + (i > 2 ? 40 : -10), 958, 520 + (i % 2) * 60, 86, C.black3, 1); }
+    // swinging pendulum + ticking second hand
+    const pa = Math.sin(t * Math.PI) * 0.34; P.at(ctx, 960, 385, 1, pa, () => { P.line(ctx, 0, 250, 0, 430, C.gold3, 10); P.shape(ctx, P.circle(0, 450, 40), C.gold, { lw: 5 }); });
+    const pl = 1 + 0.05 * Math.exp(-Math.max(0, t - ev.c0_clock) * 5) * (t > ev.c0_clock ? 1 : 0); P.at(ctx, 960, 385, pl, 0, () => { P.clock(ctx, 0, 0, 270, 11, m); const sec = Math.floor(t * 2) + P.oc(clamp((t * 2 % 1) / 0.18)) - 1; P.at(ctx, 0, 0, 1, (sec / 60) * 6.2832 * 2.5 - 0.6, () => { P.line(ctx, 0, 34, 0, -196, C.sea2, 5); P.circ(ctx, 0, 0, 11, C.sea2); }); });
+    P.ring(ctx, 960, 385, t, ev.c0_ten, { r: 420, lw: 12, color: C.gold });
+    // the back row arrives on "billions"
+    if (back > 0) { ctx.save(); ctx.globalAlpha *= 0.8; P.crowd(ctx, t + 3, 900, 18, { s: 0.56, seed: 21, enter: back, up: P.fin(t, ev.c0_count - 0.1, 0.4), nod: -0.35 * look, x0: 20, x1: W - 20 }); ctx.restore(); }
+    P.crowd(ctx, t, 956, 15, { up: P.fin(t, ev.c0_count - 0.2, 0.4), s: 0.7, enter: clamp((t + 0.2) / 2.2), nod: -0.35 * look }); ctx.restore();
     P.chip(ctx, '31 DECEMBER', 330, 190, t, ev.c0_night, { size: 46, color: C.ox2, rot: -0.03 }); P.chip(ctx, 'BILLIONS OF PEOPLE', 1560, 190, t, ev.c0_bil, { size: 40, color: C.cream, rot: 0.03 });
     [['4', ev.c0_count], ['3', ev.c0_count + 0.42], ['2', ev.c0_count + 0.84], ['1', ev.c0_count + 1.26]].forEach(([s, t0], i) => { const q = t - t0; if (q >= 0 && (q < 0.42 || (i === 3 && q < 0.9))) { const e = 1.3 - 0.3 * P.oc(q / 0.2); for (const x of [400, 1520]) P.at(ctx, x, 470, e, 0, () => P.TT(ctx, s, 0, 80, { size: 260, col: C.ox2, ink: C.gold2 })); } });
     for (let i = 0; i < 6; i++) P.firework(ctx, [300, 1620, 520, 1400, 180, 1740][i], [300, 280, 170, 180, 520, 500][i], t, ev.c0_ten + i * 0.16, 170, [C.gold, C.ox2, C.sea3][i % 3], i);

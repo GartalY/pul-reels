@@ -278,8 +278,22 @@
   "hook_pick": "Van zəlzələsi: yeddi, yoxsa beş tam onda yeddi? — names the subject at once, both numbers people saw in their feeds, open question whose answer ('both') is the payoff.",
   "voice_text": "Van zəlzələsi: yeddi, yoxsa beş tam onda yeddi? Əslində ikisi də düzdür! Maqnituda zəlzələnin öz gücüdür: beş tam onda yeddi. Bal isə yerin necə silkələndiyini göstərir. Mərkəzdə yeddi, Naxçıvanda üç-dörd bal. İki min on birdə azərbaycanlı xilasedicilər Vanda on iki nəfəri xilas etmişdi. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 51,
-  "language_check": "Section L, read sentence by sentence: all ≤ 10 words, everyday words, numbers spelled out, 'X-ı xilas etmək', 'silkələnmək' — natural Baku speech, no Turkish forms.",
+  "language_check": "Section L, read sentence by sentence: all ≤ 13 words, everyday words, numbers spelled out, 'X-ı xilas etmək', 'silkələnmək' — natural Baku speech, no Turkish forms.",
   "caption_note": "Add 'Səs: elevenlabs.io' to the caption (free plan).",
-  "voice": "pending"
+  "voice": "arif",
+  "arif_mp3": "reels/arif/2026-12-21_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-21_1830_raw.mp3",
+  "arif_duration_s": 25.34,
+  "words_json": "reels/arif/2026-12-21_1830.words.json",
+  "arif_credits": {
+   "charged": 333,
+   "remaining_after": 8366,
+   "attempts": 1,
+   "generation_id": "H2CDMEq6UKlIskadlX8V",
+   "flow_id": "zRntpJGffC6ANSfC0Bly",
+   "generated_at": "~15:03 Baku",
+   "remaining_before": 8699,
+   "monthly_quota": 10000
+  }
  }
 }

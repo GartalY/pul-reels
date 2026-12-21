@@ -1,0 +1,25 @@
+{
+ "hook": "0,75 MM-LİK KİTAB BAKIDADIR: MİNİATÜR KİTAB MUZEYİ",
+ "beats": [
+  "İçərişəhərdəki Miniatür Kitab Muzeyinin ən kiçik kitabı cəmi 0,75 millimetrdir. Onu Yaponiyada çap ediblər.",
+  "Kitabın 22 səhifəsi var. Amma onu yalnız böyüdücü ilə oxumaq olur.",
+  "Hər şey 1982-ci ildə başladı: Zərifə Salahova Moskvada 23 rubla balaca bir kitab aldı.",
+  "2014-cü ildə Ginnes onun 2 913 kitabını dünyanın ən böyük miniatür kitab kolleksiyası kimi təsdiqlədi.",
+  "Muzeyin məlumatına görə, indi kolleksiyada 83 ölkədən 9 000-dən çox kitab var.",
+  "Ən yaxşısı isə budur: muzeyə giriş pulsuzdur!"
+ ],
+ "pills": ["0,75 MM", "22 SƏHİFƏ", "ZƏRİFƏ SALAHOVA", "GİNNES · 2014", "83 ÖLKƏ", "GİRİŞ PULSUZ"],
+ "cy": 0.5,
+ "photo_beats": {
+  "0": "out/2026-12-22/p1_dial.jpg",
+  "1": "out/2026-12-22/p2_lens.jpg",
+  "2": "out/2026-12-22/p3_salahova.jpg",
+  "3": "out/2026-12-22/p4_guinness.jpg",
+  "4": "out/2026-12-22/p5_shelves.jpg",
+  "5": "out/2026-12-22/p6_hall.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

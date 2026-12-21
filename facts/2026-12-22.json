@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -30,11 +30,11 @@
     "BU KİTABI GÖZLƏ OXUMAQ OLMUR: 0,75 MM",
     "83 ÖLKƏ, 9 000 KİTAB — HAMISI OVCUNA SIĞIR"
    ],
-   "reel_hook": "0,75 MİLLİMETR: BU KİTAB BAKIDADIR — MİNİATÜR KİTAB MUZEYİ",
+   "reel_hook": "0,75 MM-LİK KİTAB BAKIDADIR: MİNİATÜR KİTAB MUZEYİ",
    "hook_pick_reason": "Unbelievable number, visible proof in the photo (the micro-book in its box with a magnifier), museum named on frame 0; free to visit → easy to send.",
    "reel_beats": [
     "İçərişəhərdəki Miniatür Kitab Muzeyinin ən kiçik kitabı cəmi 0,75 millimetrdir. Onu Yaponiyada çap ediblər.",
-    "Kitabın 22 səhifəsi var, amma onu yalnız böyüdücü ilə görmək olur.",
+    "Kitabın 22 səhifəsi var. Amma onu yalnız böyüdücü ilə oxumaq olur.",
     "Hər şey 1982-ci ildə başladı: Zərifə Salahova Moskvada 23 rubla balaca bir kitab aldı.",
     "2014-cü ildə Ginnes onun 2 913 kitabını dünyanın ən böyük miniatür kitab kolleksiyası kimi təsdiqlədi."
    ],
@@ -177,5 +177,33 @@
     "https://eurasia.travel/azerbaijan/julfa/alindja-fortress/"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Miniatür Kitab Muzeyi (static, IG REEL)": 478908110
+ },
+ "tiktok": {
+  "13:00 Miniatür Kitab Muzeyi": 478908374
+ },
+ "youtube": {
+  "13:00 Miniatür Kitab Muzeyi": 478908156
+ },
+ "media": {
+  "13:00 Miniatür Kitab Muzeyi": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-22_1300_miniatur_kitab_muzeyi.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-22_1300_miniatur_kitab_muzeyi_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "format_13": "fact",
+ "music_seed": 26641,
+ "scheduled_check": "21 Dec 20:47: getScheduledPosts 22 Dec empty, JSON had no IDs, pending_schedule empty 17–21 Dec. TikTok first try rejected ('title is required') → OK with tiktokData.title.",
+ "build_1300": {
+  "spec": "out/2026-12-22/1_reel_spec.json",
+  "prep": "out/2026-12-22/prep_photos.py",
+  "duration_s": 30.1,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 26641 (crc32 of out path); ebur128 integrated -30.1 LUFS",
+  "photos": "7 full-bleed frames from 5 Wikimedia photos (Stanislav Kozlovskiy). mini01 NOT used: political leaders on covers.",
+  "hook": "0,75 MM-LİK KİTAB BAKIDADIR: MİNİATÜR KİTAB MUZEYİ",
+  "language_fix": "beat 2 'görmək olur' → 'oxumaq olur' (more exact); hook shortened to 3 lines"
+ }
 }

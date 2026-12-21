@@ -153,5 +153,103 @@
   "audio": "reelgen.quiet_music seed 66049 (crc32 of out path); ebur128 integrated -30.0 LUFS",
   "photos": "7 full-bleed frames, all Unsplash: hook = Baku skyline at dusk (Orkhan Farmanli), snowy field + moon (Samuel Girven), snowy road at dusk (Simon Spring), pomegranates (Milada Vigerova, recomposed above the text), çillə qarpızı (Tanalee Youngblood, recomposed), Baku sea in sunlight (Zulfugar Karimov), sun through snowy pines (Dmitrii Shirnin). 'Baku nights' photo skipped: a private person in it.",
   "notes": "Hook shortened, name first: 'ÇİLLƏ GECƏSİ: İLİN ƏN UZUN GECƏSİ — 14 SAAT 44 DƏQİQƏ' (3 lines). Böyük + Kiçik çillə merged in one beat; twist (June 15 h 3 min, ~6 h longer) and payoff (days grow from tomorrow) as beats 5–6. AZ letters OK, CTA last on screen, no voice."
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Təbiət / Elm — Van zəlzələsi (20 dekabr), Naxçıvanda da hiss olundu",
+  "sober_mode": true,
+  "picked_at": "09:11–09:50 Baku 21 Dec (1st trend check)",
+  "rule_note": "Mon 21 Dec. Biggest fresh story in AZ feeds with Azerbaijan INSIDE it: M 5.7 quake, Muradiye (Van), 01:36 Baku time 20 Dec, felt in Nakhchivan city, Şərur, Sədərək, Heydərabad at 3–4 bal (trend.az, report.az, oxu.az, azertag, konkret.az all carried it). No deaths reported, 5 injured → not a mass tragedy, but SOBER MODE anyway: no emoji, no jokes, no follow CTA, no damage/victim photos, useful angle = magnitude vs intensity. Not football → no TikTok swap.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "21 Dec 09:11–09:50: trend.az EN feed (18 Dec 15:58 → 20 Dec 21:05), az.trend.az 21 Dec morning items, apa.az feed (20 Dec 11:40 → 21 Dec 09:14, 50 items), report.az/en front page (stored copy 20 Dec), dailydigest 21 Dec, searches 'Azərbaycan xəbərləri 21 dekabr', 'Van zəlzələ Naxçıvan', 'Van deprem son durum', 'World Masters day 3'. Skipped: Hormuz/Iran/Serbia blast/Karabakh 'Urbicide' exhibition (conflict), Gədəbəy crime, Bitcoin (TikTok ban list), Real Madrid / Man Utd (no AZ angle).",
+  "subject": "M 5.7 (AFAD, Mw; Kandilli 5.6 or 5.8 depending on report), Muradiye district, Van province, 20 Dec 2026 00:36 Türkiye = 01:36 Baku; depth ~10 km (AFAD 10.16). AFAD later on 20 Dec: 5 injured (2 still in treatment), no deaths, 248 aftershocks, 558 people sheltered, 343 calls; Muradiye schools closed 21–22 Dec. AZ earthquake bureau via trend.az: '7 bal' at the epicentre area, epicentre 150 km SW of Heydərabad station, up to 3–4 bal in Heydərabad, Sədərək, Şərur, Naxçıvan city. USGS: magnitude = one number for the quake's size; intensity = shaking at each place; +1 magnitude ≈ 32× energy. 23 Oct 2011 Van quake: M 7.1–7.2, 604 dead (AFAD 30 Oct 2011). Azerbaijan sent 213 rescuers, 12 people pulled out alive (APA 31 Oct 2011; Wikipedia).",
+  "context_check": "(1) MAIN CATCH: many AZ headlines say '7 bal' and an English one even '7.0-magnitude'. The MAGNITUDE was 5,7 (AFAD). 'Bal' = intensity. NEVER write 'maqnituda 7'. Don't name or mock any outlet. (2) Energy comparison is our calculation: 10^(1.5×(7.1−5.7)) ≈ 126× → say '100 dəfədən çox' only. (3) Injured/aftershock numbers change → re-check at 15:23 and give the time of the figure; say 'rəsmi məlumata görə'. (4) No forecasts ('böyük zəlzələ gəlir') and no panic. (5) 604 dead in 2011: state once, soberly, or caption only. (6) Two figures exist for lives saved in 2011 (10 on 26 Oct, 12 final) → 12 = final APA figure. (7) If a strong aftershock or any deaths are reported before 18:30: open the caption with condolences and re-write.",
+  "hook_options": [
+   "5,7 YOXSA 7? VAN ZƏLZƏLƏSİ NAXÇIVANDA DA HİSS OLUNDU",
+   "VANDA 5,7 — NAXÇIVANDA 4 BAL: FƏRQ NƏDİR?",
+   "GECƏ SAAT 01:36: NAXÇIVAN VAN ZƏLZƏLƏSİNİ HİSS ETDİ",
+   "248 AFTERŞOK: VAN ZƏLZƏLƏSİ HAQQINDA HAMI BİR RƏQƏMİ SƏHV BAŞA DÜŞÜR",
+   "MAQNİTUDA 5,7, GÜCÜ 7 BAL — İKİSİ DƏ DÜZDÜR"
+  ],
+  "reel_hook": "5,7 YOXSA 7? VAN ZƏLZƏLƏSİ NAXÇIVANDA DA HİSS OLUNDU",
+  "hook_pick_reason": "People saw both numbers in their feeds → instant curiosity; names Van + Naxçıvan on frame 0; the answer ('both') is the payoff and is useful for life.",
+  "reel_beats": [
+   "Dekabrın 20-də, Bakı vaxtı ilə saat 01:36-da Türkiyənin Van vilayətində zəlzələ oldu. Təkanlar Naxçıvanda da hiss olundu.",
+   "Bəzi xəbərlər «5,7», bəziləri «7» yazdı. Əslində bunlar iki fərqli ölçüdür.",
+   "Maqnituda zəlzələnin öz gücüdür və hər yerdə eynidir: 5,7.",
+   "Bal isə yerin harada nə qədər silkələndiyini göstərir: mərkəzdə 7, Naxçıvanda 3–4 bal."
+  ],
+  "twist": "Maqnituda 1 vahid artanda enerji təxminən 32 dəfə artır. 2011-ci ildə Vanda olan 7,1 maqnitudalı zəlzələ bundan 100 dəfədən çox güclü idi.",
+  "payoff": "O vaxt Azərbaycandan Vana 213 xilasedici getdi və 12 nəfəri dağıntılardan sağ çıxardı.",
+  "cta": "",
+  "end_line": "Zəlzələ zamanı: çök, möhkəm masanın altına gir, bərk tutun.",
+  "voice_text_draft": "Beş tam onda yeddi, yoxsa yeddi? Van zəlzələsi Naxçıvanda da hiss olundu. Amma bu rəqəmlərin ikisi də düzdür. Maqnituda zəlzələnin öz gücüdür: beş tam onda yeddi. Bal isə yerin harada necə silkələndiyini göstərir: mərkəzdə yeddi, Naxçıvanda üç-dörd. İki min on birdə Vana iki yüz on üç azərbaycanlı xilasedici getmişdi. Onlar on iki nəfəri sağ çıxardı.",
+  "send_line": "Naxçıvanda yaxını olan dostuna göndər",
+  "caption": "Van zəlzələsi Naxçıvanda da hiss olundu: maqnituda 5,7, yoxsa 7 bal?\n\nXəsarət alanlara şəfa diləyirik. Dekabrın 20-də, Bakı vaxtı ilə saat 01:36-da Türkiyənin Van vilayətinin Muradiyə rayonunda 5,7 maqnitudalı zəlzələ oldu. AFAD-ın dekabrın 20-də verdiyi məlumata görə, 5 nəfər xəsarət alıb, ölən yoxdur, 248 afterşok qeydə alınıb. Təkanlar Naxçıvan şəhərində, Şərurda və Sədərəkdə 3–4 bala qədər hiss olunub.\n\nMaqnituda zəlzələnin öz gücünü göstərir və hər yer üçün eynidir. Bal isə təkanın konkret yerdə nə qədər hiss olunduğunu bildirir, ona görə mərkəzdən uzaqlaşdıqca adətən azalır. 2011-ci ildə Vanda 7,1 maqnitudalı zəlzələ olmuşdu. Onda Azərbaycandan 213 xilasedici getmiş və 12 nəfəri sağ çıxarmışdı.\n\nZəlzələ zamanı: çök, möhkəm masanın altına gir, bərk tutun.\n\nNaxçıvanda yaxını olan dostuna göndər.\n\nMənbə: AFAD, Trend, Report.az, USGS, APA\nSəs: elevenlabs.io\n\n#zəlzələ #Van #Naxçıvan #maqnituda #bilirdinizmi",
+  "first_comment": "Naxçıvanda olanlar, təkanı hiss etdiniz?",
+  "youtube_title": "Van zəlzələsi Naxçıvanda da hiss olundu: 5,7 maqnituda, yoxsa 7 bal? #zəlzələ #Naxçıvan",
+  "visual_ideas": [
+   "Frame 0: seismogram drum full-bleed; needle line draws across; '5,7' and '7' stand side by side with a '?' between; labels VAN · NAXÇIVAN in the first 2 s.",
+   "MAP (top-down, simple, no border disputes, only place dots): dot MURADİYƏ (VAN), rings spreading out to NAXÇIVAN; clock 01:36.",
+   "Lamp metaphor: one bulb = MAQNİTUDA 5,7 (fixed number); light on the ground fades with distance = BAL 7 → 4 → 3.",
+   "Energy beat: small circle ×32 → bigger circle; '5,7 → 7,1: 100+ DƏFƏ' counter.",
+   "2011 beat: plane route Bakı → Van, counter 0 → 213 XİLASEDİCİ, then 12 small lights switch on, calm, no wreckage.",
+   "End card: 3 simple icons ÇÖK · GİR · TUTUN, @bilirdinizmi_az small; NO follow pill. Loop back to the needle.",
+   "SFX: low soft rumble (non-melodic), pen scratch, tick. No screams, sirens or crash."
+  ],
+  "photos": [
+   {
+    "path": "fetch/img/1221_T_seismogram.jpg",
+    "credit": "Foto: Z22, CC BY-SA 3.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Seismogram_at_Weston_Observatory.JPG",
+    "note": "4032×3024, drum with real trace; hook. Illustrative, NOT the Van record. Crop centre."
+   },
+   {
+    "path": "fetch/img/1221_T_seismograph.jpg",
+    "credit": "Foto: ChristchurchHistorian, CC BY-SA 4.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Portable_Seismograph_2026_(1).jpg",
+    "note": "3024×4032 portable seismograph on grass"
+   },
+   {
+    "path": "fetch/img/1221_T_van_castle.jpg",
+    "credit": "Foto: Leon Petrosyan, CC BY-SA 4.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Van_Castle_1.jpg",
+    "note": "5184×3888 Van castle, blue sky"
+   },
+   {
+    "path": "fetch/img/1221_T_van_city.jpg",
+    "credit": "Foto: Adam Jones, CC BY-SA 2.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_Van_Castle_(Van_Kalesi)_-_Van_-_Turkey_-_01_(5794466392).jpg",
+    "note": "2304×3456 portrait, Van from the castle"
+   },
+   {
+    "path": "fetch/img/1221_T_van_lake.jpg",
+    "credit": "Foto: Adam Jones, CC BY-SA 2.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:View_over_Lake_Van_from_Van_Castle_(Van_Kalesi)_-_Van_-_Turkey_(5794471382).jpg",
+    "note": "3456×2304 Lake Van"
+   }
+  ],
+  "photo_note": "5 photos looked at: clean, no people close-up, no damage. All Van photos are older views → never caption them as after the quake. For the Naxçıvan beat reuse a Nakhchivan photo already in fetch/img (Batabat set 1219_2_*, Möminə Xatun set) or the map. Commons also has AKUT_2011_Van-1..4 (rescuers, CC BY-SA 3.0): not fetched; use only if no victims/wreckage close-up.",
+  "runner_ups": [
+   "World Judo Masters final tally (20 Dec): Zəlim Kotsoyev bronze −100 kg by ippon over Daniyar Melisov (Kyrgyzstan) + Məmmədəliyev gold = 2 medals; 410 athletes, 61 countries (report.az 21 Dec). Weak: judo ran yesterday.",
+   "Table tennis double: AZ men (Rüstəm Hacılı, Adil Əhmədzadə, Onur Quluzadə) won the Eurasian League in Astana, 1st of 12 teams, 47 pts (trend.az 20 Dec 16:25), one week after the women won theirs, 3–2 v Kazakhstan (azernews 13 Dec); both into the Eurasian Super League. Clean positive swap if the quake story turns worse."
+  ],
+  "for_1523": "(a) AFAD update: injured / deaths / aftershocks / any new strong quake → update numbers + 'as of' time, or swap to the table tennis double if it becomes a real tragedy. (b) Any AZ RSXM/FHN statement on Naxçıvan. (c) Anything bigger in AZ feeds.",
+  "sources": [
+   "https://az.trend.az/azerbaijan/society/4259834.html",
+   "https://report.az/hadise/turkiyedeki-guclu-zelzele-naxcivanda-da-hiss-olunub",
+   "https://konkret.az/turkiyede-guclu-zelzele-bas-verdi-8/",
+   "https://www.diken.com.tr/vanda-248-artci-kaydedildi-muradiyede-egitime-iki-gun-ara/",
+   "https://haberton.com/van-depreminde-son-durum-afad-acikladi-5-yarali-248-artci-sarsinti/",
+   "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+   "https://en.wikipedia.org/wiki/2011_Van_earthquakes",
+   "https://en.apa.az/incident/-158497"
+  ]
  }
 }

@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-22",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-21 09:10 run. Tue 22 Dec. facts[0] = Baku Museum of Miniature Books (culture/records, new). facts[1] = Əlincə castle, 14-year siege (history, new). Different categories, both AZ. Spares still unused: Batabat (2026-12-19 facts[1]), Kasparov–Deep Blue (2026-12-21 facts[1]) if the Van trend runs, Azersky, Gəmiqaya.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Mədəniyyət / Rekordlar (Miniatür Kitab Muzeyi, İçərişəhər)",
+   "subject": "Baku Museum of Miniature Books, İçərişəhər, private museum founded by Zərifə Salahova, opened 23 Apr 2002 (minibooks.az). Collection started Nov 1982 in Moscow with a small edition of Krylov's fables, 23 roubles (minibooks.az; lent.az). Guinness certificate (photo 1222_1_mini03): 'largest collection of miniature books consists of 2,913 unique books … Salakhova Zarifa … verified in Baku, 1 October 2014'; news Jan 2015 (azertag). Smallest: 0.75×0.75 mm, Toppan, Tokyo (minibooks.az; azertag), 22 pages (lent.az). Now 9 000+ books from 83 countries, 5 800+ on display (minibooks.az). Entry free (azerbaijan.travel).",
+   "context_check": "(1) Collection size differs by source/year (5 600 → 9 000+): use 2 913 for Guinness and '9 000-dən çox' with 'muzeyin məlumatına görə'. (2) Don't say it still holds the record today; say '2014-cü ildə Ginnes təsdiqlədi'. (3) Don't claim '0,75 mm = the smallest book in the world', only 'muzeyin ən kiçik kitabı'. (4) Opening date: 23 April 2002 (2 April in one Wikipedia line is wrong). (5) Krylov book: 1835 original or facsimile is disputed → only 'Krılovun təmsilləri'. (6) Skip photos showing political leaders' books and avoid the 1672 Quran (religion).",
+   "hook_options": [
+    "0,75 MİLLİMETR: BU KİTAB BAKIDADIR — MİNİATÜR KİTAB MUZEYİ",
+    "2 913 KİTAB, 1 GİNNES REKORDU: BAKININ ƏN KİÇİK KİTABLARI",
+    "23 RUBLLUQ KİTABDAN GİNNES REKORDUNA: ZƏRİFƏ SALAHOVA",
+    "BU KİTABI GÖZLƏ OXUMAQ OLMUR: 0,75 MM",
+    "83 ÖLKƏ, 9 000 KİTAB — HAMISI OVCUNA SIĞIR"
+   ],
+   "reel_hook": "0,75 MİLLİMETR: BU KİTAB BAKIDADIR — MİNİATÜR KİTAB MUZEYİ",
+   "hook_pick_reason": "Unbelievable number, visible proof in the photo (the micro-book in its box with a magnifier), museum named on frame 0; free to visit → easy to send.",
+   "reel_beats": [
+    "İçərişəhərdəki Miniatür Kitab Muzeyinin ən kiçik kitabı cəmi 0,75 millimetrdir. Onu Yaponiyada çap ediblər.",
+    "Kitabın 22 səhifəsi var, amma onu yalnız böyüdücü ilə görmək olur.",
+    "Hər şey 1982-ci ildə başladı: Zərifə Salahova Moskvada 23 rubla balaca bir kitab aldı.",
+    "2014-cü ildə Ginnes onun 2 913 kitabını dünyanın ən böyük miniatür kitab kolleksiyası kimi təsdiqlədi."
+   ],
+   "twist": "Bu gün kolleksiyada 83 ölkədən 9 000-dən çox kitab var.",
+   "payoff": "Ən yaxşısı isə budur: muzeyə giriş pulsuzdur.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Kitab sevən dostuna göndər",
+   "caption": "Miniatür Kitab Muzeyi, Bakı: burada 0,75 millimetrlik kitab var\n\nİçərişəhərdəki muzeyin ən kiçik kitabını Yaponiyanın Toppan şirkəti çap edib: ölçüsü 0,75 × 0,75 millimetr, 22 səhifə. Kolleksiya 1982-ci ildə Zərifə Salahovanın Moskvada 23 rubla aldığı balaca kitabla başlayıb. Muzey 23 aprel 2002-ci ildə açılıb. 2014-cü ilin oktyabrında Ginnes burada 2 913 kitab sayıb və onu dünyanın ən böyük miniatür kitab kolleksiyası kimi təsdiqləyib. Muzeyin məlumatına görə, indi kolleksiyada 83 ölkədən 9 000-dən çox kitab var. Giriş pulsuzdur.\n\n📩 Kitab sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: minibooks.az, AZƏRTAC, Lent.az, azerbaijan.travel\nFoto: Stanislav Kozlovskiy, CC BY-SA 4.0 (Wikimedia Commons)\n\n#MiniatürKitabMuzeyi #İçərişəhər #Bakı #kitab #bilirdinizmi",
+   "first_comment": "Bu muzeydə olmusunuz? 👇",
+   "youtube_title": "Bakıda 0,75 millimetrlik kitab: Miniatür Kitab Muzeyi #Bakı #İçərişəhər",
+   "photo": {
+    "path": "fetch/img/1222_1_mini05.jpg",
+    "credit": "Foto: Stanislav Kozlovskiy, CC BY-SA 4.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Baku_museum_of_miniature_books_05.jpg",
+    "cx": 0.5,
+    "cy": 0.5,
+    "full": true,
+    "note": "3096×5504 portrait: MICROBOOK box, tiny book in the white dial, magnifier. Looked at: clean. Hook + beat 2."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1222_1_salahova.jpg",
+     "credit": "Foto: Stanislav Kozlovskiy, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Zərifə_Salahova.jpg",
+     "note": "3096×5504 Zərifə Salahova at her desk → beat 3. Crop above the small book bottom right (politician on the cover)."
+    },
+    {
+     "path": "fetch/img/1222_1_mini03.jpg",
+     "credit": "Foto: Stanislav Kozlovskiy, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Baku_museum_of_miniature_books_03.jpg",
+     "note": "Guinness certificate, 2,913 books, 1 Oct 2014 → beat 4"
+    },
+    {
+     "path": "fetch/img/1222_1_mini08.jpg",
+     "credit": "Foto: Stanislav Kozlovskiy, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Baku_museum_of_miniature_books_08.jpg",
+     "note": "shelves full of colourful mini books → twist"
+    },
+    {
+     "path": "fetch/img/1222_1_mini07.jpg",
+     "credit": "Foto: Stanislav Kozlovskiy, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Baku_museum_of_miniature_books_07.jpg",
+     "note": "tiny open book on a chain; possibly a Quran → avoid or don't describe"
+    },
+    {
+     "path": "fetch/img/1222_1_mini02.jpg",
+     "credit": "Foto: Stanislav Kozlovskiy, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Baku_museum_of_miniature_books_02.jpg",
+     "note": "5504×3096 museum hall → payoff"
+    },
+    {
+     "path": "fetch/img/1222_1_mini01.jpg",
+     "credit": "Foto: Stanislav Kozlovskiy, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Baku_museum_of_miniature_books_01.jpg",
+     "note": "5504×3096 display cases"
+    }
+   ],
+   "photo_note": "Do not use mini04 / mini09 (political leaders on covers). 1222_1_facade.jpg failed to download (error page).",
+   "sources": [
+    "https://minibooks.az/haqqimizda/index.html",
+    "https://azertag.az/en/xeber/Azerbaijan_Museum_of_Miniature_Books_entered_Guinness_Book_of_World_Records-827167",
+    "https://lent.az/xeber/sosial/xeber_bakidaki_bu_unikal_mekan__ginnesin_rekordlar_kitabi_na_dusub_-__color_red_reportaj_-_fotolent__color__-285239",
+    "https://azerbaijan.travel/the-museum-of-miniature-books",
+    "https://en.wikipedia.org/wiki/Baku_Museum_of_Miniature_Books"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Tarix / Qalalar (Əlincə, Culfa, Naxçıvan)",
+   "subject": "Əlincə castle, Culfa district, Nakhchivan, ~30 km from Nakhchivan city, ~1 800 m (apa.az). Withstood Timur's armies 1387–1401 (apa.az); taken 1401 after 14 years (azerbaijan.travel; eurasia.travel). Siege in phases with breaks; first phase c. 1388: garrison almost out of water, a downpour filled the cisterns; 1398 besiegers' wall cut the fortress off; 1401 surrender from starvation (Wikipedia 'Siege of Alinja', citing Minorsky). 13+ rock-cut ponds fed by rain and snow channels (azernews 207939; Wikipedia 'Alinja Tower' also cisterns). ~1,500 steps today (azerbaijan.travel; eurasia.travel); restoration from 2014 (eurasia.travel). Clavijo, early 1400s: vineyards, gardens and springs within the walls (azernews).",
+   "context_check": "(1) It DID fall in 1401 → never 'heç vaxt alınmadı'. (2) Siege had breaks and sources give 13 or 14 years → 'təxminən 14 il, fasilələrlə'. (3) Rain story = one source chain → 'mənbələrə görə'. (4) No Armenian/Georgian name or ownership disputes. (5) No execution of Nəimi (religious movement).",
+   "hook_options": [
+    "14 İL MÜHASİRƏ: ƏMİR TEYMURA TƏSLİM OLMAYAN ƏLİNCƏ QALASI",
+    "1 YAĞIŞ QALANI XİLAS ETDİ: ƏLİNCƏ",
+    "1 500 PİLLƏ, 14 İL MÜHASİRƏ: ƏLİNCƏ QALASI",
+    "TEYMURUN ORDUSU 14 İL BU DAĞI GÖZLƏDİ",
+    "13 HOVUZ VƏ BİR YAĞIŞ: ƏLİNCƏNİN SİRRİ"
+   ],
+   "reel_hook": "TEYMURUN ORDUSU 14 İL BU DAĞI GÖZLƏDİ: ƏLİNCƏ QALASI",
+   "hook_pick_reason": "Number + world-famous name + image of an army stuck under a mountain; stays true (option 1 is misleading because the castle surrendered in 1401).",
+   "reel_beats": [
+    "Naxçıvanda, Culfa rayonunda sıldırım dağın üstündə Əlincə qalası var. Əmir Teymurun ordusu 1387-ci ildən onu almağa çalışırdı.",
+    "Mənbələrə görə, bir dəfə qalada su qurtarmaq üzrə idi. Müdafiəçilər az qala təslim olurdu.",
+    "Birdən güclü yağış yağdı və qayada oyulmuş hovuzlar su ilə doldu. Mühasirə davam etdi.",
+    "Qala fasilələrlə təxminən 14 il dayandı."
+   ],
+   "twist": "Onu hücum yox, aclıq məğlub etdi: 1401-ci ildə müdafiəçilər təslim oldu.",
+   "payoff": "Bu gün zirvəyə təxminən 1 500 pillə ilə qalxmaq olur.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Teymurun ordusu on dörd il bu dağı gözlədi. Naxçıvandakı Əlincə qalasında bir dəfə su qurtarmaq üzrə idi. Birdən yağış yağdı və qayadakı hovuzlar doldu. Qalanı hücum yox, aclıq məğlub etdi: min dörd yüz birdə. Bu gün zirvəyə min beş yüz pillə qalxır. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 1 500 pilləni səninlə qalxacaq dostuna göndər",
+   "caption": "Əlincə qalası, Naxçıvan: Əmir Teymurun ordusu onu təxminən 14 il ala bilmədi\n\nQala Culfa rayonunda, təxminən 1 800 metr yüksəklikdədir. Teymurun qoşunları 1387-ci ildən onu fasilələrlə mühasirədə saxlayırdı. Mənbələrə görə, bir dəfə su qurtarmaq üzrə idi, amma güclü yağış qayada oyulmuş hovuzları doldurdu. 1401-ci ildə qala aclıq üzündən təslim oldu. Bu gün zirvəyə təxminən 1 500 pillə ilə qalxmaq olur.\n\n📩 1 500 pilləni səninlə qalxacaq dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: APA, Azernews, azerbaijan.travel, Vikipediya (Minorski)\nFoto: Fira Guli, CC BY-SA 4.0 (Wikimedia Commons)\nSəs: elevenlabs.io\n\n#Əlincə #Naxçıvan #Culfa #tarix #bilirdinizmi",
+   "first_comment": "Əlincənin zirvəsinə qalxmısınız? Neçə dəqiqəyə? 👇",
+   "youtube_title": "Əlincə qalası: Teymurun ordusu 14 il gözlədi #Naxçıvan #tarix",
+   "visual_ideas": [
+    "Frame 0: full-bleed Əlincə rock, year counter 1387 → 1401, small tent silhouettes at the foot.",
+    "Side cut-away of the mountain: rock pools emptying, a water gauge falls to almost 0.",
+    "Rain beat: drops, channels light up blue, gauge jumps to full.",
+    "Besiegers' wall draws itself around the mountain (1398).",
+    "Payoff: step counter 0 → 1 500 climbing the real stone stairs photo."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1222_2_alinja3.jpg",
+     "credit": "Foto: Fira Guli, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Alinja_Tower_-_3.jpg",
+     "note": "2890×3854 stone stairs + peak, best for hook/payoff"
+    },
+    {
+     "path": "fetch/img/1222_2_alinja1.jpg",
+     "credit": "Foto: Fira Guli, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Alinja_Tower_-_1.jpg",
+     "note": "3024×4032 walls between two cliffs"
+    },
+    {
+     "path": "fetch/img/1222_2_alinja2.jpg",
+     "credit": "Foto: Fira Guli, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Alinja_Tower_-_2.jpg",
+     "note": "3864×2898 road to the mountain"
+    },
+    {
+     "path": "fetch/img/1222_2_alinja_river.jpg",
+     "credit": "Foto: Fira Guli, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Alinja_River.jpg",
+     "note": "3024×4032 Əlincə river"
+    }
+   ],
+   "photo_note": "1222_2_alinja_etraf.jpg (Sedef94) has a small printed name tag at lower right → not listed, don't use.",
+   "sources": [
+    "https://apa.az/en/xeber/azerbaijan_tourism/azerbaijans-machu-picchu-alinja-castle-296621",
+    "https://azerbaijan.travel/efsanevi-elince-qalasina-yurus",
+    "https://en.wikipedia.org/wiki/Siege_of_Alinja",
+    "https://www.azernews.az/nation/207939.html",
+    "https://eurasia.travel/azerbaijan/julfa/alindja-fortress/"
+   ]
+  }
+ ]
+}

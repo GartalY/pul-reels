@@ -285,5 +285,39 @@
     ]
    }
   ]
+ },
+ "reel_1830": {
+  "topic": "«Sabah» yenə qış çempionu: İmişli 0:5 Sabah (Yevlax, 21 Dec 2026), Sabah 37 pts level with Neftçi, top on tiebreak; last 7 seasons the winter leader became champion; Sabah 2025/26 winter leader → first-ever title",
+  "format": "trend",
+  "picked_at": "~15:00 Baku 22 Dec (2nd trend check: nothing bigger with an AZ angle; no fresh AZ named person winning at world level in the last 48 h → TikTok tie-break not applied; World Masters judo already used). Re-verified result: AZƏRTAC, APA Sport, qol.az, arena.az; Sabah 34 pts after 5:0 Sumqayıt on 17 Dec (azernews) + 3 = 37.",
+  "tiebreak": false,
+  "tiktok_swap": true,
+  "tiktok_swap_note": "Football → TikTok swap per trend.tiktok_swap_plan (Əlincə facts[1]); this task voices only reel_1830 (one Arif generation). Build task decides TikTok per RUNBOOK (previous swap days: same reel when no 2nd Arif voice).",
+  "sources": [
+   "https://apasport.az/azerbaycan/sabah-qis-cempionu-oldu-yenilenib-238154",
+   "https://azertag.az/xeber/premyer_liqa_sabah_qis_chempionu_olub-4561905",
+   "https://arena.az/premyer-liqa-sabah-5-qol-vurdu-qis-cempionu-oldu/",
+   "https://idmanxeber.az/sabahdan-darmadagin-qarabag-hec-hec%C9%99-etdi-yenilenib/",
+   "https://www.idman.biz/az/news/football/173017",
+   "https://report.az/futbol-xeberleri/sabah-azerbaycan-cempionatlari-tarixinde-ili-zirvede-basa-vuran-10-cu-komanda-olub",
+   "https://en.apa.az/football/sabah-fc-crown-azerbaijani-championship-for-the-first-time-503942",
+   "https://www.fanat.az/en/sabah-s-chances-of-going-into-the-winter-break-as-leaders-are-entirely-realistic-vaqif",
+   "https://qol.az/news/234467-sabah-qis-cempionu-oldu-qarabag-sefaya-qarsi",
+   "https://www.azernews.az/sports/269436.html"
+  ],
+  "context_check": "Points are EQUAL with Neftçi (37 = 37) → said in voice; 'qış çempionu' unofficial → on screen in quotes; '7 of 7' only for the last 7 seasons (overall 21 of 31) → 'son yeddi mövsümdə'; no scorer names; no betting words; Qarabağ not mentioned in voice.",
+  "hooks": [
+   "Son yeddi mövsümdə yeddidə yeddi: qışda birinci olan komanda çempion olub!",
+   "Beş-sıfır və zirvə: «Sabah» yenə qış çempionudur!",
+   "Otuz yeddi xal, iki komanda — zirvədə isə «Sabah»!",
+   "Doqquz yaşlı klub, ikinci qış tacı: «Sabah»!",
+   "Liqanın ən dəqiq qanunu: qışda birinci olan yazda çempion olur?"
+  ],
+  "hook_pick": "#1 — number pattern (7 of 7) + promise of a payoff (will Sabah make it 8?); Sabah named in sentence 2; true for the last 7 seasons only, worded so.",
+  "voice_text": "Son yeddi mövsümdə yeddidə yeddi: qışda birinci olan komanda çempion olub! İndi zirvədə «Sabah» var. Dünən «İmişli»ni beş-sıfır məğlub etdi. Amma «Neftçi»nin də xalı eynidir: otuz yeddi. Ötən mövsüm də «Sabah» qışda birinci idi, yazda isə ilk dəfə çempion oldu. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 48,
+  "language_check": "Section L: 7 sentences, all ≤ 11 words, numbers spelled out, everyday words ('məğlub etdi', 'xalı eynidir', 'qışda birinci'), pro-drop subject in sentence 3 refers to Sabah, no Turkish forms; 'mövsüm', 'çempion', 'zirvə' checked spelling.",
+  "caption_note": "Add 'Səs: elevenlabs.io' to the caption (free plan). Caption/first comment/YouTube title: see trend.*",
+  "status": "script_ready"
  }
 }

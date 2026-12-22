@@ -2754,3 +2754,12 @@ search_1223_qarayev2.json https://commons.wikimedia.org/w/api.php?action=query&f
 1223_2_stamp2018.jpg https://upload.wikimedia.org/wikipedia/commons/d/d9/Stamp_of_Azerbaijan_-_2018_-_Colnect_779114_-_Qara_Qarayev_Azeri_Musician.jpeg
 search_1223_7g.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Seven%20Beauties%20ballet
 search_1223_mingcity.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mingachevir
+1223_1_ming_beach1.jpg https://upload.wikimedia.org/wikipedia/commons/1/1c/Mingachevir_Beach_01.jpg
+1223_1_ming_beach3.jpg https://upload.wikimedia.org/wikipedia/commons/c/c8/Mingachevir_Beach_03.jpg
+1223_1_ming_museum.jpg https://upload.wikimedia.org/wikipedia/commons/3/36/Mingachevir_City_History_Museum_%28side_view%29.jpg
+1223_1_ming_rowing.jpg https://upload.wikimedia.org/wikipedia/commons/4/41/Rowing%2C_Wiki_Loves_Mingachevir_%281%29.jpg
+1223_2_7g_baku.jpg https://upload.wikimedia.org/wikipedia/commons/7/71/Seven_Beauties_baku.jpg
+1223_2_7g_scene.jpg https://upload.wikimedia.org/wikipedia/commons/3/3d/Scene_from_Seven_beauties_ballet.jpg
+1223_2_7g_scene2.jpg https://upload.wikimedia.org/wikipedia/commons/2/2c/Scene_from_Seven_beauties_ballet_2.jpg
+1223_2_7g_decor.jpg https://upload.wikimedia.org/wikipedia/commons/7/73/%C6%8Fnv%C9%99r_Almaszad%C9%99_-_Qara_Qarayevin_%22Yeddi_g%C3%B6z%C9%99l%22_baleti_%C3%BC%C3%A7%C3%BCn_s%C9%99hn%C9%99_dekorasiyas%C4%B1_2.jpg
+1223_2_7g_costume.jpg https://upload.wikimedia.org/wikipedia/commons/2/21/Fyodr_Qusak_-_Qara_Qarayevin_%22Yeddi_g%C3%B6z%C9%99l%22_baleti_%C3%BC%C3%A7%C3%BCn_kostyum_dekorasiyas%C4%B1.jpg

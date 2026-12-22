@@ -1,3 +1,19 @@
+## GARTAL 2026-12-22 21:02 — SLOWER, FEWER & MORE RELEVANT PICTURES, ONE SENTENCE PER SCREEN (voiced reels, both brands)
+"The video moves so fast … put more words on one screen, like one sentence … 7–8 photos every 30 seconds, so you see every
+photo 1–3 seconds. Use less photos and more related photos. In today's reel the first photo was the stadium, but the logo of
+Sabah FC would be better … it's not even their stadium." This REPLACES "MANY PHOTOS (6–10)" and the 3–6-word subtitle chunks.
+1. PICTURES: 4–5 per 30 s reel, each on screen 5–7 s (slow Ken Burns, full-screen). Fewer cuts, calmer motion overall.
+2. RELEVANCE FIRST: every picture must show exactly what the voice is talking about at that moment. Order of preference:
+   the subject itself (the club's LOGO/crest, the person, the product, the actual building) → the subject in action →
+   a place that is clearly and verifiably THEIRS. Never a generic or "nearby" picture (e.g. a stadium they merely play in).
+   If you cannot verify a photo shows the subject, don't use it.
+3. LOGOS ARE ALLOWED (Gartal) for the subject of the story: club crests, company/brand logos, event logos — taken from the
+   official site or the Wikipedia infobox file, shown clean and large (on a plain or blurred background), never distorted,
+   never implying a sponsorship. Credit "Loqo: <owner>" in the caption.
+4. SUBTITLES: ONE full short sentence (or one clause up to ~10 words) per screen, max 2 lines, in the fixed subtitle bar,
+   timed to the voice; it stays until the sentence ends. No 2–3-word flashes.
+5. Big decorative text (numbers/stamps): at most one per picture, and it stays at least 2 s.
+
 ## GARTAL 2026-12-22 20:54 — CLEAN PAUSES (18:30 voiced reels; also Whyverse)
 "In the background there is a constant sound that goes on." Measured on the 22 Dec Sabah reel: in the pauses between
 sentences there was a steady noise floor at about -36…-44 dBFS (low rumble 20–80 Hz + hiss) — the voice file's own

@@ -318,6 +318,22 @@
   "word_count": 48,
   "language_check": "Section L: 7 sentences, all ≤ 11 words, numbers spelled out, everyday words ('məğlub etdi', 'xalı eynidir', 'qışda birinci'), pro-drop subject in sentence 3 refers to Sabah, no Turkish forms; 'mövsüm', 'çempion', 'zirvə' checked spelling.",
   "caption_note": "Add 'Səs: elevenlabs.io' to the caption (free plan). Caption/first comment/YouTube title: see trend.*",
-  "status": "script_ready"
+  "status": "voice_ready",
+  "voice": "arif",
+  "arif_mp3": "reels/arif/2026-12-22_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-22_1830_raw.mp3",
+  "arif_duration_s": 22.02,
+  "words_json": "reels/arif/2026-12-22_1830.words.json",
+  "arif_credits": {
+   "charged": 306,
+   "remaining_before": 8366,
+   "remaining_after": 8060,
+   "monthly_quota": 10000,
+   "attempts": 1,
+   "generation_id": "7SDWfF2EAr5DvD5m91cR",
+   "flow_id": "ojB0YrCyTY2As7NKRZMS",
+   "generated_at": "~14:58 Baku"
+  },
+  "voice_note": "Raw 20.27 s → atempo 0.92 → 22.02 s. Word timings from the generation itself (no transcription call needed), scaled ×1/0.92. Short (22 s): build may add ~0.3 s pauses between sentences per VIEWER FEEDBACK 3."
  }
 }

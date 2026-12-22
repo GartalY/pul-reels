@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-23",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-22 09:10 run. Wed 23 Dec. facts[0] = Mingəçevir su anbarı (geography/engineering + archaeology, new). facts[1] = Qara Qarayev, «Yeddi gözəl» + «İldırımlı yollarla» (music/culture, new). Different categories, both AZ. Spares still unused: Batabat (2026-12-19 facts[1]), Kasparov–Deep Blue (2026-12-21 facts[1]), Azersky, Gəmiqaya; Əlincə (2026-12-22 facts[1]) if today's TikTok swap doesn't use it.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "format_13": "fact",
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Coğrafiya / Mühəndislik (Mingəçevir su anbarı, Kür çayı)",
+   "subject": "Mingəçevir reservoir on the Kür (Kura): 605 km², max length 70 km, max width 18 km, avg depth 26 m, max depth 75 m, volume 15.73 km³ (16.1 in the text of 'Reservoirs of Azerbaijan'), shoreline 247 km; dam 1 550 m long, 80 m high, built 1945–1953; filled 1953–1959; largest reservoir in the Caucasus (Wikipedia 'Mingachevir reservoir'; WorldAtlas 'largest reservoir in the Caucasus region', 605 km², max depth 75 m). Mingəçevir SES = largest hydro plant of Azerbaijan, 402 MW, first unit 1953, full capacity 1955 (Wikipedia 'Hydroelectric power stations in Azerbaijan'; WorldAtlas 'country's largest hydroelectric plant'). Before/while the dam was built: Mingəçevir archaeological expedition led by Saleh Qazıyev, 1946–1953 (Iranica 'Archeology viii': expedition started in 1946 when the HPP was planned; AZƏRTAC 'Mingachevir – catacombs, archan and peacocks': ~20 000 artefacts, 200+ jar (küp) graves, 4 kurgans, south side of Bozdağ).",
+   "context_check": "(1) 'Largest in the Caucasus' = largest RESERVOIR (artificial), not largest lake (Caspian is bigger) → always 'su anbarı', 'süni'. (2) Volume differs 15.73 vs 16.1 km³ → say 'təxminən 16 milyard kubmetr' or leave out. (3) The finds were dug up before/while the dam was built — never say 'suyun altında 20 000 tapıntı var'. (4) 20 000 / 200+ come from one source chain (AZƏRTAC) → 'AZƏRTAC-a görə' in the caption. (5) Do NOT mention the Albanian-script inscription (contested topic) or the 'if the dam breaks' Karabakh claim (conflict). (6) Dam 'built by POWs' — not verified → leave out. (7) HES: 'ən böyük SES' (402 vs Şəmkir 380 MW) — true by installed capacity.",
+   "hook_options": [
+    "70 KİLOMETRLİK GÖLÜ İNSANLAR YARADIB: MİNGƏÇEVİR SU ANBARI",
+    "605 KM²: QAFQAZIN ƏN BÖYÜK SU ANBARI — MİNGƏÇEVİR",
+    "80 METRLİK BƏND KÜRÜ SAXLADI: MİNGƏÇEVİR",
+    "SU GƏLMƏMİŞDƏN ƏVVƏL 20 000 TAPINTI: MİNGƏÇEVİR",
+    "75 METR DƏRİNLİK, 70 KM UZUNLUQ: BU GÖL TƏBİİ DEYİL"
+   ],
+   "reel_hook": "70 KM-LİK GÖLÜ İNSANLAR YARADIB: MİNGƏÇEVİR SU ANBARI",
+   "hook_pick_reason": "Number + surprise ('a lake made by people') + the place NAMED on frame 0; the ISS photo from space proves the size at a glance; archaeology twist + 'largest HES' payoff.",
+   "reel_beats": [
+    "Mingəçevir su anbarı Qafqazın ən böyük su anbarıdır: sahəsi 605 kvadrat kilometrdir.",
+    "Uzunluğu 70 kilometrə, eni 18 kilometrə, dərinliyi isə 75 metrə çatır.",
+    "Bu gölü Kür çayının üstündə tikilən 80 metrlik bənd yaradıb. Bənd 1945–1953-cü illərdə tikilib.",
+    "Bənd tikilərkən, 1946-cı ildə, arxeoloqlar da bura gəldi."
+   ],
+   "twist": "Saleh Qazıyevin ekspedisiyası burada təxminən 20 000 qədim əşya və 200-dən çox küp qəbri tapdı.",
+   "payoff": "Bənddəki Mingəçevir SES bu gün də Azərbaycanın ən böyük su elektrik stansiyasıdır.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Mingəçevirli dostuna göndər",
+   "caption": "Mingəçevir su anbarı: 70 kilometrlik bu gölü insanlar yaradıb\n\nMingəçevir su anbarı Qafqazın ən böyük su anbarıdır: sahəsi 605 kvadrat kilometr, uzunluğu 70 kilometr, dərinliyi 75 metrə qədərdir. Onu Kür çayının üstündə 1945–1953-cü illərdə tikilən 80 metrlik bənd yaradıb, anbar 1953–1959-cu illərdə su ilə dolub. Bənd tikilərkən, 1946-cı ildə, Saleh Qazıyevin rəhbərlik etdiyi arxeoloji ekspedisiya da işə başladı. AZƏRTAC-a görə, onlar təxminən 20 000 qədim əşya və 200-dən çox küp qəbri tapıblar. Bənddəki Mingəçevir SES bu gün də ölkənin ən böyük su elektrik stansiyasıdır.\n\n📩 Mingəçevirli dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: AZƏRTAC, Encyclopaedia Iranica, WorldAtlas, Vikipediya\nFoto: NASA / ISS Expedition 23 (ictimai mülkiyyət)\n\n#Mingəçevir #MingəçevirSuAnbarı #Kür #Azərbaycan #bilirdinizmi",
+   "first_comment": "Mingəçevir su anbarının sahilində olmusunuz? 👇",
+   "youtube_title": "Mingəçevir su anbarı: 70 km-lik gölü insanlar yaradıb #Mingəçevir #Azərbaycan",
+   "photo": {
+    "path": "fetch/img/1223_1_ming_iss.jpg",
+    "credit": "Foto: NASA / ISS Expedition 23 (ictimai mülkiyyət, Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Mingachevir_Reservoir,_Azerbaijan.JPG",
+    "cx": 0.5,
+    "cy": 0.45,
+    "full": true,
+    "note": "2829×4256 portrait astronaut photo: the reservoir between the ridges, Mingəçevir city + dam + Kür below. Looked at: clean, no watermark. Hook frame (fills 9:16 full-bleed)."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1223_1_ming_ses2.jpg",
+     "credit": "Foto: Prezidentin Mətbuat Xidməti, CC BY 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Mingəçevir_SES_əsas_korpus.jpg",
+     "note": "1960×1270 SES main building + towers → payoff. Looked at: no people."
+    },
+    {
+     "path": "fetch/img/1223_1_ming_ses.jpg",
+     "credit": "Foto: Prezidentin Mətbuat Xidməti, CC BY 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Mingəçevir_SES.jpg",
+     "note": "1943×1292 SES, water below the dam"
+    },
+    {
+     "path": "fetch/img/1223_1_ming_pano.jpg",
+     "credit": "Foto: Emil Savalanli, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Mingachevir_reservoir.jpg",
+     "note": "3856×1976 ground-level: blue water + dam/SES towers → beat 3"
+    },
+    {
+     "path": "fetch/img/1223_1_ming_nasa.jpg",
+     "credit": "Foto: NASA Earth Observatory (Landsat), ictimai mülkiyyət",
+     "source": "https://commons.wikimedia.org/wiki/File:A_is_for_Azerbaijan_(153367_-_wide_oli2_20240902_lrg).jpg",
+     "note": "2350×2611 Landsat 2024: reservoir tip + Kür valley fields"
+    },
+    {
+     "path": "fetch/img/1223_1_ming_beach1.jpg",
+     "credit": "Foto: Rüfət Həsənli, CC BY 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Mingachevir_Beach_01.jpg",
+     "note": "4000×3000 Mingəçevir beach on the reservoir, grey sky, mountains. Looked at: OK, people tiny/unrecognisable."
+    },
+    {
+     "path": "fetch/img/1223_1_ming_museum.jpg",
+     "credit": "Foto: Rüfət Həsənli, CC BY 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Mingachevir_City_History_Museum_(side_view).jpg",
+     "note": "4000×3000 City History Museum (modern building). Looked at: OK → twist."
+    }
+   ],
+   "photo_note": "Static reel needs only the main photo; extras for a possible animated re-use. Saleh Qazıyev has no free photo found → don't show a face. 1223_1_ming_rowing.jpg (kayaker = private person) and beach3 not used. Use beach1/museum only after the main ISS photo.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mingachevir_reservoir",
+    "https://worldatlas.com/articles/the-10-largest-lakes-in-azerbaijan.html",
+    "https://en.wikipedia.org/wiki/Reservoirs_of_Azerbaijan",
+    "https://en.wikipedia.org/wiki/Hydroelectric_power_stations_in_Azerbaijan",
+    "https://www.iranicaonline.org/articles/archeology-viii-northern-azerbaijan-republic-of-azerbaijan-1",
+    "https://azertag.az/en/xeber/mingachevir___catacombs_archan_and_peacocks-2045255"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Musiqi / Mədəniyyət (Qara Qarayev, «Yeddi gözəl» baleti)",
+   "subject": "Qara Qarayev (Gara Garayev), born Baku 5 Feb 1918, died Moscow 13 May 1982, buried in Baku's Alley of Honour. Moscow Conservatory from 1938, studies broken by the war, graduated 1946 in Dmitri Shostakovich's composition class (Great Russian Encyclopedia bigenc.ru; Wikipedia: Shostakovich's student and friend). Ballet «Yeddi gözəl» (Seven Beauties): on motifs of Nizami Gəncəvi's «Həft peykər» (1197); written 1947–48 for Nizami's 800th anniversary; premiere 7 Nov 1952, Azerbaijan State Opera and Ballet Theatre, Baku (Wikipedia 'Seven Beauties (ballet)'; bigenc: ballet 1952 on Nizami). US premiere 13 Oct 2014, San Diego Civic Theatre, ~3 000 spectators (Wikipedia). Ballet «İldırımlı yollarla» (The Path of Thunder) after Peter Abrahams' 1948 novel: forbidden love of a Black teacher and a white girl in apartheid South Africa; premiere 4 Jan 1958, Kirov theatre, Leningrad; Lenin Prize 1967 for this ballet (Wikipedia 'The Path of Thunder (ballet)'; bigenc.ru). Stalin Prizes 1946 (opera «Vətən») and 1948 («Leyli və Məcnun» symphonic poem) (bigenc).",
+   "context_check": "(1) 755 years = 1952 − 1197 (our arithmetic; Nizami's poem date 1197 is the standard date) → say '755 il sonra'. (2) Don't claim 'first ballet of Azerbaijan/the East' — that is not ours (Ə. Bədəlbəyli's ballet «Qız qalası» 1940 came earlier). (3) Lenin Prize 1967 = for «İldırımlı yollarla» (bigenc + Wikipedia) — not for «Yeddi gözəl». (4) Apartheid: describe neutrally (racism in South Africa), no politics of today. (5) San Diego 2014 is one source → caption only or skip. (6) No Soviet-leader praise; Stalin Prize named only as the prize's name if at all (better skip).",
+   "hook_options": [
+    "755 İL SONRA: NİZAMİNİN «YEDDİ GÖZƏL»İ BALET OLDU",
+    "1958: BAKILI BƏSTƏKAR CƏNUBİ AFRİKADAKI İRQÇİLİK HAQQINDA BALET YAZDI",
+    "ŞOSTAKOVİÇİN TƏLƏBƏSİ, 2 BALET, 1 LENİN MÜKAFATI: QARA QARAYEV",
+    "7 GÖZƏL, 7 GÜMBƏZ, 1 BALET: QARA QARAYEV",
+    "800 İLLİK POEMA, 1952-Cİ İL, BAKI: «YEDDİ GÖZƏL»"
+   ],
+   "reel_hook": "755 İL SONRA: NİZAMİNİN «YEDDİ GÖZƏL»İ BALET OLDU — QARA QARAYEV",
+   "hook_pick_reason": "Big number + two names every Azerbaijani knows (Nizami, Yeddi gözəl) + the composer named on frame 0; the apartheid ballet is the surprise twist most viewers don't know; Lenin Prize = payoff.",
+   "reel_beats": [
+    "Nizami Gəncəvi «Yeddi gözəl» poemasını 1197-ci ildə yazıb.",
+    "755 il sonra, 1952-ci ilin 7 noyabrında, Bakıda Qara Qarayevin «Yeddi gözəl» baleti səhnəyə çıxdı.",
+    "Qarayev Moskvada Dmitri Şostakoviçin sinfində oxumuşdu.",
+    "Baleti o, Nizaminin 800 illiyi üçün yazmışdı."
+   ],
+   "twist": "1958-ci ildə isə Qarayev Cənubi Afrikadakı irqçilik haqqında balet yazdı: «İldırımlı yollarla». Orada qaradərili müəllimlə ağdərili qızın qadağan sevgisi danışılır.",
+   "payoff": "Bu balet 1967-ci ildə Lenin mükafatı aldı.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Yeddi yüz əlli beş il sonra Nizaminin «Yeddi gözəl»i balet oldu. Onu Bakıda Qara Qarayev yazdı, min doqquz yüz əlli ikidə. Qarayev Şostakoviçin tələbəsi idi. Altı il sonra isə Cənubi Afrikadakı irqçilik haqqında balet yazdı: «İldırımlı yollarla». Bu balet Lenin mükafatı aldı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Musiqi sevən dostuna göndər",
+   "caption": "Qara Qarayev: Nizaminin «Yeddi gözəl»i 755 il sonra balet oldu\n\nNizami Gəncəvi «Yeddi gözəl» poemasını 1197-ci ildə yazıb. Qara Qarayev baleti Nizaminin 800 illiyi üçün 1947–48-ci illərdə yazdı, ilk tamaşa 7 noyabr 1952-ci ildə Bakıda, Opera və Balet Teatrında oldu. Qarayev Moskva Konservatoriyasını Dmitri Şostakoviçin sinfində bitirmişdi. 1958-ci ildə onun «İldırımlı yollarla» baleti Leninqradda səhnəyə çıxdı: Piter Abrahamsın romanı əsasında, Cənubi Afrikada qaradərili müəllimlə ağdərili qızın qadağan sevgisi haqqında. Bu balet 1967-ci ildə Lenin mükafatı aldı.\n\n📩 Musiqi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Böyük Rus Ensiklopediyası, Vikipediya\nFoto: Wikimedia Commons (ictimai mülkiyyət; İlqar Cəfərov, CC BY-SA 4.0)\nSəs: elevenlabs.io\n\n#QaraQarayev #YeddiGözəl #Nizami #balet #bilirdinizmi",
+   "first_comment": "«Yeddi gözəl»i teatrda izləmisiniz? 👇",
+   "youtube_title": "«Yeddi gözəl» 755 il sonra balet oldu: Qara Qarayev #Nizami #balet",
+   "visual_ideas": [
+    "Frame 0: year counter 1197 → 1952 spinning fast, '755 İL' stamps in; full-bleed Qarayev portrait (1223_2_qarayev.jpg).",
+    "Seven coloured domes (the 7 palaces of the poem) pop up one per ~0.5 s across the frame — a progress counter 1/7 → 7/7.",
+    "Stage-curtain wipe → real ballet photo (1223_2_7g_baku.jpg / scene photos), date card 7.XI.1952 BAKI.",
+    "Shostakovich beat: classroom line-drawing / Moscow Conservatory label + young Qarayev photo (1223_2_qarayev_portrait.jpg / child photo).",
+    "Twist: map whip-pans Bakı → Leninqrad → Cənubi Afrika; two silhouettes (dark + light) facing each other, a wall line between them cracks.",
+    "Payoff: a medal drops with '1967 — LENİN MÜKAFATI'; CTA end card."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1223_2_qarayev.jpg",
+     "credit": "Foto: naməlum müəllif, ictimai mülkiyyət (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Composer_Gara_Garayev.jpg",
+     "note": "2362×3275 young Qarayev, bow tie, round glasses. Looked at: clean. Hook."
+    },
+    {
+     "path": "fetch/img/1223_2_qarayev_portrait.jpg",
+     "credit": "Foto: naməlum müəllif, ictimai mülkiyyət (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Qara_Qarayevin_portreti.jpg",
+     "note": "1161×1772 older Qarayev, thick glasses → payoff"
+    },
+    {
+     "path": "fetch/img/1223_2_qarayev_child.jpg",
+     "credit": "Foto: naməlum müəllif, ictimai mülkiyyət (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Childhood_of_Qara_Qarayev.jpg",
+     "note": "405×550 teen in cap → small: blurred-fill rule"
+    },
+    {
+     "path": "fetch/img/1223_2_qarayev_mursal.jpg",
+     "credit": "Foto: naməlum müəllif, ictimai mülkiyyət (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Qara_Qarayev_and_Mursal_Qarayev.jpg",
+     "note": "385×550 two boys (Qarayev + brother) → small"
+    },
+    {
+     "path": "fetch/img/1223_2_composers.jpg",
+     "credit": "Foto: naməlum müəllif, ictimai mülkiyyət (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Bulbul_and_Azerbaijani_composers.jpg",
+     "note": "2008×1314 Bülbül + composers group; Qarayev 2nd from left (verify before labelling)"
+    },
+    {
+     "path": "fetch/img/1223_2_7g_baku.jpg",
+     "credit": "Foto: İlqar Cəfərov, CC0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Seven_Beauties_baku.jpg",
+     "note": "793×1194 two dancers (Bahram + beauty) on stage, dark background. Looked at: clean → beat 2 (small: blurred-fill rule)."
+    },
+    {
+     "path": "fetch/img/1223_2_7g_scene.jpg",
+     "credit": "Foto: İlqar Cəfərov, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Scene_from_Seven_beauties_ballet.jpg",
+     "note": "900×592 dancers in blue costumes. Looked at: clean."
+    },
+    {
+     "path": "fetch/img/1223_2_7g_scene2.jpg",
+     "credit": "Foto: İlqar Cəfərov, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Scene_from_Seven_beauties_ballet_2.jpg",
+     "note": "800×703 the beauties in white veils. Looked at: clean."
+    },
+    {
+     "path": "fetch/img/1223_2_7g_decor.jpg",
+     "credit": "Ənvər Almaszadə, səhnə dekorasiyası eskizi; foto Sefer azeri, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Ənvər_Almaszadə_-_Qara_Qarayevin_\"Yeddi_gözəl\"_baleti_üçün_səhnə_dekorasiyası_2.jpg",
+     "note": "set-design sketch photographed under glass — glare on the left; use only cropped right part or skip."
+    },
+    {
+     "path": "fetch/img/1223_2_7g_costume.jpg",
+     "credit": "Fyodr Qusak, kostyum eskizi; foto Sefer azeri, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Fyodr_Qusak_-_Qara_Qarayevin_\"Yeddi_gözəl\"_baleti_üçün_kostyum_dekorasiyası.jpg",
+     "note": "427×608 costume sketch (warrior). Looked at: usable small."
+    }
+   ],
+   "photo_note": "Stamp file failed (HTML) → deleted. No free photo of the 1958 «İldırımlı yollarla» production found → use silhouettes/graphics for the twist (no real people of that production).",
+   "sources": [
+    "https://bigenc.ru/c/karaev-kara-abul-faz-ogly-06e62c",
+    "https://en.wikipedia.org/wiki/Gara_Garayev",
+    "https://en.wikipedia.org/wiki/Seven_Beauties_(ballet)",
+    "https://en.wikipedia.org/wiki/The_Path_of_Thunder_(ballet)"
+   ]
+  }
+ ]
+}

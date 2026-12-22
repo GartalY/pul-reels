@@ -205,5 +205,85 @@
   "photos": "7 full-bleed frames from 5 Wikimedia photos (Stanislav Kozlovskiy). mini01 NOT used: political leaders on covers.",
   "hook": "0,75 MM-LİK KİTAB BAKIDADIR: MİNİATÜR KİTAB MUZEYİ",
   "language_fix": "beat 2 'görmək olur' → 'oxumaq olur' (more exact); hook shortened to 3 lines"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "İdman / Futbol — «Sabah» yenə qış çempionu (Premyer Liqa, 21 dekabr)",
+  "picked_at": "09:13–10:05 Baku 22 Dec (1st trend check)",
+  "rule_note": "Tue 22 Dec. Freshest AZ story with a clear fact angle: Sabah beat İmişli 5:0 (Yevlax, 21 Dec 14:30) and end 2026 top of the Premyer Liqa = 'qış çempionu' for the 2nd season running; Qarabağ drew 2:2 at Şəfa the same evening. All AZ sports sites + AZƏRTAC carried it. Football → TikTok FOOTBALL SWAP applies (IG + YT = Sabah; TikTok = a non-football fresh AZ story, else today's facts[1] Əlincə). Sports quota this week (Mon 21–Sun 27): 0 used before this → OK.",
+  "tiebreak": false,
+  "tiktok_swap": true,
+  "tiktok_swap_plan": "No strong non-football AZ story found at 09:10 → TikTok 18:30 = today's animated backup facts[1] (Əlincə qalası, Arif) unless 15:23 finds a fresher non-football AZ story. If time/credits run out: silent static photo+words reel of facts[1].",
+  "format_log": "trend",
+  "source_scan": "22 Dec 09:13–10:05: news.az feed (19–22 Dec), en.apa.az feed (21 Dec 16:25 → 22 Dec 07:55), az.trend.az sidebar (20–22 Dec), trend.az EN latest (21 Dec), fanat.az news feed (18–22 Dec), everythingbriefing world roundup 21 Dec, searches 'Azərbaycan xəbərləri 22 dekabr', 'azərbaycanlı idmançı qızıl medal dekabr 2026', 'Sabah İmişli', 'Sabah qış çempionu', 'Frankie Valli Azərbaycan' (no AZ angle). Skipped: Iran–US Hormuz drone/blockade, UK–AZ defence plan (military), 2nd Great Return state programme 2027–30 (liberated-territories = conflict-adjacent), Gədəbəy murder, Khirdalan TB case, singer drowned in a Baku pool, Polish fighter died in ring (tragedies), hazelnut export to China (old: 23 Nov), weather warning (no 2026 details found).",
+  "subject": "Misli Premyer Liqa 2026/27, round 16: İmişli 0:5 Sabah, Yevlax city stadium, 21 Dec 2026 14:30 (apasport.az, arena.az, idmanxeber.az, sportfm.az). Sabah = 37 pts, level with Neftçi (Neftçi 0:0 Qəbələ on 20 Dec), top on tiebreak criteria → 'qış çempionu' (arena.az; idman.biz 21 Dec 18:20; AZƏRTAC headline 'Sabah qış çempionu olub'). Same evening Şəfa 2:2 Qarabağ (90+2' equaliser for Qarabağ; idmanxeber.az). idman.biz analysis: Sabah's 2nd winter title, 2nd season running (2025/26: 37 pts, then first-ever league title); winter leaders won the title 7 of the last 7 seasons, 12 of 13 since 2013/14 (exception 2018/19, Neftçi lost to Qarabağ); 21 of 31 overall. Cross-check: report.az 23 Dec 2025 list of winter champions (Qarabağ 2019/20, Neftçi 2020/21, Qarabağ 2021/22–2024/25, Sabah 2025/26) matches the champions of those seasons. Sabah: founded 2017, won the 2025/26 title on 30 Apr 2026 with 4 rounds left (apa.az) + cup → first double (azernews 14 May 2026); first UCL league-phase season 2026/27. Next league match: Sabah – Neftçi, 23 Jan 2027 (fanat.az 17 Dec).",
+  "context_check": "(1) MAIN CATCH: Sabah and Neftçi both have 37 pts — Sabah is top only on tiebreak. SAY IT ('xallar bərabərdir'), never 'aradakı fərq'. (2) 'Qış çempionu' is an unofficial title → keep the quotes in text. (3) Goal-scorer lists differ between sites (Mikels 2 vs Severina 2) → don't name scorers. (4) '7 of 7' = last 7 seasons only; overall it is 21 of 31 → never say 'həmişə'. Say 'son 7 mövsümdə'. (5) 23 Jan date from one source (fanat.az) → re-check at 15:23 or say 'yanvarda'. (6) No betting/odds words (TikTok ban list). (7) Qarabağ: neutral only ('heç-heçə etdi'), no mocking.",
+  "hook_options": [
+   "5:0 VƏ ZİRVƏ: «SABAH» YENƏ QIŞ ÇEMPİONU",
+   "37 = 37: «SABAH» VƏ «NEFTÇİ» BƏRABƏR, AMMA ZİRVƏDƏ «SABAH»",
+   "SON 7 MÖVSÜMDƏ 7 DƏFƏ: QIŞ ÇEMPİONU ÇEMPİON OLUB. İNDİ — «SABAH»",
+   "9 YAŞLI KLUB, 2-Cİ QIŞ TACI: «SABAH»",
+   "12 MÖVSÜMDƏN 11-İ QARABAĞIN İDİ — İNDİ 2 İL DALBADAL «SABAH»"
+  ],
+  "reel_hook": "SON 7 MÖVSÜMDƏ 7 DƏFƏ: QIŞ ÇEMPİONU ÇEMPİON OLUB. İNDİ — «SABAH»",
+  "hook_pick_reason": "Number-first pattern that promises a payoff (will it be 8 of 8?), names Sabah on frame 0, true for the last 7 seasons; the 37=37 tie with Neftçi and the 23 Jan Sabah–Neftçi game are the tension + payoff. Option 5 dropped (needs exact Qarabağ count per decade; risk of mocking tone).",
+  "reel_beats": [
+   "Dekabrın 21-də «Sabah» Yevlaxda «İmişli»ni 5:0 hesabı ilə məğlub etdi.",
+   "Komanda ili Premyer Liqanın zirvəsində bitirdi və yenə «qış çempionu» oldu.",
+   "Amma «Neftçi»nin də 37 xalı var: «Sabah» birinciliyi əlavə göstəricilərə görə saxlayır.",
+   "Ötən mövsüm də belə olmuşdu: «Sabah» qış çempionu oldu, yazda isə tarixində ilk dəfə çempion."
+  ],
+  "twist": "Son 7 mövsümdə qış çempionu olan komanda 7 dəfə də çempion olub. Ondan əvvəl, 2018/19 mövsümündə isə qışda birinci olan «Neftçi» çempionluğu «Qarabağ»a vermişdi.",
+  "payoff": "Yanvarda liqa elə «Sabah» – «Neftçi» oyunu ilə davam edəcək.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Son yeddi mövsümdə qış çempionu yeddi dəfə də çempion olub. İndi zirvədə «Sabah»dır. Dünən «Sabah» «İmişli»ni beş sıfır məğlub etdi. Amma «Neftçi»nin də otuz yeddi xalı var. Ötən il də «Sabah» qışda birinci idi, yazda isə ilk dəfə çempion oldu. Yanvarda liqa elə «Sabah» – «Neftçi» oyunu ilə davam edəcək. Bəyən və izlə!",
+  "send_line": "📩 «Neftçi» azarkeşi dostuna göndər",
+  "caption": "«Sabah» yenə qış çempionu: Premyer Liqada il 37 xalla zirvədə bitdi\n\nDekabrın 21-də «Sabah» Yevlaxda «İmişli»ni 5:0 hesabı ilə məğlub etdi və 2026-cı ili liqanın birinci pilləsində başa vurdu. «Neftçi»nin də 37 xalı var, «Sabah» zirvəni əlavə göstəricilərə görə saxlayır. Həmin axşam «Qarabağ» səfərdə «Şəfa» ilə 2:2 heç-heçə etdi. Ötən mövsüm də «Sabah» qış çempionu olmuşdu, sonra isə tarixində ilk dəfə Azərbaycan çempionu oldu. İdman.biz-in hesablamasına görə, son 7 mövsümdə qış çempionu 7 dəfə də çempion olub. Yanvarda liqa «Sabah» – «Neftçi» oyunu ilə davam edəcək.\n\n📩 «Neftçi» azarkeşi dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: AZƏRTAC, APA Sport, İdman.biz, Report.az\nSəs: elevenlabs.io\n\n#Sabah #PremyerLiqa #Neftçi #futbol #bilirdinizmi",
+  "first_comment": "Sizcə, yazda çempion kim olacaq: «Sabah», yoxsa «Neftçi»? 👇",
+  "youtube_title": "«Sabah» yenə qış çempionu: 37 xal, «Neftçi» ilə bərabər #Sabah #PremyerLiqa",
+  "visual_ideas": [
+   "Frame 0: big '7/7' counter + 7 small trophy icons lighting up one by one (2019/20 → 2025/26), Sabah name in the subtitle bar.",
+   "Scoreboard flips İMİŞLİ 0 : 5 SABAH, 5 ball icons drop into the net one per ~0.4 s (no scorer names).",
+   "League table card slides up: 1. Sabah 37, 2. Neftçi 37 — the two '37' pulse, '=' sign appears; small tie-break label.",
+   "Flashback strip 2025/26: snowflake 'qış' badge → spring flower → trophy 'İLK ÇEMPİONLUQ'.",
+   "Twist: 7/7 counter, then an 8th empty slot with a '?' — 2019 Neftçi exception as a cracked icon (2018/19).",
+   "Payoff: calendar page flips to YANVAR, two club-colour circles (Sabah vs Neftçi) collide. Real photos: Sabah team/stadium (club/AFFA/agency, credit) per REAL PHOTOS; no club logos as the main visual (FACES BEAT SYMBOLS) — players/fans photos."
+  ],
+  "sources": [
+   "https://apasport.az/azerbaycan/sabah-qis-cempionu-oldu-yenilenib-238154",
+   "https://azertag.az/xeber/premyer_liqa_sabah_qis_chempionu_olub-4561905",
+   "https://arena.az/premyer-liqa-sabah-5-qol-vurdu-qis-cempionu-oldu/",
+   "https://idmanxeber.az/sabahdan-darmadagin-qarabag-hec-hec%C9%99-etdi-yenilenib/",
+   "https://www.idman.biz/az/news/football/173017",
+   "https://report.az/futbol-xeberleri/sabah-azerbaycan-cempionatlari-tarixinde-ili-zirvede-basa-vuran-10-cu-komanda-olub",
+   "https://en.apa.az/football/sabah-fc-crown-azerbaijani-championship-for-the-first-time-503942",
+   "https://www.fanat.az/en/sabah-s-chances-of-going-into-the-winter-break-as-leaders-are-entirely-realistic-vaqif"
+  ],
+  "runner_ups": [
+   {
+    "story": "Van (Türkiye) 2nd quake M 5.4, 21 Dec ~17:00 Baku, felt again in Naxçıvan; 7 buildings destroyed (APA 21 Dec 17:00 + 18:56; news.az 17:40). NOT football → best TikTok-swap candidate if 15:23 finds a fresh AZ-side detail; but it repeats yesterday's topic and needs SOBER MODE.",
+    "sources": [
+     "en.apa.az feed 21 Dec",
+     "news.az 21 Dec 17:40"
+    ]
+   },
+   {
+    "story": "Frankie Valli ('Can't Take My Eyes Off You') died at 92 (CBS News) + Lance Henriksen (Terminator/Aliens) died at 86 — world culture deaths in AZ feeds; no AZ angle found (search 'Frankie Valli Azərbaycan'). Only if 15:23 finds one; never play the song (NO MUSIC rule).",
+    "sources": [
+     "https://cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer",
+     "https://www.nme.com/news/film/lance-henriksen-dies-aged-86-aliens-terminator-millenium-tributes-3979475"
+    ]
+   },
+   {
+    "story": "Kurban Berdyev leaves Turan Tovuz (official, fanat.az 21 Dec 19:38) — coach of Rubin Kazan's 2009 2-1 win at Camp Nou. Football (TikTok swap would apply too).",
+    "sources": [
+     "https://www.fanat.az/en"
+    ]
+   }
+  ]
  }
 }

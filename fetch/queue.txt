@@ -2741,3 +2741,16 @@ search_1223_ming.json https://commons.wikimedia.org/w/api.php?action=query&forma
 search_1223_ming2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mingachevir%20dam
 search_1223_qarayev.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Gara%20Garayev
 search_1223_qarayev2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Qara%20Qarayev
+1223_1_ming_iss.jpg https://upload.wikimedia.org/wikipedia/commons/9/94/Mingachevir_Reservoir%2C_Azerbaijan.JPG
+1223_1_ming_pano.jpg https://upload.wikimedia.org/wikipedia/commons/5/5c/Mingachevir_reservoir.jpg
+1223_1_ming_ses.jpg https://upload.wikimedia.org/wikipedia/commons/7/70/Ming%C9%99%C3%A7evir_SES.jpg
+1223_1_ming_ses2.jpg https://upload.wikimedia.org/wikipedia/commons/b/bf/Ming%C9%99%C3%A7evir_SES_%C9%99sas_korpus.jpg
+1223_1_ming_nasa.jpg https://upload.wikimedia.org/wikipedia/commons/f/f6/A_is_for_Azerbaijan_%28153367_-_wide_oli2_20240902_lrg%29.jpg
+1223_2_qarayev.jpg https://upload.wikimedia.org/wikipedia/commons/8/85/Composer_Gara_Garayev.jpg
+1223_2_qarayev_portrait.jpg https://upload.wikimedia.org/wikipedia/commons/c/cc/Qara_Qarayevin_portreti.jpg
+1223_2_qarayev_child.jpg https://upload.wikimedia.org/wikipedia/commons/a/aa/Childhood_of_Qara_Qarayev.jpg
+1223_2_composers.jpg https://upload.wikimedia.org/wikipedia/commons/4/47/Bulbul_and_Azerbaijani_composers.jpg
+1223_2_qarayev_mursal.jpg https://upload.wikimedia.org/wikipedia/commons/0/05/Qara_Qarayev_and_Mursal_Qarayev.jpg
+1223_2_stamp2018.jpg https://upload.wikimedia.org/wikipedia/commons/d/d9/Stamp_of_Azerbaijan_-_2018_-_Colnect_779114_-_Qara_Qarayev_Azeri_Musician.jpeg
+search_1223_7g.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Seven%20Beauties%20ballet
+search_1223_mingcity.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mingachevir

@@ -1,6 +1,6 @@
 # Ep17 — Why Does the Year Start on January 1? — NOTES
 
-status: DONE — scheduled: YouTube long Tue 22 Dec 19:00 London / 23:00 Baku (Metricool 479456962); cut Short Wed 23 Dec 23:00 London / Thu 24 Dec 03:00 Baku (YT 479457219 with thumb_yt / IG 479457229 / TT 479457244). Media: whyverse-media/ep17/
+status: DONE — PUBLISHED Tue 22 Dec 2026 19:00 London / 23:00 Baku (https://www.youtube.com/watch?v=DHz-X_UCKcA; thumbnail + .srt sent to Gartal 19:15 London; Metricool 479456962); cut Short Wed 23 Dec 23:00 London / Thu 24 Dec 03:00 Baku (YT 479457219 with thumb_yt / IG 479457229 / TT 479457244). Media: whyverse-media/ep17/
 
 - **Timing:** run started Tue 22 Dec 00:23 Baku (checked against the pypi.org HTTP Date header) → long video Tue 22 Dec 19:00 London / 23:00 Baku; cut Short Wed 23 Dec 23:00 London / Thu 24 Dec 03:00 Baku.
 - **Topic choice (trend first):** stories of the last days checked (trend scouts 19–21 Dec, inkl/Euronews bulletin 21 Dec, sci.news, web searches): OpenAI's agent wedding

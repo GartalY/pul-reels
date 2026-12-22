@@ -1,0 +1,42 @@
+{
+ "hook": "≈600",
+ "hook_sub": "polar bear sightings in Iceland in 1,100 years. Iceland has no polar bears of its own.",
+ "first_pill": "HOW THEY GET THERE",
+ "beats": [
+  "They drift in on sea ice from Greenland, about 300 km away.",
+  "This weekend two came ashore in the north: likely a mother and her cub.",
+  "Shipping them back was judged too costly in 2008. Police shot both as a threat."
+ ],
+ "credit": "Sources: Icelandic Institute of Natural History via AP/CBS 21 Dec 2026, Iceland Review · Bears shown are Arctic stock photos, not the Iceland bears. Photos: Annie Spratt, Hendrik Schuette / Unsplash",
+ "cta": "Send to the friend planning a trip to Iceland",
+ "seed": 1222,
+ "out_dur": 1.6,
+ "preview_at": [
+  0,
+  1.6,
+  4.5,
+  7.5,
+  11.0,
+  13.8
+ ],
+ "photos": [
+  {
+   "file": "fetch/img/wv1222_bear_ice.jpg",
+   "from_beat": 0,
+   "cx": 0.35,
+   "cy": 0.5
+  },
+  {
+   "file": "whyverse/static/2026-12-22_polar-bears-iceland/p2.jpg",
+   "from_beat": 1,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "file": "fetch/img/wv1222_iceland_fjord.jpg",
+   "from_beat": 2,
+   "cx": 0.4,
+   "cy": 0.5
+  }
+ ]
+}

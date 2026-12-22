@@ -2737,3 +2737,7 @@ wv1221w_server2.jpg https://images.unsplash.com/photo-1784652852605-6945598f2af3
 wv1221w_code.jpg https://images.unsplash.com/photo-1576836165612-8bc9b07e7778?q=85&fm=jpg&w=2000
 wv1221w_power.jpg https://images.unsplash.com/photo-1560606014-29b5a07abd68?q=85&fm=jpg&w=3400
 wv1221w_keys.jpg https://images.unsplash.com/photo-1600035919823-fb13e3a9f085?q=85&fm=jpg&w=2000
+search_1223_ming.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mingachevir%20reservoir
+search_1223_ming2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mingachevir%20dam
+search_1223_qarayev.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Gara%20Garayev
+search_1223_qarayev2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Qara%20Qarayev

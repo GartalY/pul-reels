@@ -318,7 +318,7 @@
   "word_count": 48,
   "language_check": "Section L: 7 sentences, all ≤ 11 words, numbers spelled out, everyday words ('məğlub etdi', 'xalı eynidir', 'qışda birinci'), pro-drop subject in sentence 3 refers to Sabah, no Turkish forms; 'mövsüm', 'çempion', 'zirvə' checked spelling.",
   "caption_note": "Add 'Səs: elevenlabs.io' to the caption (free plan). Caption/first comment/YouTube title: see trend.*",
-  "status": "voice_ready",
+  "status": "scheduled 18:30 IG + TikTok + YouTube (same video, Arif voice)",
   "voice": "arif",
   "arif_mp3": "reels/arif/2026-12-22_1830.mp3",
   "arif_raw_mp3": "reels/arif/2026-12-22_1830_raw.mp3",
@@ -334,6 +334,33 @@
    "flow_id": "ojB0YrCyTY2As7NKRZMS",
    "generated_at": "~14:58 Baku"
   },
-  "voice_note": "Raw 20.27 s → atempo 0.92 → 22.02 s. Word timings from the generation itself (no transcription call needed), scaled ×1/0.92. Short (22 s): build may add ~0.3 s pauses between sentences per VIEWER FEEDBACK 3."
- }
+  "voice_note": "Raw 20.27 s → atempo 0.92 → 22.02 s. Word timings from the generation itself (no transcription call needed), scaled ×1/0.92. Short (22 s): build may add ~0.3 s pauses between sentences per VIEWER FEEDBACK 3.",
+  "tiktok_swap_note_build": "Swap NOT applied (same as 6–8 Dec): only one Arif voice today (reel_1830); the task prompt builds ONE reel, same video on all three. Əlincə (facts[1]) stays as a spare.",
+  "tiktok_swap_done": false,
+  "metricool": {
+   "instagram": 480293759,
+   "tiktok": 480293980,
+   "youtube": 480293798
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-22_1830_sabah_qis_cempionu.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-22_1830_sabah_qis_cempionu_thumb_yt.jpg",
+  "build": "15:27–15:46 Baku: Motion Reel 60 fps, 9x16, 25.4 s, 9 different Wikimedia photos full-bleed, fixed subtitle bar (11 chunks, 0.30–0.78 s/word, max 2 lines), season counter 0/7→7/7, scoreboard 0:0→0:5, table 37=37, payoff 8/8?; Arif + 0.3 s sentence pauses (tools/pauses.py, cuts in silence), soft SFX ducked (sfx -9 dB, voice ~19 dB above), master -14.0 LUFS / -1.2 dBTP, CRF 22 = 7.6 MB. 3 critique rounds: reels/2026-12-22_1830/docs/critique.md. Source reels/2026-12-22_1830/.",
+  "photos": {
+   "tifo": "Aykhan Zayedzadeh — File:Sabah FK v Hapoel Beer Sheva, 25 August 2026 (12960).jpg (CC BY-SA 4.0)",
+   "night": "Avisadehh — File:BAKU AT NIGHT .RED TOWERS.jpg (CC0)",
+   "team": "Aykhan Zayedzadeh — File:Sabah FK v Hapoel Beer Sheva, 25 August 2026.jpg (CC BY-SA 4.0)",
+   "fans": "Aykhan Zayedzadeh — File:Sabah FK v Borussia Dortmund, 20 October 2026 photos from match 22.jpg (CC BY-SA 4.0)",
+   "stands": "Aykhan Zayedzadeh — File:Sabah FK v Borussia Dortmund, 20 October 2026 images from match 09.jpg (CC BY-SA 4.0)",
+   "tifo2": "Aykhan Zayedzadeh — File:Sabah FK v Hapoel Beer Sheva, 25 August 2026 (46542).jpg (CC BY-SA 4.0)",
+   "fire": "Aykhan Zayedzadeh — File:Sabah FK v Barcelona, 25 November 2026 (11).jpg (CC BY-SA 4.0)",
+   "stadium": "Aykhan Zayedzadeh — File:Sabah FK v Barcelona, 25 November 2026 (17).jpg (CC BY-SA 4.0)",
+   "baku": "Xoncha — File:Flame towers from Baku boulevard.JPG (CC BY-SA 4.0)"
+  },
+  "photos_note": "No free Neftçi photo found (Commons search busy twice) → Neftçi shown as a table graphic only.",
+  "agency_photos": [],
+  "caption_note_build": "Dropped the 'Yanvarda Sabah – Neftçi' line (only one source, fanat.az) and the Qarabağ sentence; payoff = '8/8? cavab yazda bilinəcək'.",
+  "youtube_title": "«Sabah» yenə qış çempionu: son 7 mövsümdə 7/7 #Sabah #PremyerLiqa #shorts",
+  "first_comment": "Sizcə, yazda çempion kim olacaq: «Sabah», yoxsa «Neftçi»? 👇"
+ },
+ "yt_thumb_1830": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-22_1830_sabah_qis_cempionu_thumb_yt.jpg"
 }

@@ -1,0 +1,32 @@
+{
+ "hook": "70 KM-LİK GÖLÜ İNSANLAR YARADIB: MİNGƏÇEVİR SU ANBARI",
+ "beats": [
+  "Mingəçevir su anbarı Qafqazın ən böyük su anbarıdır: sahəsi 605 kvadrat kilometrdir.",
+  "Uzunluğu 70 kilometrə, eni 18 kilometrə, dərinliyi isə 75 metrə çatır.",
+  "Bu gölü Kür çayının üstündə tikilən 80 metrlik bənd yaradıb. Bənd 1945–1953-cü illərdə tikilib.",
+  "Bənd tikilərkən, 1946-cı ildə, arxeoloqlar da bura gəldi.",
+  "Saleh Qazıyevin ekspedisiyası burada təxminən 20 000 qədim əşya və 200-dən çox küp qəbri tapdı.",
+  "Bənddəki Mingəçevir SES bu gün də Azərbaycanın ən böyük su elektrik stansiyasıdır."
+ ],
+ "pills": [
+  "605 KM²",
+  "75 METR",
+  "80 METRLİK BƏND",
+  "1946",
+  "20 000 TAPINTI",
+  "ƏN BÖYÜK SES"
+ ],
+ "cy": 0.5,
+ "photo_beats": {
+  "0": "out/2026-12-23/p1_landsat.jpg",
+  "1": "out/2026-12-23/p2_lake.jpg",
+  "2": "out/2026-12-23/p3_dam.jpg",
+  "3": "out/2026-12-23/p4_shore.jpg",
+  "4": "out/2026-12-23/p5_museum.jpg",
+  "5": "out/2026-12-23/p6_ses.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -43,7 +43,7 @@
    "payoff": "Bənddəki Mingəçevir SES bu gün də Azərbaycanın ən böyük su elektrik stansiyasıdır.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Mingəçevirli dostuna göndər",
-   "caption": "Mingəçevir su anbarı: 70 kilometrlik bu gölü insanlar yaradıb\n\nMingəçevir su anbarı Qafqazın ən böyük su anbarıdır: sahəsi 605 kvadrat kilometr, uzunluğu 70 kilometr, dərinliyi 75 metrə qədərdir. Onu Kür çayının üstündə 1945–1953-cü illərdə tikilən 80 metrlik bənd yaradıb, anbar 1953–1959-cu illərdə su ilə dolub. Bənd tikilərkən, 1946-cı ildə, Saleh Qazıyevin rəhbərlik etdiyi arxeoloji ekspedisiya da işə başladı. AZƏRTAC-a görə, onlar təxminən 20 000 qədim əşya və 200-dən çox küp qəbri tapıblar. Bənddəki Mingəçevir SES bu gün də ölkənin ən böyük su elektrik stansiyasıdır.\n\n📩 Mingəçevirli dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: AZƏRTAC, Encyclopaedia Iranica, WorldAtlas, Vikipediya\nFoto: NASA / ISS Expedition 23 (ictimai mülkiyyət)\n\n#Mingəçevir #MingəçevirSuAnbarı #Kür #Azərbaycan #bilirdinizmi",
+   "caption": "Mingəçevir su anbarı: 70 kilometrlik bu gölü insanlar yaradıb\n\nMingəçevir su anbarı Qafqazın ən böyük su anbarıdır: sahəsi 605 kvadrat kilometr, uzunluğu 70 kilometr, dərinliyi 75 metrə qədərdir. Onu Kür çayının üstündə 1945–1953-cü illərdə tikilən 80 metrlik bənd yaradıb, anbar 1953–1959-cu illərdə su ilə dolub. Bənd tikilərkən, 1946-cı ildə, Saleh Qazıyevin rəhbərlik etdiyi arxeoloji ekspedisiya da işə başladı. AZƏRTAC-a görə, onlar təxminən 20 000 qədim əşya və 200-dən çox küp qəbri tapıblar. Bənddəki Mingəçevir SES bu gün də ölkənin ən böyük su elektrik stansiyasıdır.\n\n📩 Mingəçevirli dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: AZƏRTAC, Encyclopaedia Iranica, WorldAtlas, Vikipediya\nFoto: NASA / ISS Expedition 23 və NASA Earth Observatory (ictimai mülkiyyət); Emil Savalanli, CC BY-SA 4.0; Rüfət Həsənli, CC BY 4.0; Prezidentin Mətbuat Xidməti, CC BY 4.0 (Wikimedia Commons)\n\n#Mingəçevir #MingəçevirSuAnbarı #Kür #Azərbaycan #bilirdinizmi",
    "first_comment": "Mingəçevir su anbarının sahilində olmusunuz? 👇",
    "youtube_title": "Mingəçevir su anbarı: 70 km-lik gölü insanlar yaradıb #Mingəçevir #Azərbaycan",
    "photo": {
@@ -215,5 +215,32 @@
     "https://en.wikipedia.org/wiki/The_Path_of_Thunder_(ballet)"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Mingəçevir su anbarı (static, IG REEL)": 480837698
+ },
+ "tiktok": {
+  "13:00 Mingəçevir su anbarı": 480837724
+ },
+ "youtube": {
+  "13:00 Mingəçevir su anbarı": 480837763
+ },
+ "media": {
+  "13:00 Mingəçevir su anbarı": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-23_1300_mingecevir_su_anbari.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-23_1300_mingecevir_su_anbari_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "music_seed": 81314,
+ "scheduled_check": "22 Dec 20:50: getScheduledPosts 23 Dec empty, JSON had no IDs, pending_schedule empty 19–23 Dec.",
+ "build_1300": {
+  "spec": "out/2026-12-23/1_reel_spec.json",
+  "prep": "out/2026-12-23/prep_photos.py",
+  "duration_s": 29.8,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 81314 (crc32 of out path); ebur128 integrated -30.1 LUFS",
+  "photos": "7 full-bleed frames from 6 Wikimedia photos (ISS, Landsat, Savalanli pano, Həsənli beach + museum, SES). Caption credit extended to all photo authors.",
+  "hook": "70 KM-LİK GÖLÜ İNSANLAR YARADIB: MİNGƏÇEVİR SU ANBARI",
+  "pills": "605 KM² / 75 METR / 80 METRLİK BƏND / 1946 / 20 000 TAPINTI / ƏN BÖYÜK SES"
+ }
 }

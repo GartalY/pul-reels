@@ -1,3 +1,14 @@
+## GARTAL 2026-12-22 20:54 — CLEAN PAUSES (18:30 voiced reels; also Whyverse)
+"In the background there is a constant sound that goes on." Measured on the 22 Dec Sabah reel: in the pauses between
+sentences there was a steady noise floor at about -36…-44 dBFS (low rumble 20–80 Hz + hiss) — the voice file's own
+room noise plus the SFX low end, lifted by mastering to -14 LUFS, so it sounds like a constant hum under the voice.
+RULE for every voiced reel:
+1. Clean the voice before mixing: `highpass=f=80,afftdn=nf=-35:nr=18,agate=threshold=0.015:ratio=6:attack=3:release=150`.
+2. Any synth music.wav from beats.py must be pure digital silence when the brand has no music (max_volume = -inf).
+3. After the final mix, run the same chain's highpass+gate on the master, then loudnorm I=-14 TP=-1.
+4. CHECK: measure RMS in every pause ≥ 0.2 s between words (from the words file): each must be below -48 dBFS. If not, fix
+   and re-mix before posting. Log the worst pause value in the day JSON (`pause_floor_db`).
+
 ## TIKTOK WARNING 2026-12-06 — BANNED TOPICS (both brands, all platforms; Gartal sent the TikTok removal screenshots)
 TikTok REMOVED the Whyverse Short "Hong Kong Mark Six lottery: 160,000 winning bets" (posted 5 Dec 03:04 Baku) for
 "Regulated Goods and Services" and gave the account its FIRST WARNING — the next violation is a STRIKE.

@@ -2797,3 +2797,7 @@ w1222p_liv.jpg https://upload.wikimedia.org/wikipedia/commons/a/a6/Frankie_Valli
 w1222p_perf24.jpg https://upload.wikimedia.org/wikipedia/commons/d/d3/Frankie_Valli_performing_in_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 w1222p_w1978.jpg https://upload.wikimedia.org/wikipedia/commons/4/45/Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 w1222p_fs70.png https://upload.wikimedia.org/wikipedia/commons/1/1d/The_Four_Seasons.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+s1224_tar.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=azerbaijani%20tar%20instrument
+s1224_tar2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=tar%20musical%20instrument%20Azerbaijan%20mugham
+s1224_sadiq.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mirza%20Sadig%20tar
+s1224_casp.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Caspian%20Sea%20satellite%20MODIS

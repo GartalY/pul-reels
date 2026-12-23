@@ -278,7 +278,7 @@
   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "voice_text_draft": "Ay iki min on səkkizdən bəri belə yaxın olmayıb. Bu gecə ilin son superayıdır. Bakıda Ay saat dördü iyirmi bir dəqiqə keçmiş doğur. Səhər Ay tam dolu olacaq, günorta isə Yerdən cəmi üç yüz əlli altı min kilometr uzaqda. İlin ən kiçik tolunayından on dörd faiz böyük görünə bilər. Amma üfüqdəki nəhəng Ay gözün aldanmasıdır. Bundan yaxını yalnız iki min iyirmi səkkizdə olacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "send_line": "📩 Bu gecə Aya birlikdə baxacağın dostuna göndər",
-  "caption": "Superay bu gecə: Ay 2018-ci ildən bəri belə yaxın tolunay olmayıb\n\nBakıda Ay dekabrın 23-də saat 16:21-də doğur və bütün gecə səmadadır. Dekabrın 24-ü saat 05:28-də Ay tam dolu olacaq, günorta 12:30 radələrində isə Yerə ən yaxın nöqtəyə çatacaq: təxminən 356 650 km. 2018-ci ilin yanvarından bəri heç bir tolunay bu qədər yaxın olmayıb. İlin ən kiçik tolunayı ilə müqayisədə Ay 14% böyük və 30%-ə qədər parlaq görünə bilər, amma adi tolunaydan fərqi gözlə az seçilir. Üfüqdə Ayın nəhəng görünməsi gözün aldanmasıdır. Bundan da yaxın tolunay 2028-ci ilin fevralında olacaq. Növbəti superay isə 22 yanvar 2027-də.\n\n📩 Bu gecə Aya birlikdə baxacağın dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Trend.az, National Geographic, Watchers (AstroPixels / NASA məlumatı), time.now\nSəs: elevenlabs.io\n\n#Superay #Ay #tolunay #Bakı #bilirdinizmi",
+  "caption": "Superay bu gecə: 2018-ci ildən bəri ən yaxın tolunay\n\nBakıda Ay dekabrın 23-də saat 16:21-də doğur və bütün gecə səmadadır. Dekabrın 24-ü saat 05:28-də Ay tam dolu olacaq, günorta 12:30 radələrində isə Yerə ən yaxın nöqtəyə çatacaq: təxminən 356 650 km. 2018-ci ilin yanvarından bəri heç bir tolunay bu qədər yaxın olmayıb. İlin ən kiçik tolunayı ilə müqayisədə Ay 14% böyük və 30%-ə qədər parlaq görünə bilər, amma adi tolunaydan fərqi gözlə az seçilir. Üfüqdə Ayın nəhəng görünməsi gözün aldanmasıdır. Bundan da yaxın tolunay 2028-ci ilin fevralında olacaq. Növbəti superay isə 22 yanvar 2027-də.\n\n📩 Bu gecə Aya birlikdə baxacağın dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Trend.az, National Geographic, Watchers (AstroPixels / NASA məlumatı), time.now\nSəs: elevenlabs.io\n\n#Superay #Ay #tolunay #Bakı #bilirdinizmi",
   "first_comment": "Ayı gördünüz? Hansı şəhərdən baxırsınız? 👇",
   "youtube_title": "Superay bu gecə: Ay 2018-dən bəri belə yaxın olmayıb #Superay #Ay #Bakı",
   "visual_ideas": [
@@ -312,6 +312,7 @@
      "https://report.az/en/latest-news"
     ]
    }
-  ]
+  ],
+  "language_fix": "09:10: caption line 1 rewritten (was an awkward 'Ay … belə yaxın tolunay olmayıb')."
  }
 }

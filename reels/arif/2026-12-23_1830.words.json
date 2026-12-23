@@ -1,0 +1,253 @@
+{
+ "source": "ElevenLabs generation word timings, scaled by 1/0.92 (zVX8lz73ZGbmDgMZkp5e)",
+ "audio": "reels/arif/2026-12-23_1830.mp3",
+ "scale": 1.086957,
+ "duration": 22.727,
+ "words": [
+  {
+   "text": "Tolunay",
+   "start": 0.0,
+   "end": 0.522
+  },
+  {
+   "text": "iki",
+   "start": 0.696,
+   "end": 0.783
+  },
+  {
+   "text": "min",
+   "start": 0.87,
+   "end": 0.957
+  },
+  {
+   "text": "on",
+   "start": 1.043,
+   "end": 1.087
+  },
+  {
+   "text": "səkkizdən",
+   "start": 1.13,
+   "end": 1.739
+  },
+  {
+   "text": "bəri",
+   "start": 1.768,
+   "end": 2.0
+  },
+  {
+   "text": "Yerə",
+   "start": 2.087,
+   "end": 2.348
+  },
+  {
+   "text": "belə",
+   "start": 2.522,
+   "end": 2.783
+  },
+  {
+   "text": "yaxın",
+   "start": 2.826,
+   "end": 3.13
+  },
+  {
+   "text": "olmayıb!",
+   "start": 3.217,
+   "end": 3.913
+  },
+  {
+   "text": "Bu",
+   "start": 3.957,
+   "end": 4.0
+  },
+  {
+   "text": "gecə",
+   "start": 4.087,
+   "end": 4.435
+  },
+  {
+   "text": "ilin",
+   "start": 4.609,
+   "end": 4.87
+  },
+  {
+   "text": "son",
+   "start": 5.043,
+   "end": 5.217
+  },
+  {
+   "text": "superayıdır.",
+   "start": 5.304,
+   "end": 6.217
+  },
+  {
+   "text": "Bakıda",
+   "start": 6.435,
+   "end": 6.957
+  },
+  {
+   "text": "Ay",
+   "start": 7.13,
+   "end": 7.304
+  },
+  {
+   "text": "artıq",
+   "start": 7.391,
+   "end": 7.652
+  },
+  {
+   "text": "səmadadır.",
+   "start": 7.739,
+   "end": 8.696
+  },
+  {
+   "text": "Sabah",
+   "start": 8.783,
+   "end": 9.043
+  },
+  {
+   "text": "səhər",
+   "start": 9.13,
+   "end": 9.478
+  },
+  {
+   "text": "tam",
+   "start": 9.652,
+   "end": 9.913
+  },
+  {
+   "text": "dolu",
+   "start": 9.957,
+   "end": 10.174
+  },
+  {
+   "text": "olacaq.",
+   "start": 10.217,
+   "end": 10.696
+  },
+  {
+   "text": "Günorta",
+   "start": 11.043,
+   "end": 11.478
+  },
+  {
+   "text": "məsafə",
+   "start": 11.522,
+   "end": 12.0
+  },
+  {
+   "text": "təxminən",
+   "start": 12.043,
+   "end": 12.696
+  },
+  {
+   "text": "üç",
+   "start": 12.739,
+   "end": 12.87
+  },
+  {
+   "text": "yüz",
+   "start": 12.913,
+   "end": 13.043
+  },
+  {
+   "text": "əlli",
+   "start": 13.13,
+   "end": 13.217
+  },
+  {
+   "text": "yeddi",
+   "start": 13.304,
+   "end": 13.565
+  },
+  {
+   "text": "min",
+   "start": 13.652,
+   "end": 13.739
+  },
+  {
+   "text": "kilometr",
+   "start": 13.826,
+   "end": 14.261
+  },
+  {
+   "text": "olacaq.",
+   "start": 14.304,
+   "end": 15.043
+  },
+  {
+   "text": "Amma",
+   "start": 15.13,
+   "end": 15.304
+  },
+  {
+   "text": "üfüqdə",
+   "start": 15.391,
+   "end": 15.913
+  },
+  {
+   "text": "nəhəng",
+   "start": 16.0,
+   "end": 16.435
+  },
+  {
+   "text": "görünən",
+   "start": 16.478,
+   "end": 16.957
+  },
+  {
+   "text": "Ay",
+   "start": 17.043,
+   "end": 17.217
+  },
+  {
+   "text": "gözün",
+   "start": 17.565,
+   "end": 17.826
+  },
+  {
+   "text": "aldanmasıdır.",
+   "start": 17.913,
+   "end": 19.217
+  },
+  {
+   "text": "Bəyən",
+   "start": 19.261,
+   "end": 19.652
+  },
+  {
+   "text": "və",
+   "start": 19.826,
+   "end": 19.913
+  },
+  {
+   "text": "izlə",
+   "start": 20.0,
+   "end": 20.435
+  },
+  {
+   "text": "hər",
+   "start": 20.84,
+   "end": 20.957
+  },
+  {
+   "text": "gün",
+   "start": 21.043,
+   "end": 21.304
+  },
+  {
+   "text": "bilmədiyin",
+   "start": 21.391,
+   "end": 21.913
+  },
+  {
+   "text": "bir",
+   "start": 22.0,
+   "end": 22.087
+  },
+  {
+   "text": "fakt!",
+   "start": 22.174,
+   "end": 22.783
+  }
+ ]
+}

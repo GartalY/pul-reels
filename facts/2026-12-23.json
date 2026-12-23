@@ -340,6 +340,23 @@
   "voice_text": "Tolunay iki min on səkkizdən bəri Yerə belə yaxın olmayıb! Bu gecə ilin son superayıdır. Bakıda Ay artıq səmadadır. Sabah səhər tam dolu olacaq. Günorta məsafə təxminən üç yüz əlli yeddi min kilometr olacaq. Amma üfüqdə nəhəng görünən Ay gözün aldanmasıdır. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 49,
   "language_check": "Section L: 7 short sentences (≤10 words), everyday words; 'superayıdır', 'səmadadır', 'gözün aldanmasıdır' checked; numbers written out; no Turkish/Russian forms.",
-  "voice": "pending"
+  "voice": "arif",
+  "voice_error": null,
+  "arif_mp3": "reels/arif/2026-12-23_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-23_1830_raw.mp3",
+  "words_json": "reels/arif/2026-12-23_1830.words.json",
+  "arif_duration_s": 22.727,
+  "atempo": 0.92,
+  "arif_credits": {
+   "charged": 302,
+   "remaining_before": 8060,
+   "remaining_after": 7758,
+   "monthly_quota": 10000,
+   "attempts": 1,
+   "generation_id": "zVX8lz73ZGbmDgMZkp5e",
+   "flow_id": "X0Vd6nTUUjZeJgoG3H8h",
+   "generated_at": "~14:58 Baku",
+   "note": "remaining_before/after derived from 22 Dec log (8060) − 302; not re-read from the account"
+  }
  }
 }

@@ -2806,3 +2806,7 @@ s1224b_azinstr.json https://en.wikipedia.org/w/api.php?action=query&format=json&
 s1224b_sadiqwiki.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&titles=Mirza_Sadig_Asad_oglu
 s1224b_tar.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=azerbaijani%20tar
 s1224b_casp.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&titles=Caspian_Sea
+1224_1_tar.jpg https://upload.wikimedia.org/wikipedia/commons/b/b7/Aserbaidschanische_Volksinstrument_Tar.JPG
+1224_1_stamp1990.jpg https://upload.wikimedia.org/wikipedia/commons/0/09/The_Soviet_Union_1990_CPA_6249_stamp_%28Azerbaijani_balaban%2C_nagara%2C_tar%2C_saz_and_zurna%29.jpg
+1224_2_caspian_orbit.jpg https://upload.wikimedia.org/wikipedia/commons/9/98/Caspian_Sea_from_orbit.jpg
+1224_2_drainage.png https://upload.wikimedia.org/wikipedia/commons/e/ee/CaspianSeaDrainage_v1.png

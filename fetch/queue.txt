@@ -2875,3 +2875,6 @@ wv1223e_p2.webp https://upload.wikimedia.org/wikipedia/commons/2/2c/Clint_Eastwo
 wv1223e_p4.png https://upload.wikimedia.org/wikipedia/commons/9/9a/Clint_Eastwood_1987_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 wv1223e_p1.jpg https://upload.wikimedia.org/wikipedia/commons/0/07/ClintEastwoodCannesMay08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 wv1223e_p3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Gran_Torino_Shooting_%284298193376%29.jpg/1920px-Gran_Torino_Shooting_%284298193376%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+s1224_sadiqcan.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Sadigjan
+s1224_tarplay.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=tar%20player%20Azerbaijan
+s1224_tarmugham.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Azerbaijani%20tar%20mugham

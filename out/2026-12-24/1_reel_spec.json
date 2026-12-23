@@ -1,0 +1,32 @@
+{
+ "hook": "3 AĞAC VƏ ÖKÜZ ÜRƏYİNİN PƏRDƏSİ: AZƏRBAYCAN TARI",
+ "beats": [
+  "Azərbaycan tarının gövdəsi tut ağacından, qolu qoz ağacından, aşıqları isə armud ağacından düzəlir.",
+  "Gövdənin üzünə nazik qişa çəkilir. Bu qişa öküz ürəyinin pərdəsindən hazırlanır.",
+  "Köhnə tarın 5 simi var idi. O, ağır idi və onu dizin üstündə çalırdılar.",
+  "XIX əsrdə şuşalı Mirzə Sadıq — Sadıqcan — gövdəni yüngülləşdirdi, simləri artırdı və tarı sinəyə qaldırdı.",
+  "Ona görə Sadıqcanı «Azərbaycan tarının atası» adlandırırlar.",
+  "2012-ci ildə tar ustalığı və tar ifaçılığı UNESCO-nun irs siyahısına daxil edildi."
+ ],
+ "pills": [
+  "3 AĞAC",
+  "ÖKÜZ ÜRƏYİ",
+  "5 SİM",
+  "DİZDƏN SİNƏYƏ",
+  "TARIN ATASI",
+  "UNESCO 2012"
+ ],
+ "cy": 0.5,
+ "photo_beats": {
+  "0": "out/2026-12-24/p1_whole.jpg",
+  "1": "out/2026-12-24/p2_membrane.jpg",
+  "2": "out/2026-12-24/p3_old.jpg",
+  "3": "out/2026-12-24/p4_chest.jpg",
+  "4": "out/2026-12-24/p6_trio.jpg",
+  "5": "out/2026-12-24/p5_inlay.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

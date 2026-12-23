@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "status": "planned",
+ "status": "scheduled_1300",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -31,7 +31,7 @@
     "5 SİMLİ AĞIR TARDAN SİNƏDƏ ÇALINAN TARA",
     "2012: UNESCO TAR USTALARINI SİYAHIYA SALDI"
    ],
-   "reel_hook": "3 AĞAC, 1 ÖKÜZ ÜRƏYİ: AZƏRBAYCAN TARI BELƏ DÜZƏLİR",
+   "reel_hook": "3 AĞAC VƏ ÖKÜZ ÜRƏYİNİN PƏRDƏSİ: AZƏRBAYCAN TARI",
    "hook_pick_reason": "Numbers first + a surprise most people never heard (ox heart membrane), names the tar on frame 0, every part is in the UNESCO text; the 'knees → chest' Sadıqcan story is the payoff.",
    "reel_beats": [
     "Azərbaycan tarının gövdəsi tut ağacından, qolu qoz ağacından, aşıqları isə armud ağacından düzəlir.",
@@ -40,10 +40,10 @@
     "XIX əsrdə şuşalı Mirzə Sadıq — Sadıqcan — gövdəni yüngülləşdirdi, simləri artırdı və tarı sinəyə qaldırdı."
    ],
    "twist": "Ona görə Sadıqcanı «Azərbaycan tarının atası» adlandırırlar.",
-   "payoff": "2012-ci ildə tar ustalığı və tar ifaçılığı UNESCO-nun siyahısına düşdü.",
+   "payoff": "2012-ci ildə tar ustalığı və tar ifaçılığı UNESCO-nun irs siyahısına daxil edildi.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Tar çalan dostuna göndər",
-   "caption": "Azərbaycan tarı: 3 ağac və öküz ürəyinin pərdəsi\n\nUNESCO-nun təsvirinə görə, tarın gövdəsi tut ağacından, qolu qoz ağacından, aşıqları armud ağacından düzəlir. Gövdənin üzünə öküz ürəyinin nazik pərdəsi çəkilir, simlər isə metaldır. Köhnə tar 5 simli, ağır idi və dizin üstündə çalınırdı. XIX əsrdə şuşalı Mirzə Sadıq Əsəd oğlu — Sadıqcan — gövdəni yüngülləşdirdi, simləri artırdı və tarı sinəyə qaldırdı. Ona «Azərbaycan tarının atası» deyirlər. 2012-ci ildə tar ustalığı və ifaçılığı UNESCO-nun Bəşəriyyətin Qeyri-Maddi Mədəni İrs siyahısına daxil edildi.\n\n📩 Tar çalan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: UNESCO, AZƏRTAC, Wikipedia\nFoto: MrArifnajafov, CC BY-SA 3.0 (Wikimedia Commons)\n\n#tar #Sadıqcan #muğam #UNESCO #bilirdinizmi",
+   "caption": "Azərbaycan tarı: 3 ağac və öküz ürəyinin pərdəsi\n\nUNESCO-nun təsvirinə görə, tarın gövdəsi tut ağacından, qolu qoz ağacından, aşıqları armud ağacından düzəlir. Gövdənin üzünə öküz ürəyinin nazik pərdəsi çəkilir, simlər isə metaldır. Köhnə tar 5 simli, ağır idi və dizin üstündə çalınırdı. XIX əsrdə şuşalı Mirzə Sadıq Əsəd oğlu — Sadıqcan — gövdəni yüngülləşdirdi, simləri artırdı və tarı sinəyə qaldırdı. Ona «Azərbaycan tarının atası» deyirlər. 2012-ci ildə tar ustalığı və ifaçılığı UNESCO-nun Bəşəriyyətin Qeyri-Maddi Mədəni İrs siyahısına daxil edildi.\n\n📩 Tar çalan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: UNESCO, AZƏRTAC, Wikipedia\nFoto: MrArifnajafov (CC BY-SA 3.0), Interfase (ictimai mülkiyyət), Urmen19 (CC BY-SA 4.0), Alexander Roinashvili (ictimai mülkiyyət), Rüfət Həsənli (CC BY 4.0) — Wikimedia Commons\n\n#tar #Sadıqcan #muğam #UNESCO #bilirdinizmi",
    "first_comment": "Evinizdə tar çalan var? 👇",
    "youtube_title": "Azərbaycan tarı: 3 ağac və öküz ürəyinin pərdəsi #tar #Sadıqcan #UNESCO",
    "photo": {
@@ -68,7 +68,8 @@
     "https://ich.unesco.org/en/RL/craftsmanship-and-performance-art-of-the-tar-a-long-necked-string-musical-instrument-00671",
     "https://azertag.az/en/xeber/tar_azerbaijani_musical_instrument_protected_by_unesco_as_worlds_cultural_heritage-1973186",
     "https://en.wikipedia.org/wiki/Tar_(Azerbaijani_instrument)"
-   ]
+   ],
+   "hook_change": "20:50 build: hook 'öküz ürəyi' → 'öküz ürəyinin pərdəsi' (it is the pericardium, not the heart; accuracy)."
   },
   {
    "n": 2,
@@ -139,5 +140,32 @@
     "https://en.wikipedia.org/wiki/Convention_on_the_legal_status_of_the_Caspian_Sea"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Azərbaycan tarı (static, music, IG REEL)": 482769779
+ },
+ "tiktok": {
+  "13:00 Azərbaycan tarı": 482770389
+ },
+ "youtube": {
+  "13:00 Azərbaycan tarı": 482770213
+ },
+ "media": {
+  "13:00 Azərbaycan tarı": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-24_1300_azerbaycan_tari.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-24_1300_azerbaycan_tari_thumb_yt.jpg",
+ "ig_type": "REEL (trial reels suspended until 200 IG followers)",
+ "music_seed": 9457,
+ "scheduled_check": "23 Dec 20:58: getScheduledPosts 24 Dec empty, JSON had no IDs, pending_schedule empty 17–24 Dec.",
+ "build_1300": {
+  "spec": "out/2026-12-24/1_reel_spec.json",
+  "prep": "out/2026-12-24/prep_photos.py",
+  "duration_s": 30.1,
+  "fps": 30,
+  "format": "fact",
+  "audio": "reelgen.quiet_music seed 9457 (crc32 of out path); ebur128 integrated -29.9 LUFS, max -15.7 dB",
+  "photos": "7 full-bleed frames from 5 Wikimedia photos: tar on cloth (MrArifnajafov, 3 crops), tar at Heydar Aliyev Center (Interfase, PD), museum tar (Urmen19), 19th-c. ensemble of Bülbülcan with the tar on the chest (A. Roinashvili, PD; on-photo label 'XIX əsrin sonu: tar artıq sinədə çalınır' so the player is not taken for Sadıqcan), Mugham Trio monument Mingəçevir (Rüfət Həsənli, CC BY 4.0). No Sadıqcan portrait on Commons (search busy; Nouveau Bayati 1899 cover skipped — Armenian/Georgian-melodies cover).",
+  "hook": "3 AĞAC VƏ ÖKÜZ ÜRƏYİNİN PƏRDƏSİ: AZƏRBAYCAN TARI",
+  "pills": "3 AĞAC / ÖKÜZ ÜRƏYİ / 5 SİM / DİZDƏN SİNƏYƏ / TARIN ATASI / UNESCO 2012"
+ }
 }

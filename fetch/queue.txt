@@ -2801,3 +2801,8 @@ s1224_tar.json https://commons.wikimedia.org/w/api.php?action=query&format=json&
 s1224_tar2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=tar%20musical%20instrument%20Azerbaijan%20mugham
 s1224_sadiq.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mirza%20Sadig%20tar
 s1224_casp.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Caspian%20Sea%20satellite%20MODIS
+s1224b_tarwiki.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&titles=Tar_(Azerbaijani_instrument)
+s1224b_azinstr.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&titles=Azerbaijani_musical_instruments
+s1224b_sadiqwiki.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&titles=Mirza_Sadig_Asad_oglu
+s1224b_tar.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=azerbaijani%20tar
+s1224b_casp.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&titles=Caspian_Sea

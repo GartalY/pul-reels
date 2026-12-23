@@ -1,0 +1,38 @@
+[
+ {
+  "id": "l1",
+  "text": "Clint Eastwood has died at ninety-six.",
+  "start": 0.3,
+  "end": 2.343
+ },
+ {
+  "id": "l2",
+  "text": "The world knew him as Dirty Harry, the tough cop of 1971.",
+  "start": 3.243,
+  "end": 7.66
+ },
+ {
+  "id": "l3",
+  "text": "Then he directed forty films, and won four Oscars.",
+  "start": 8.56,
+  "end": 11.594
+ },
+ {
+  "id": "l4",
+  "text": "In 1986, he was even elected mayor of Carmel, California.",
+  "start": 12.494,
+  "end": 17.208
+ },
+ {
+  "id": "l5",
+  "text": "He made his last film at ninety-four, and died peacefully in Carmel.",
+  "start": 18.108,
+  "end": 22.05
+ },
+ {
+  "id": "l6",
+  "text": "Like and follow Whyverse for more.",
+  "start": 22.95,
+  "end": 24.83
+ }
+]

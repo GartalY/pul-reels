@@ -357,6 +357,27 @@
    "flow_id": "X0Vd6nTUUjZeJgoG3H8h",
    "generated_at": "~14:58 Baku",
    "note": "remaining_before/after derived from 22 Dec log (8060) − 302; not re-read from the account"
-  }
+  },
+  "status": "scheduled",
+  "metricool": {
+   "instagram": 482221859,
+   "tiktok": 482222112,
+   "youtube": 482221898
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-23_1830_superay_2018.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-23_1830_superay_2018_thumb_yt.jpg",
+  "pause_floor_db": -54.9,
+  "pause_check_note": "RMS of every ≥0.2 s pause between words, 50 ms in from each word edge (alignment slack); all others -inf.",
+  "build": "15:26–15:46 Baku: Motion Reel 60 fps 9x16, 26.1 s, CALM PACE: 4 full-screen photos (moon 7 s, Baku 4.9 s, Earth+Moon 4.4 s, horizon 4.4 s) + end card, soft dissolves, slow Ken Burns; one sentence per screen in the fixed bar (7 chunks, 0.45–0.69 s/word, ≤2 lines); one decoration per photo (hook block, TAM DOLU 05:28, 357 000 KM counter, OPTİK İLLÜZİYA). Arif cleaned (highpass 80 + afftdn + agate), 0.35 s sentence pauses, pauses zeroed; SFX -9 dB, ducked, muted inside pauses; music.wav digital silence; master highpass+gate, loudnorm -14.1 LUFS / -1.0 dBTP; CRF 22 = 4.97 MB. 3 critique rounds: reels/2026-12-23_1830/docs/critique.md.",
+  "photos": {
+   "P1": "Luc Viatour — File:Full Moon Luc Viatour.jpg (CC BY-SA 3.0, Wikimedia Commons)",
+   "P2": "Orkhan Sweden / Unsplash (buwGMgLskWQ) — Baku seaside, moon over the Caspian",
+   "P3": "NASA — File:NASA-EarthMoonOrion-Crop-20221128.jpg (Artemis I, public domain)",
+   "P4": "Zoltan Tasi / Unsplash (RbWe2tBKCBk) — orange moon over the sea"
+  },
+  "agency_photos": [],
+  "youtube_title": "Superay: tolunay 2018-dən bəri Yerə belə yaxın olmayıb #superay #shorts",
+  "first_comment": "Sən bu gecə Aya baxacaqsan? Hansı şəhərdən izləyirsən? 👇",
+  "send_line": "📩 Səmanı sevən dostuna göndər"
  }
 }

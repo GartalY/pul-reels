@@ -2881,3 +2881,9 @@ s1224_tarmugham.json https://commons.wikimedia.org/w/api.php?action=query&format
 s1224_cat_tar.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Tar_(lute)&gcmtype=file&gcmlimit=40&prop=imageinfo&iiprop=url|size|extmetadata
 s1224_azwiki_sadiq.json https://az.wikipedia.org/w/api.php?action=query&format=json&generator=images&titles=Mirz%C9%99_Sad%C4%B1q_%C6%8Fs%C9%99d_o%C4%9Flu&gimlimit=20&prop=imageinfo&iiprop=url|size|extmetadata
 s1224_azwiki_tar.json https://az.wikipedia.org/w/api.php?action=query&format=json&generator=images&titles=Tar_(musiqi_al%C9%99ti)&gimlimit=30&prop=imageinfo&iiprop=url|size|extmetadata
+1224_1_hac.jpg https://upload.wikimedia.org/wikipedia/commons/f/fb/Azerbaijani_musical_instrument_tar_in_Heydar_Aliyev_Center.jpg
+1224_1_sadiqcan_ens.webp https://upload.wikimedia.org/wikipedia/commons/a/a4/Musicians_of_Sadigjan%E2%80%99s_ensemble_beside_a_laid_table%2C_cover_illustration_from_Nouveau_Bayati_%28Tiflis%2C_1899%29.webp
+1224_1_bayati.jpg https://upload.wikimedia.org/wikipedia/commons/7/75/Nouveau_Bayati%2C_illustrated_cover_of_the_second_edition_%28Gennari_Karganov%2C_Tiflis%2C_1899%29.jpg
+1224_1_trio.jpg https://upload.wikimedia.org/wikipedia/commons/6/66/Mugham_Trio_Monument_%28Mingachevir%29.jpg
+1224_1_mansurov_tar.jpg https://upload.wikimedia.org/wikipedia/commons/2/2e/S%C3%BCleyman_Mansurova_adi_tar.JPG
+1224_1_bulbuljan2.jpg https://upload.wikimedia.org/wikipedia/commons/5/56/Ensemble_of_Bulbuljan_2.jpg

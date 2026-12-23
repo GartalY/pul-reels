@@ -2878,3 +2878,6 @@ wv1223e_p3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Gran_Tor
 s1224_sadiqcan.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Sadigjan
 s1224_tarplay.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=tar%20player%20Azerbaijan
 s1224_tarmugham.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Azerbaijani%20tar%20mugham
+s1224_cat_tar.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Tar_(lute)&gcmtype=file&gcmlimit=40&prop=imageinfo&iiprop=url|size|extmetadata
+s1224_azwiki_sadiq.json https://az.wikipedia.org/w/api.php?action=query&format=json&generator=images&titles=Mirz%C9%99_Sad%C4%B1q_%C6%8Fs%C9%99d_o%C4%9Flu&gimlimit=20&prop=imageinfo&iiprop=url|size|extmetadata
+s1224_azwiki_tar.json https://az.wikipedia.org/w/api.php?action=query&format=json&generator=images&titles=Tar_(musiqi_al%C9%99ti)&gimlimit=30&prop=imageinfo&iiprop=url|size|extmetadata

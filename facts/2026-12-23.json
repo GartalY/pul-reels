@@ -314,5 +314,32 @@
    }
   ],
   "language_fix": "09:10: caption line 1 rewritten (was an awkward 'Ay … belə yaxın tolunay olmayıb')."
+ },
+ "reel_1830": {
+  "topic": "Superay 23/24 Dec 2026: full 24 Dec 05:28 Baku, perigee ~12:30 Baku ~356 650 km = closest full moon since Jan 2018; Baku moonrise 23 Dec 16:21; horizon 'giant moon' = illusion",
+  "format": "trend",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "trend_check_2": "14:55–15:00 Baku: searches 'Azərbaycan xəbərləri 23 dekabr 2026', 'Azerbaijan news December 23 2026', 'azərbaycanlı dünya çempionu oldu dekabr 2026', 'supermoon December 24 2026 closest since 2018' — no fresher/bigger AZ story (no AZ world-level winner in 24–48 h; sports-results ceremony stays runner-up). Supermoon kept; confirmed 'closest full moon since 2018' by NatGeo + watchers.news (+ Fox Weather, Sky at Night).",
+  "sources": [
+   "https://az.trend.az/azerbaijan/society/4260646.html",
+   "https://www.nationalgeographic.com/science/article/december-2026-supermoon",
+   "https://watchers.news/epicenter/decembers-supermoon-will-be-the-closest-full-moon-since-2018-but-the-difference-from-a-regular-full-moon-is-subtle/",
+   "https://www.foxweather.com/earth-space/biggest-supermoon-2026-light-up-sky-christmas-eve",
+   "https://time.now/baku/moon/"
+  ],
+  "hooks": [
+   "Tolunay 2018-dən bəri Yerə belə yaxın olmayıb — superay bu gecə",
+   "356 650 km: ilin son superayı Bakının səmasında",
+   "Bu gecə başını qaldır: 8 ilin ən yaxın tolunayı",
+   "Saat 05:28: ilin ən böyük Ayı",
+   "Nəhəng Ay? Gözün səni aldadır — superay bu gecə"
+  ],
+  "hook_pick": "#1 — number (2018) + superlative ('belə yaxın olmayıb') + urgency ('bu gecə'); true as worded (full moon, not 'the Moon ever'). Spoken hook; frame 0 keeps the '356 650 KM' counter.",
+  "context_check": "Say 'tolunay', never 'Ay heç vaxt'; 14%/30% left out of the voice (needs the 'vs smallest' caveat); horizon size = illusion stated; distance rounded 'təxminən 357 min km' (356 650); no religious framing.",
+  "voice_text": "Tolunay iki min on səkkizdən bəri Yerə belə yaxın olmayıb! Bu gecə ilin son superayıdır. Bakıda Ay artıq səmadadır. Sabah səhər tam dolu olacaq. Günorta isə Yerdən təxminən üç yüz əlli yeddi min kilometr uzaqda olacaq. Amma üfüqdə nəhəng görünən Ay gözün aldanmasıdır. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 51,
+  "language_check": "Section L: 7 short sentences (≤10 words), everyday words; 'superayıdır', 'səmadadır', 'gözün aldanmasıdır' checked; numbers written out; no Turkish/Russian forms.",
+  "voice": "pending"
  }
 }

@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-24",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-23 09:10 run. Thu 24 Dec. facts[0] = Azərbaycan tarı (music/craft, UNESCO 2012, new). facts[1] = Xəzər, the largest lake (geography/nature, new). Different categories, both AZ. Spares still unused: Batabat (2026-12-19 facts[1]), Kasparov–Deep Blue (2026-12-21 facts[1]), Azersky, Gəmiqaya; Qara Qarayev (2026-12-23 facts[1]) if today's supermoon trend runs.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "format_13": "fact",
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Musiqi / Sənətkarlıq (Azərbaycan tarı, Sadıqcan, UNESCO 2012)",
+   "subject": "Azerbaijani tar. UNESCO ICH Representative List 2012 (7.COM, Paris 3–7 Dec 2012): 'Craftsmanship and performance art of the Tar' — body of MULBERRY wood, neck of nut (walnut) wood, tuning pegs of PEAR wood, body covered with thin OX PERICARDIUM, metal strings; held horizontally against the chest, plucked with a plectrum (ich.unesco.org 00671). AZERTAC: carved from mulberry and walnut; the old tar had 5 strings, a large deep body, 27–28 frets and was held on the knees/lower chest; Mirzə Sadıq Əsəd oğlu 'Sadıqcan' (1846–1902) from Şuşa, 'father of the Azerbaijani tar', made the body shallower and lighter so it could be held against the chest, changed the strings. Wikipedia 'Tar (Azerbaijani instrument)': Sadıqcan raised the strings to 11 and moved the tar from the knees to the chest, c. 1870; leading instrument of the mugham trio (tar, kamança, qaval).",
+   "context_check": "(1) String count after Sadıqcan differs (Wikipedia 11, AZERTAC 18 → 13) → don't give a number, say 'simlərin sayını artırdı'. (2) Date: 'XIX əsrin ikinci yarısında' (Wikipedia c. 1870; AZERTAC typo '1970s'). (3) Tar is shared across the region (Iranian tar is older) → say 'Azərbaycan tarı', never 'tarı Azərbaycan icad edib'. (4) UNESCO entry is for craftsmanship AND performance art (not 'the tar itself'). (5) Şuşa only as birthplace, no conflict framing.",
+   "hook_options": [
+    "3 AĞAC, 1 ÖKÜZ ÜRƏYİ: AZƏRBAYCAN TARI BELƏ DÜZƏLİR",
+    "TARIN ÜZÜ ÖKÜZ ÜRƏYİNİN QİŞASINDANDIR",
+    "DİZDƏN SİNƏYƏ: SADIQCAN TARI NECƏ DƏYİŞDİ",
+    "5 SİMLİ AĞIR TARDAN SİNƏDƏ ÇALINAN TARA",
+    "2012: UNESCO TAR USTALARINI SİYAHIYA SALDI"
+   ],
+   "reel_hook": "3 AĞAC, 1 ÖKÜZ ÜRƏYİ: AZƏRBAYCAN TARI BELƏ DÜZƏLİR",
+   "hook_pick_reason": "Numbers first + a surprise most people never heard (ox heart membrane), names the tar on frame 0, every part is in the UNESCO text; the 'knees → chest' Sadıqcan story is the payoff.",
+   "reel_beats": [
+    "Azərbaycan tarının gövdəsi tut ağacından, qolu qoz ağacından, aşıqları isə armud ağacından düzəlir.",
+    "Gövdənin üzünə nazik qişa çəkilir. Bu qişa öküz ürəyinin pərdəsindən hazırlanır.",
+    "Köhnə tarın 5 simi var idi. O, ağır idi və onu dizin üstündə çalırdılar.",
+    "XIX əsrdə şuşalı Mirzə Sadıq — Sadıqcan — gövdəni yüngülləşdirdi, simləri artırdı və tarı sinəyə qaldırdı."
+   ],
+   "twist": "Ona görə Sadıqcanı «Azərbaycan tarının atası» adlandırırlar.",
+   "payoff": "2012-ci ildə tar ustalığı və tar ifaçılığı UNESCO-nun siyahısına düşdü.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Tar çalan dostuna göndər",
+   "caption": "Azərbaycan tarı: 3 ağac və öküz ürəyinin pərdəsi\n\nUNESCO-nun təsvirinə görə, tarın gövdəsi tut ağacından, qolu qoz ağacından, aşıqları armud ağacından düzəlir. Gövdənin üzünə öküz ürəyinin nazik pərdəsi çəkilir, simlər isə metaldır. Köhnə tar 5 simli, ağır idi və dizin üstündə çalınırdı. XIX əsrdə şuşalı Mirzə Sadıq Əsəd oğlu — Sadıqcan — gövdəni yüngülləşdirdi, simləri artırdı və tarı sinəyə qaldırdı. Ona «Azərbaycan tarının atası» deyirlər. 2012-ci ildə tar ustalığı və ifaçılığı UNESCO-nun Bəşəriyyətin Qeyri-Maddi Mədəni İrs siyahısına daxil edildi.\n\n📩 Tar çalan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: UNESCO, AZƏRTAC, Wikipedia\nFoto: MrArifnajafov, CC BY-SA 3.0 (Wikimedia Commons)\n\n#tar #Sadıqcan #muğam #UNESCO #bilirdinizmi",
+   "first_comment": "Evinizdə tar çalan var? 👇",
+   "youtube_title": "Azərbaycan tarı: 3 ağac və öküz ürəyinin pərdəsi #tar #Sadıqcan #UNESCO",
+   "photo": {
+    "path": "fetch/img/1224_1_tar.jpg",
+    "credit": "Foto: MrArifnajafov, CC BY-SA 3.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Aserbaidschanische_Volksinstrument_Tar.JPG",
+    "cx": 0.72,
+    "cy": 0.62,
+    "full": true,
+    "note": "4742×3137 landscape, tar on dark purple cloth: double-bowl body with membrane + mother-of-pearl inlay bottom right, neck to top-left. Looked at: clean, no watermark. 9:16 crop centred on the body (cx 0.72) — or full-bleed blurred copy behind + the whole instrument sharp on top (GARTAL 30 Nov rule) if the crop cuts the neck too much."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1224_1_stamp1990.jpg",
+     "credit": "Marka: SSRİ Poçtu, 1990 (ictimai mülkiyyət, Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1990_CPA_6249_stamp_(Azerbaijani_balaban,_nagara,_tar,_saz_and_zurna).jpg",
+     "note": "1327×630 USSR 1990 stamp: Azerbaijani balaban, nağara, tar, saz, zurna. Small → only as 2nd image (blurred fill) if factgen shows two photos."
+    }
+   ],
+   "photo_note": "No usable photo of Sadıqcan found (Commons search busy; en.wiki article has none) → none needed for a static reel. Wikimedia search 'cirrussearch-too-busy' twice; used en.wikipedia generator=images instead.",
+   "sources": [
+    "https://ich.unesco.org/en/RL/craftsmanship-and-performance-art-of-the-tar-a-long-necked-string-musical-instrument-00671",
+    "https://azertag.az/en/xeber/tar_azerbaijani_musical_instrument_protected_by_unesco_as_worlds_cultural_heritage-1973186",
+    "https://en.wikipedia.org/wiki/Tar_(Azerbaijani_instrument)"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Coğrafiya / Təbiət (Xəzər — dünyanın ən böyük gölü)",
+   "subject": "Caspian Sea = largest lake / inland body of water on Earth (Guinness World Records): 371 000 km², ~78 200 km³, ~1 199 km N–S (Guinness; LiveScience 1 030 km), coastline ~7 000 km; borders Kazakhstan, Russia, Azerbaijan, Iran, Turkmenistan. LiveScience: ~40% of the world's lake water (if classed as a lake), >130 rivers flow in, Volga ≈80% of inflow, salinity 1–13.5 ppt vs 37 ppt North Atlantic, max depth 1 025 m, ~50 islands. No river flows out (endorheic; water leaves only by evaporation). Convention on the Legal Status of the Caspian Sea signed 12 Aug 2018 in Aktau by the 5 presidents (Wikipedia).",
+   "context_check": "(1) '40%' is 'about', and only if you count it as a lake → 'təxminən 40%'. (2) Length differs by source (1 030 / 1 199 km) → skip length. (3) Salinity varies by area → 'okean suyundan təxminən 3 dəfə az duzlu', never an exact %. (4) Surface level keeps changing (−22…−29 m by source/year) → skip. (5) Aktau 2018: neutral, just 'imzaladılar' (signed), no claims about ratification or 'sea vs lake' being settled. (6) Space/sports quota unaffected (geography).",
+   "hook_options": [
+    "130 ÇAY TÖKÜLÜR, BİRİ DƏ ÇIXMIR: XƏZƏR",
+    "DÜNYA GÖLLƏRİNDƏKİ SUYUN 40%-İ BİR YERDƏ: XƏZƏR",
+    "371 000 KM²: DƏNİZ DEYİLƏN GÖL — XƏZƏR",
+    "XƏZƏR DƏNİZ DEYİL? 3 FAKT",
+    "5 ÖLKƏ, 1 GÖL: XƏZƏR"
+   ],
+   "reel_hook": "130 ÇAY TÖKÜLÜR, BİRİ DƏ ÇIXMIR: XƏZƏR",
+   "hook_pick_reason": "Number + paradox that makes people stay for the answer (where does the water go?), names Xəzər on frame 0; 40% and 371 000 km² come as the escalation.",
+   "reel_beats": [
+    "Xəzərə 130-dan çox çay tökülür. Amma ondan okeana axan bir çay da yoxdur.",
+    "Su yalnız buxarlanıb gedir. Ona görə alimlər Xəzəri dünyanın ən böyük gölü sayırlar: 371 min kvadrat kilometr.",
+    "Dünyadakı bütün göl sularının təxminən 40%-i Xəzərdədir.",
+    "Gələn suyun təxminən 80%-ni tək bir çay verir: Volqa."
+   ],
+   "twist": "Buna görə Xəzərin suyu okean suyundan təxminən 3 dəfə az duzludur.",
+   "payoff": "2018-ci ildə Aktauda 5 sahil ölkəsinin prezidenti Xəzərin hüquqi statusu haqqında konvensiya imzaladı.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Xəzərə yüz otuzdan çox çay tökülür, amma ondan bir çay da çıxmır. Su ancaq buxarlanır. Ona görə Xəzər dünyanın ən böyük gölüdür: üç yüz yetmiş bir min kvadrat kilometr. Dünyadakı göl sularının təxminən qırx faizi buradadır. Gələn suyun səksən faizini isə tək Volqa verir. Elə buna görə Xəzər okeandan üç dəfə az duzludur. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Xəzəri dəniz sanan dostuna göndər",
+   "caption": "Xəzər: 130-dan çox çay tökülür, biri də çıxmır\n\nXəzərdən okeana axan çay yoxdur, su yalnız buxarlanıb gedir. Ginnes Rekordlar Kitabı onu dünyanın ən böyük gölü kimi qeyd edir: 371 000 km², təxminən 78 200 km³ su. Göl sayılsa, dünyadakı bütün göl sularının təxminən 40%-i buradadır. Gələn suyun təxminən 80%-ni Volqa verir. Su okean suyundan təxminən 3 dəfə az duzludur. Xəzərin 5 sahil ölkəsi var: Azərbaycan, Rusiya, Qazaxıstan, Türkmənistan və İran. 2018-ci ildə Aktauda bu ölkələrin prezidentləri Xəzərin hüquqi statusu haqqında konvensiya imzaladı.\n\n📩 Xəzəri dəniz sanan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Guinness World Records, Live Science\nFoto: NASA / MODIS (ictimai mülkiyyət)\nSəs: elevenlabs.io\n\n#Xəzər #XəzərDənizi #Bakı #coğrafiya #bilirdinizmi",
+   "first_comment": "Sizcə, Xəzər dənizdir, yoxsa göl? 👇",
+   "youtube_title": "Xəzər: 130 çay tökülür, biri də çıxmır #Xəzər #Bakı #coğrafiya",
+   "visual_ideas": [
+    "Frame 0: NASA MODIS 'Caspian Sea from orbit' full-bleed (1224_2_caspian_orbit.jpg, PD), slow zoom; counter '0 → 130+' with thin blue river lines drawing INTO the coast one by one; 'XƏZƏR' in the subtitle bar.",
+    "Paradox: an 'OKEANA ÇIXIŞ' arrow tries to leave → red ✗; water particles rise as vapour (buxarlanma).",
+    "Map card (CaspianSeaDrainage_v1.png, CC BY-SA 4.0 Redgeographics) with the Volga basin glowing; pie '80%' fills on the Volga.",
+    "Bar/area compare: 'dünyanın bütün göl suları' tank, 40% fills blue labelled XƏZƏR (one decorative number at a time, ≥2 s).",
+    "Twist: two glasses, OKEAN vs XƏZƏR, salt grains drop 3 : 1.",
+    "Payoff: 5 flags appear around the outline (AZ first, west shore), 'AKTAU 2018' stamp; then Baku Bulvar photo (Commons 'Baku Bulvar.jpg', PD, Samir Rəsulov) + CTA. 4–5 pictures, 5–7 s each (GARTAL 22 Dec)."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1224_2_caspian_orbit.jpg",
+     "credit": "Foto: NASA / Jeff Schmaltz, MODIS Rapid Response Team (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Caspian_Sea_from_orbit.jpg",
+     "note": "4400×5600 portrait, whole Caspian + Caucasus, Kara-Bogaz-Gol. Looked at: clean. Hook + beats 1–3."
+    },
+    {
+     "path": "fetch/img/1224_2_drainage.png",
+     "credit": "Xəritə: Redgeographics, CC BY-SA 4.0 (Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:CaspianSeaDrainage_v1.png",
+     "note": "Caspian drainage basin map → Volga beat."
+    },
+    {
+     "path": "(not fetched yet)",
+     "credit": "Foto: Samir Rəsulov (ictimai mülkiyyət, Wikimedia Commons)",
+     "source": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Baku_Bulvar.jpg",
+     "note": "5184×3456 Baku Boulevard — queue it in the 15:23/build task only if facts[1] is used."
+    }
+   ],
+   "photo_note": "Real NASA photo for the subject itself (the lake) → relevance rule 22 Dec met.",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/66669-largest-lake",
+    "https://livescience.com/57999-caspian-sea-facts.html",
+    "https://en.wikipedia.org/wiki/Convention_on_the_legal_status_of_the_Caspian_Sea"
+   ]
+  }
+ ]
+}

@@ -242,5 +242,76 @@
   "photos": "7 full-bleed frames from 6 Wikimedia photos (ISS, Landsat, Savalanli pano, Həsənli beach + museum, SES). Caption credit extended to all photo authors.",
   "hook": "70 KM-LİK GÖLÜ İNSANLAR YARADIB: MİNGƏÇEVİR SU ANBARI",
   "pills": "605 KM² / 75 METR / 80 METRLİK BƏND / 1946 / 20 000 TAPINTI / ƏN BÖYÜK SES"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Kosmos / Səma — ilin son superayı (24 dekabr tolunayı, 2018-dən bəri ən yaxın)",
+  "picked_at": "09:14–09:50 Baku 23 Dec (1st trend check)",
+  "rule_note": "Wed 23 Dec. Freshest story you can act on TODAY: tonight's supermoon (full 24 Dec 05:28 Baku, perigee 12:30 Baku) = closest full moon since 2 Jan 2018. AZ media carry it (Trend.az 23 Dec 00:30 'Azərbaycanda görünəcək'); Moon rises in Baku 16:21 → it is already in the sky when the reel posts at 18:30 ('başını qaldır'). Same-size AZ candidate = 2026 sports-results ceremony (22 Dec) → runner-up: ceremony tone (awards/apartments/orders) is hard to keep neutral and sports quota; sky story is actionable and send-able tonight. Space quota this week (Mon 21–Sun 27): solstice (21 Dec 13:00) = 1 → this = 2 (max). Not football → NO TikTok swap; post the same reel on IG + TikTok + YT.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "23 Dec 09:14–09:50: searches 'Azərbaycan xəbərləri 22 dekabr 2026', 'oxu.az son xəbərlər 23 dekabr', 'Azerbaijan news December 22 2026', 'azərbaycanlı idmançı qızıl medal 22 dekabr 2026', 'supermoon Azərbaycan 24 dekabr ŞAR'; report.az EN latest (22 Dec 17:27–19:29: Cultural Heritage Agency + Culture Development Fund, D-8 transport, SOCAR–Japan LNG, Kazakh oil via AZ, Great Return pieces); apa.az + trend.az + azertag 2026 sports-results ceremony; az.trend.az supermoon 23 Dec 00:30. Skipped: Israel/Gaza (war), Tovuz stabbing + journalists' deaths (tragedy/private), Great Return items (conflict-adjacent), footballer's love life (gossip), Iran/US items.",
+  "subject": "December 2026 full moon ('Cold Moon') = the last and closest supermoon of 2026. Full phase 24 Dec 01:28 UTC = 05:28 Baku (Trend.az; watchers.news; NatGeo 8:28 pm ET 23 Dec; IFLScience). Perigee 24 Dec ~08:30 UTC = 12:30 Baku at ~356 650 km (watchers.news 356 650 km; Trend.az 356 649 km; NatGeo 221 667 mi). Closest full moon since 2 Jan 2018 (356 604 km per watchers; NatGeo 'only 84 miles farther than the January 2018 supermoon'); next one to beat it: 10 Feb 2028 (watchers; IFLScience ~20 km closer). Next supermoon 22 Jan 2027, 3rd in a row (NatGeo, IFLScience). Up to 14% bigger and ~30% brighter than the year's SMALLEST full moon (NatGeo, IFLScience; watchers stresses this is vs the farthest full moon, not vs an average one — difference from an average full moon is subtle per NASA). Baku: moonrise 23 Dec 16:21 (NE), moonset 24 Dec 07:22; 24 Dec moonrise 17:35 (time.now/baku/moon). Trend.az: last astronomical event of 2026 in AZ; visibility depends on clouds.",
+  "context_check": "(1) '14% böyük / 30% parlaq' is vs the SMALLEST full moon of the year → always say 'ilin ən kiçik tolunayı ilə müqayisədə' + 'adi tolunaydan fərq gözlə az seçilir'. (2) Never 'Ay heç vaxt bu qədər yaxın olmayıb' — only 'tolunay 2018-ci ilin yanvarından bəri'. (3) Skip IFLScience 'closest on 24 Dec since 1787' (one source, odd framing). (4) Huge moon at the horizon = optical illusion (NatGeo, watchers) → say so as the twist, don't promise a giant moon. (5) Weather: Baku may be cloudy → give tomorrow night as backup (Moon still almost full). (6) No 'Milad' religious framing; it's just 24 Dec. (7) Distance: round to 'təxminən 356 650 km'.",
+  "hook_options": [
+   "356 650 KM: AY 2018-DƏN BƏRİ BELƏ YAXIN OLMAYIB — SUPERAY BU GECƏ",
+   "BU GECƏ BAŞINI QALDIR: İLİN SON SUPERAYI BAKININ SƏMASINDA",
+   "14% BÖYÜK, 30% PARLAQ: BU GECƏKİ SUPERAY",
+   "8 İLİN ƏN YAXIN TOLUNAYI BU GECƏDİR",
+   "SAAT 05:28: İLİN ƏN BÖYÜK AYI"
+  ],
+  "reel_hook": "356 650 KM: AY 2018-DƏN BƏRİ BELƏ YAXIN OLMAYIB — SUPERAY BU GECƏ",
+  "hook_pick_reason": "Number first + 'since 2018' superlative + 'tonight' urgency, names the event (superay) on frame 0; true as worded (tolunay since Jan 2018). Option 3 dropped as hook because 14/30% needs the 'vs smallest' caveat; it goes into beat 4 with that caveat. Option 4 '8 il' is imprecise (nearly 9).",
+  "reel_beats": [
+   "Bu axşam Ay Bakıda saat 16:21-də doğur və bütün gecəni səmada keçirir.",
+   "Dekabrın 24-ü səhər 05:28-də Ay tam dolu olacaq. Günorta isə Yerə ən yaxın nöqtəyə çatacaq: təxminən 356 650 kilometr.",
+   "2018-ci ilin yanvarından bəri heç bir tolunay Yerə bu qədər yaxın olmayıb.",
+   "İlin ən kiçik tolunayı ilə müqayisədə Ay 14% böyük və 30%-ə qədər parlaq görünə bilər."
+  ],
+  "twist": "Amma adi tolunaydan fərqi gözlə az seçilir. Üfüqdə Ayın nəhəng görünməsi isə gözün aldanmasıdır.",
+  "payoff": "Bundan da yaxın tolunay yalnız 2028-ci ilin fevralında olacaq. Buludlu olsa, sabah axşam da Ay demək olar tam doludur.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Ay iki min on səkkizdən bəri belə yaxın olmayıb. Bu gecə ilin son superayıdır. Bakıda Ay saat dördü iyirmi bir dəqiqə keçmiş doğur. Səhər Ay tam dolu olacaq, günorta isə Yerdən cəmi üç yüz əlli altı min kilometr uzaqda. İlin ən kiçik tolunayından on dörd faiz böyük görünə bilər. Amma üfüqdəki nəhəng Ay gözün aldanmasıdır. Bundan yaxını yalnız iki min iyirmi səkkizdə olacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "send_line": "📩 Bu gecə Aya birlikdə baxacağın dostuna göndər",
+  "caption": "Superay bu gecə: Ay 2018-ci ildən bəri belə yaxın tolunay olmayıb\n\nBakıda Ay dekabrın 23-də saat 16:21-də doğur və bütün gecə səmadadır. Dekabrın 24-ü saat 05:28-də Ay tam dolu olacaq, günorta 12:30 radələrində isə Yerə ən yaxın nöqtəyə çatacaq: təxminən 356 650 km. 2018-ci ilin yanvarından bəri heç bir tolunay bu qədər yaxın olmayıb. İlin ən kiçik tolunayı ilə müqayisədə Ay 14% böyük və 30%-ə qədər parlaq görünə bilər, amma adi tolunaydan fərqi gözlə az seçilir. Üfüqdə Ayın nəhəng görünməsi gözün aldanmasıdır. Bundan da yaxın tolunay 2028-ci ilin fevralında olacaq. Növbəti superay isə 22 yanvar 2027-də.\n\n📩 Bu gecə Aya birlikdə baxacağın dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Trend.az, National Geographic, Watchers (AstroPixels / NASA məlumatı), time.now\nSəs: elevenlabs.io\n\n#Superay #Ay #tolunay #Bakı #bilirdinizmi",
+  "first_comment": "Ayı gördünüz? Hansı şəhərdən baxırsınız? 👇",
+  "youtube_title": "Superay bu gecə: Ay 2018-dən bəri belə yaxın olmayıb #Superay #Ay #Bakı",
+  "visual_ideas": [
+   "Frame 0: real NASA full-Moon photo full-bleed (LRO/Apollo, public domain), big '356 650 KM' counter rolling down from '384 400' (average distance), name 'SUPERAY' in the subtitle bar.",
+   "Real night photo of Baku skyline (Flame Towers / Bulvar, Wikimedia CC) with a clock card '16:21 · ŞİMAL-ŞƏRQ' — the Moon rising in the NE (overlay arrow, no fake composite of the Moon itself if it looks fake).",
+   "Calendar strip 2018 → 2026: Jan 2018 Moon icon, then 8 years of smaller Moon icons, 24 DEK 2026 lights up; small orbit ellipse with Earth–Moon line showing perigee vs apogee.",
+   "Size compare: two Moon discs side by side, 'İLİN ƏN KİÇİK TOLUNAYI' vs 'SUPERAY +14%' (the only place the 14/30% appear, with the caveat in the subtitle).",
+   "Twist: horizon line with a giant Moon that snaps to normal size — 'GÖZÜN ALDANMASI' stamp (max one decorative text, ≥2 s).",
+   "Payoff: calendar jumps to 'FEV 2028' with '?' Moon; end card '24 DEK AXŞAM DA BAX' + CTA. Pictures 4–5 total, 5–7 s each (GARTAL 22 Dec rule); clean-pause audio check; no music."
+  ],
+  "photo_ideas": "NASA Moon (public domain; e.g. Commons 'FullMoon2010.jpg' by Gregory H. Revera CC BY-SA, or NASA LRO mosaic PD); Baku night skyline (Commons, CC). Credit both.",
+  "sources": [
+   "https://az.trend.az/azerbaijan/society/4260646.html",
+   "https://www.nationalgeographic.com/science/article/december-2026-supermoon",
+   "https://watchers.news/epicenter/decembers-supermoon-will-be-the-closest-full-moon-since-2018-but-the-difference-from-a-regular-full-moon-is-subtle/",
+   "https://iflscience.com/christmas-eve-supermoon-is-one-for-the-records-the-closest-the-moon-has-been-to-earth-on-december-24-since-1787-85483",
+   "https://time.now/baku/moon/"
+  ],
+  "runner_ups": [
+   {
+    "story": "2026 sports-results ceremony (22 Dec, President attended): >2 100 medals in international competitions in 2026, >700 gold; Baku = 'World Capital of Sport 2026'; first-ever FIFA U-15 World Cup held in AZ (~200 countries); World Judo Championships in Baku for the 2nd time (2018, 2026); FIFA U-20 WC 2027 co-host with Uzbekistan. AZ POLITICS RULE: facts only, no praise words, no award/apartment list. 15:23: take it if the supermoon is clouded out / something makes it stale.",
+    "sources": [
+     "https://apa.az/official-news/prezident-ilham-eliyev-2026-ci-ilin-idman-yekunlarina-hesr-olunan-merasimde-istirak-edib-1024958",
+     "https://www.trend.az/azerbaijan/4260443.html",
+     "https://azertag.az/en/xeber/president_ilham_aliyev_attended_ceremony_dedicated_to_sports_results_of_2026_video-4563372"
+    ]
+   },
+   {
+    "story": "New Cultural Heritage Agency + Culture Development Fund under the Culture Ministry (decree, 22 Dec). Weak on its own; only with a fact angle (e.g. how many monuments are listed).",
+    "sources": [
+     "https://report.az/en/latest-news"
+    ]
+   }
+  ]
  }
 }

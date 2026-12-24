@@ -271,5 +271,33 @@
     ]
    }
   ]
+ },
+ "reel_1830": {
+  "topic": "Minimum əməkhaqqı 400 → 500 AZN from 1 Jan 2027 (decree 23 Dec 2026); 130 AZN in 2018; take-home ≈436.50 AZN in the private non-oil sector",
+  "format": "trend",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "trend_check_2": "14:51 Baku: searches 'Azərbaycan xəbərləri 24 dekabr 2026', 'minimum əməkhaqqı 500 manat 2027', 'world news December 24 2026', 'azərbaycanlı dünya çempionu oldu 23 24 dekabr 2026' + milli.az feed (stored copy 12:03). Russia–Ukraine truce = war, China plant blast = tragedy, President's birthday greetings = political; no confirmed AZ world-level win of the last 48 h found. The wage story still leads the AZ media → 09:10 pick kept.",
+  "sources": [
+   "https://az.trend.az/azerbaijan/politics/4260950.html",
+   "https://report.az/en/domestic-politics/minimum-monthly-wage-increased-in-azerbaijan",
+   "https://sfera.az/iqtisadiyyat/409504/minimum-emekhaqqi-alan-sexslerin-esl-qazanci-ne-qederdir-reqemler",
+   "https://news.milli.az/society/1353399.html",
+   "https://azerbusiness.az/tehlil/minimum-emek-haqqi/"
+  ],
+  "hooks": [
+   "Dörd yüz manatdan beş yüz manata! (400 → 500 MANAT: MİNİMUM ƏMƏKHAQQI ARTIR)",
+   "500 manatdan ələ nə qədər çatacaq?",
+   "130 manatdan 500 manata: minimum əməkhaqqı 9 ildə",
+   "Yanvarın 1-dən +100 manat: minimum əməkhaqqı",
+   "3,2 milyon insana aid qərar: minimum əməkhaqqı 500 manat"
+  ],
+  "hook_pick": "#1 — number first, understood in one second, true as worded; subject named in the 2nd sentence. #2 becomes the on-screen question before the take-home payoff.",
+  "context_check": "500 is gross (said in the voice). 436.50 = private non-oil sector only (sfera.az 24 Dec, milli.az); state and oil-gas sector = 430.50 (sfera.az) → voice says 'özəl sektorda', caption 'özəl qeyri-neft sektorunda'. Pension 400 is only planned → not in the voice. No praise, no criticism.",
+  "voice_text": "Dörd yüz manatdan beş yüz manata! Yanvarın birindən Azərbaycanda minimum əməkhaqqı artır. İki min on səkkizinci ildə bu, yüz otuz manat idi. Amma beş yüz manat vergi və sığorta çıxılmamış məbləğdir. Özəl sektorda ələ təxminən dörd yüz otuz altı manat çatacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 49,
+  "language_check": "Section L: 6 short sentences, everyday words; numbers written out; 'vergi və sığorta çıxılmamış məbləğ' replaces the draft's 'vergidən və sığortadan əvvəldir' (clearer when spoken); no Turkish/Russian forms.",
+  "voice": "pending",
+  "status": "script_ready"
  }
 }

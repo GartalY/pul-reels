@@ -1,3 +1,17 @@
+## GARTAL 2026-12-24 — NATURAL VOICE (REPLACES "CLEAN PAUSES" of 2026-12-22; both brands)
+"Voice is incredibly bad. You did something with the voice." Cause, measured on the 23 Dec reel: afftdn + two gates + muted
+pauses cut 4-15 dB of Arif's treble and chopped word endings. The untouched recording is fine.
+1. NEVER put afftdn, any denoiser, agate/gate, compressor, EQ or dynamic loudnorm on a voice (Arif or Kokoro), nor on the final mix.
+2. Voice chain, nothing else: the untouched source (Arif: reels/arif/<date>_1830_raw.mp3, NOT the re-encoded slowed mp3)
+   -> `highpass=f=60,atempo=0.92` to WAV (Kokoro is already at speed 0.92: highpass only) -> ONE constant gain -> peak limiter.
+   Keep WAV until the final AAC (192k). The words file already matches the 0.92 speed.
+3. Extra sentence pauses (up to 0.35 s) may be inserted at the quietest point. Do NOT mute natural pauses inside the voice.
+4. The constant background sound of 22 Dec is prevented on the SFX side: SFX highpass=f=120, no SFX inside pauses, no
+   drones/beds, music.wav = digital silence on bilirdinizmi.
+5. Loudness: constant gain to about -15..-14 LUFS, peak <= -1 dBTP.
+6. CHECK before posting: average speech spectrum of the final file vs the raw recording, levels relative to 200-500 Hz: every
+   band from 500 Hz to 12 kHz within 2 dB. If not, re-mix. Log `voice_check` in the day JSON. There is no pause-floor target.
+
 ## GARTAL 2026-12-22 21:02 — SLOWER, FEWER & MORE RELEVANT PICTURES, ONE SENTENCE PER SCREEN (voiced reels, both brands)
 "The video moves so fast … put more words on one screen, like one sentence … 7–8 photos every 30 seconds, so you see every
 photo 1–3 seconds. Use less photos and more related photos. In today's reel the first photo was the stadium, but the logo of
@@ -13,17 +27,6 @@ Sabah FC would be better … it's not even their stadium." This REPLACES "MANY P
 4. SUBTITLES: ONE full short sentence (or one clause up to ~10 words) per screen, max 2 lines, in the fixed subtitle bar,
    timed to the voice; it stays until the sentence ends. No 2–3-word flashes.
 5. Big decorative text (numbers/stamps): at most one per picture, and it stays at least 2 s.
-
-## GARTAL 2026-12-22 20:54 — CLEAN PAUSES (18:30 voiced reels; also Whyverse)
-"In the background there is a constant sound that goes on." Measured on the 22 Dec Sabah reel: in the pauses between
-sentences there was a steady noise floor at about -36…-44 dBFS (low rumble 20–80 Hz + hiss) — the voice file's own
-room noise plus the SFX low end, lifted by mastering to -14 LUFS, so it sounds like a constant hum under the voice.
-RULE for every voiced reel:
-1. Clean the voice before mixing: `highpass=f=80,afftdn=nf=-35:nr=18,agate=threshold=0.015:ratio=6:attack=3:release=150`.
-2. Any synth music.wav from beats.py must be pure digital silence when the brand has no music (max_volume = -inf).
-3. After the final mix, run the same chain's highpass+gate on the master, then loudnorm I=-14 TP=-1.
-4. CHECK: measure RMS in every pause ≥ 0.2 s between words (from the words file): each must be below -48 dBFS. If not, fix
-   and re-mix before posting. Log the worst pause value in the day JSON (`pause_floor_db`).
 
 ## TIKTOK WARNING 2026-12-06 — BANNED TOPICS (both brands, all platforms; Gartal sent the TikTok removal screenshots)
 TikTok REMOVED the Whyverse Short "Hong Kong Mark Six lottery: 160,000 winning bets" (posted 5 Dec 03:04 Baku) for

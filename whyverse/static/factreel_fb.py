@@ -43,7 +43,7 @@ def build(out, c, previews=None):
     ST = [sum(BT[:j]) for j in range(len(beats))]
     dur = HK + sum(BT) + OUT
     phs = [(p.get("from_beat", 0), fill(p["file"]), p) for p in c["photos"]]
-    starts = [0.0 if fb <= 0 else HK + ST[fb] for fb, _, _ in phs]
+    starts = [0.0 if (fb <= 0 and n == 0) else HK + ST[fb] for n, (fb, _, _) in enumerate(phs)]
     ends = starts[1:] + [dur]
     sh = shade(); black = Image.new("RGB", (W, H), (4, 6, 18))
     tmp = tempfile.mkdtemp()

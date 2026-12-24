@@ -1,0 +1,41 @@
+{
+ "hook": "1000×",
+ "hook_sub": "more sensitive to light: that's a reindeer's eye in winter. A mirror inside it turns from gold to blue.",
+ "first_pill": "WHY IT HAPPENS",
+ "beats": [
+  "In summer, the layer behind a reindeer's retina reflects gold.",
+  "In the Arctic winter, with no sunrise for two months, it turns deep blue.",
+  "Blue keeps more light in the eye: a blurrier view, but it may help spot predators."
+ ],
+ "credit": "Source: Stokkan et al., Proceedings of the Royal Society B, 2013 (Tromsø, Norway) · Stock photos, not the study animals: Janosch Jost, Shavr IK / Unsplash; Prolineserver / Wikimedia, CC BY-SA 3.0",
+ "cta": "Send to the friend who loves reindeer",
+ "seed": 1224,
+ "out_dur": 1.6,
+ "preview_at": [
+  0,
+  2.5,
+  6.0,
+  9.5,
+  13.9
+ ],
+ "photos": [
+  {
+   "file": "fetch/img/wv1224_u_snow.jpg",
+   "from_beat": 0,
+   "cx": 0.5,
+   "cy": 0.6
+  },
+  {
+   "file": "fetch/img/wv1224_p4.jpg",
+   "from_beat": 0,
+   "cx": 0.42,
+   "cy": 0.5
+  },
+  {
+   "file": "whyverse/static/2026-12-24_reindeer-blue-eyes/p3.jpg",
+   "from_beat": 1,
+   "cx": 0.55,
+   "cy": 0.5
+  }
+ ]
+}

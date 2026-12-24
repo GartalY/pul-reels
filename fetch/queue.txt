@@ -2929,3 +2929,9 @@ cat_1224b_cbar.json https://commons.wikimedia.org/w/api.php?action=query&format=
 1224_t_50manat.jpg https://upload.wikimedia.org/wikipedia/commons/f/f8/50_manat_-_2020_-_obv.jpg
 1224_t_100manat.jpg https://upload.wikimedia.org/wikipedia/commons/8/8f/100_manat.jpg
 1224_t_cbar.jpg https://upload.wikimedia.org/wikipedia/commons/c/c1/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B1%D0%B0%D0%BD%D0%BA_%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD%D0%B0.JPG
+wv1224_s_eyes.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=reindeer+eye+tapetum
+wv1224_s_head.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=reindeer+head+portrait
+wv1224_s_winter.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Rangifer+tarandus+winter+snow
+wv1224_s_svalbard.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Svalbard+reindeer+winter
+wv1224_s_night.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=reindeer+snow+Norway+Tromso
+wv1224_s_polarnight.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=polar+night+Tromso

@@ -3003,3 +3003,5 @@ ns1224_shoupva.jpg https://news.va.gov/wp-content/uploads/sites/3/2021/12/AVS_FB
 ns1224_histcom.html https://www.history.com/articles/the-wrong-number-that-launched-the-santa-tracker
 ns1224_snopes.html https://www.snopes.com/holidays/christmas/santa/norad.asp
 ns1224_milt.jpg https://one.sightlinemg.com/wp-content/uploads/2026/08/8815429.jpg.jpg?w=2048
+ns1224_shoup2.jpg https://upload.wikimedia.org/wikipedia/commons/e/e5/The_Santa_Colonel%2C_US_Air_Force_Colonel_Harry_Shoup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+ns1224_shoup3.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/Air_Force_Col._Harry_Shoup%2C_the_operations_officer_at_the_Continental_Air_Defense_Command_Operations_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original

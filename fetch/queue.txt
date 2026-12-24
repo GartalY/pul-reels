@@ -2962,8 +2962,12 @@ wv1224_p7.jpg https://upload.wikimedia.org/wikipedia/commons/f/f0/Ren_i_solnedg%
 wv1224_p6.jpg https://upload.wikimedia.org/wikipedia/commons/5/5f/Fjellrein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 wv1224_u_eye.jpg https://images.unsplash.com/photo-1761432739281-96173765ed90?w=2400&q=88&fm=jpg
 wv1224_u_snow.jpg https://images.unsplash.com/photo-1738071545459-e19435ae37e0?w=2400&q=88&fm=jpg
-search_1224_a.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&gsrsearch=Azerbaijani+manat+banknotes
-search_1224_b.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&gsrsearch=manat+Azerbaijan+money
-search_1224_c.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&gsrsearch=100+manat+Azerbaijan
-search_1224_d.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&gsrsearch=Ministry+Labour+Social+Protection+Azerbaijan
-search_1224_e.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&gsrsearch=AZN+banknotes+hand
+1224_n_sfera.webp https://static.cdnsb.net/sferasb/posts/2026/10/23/e9010ff11a97922f.webp
+1224_n_todaypress.webp https://todaypress.tv/uploads/news/6b1106d1d87d2.webp
+1224_n_bakivaxti.webp https://bakivaxti.az/uploads/img/posts/2026/12/03/gelirjpg-1796274351.webp
+1224_n_jam.jpg https://jam-news.net/app/uploads/2024/12/salary.jpg
+1224_n_muhasibat.webp https://www.muhasibat.az/wp-content/uploads/2026/12/2027-emekhaqqi-tutulmalar.webp
+u1224_a.json https://unsplash.com/napi/search/photos?query=azerbaijan%20manat&per_page=20
+u1224_b.json https://unsplash.com/napi/search/photos?query=azerbaijani%20money&per_page=20
+s1224_m1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist&gsrsearch=Azerbaijani+manat+banknotes
+s1224_m2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist&gsrsearch=100+manat+Azerbaijan

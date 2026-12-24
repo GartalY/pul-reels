@@ -2887,3 +2887,11 @@ s1224_azwiki_tar.json https://az.wikipedia.org/w/api.php?action=query&format=jso
 1224_1_trio.jpg https://upload.wikimedia.org/wikipedia/commons/6/66/Mugham_Trio_Monument_%28Mingachevir%29.jpg
 1224_1_mansurov_tar.jpg https://upload.wikimedia.org/wikipedia/commons/2/2e/S%C3%BCleyman_Mansurova_adi_tar.JPG
 1224_1_bulbuljan2.jpg https://upload.wikimedia.org/wikipedia/commons/5/56/Ensemble_of_Bulbuljan_2.jpg
+search_1225_parrotia.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Parrotia+persica
+search_1225_parrotia_az.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Parrotia+Hirkan
+search_1225_hirkan.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Hirkan+National+Park
+search_1225_chovgan.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=chovgan
+search_1225_chovqan.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=chovqan
+search_1225_karabakhhorse.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Karabakh+horse
+search_1224_manat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Azerbaijani+manat+banknote
+search_1224_baku_work.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Baku+workers+street

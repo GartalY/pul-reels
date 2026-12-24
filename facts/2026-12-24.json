@@ -167,5 +167,109 @@
   "photos": "7 full-bleed frames from 5 Wikimedia photos: tar on cloth (MrArifnajafov, 3 crops), tar at Heydar Aliyev Center (Interfase, PD), museum tar (Urmen19), 19th-c. ensemble of Bülbülcan with the tar on the chest (A. Roinashvili, PD; on-photo label 'XIX əsrin sonu: tar artıq sinədə çalınır' so the player is not taken for Sadıqcan), Mugham Trio monument Mingəçevir (Rüfət Həsənli, CC BY 4.0). No Sadıqcan portrait on Commons (search busy; Nouveau Bayati 1899 cover skipped — Armenian/Georgian-melodies cover).",
   "hook": "3 AĞAC VƏ ÖKÜZ ÜRƏYİNİN PƏRDƏSİ: AZƏRBAYCAN TARI",
   "pills": "3 AĞAC / ÖKÜZ ÜRƏYİ / 5 SİM / DİZDƏN SİNƏYƏ / TARIN ATASI / UNESCO 2012"
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "cat": "Pul / Cəmiyyət (minimum əməkhaqqı 500 manat)",
+  "picked_at": "09:11–10:10 Baku 24 Dec (1st trend check)",
+  "rule_note": "Biggest AZ story of the last 24 h that touches every household: decree of 23 Dec raising the minimum wage 400 → 500 AZN from 1 Jan 2027. AZ POLITICS RULE: neutral, numbers only, no praise and no criticism, no politician photo needed. TIKTOK BANNED TOPICS: plain wage news, no loans / 'get rich' / crypto wording. Not football → no TikTok swap. Space quota is used up this week (solstice, supermoon).",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "format_log": "trend",
+  "source_scan": "24 Dec: apa.az feed (to 08:50), metbuat.az feed, news.az, report.az/en (stored copy of 23 Dec), trend.az, searches for AZ + world news. report.az and oxu.az front pages could not be opened. Skipped: President's birthday greetings (political), crashes/deaths, wars, Köçəryan, Ronaldo's 36th title (football, no AZ angle).",
+  "subject": "Decree signed 23 Dec 2026: minimum monthly wage 400 → 500 AZN (+25%) from 1 Jan 2027 (report.az, marja.az, axar.az, Trend). Minimum pension now 320 AZN; Cabinet has one month to submit proposals to raise it to 400 AZN from 1 Feb 2027. Pay in budget-funded organisations up about 25% on average from 1 Jan 2027. The package covers about 3.2 M people, +1.4 bn AZN a year (Labour Ministry via Trend). Minimum wage history: 130 (1 Jan 2018) → 180 (1 Mar 2019) → 250 (1 Sep 2019) → 300 (2022) → 345 (2023) → 400 (2025) → 500 (2027) (azerbusiness.az); ministry: ×3.8 since 2018. Take-home, private non-oil sector: 400 gross = 358 net in 2026 (maaskalkulyatoru.com); 500 gross = 436.50 net in 2027 (milli.az; same result from the 2027 rates on muhasibat.az).",
+  "context_check": "(1) 500 is GROSS → say so; this is the catch viewers will raise. (2) 436,50 applies ONLY to the private non-oil sector, main job, 2027 rates (5% tax over the 200 AZN allowance = 15; social insurance 6+30 = 36; unemployment 2,50; medical 10; total 63,50). State sector differs → always say 'özəl sektorda' (caption: 'özəl qeyri-neft sektorunda'). (3) Pension 400 = planned, proposals due → 'nəzərdə tutulur', never 'artdı'. (4) Not everyone's salary rises 25%. (5) No comments on whether it is enough; no inflation or poverty remarks.",
+  "hook_options": [
+   "400 → 500 MANAT: MİNİMUM ƏMƏKHAQQI ARTIR",
+   "500 MANATDAN ƏLƏ NƏ QƏDƏR ÇATACAQ?",
+   "130 → 500 MANAT: MİNİMUM ƏMƏKHAQQI 9 İLDƏ",
+   "YANVARIN 1-DƏN +100 MANAT: MİNİMUM ƏMƏKHAQQI",
+   "3,2 MİLYON İNSANA AİD QƏRAR: MİNİMUM ƏMƏKHAQQI 500 MANAT"
+  ],
+  "reel_hook": "400 → 500 MANAT: MİNİMUM ƏMƏKHAQQI ARTIR",
+  "hook_pick_reason": "Number first, names the subject on frame 0, understood in one second; option 2 becomes the question that keeps people to the end.",
+  "reel_beats": [
+   "Yanvarın 1-dən Azərbaycanda minimum əməkhaqqı 400 manatdan 500 manata qalxır.",
+   "2018-ci ilin əvvəlində bu məbləğ 130 manat idi.",
+   "Minimum pensiyanın da fevralın 1-dən 320 manatdan 400 manata çatdırılması nəzərdə tutulur.",
+   "Büdcə təşkilatlarında maaşlar orta hesabla 25% artır."
+  ],
+  "twist": "Amma 500 manat vergi və sığortadan əvvəlki məbləğdir.",
+  "payoff": "Özəl sektorda ələ təxminən 436 manat 50 qəpik çatacaq. Bu il isə 358 manat çatır.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Dörd yüz manatdan beş yüz manata! Yanvarın birindən minimum əməkhaqqı artır. İki min on səkkizdə bu məbləğ yüz otuz manat idi. Bəs ələ nə qədər çatacaq? Beş yüz manat vergi və sığortadan əvvəlki məbləğdir. Özəl sektorda ələ təxminən dörd yüz otuz altı manat çatacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "send_line": "📩 Yeni işə başlayan dostuna göndər",
+  "caption": "Minimum əməkhaqqı 500 manat olur: ələ nə qədər çatacaq?\n\nDekabrın 23-də imzalanan sərəncama görə, 2027-ci il yanvarın 1-dən Azərbaycanda minimum əməkhaqqı 400 manatdan 500 manata qalxır. 2018-ci ilin əvvəlində bu məbləğ 130 manat idi. Minimum pensiyanın fevralın 1-dən 320 manatdan 400 manata çatdırılması nəzərdə tutulur. Büdcə təşkilatlarında maaşlar orta hesabla 25% artır.\n\n500 manat vergi və sığortadan əvvəlki məbləğdir. Özəl qeyri-neft sektorunda əsas iş yerində ələ təxminən 436,50 manat çatacaq. 2026-cı ildə 400 manatdan ələ 358 manat çatır.\n\n📩 Yeni işə başlayan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Report, Trend, Axar.az, Marja.az, Milli.az, Muhasibat.az\nFoto: Azərbaycan Mərkəzi Bankı (əskinaslar), Storm09 — Wikimedia Commons\nSəs: elevenlabs.io\n\n#minimuməməkhaqqı #maaş #manat #Azərbaycan #bilirdinizmi",
+  "first_comment": "Sizcə, ilk maaş nəyə xərclənməlidir? 👇",
+  "youtube_title": "Minimum əməkhaqqı 500 manat olur: ələ nə qədər çatacaq? #maaş #manat #Azərbaycan",
+  "visual_ideas": [
+   "Frame 0: 10-manat note full-bleed (blurred fill + sharp note), counter rolls 400 → 500, 'MİNİMUM ƏMƏKHAQQI' under it.",
+   "Growing bars: 130 (2018) · 180 · 250 (2019) · 300 (2022) · 345 (2023) · 400 (2025) · 500 (2027).",
+   "Question card 'ƏLƏ NƏ QƏDƏR ÇATACAQ?' over the 50-manat note.",
+   "A stack of 500 splits: −15 gəlir vergisi, −36 sosial sığorta, −10 tibbi sığorta, −2,50 işsizlik sığortası → 436,50. Small label: 'özəl qeyri-neft sektoru, 2027'.",
+   "End: 358 → 436,50 side by side, then CTA + send line. 4–5 pictures, 5–7 s each; one sentence per subtitle screen; natural voice rule of 24 Dec."
+  ],
+  "photos_extra": [
+   {
+    "path": "fetch/img/1224_t_10manat.jpg",
+    "credit": "Azərbaycan Mərkəzi Bankı (ictimai mülkiyyət, Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:10_manat_2022_(obverse).jpg",
+    "note": "1536×796, current 10-manat note."
+   },
+   {
+    "path": "fetch/img/1224_t_10manat_b.jpg",
+    "credit": "Azərbaycan Mərkəzi Bankı (ictimai mülkiyyət, Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:10_manat_2022.jpg",
+    "note": "1536×796, reverse."
+   },
+   {
+    "path": "fetch/img/1224_t_50manat.jpg",
+    "credit": "Azərbaycan Mərkəzi Bankı (ictimai mülkiyyət, Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:50_manat_-_2020_-_obv.jpg",
+    "note": "750×355, small → blurred fill."
+   },
+   {
+    "path": "fetch/img/1224_t_100manat.jpg",
+    "credit": "Azərbaycan Mərkəzi Bankı (CC BY 4.0, Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:100_manat.jpg",
+    "note": "758×343, has a red 'NÜMUNƏ' stamp → use only if needed; do not remove the stamp."
+   },
+   {
+    "path": "fetch/img/1224_t_cbar.jpg",
+    "credit": "Storm09 (ictimai mülkiyyət, Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Центральный_банк_Азербайджана.JPG",
+    "note": "2448×3264 Central Bank building, Baku; low priority (the bank does not set the wage)."
+   }
+  ],
+  "sources": [
+   "https://report.az/en/domestic-politics/minimum-monthly-wage-increased-in-azerbaijan",
+   "https://az.trend.az/azerbaijan/society/4260973.html",
+   "https://axar.az/news/gundem/1161315.html",
+   "https://marja.az/143030/azerbaycanda-maas-ve-pensiya-artimi-prezident-serencam-imzaladi",
+   "https://azerbusiness.az/tehlil/minimum-emek-haqqi/",
+   "https://news.milli.az/society/1353399.html",
+   "https://www.muhasibat.az/emekhaqqidan-tutulmalar-2027/",
+   "https://maaskalkulyatoru.com/minimum-emek-haqqi/"
+  ],
+  "runner_ups": [
+   {
+    "story": "2027 days off published 23 Dec: Novruz 20–24 March + moved rest days 25–26 March; 20 March 2027 is a Saturday, so with the weekend 27–28 = 9 days off in a row (five-day week). March has 16 days off in total. Year: 241 working days. Hook idea: 'NOVRUZDA 9 GÜN DALBADAL İSTİRAHƏT'. Strong send potential; best swap at 15:23, otherwise good for tomorrow.",
+    "sources": [
+     "https://lent.az/xeber/sosial/2027-ci-ilin-qeyri-is-gunleri-aciqlandi-40701650",
+     "https://www.gununsesi.info/g%C9%99l%C9%99n-il-martda-16-gun-is-olmayacaq/"
+    ]
+   },
+   {
+    "story": "Catherine Pollard (Guyana) approved 23 Dec as ACTING UN Secretary-General, 1 Jan–28 Feb 2027 — first woman to lead the UN. Must say 'müvəqqəti'; she is not a candidate for the permanent post. No AZ angle found.",
+    "sources": [
+     "https://az.trend.az/other/world/4261061.html",
+     "https://azertag.az/xeber/ketrin_pollard_bmt_nin_muveqqeti_bas_katibi_teyin_olunub-4566516"
+    ]
+   }
+  ]
  }
 }

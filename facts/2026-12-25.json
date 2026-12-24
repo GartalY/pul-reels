@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-25",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-24 09:10 run. Fri 25 Dec. facts[0] = dəmirağac (nature), facts[1] = çövkən (culture); both AZ, both new as main topics. Spares: Xəzər (2026-12-24 facts[1]) if today's wage trend runs, Batabat, Kasparov–Deep Blue, Azersky, Gəmiqaya, Qara Qarayev. Trend idea for 25 Dec if still fresh: 2027 days off (see 2026-12-24 runner_ups).",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "format_13": "fact",
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Təbiət (dəmirağac, Hirkan meşələri)",
+   "subject": "Parrotia persica, AZ name dəmirağac. Native to the Caspian (Hyrcanian) forests of northern Iran and south-eastern Azerbaijan (Harvard Arnold Arboretum, Wikipedia). Wood so dense and strong that locals compare it to iron; used for bridges, tool handles, telephone poles (Harvard). Touching branches fuse by self-grafting (Harvard, Cambridge Botanic Garden). Late-winter red flowers have no petals (Harvard, Wikipedia). In AZ it grows from sea level to about 500 m in the Talysh/Hirkan area (Harvard). Harvard's tree planted 1881, about 19 m.",
+   "context_check": "(1) 'Sinks in water' NOT confirmed by any source → never say it. (2) '2 countries' = in the wild; it is planted in parks worldwide. (3) Flowers have sepals and stamens, only the petals are missing. (4) Skip age and tree-count claims (one 2004 article). (5) Hirkan forests were covered before; the tree itself is new. (6) Main photo was taken in Ramsar, Iran: same species, never caption it as Hirkan.",
+   "hook_options": [
+    "TƏBİƏTDƏ CƏMİ 2 ÖLKƏDƏ BİTƏN «DƏMİR» AĞAC",
+    "0 LƏÇƏK, DƏMİR KİMİ ODUN: DƏMİRAĞAC",
+    "BUDAQLARI BİR-BİRİNƏ BİTİŞƏN AĞAC: DƏMİRAĞAC",
+    "TELEFON DİRƏYİ OLAN «DƏMİR» AĞAC",
+    "LƏNKƏRAN MEŞƏLƏRİNİN «DƏMİR» AĞACI"
+   ],
+   "reel_hook": "TƏBİƏTDƏ CƏMİ 2 ÖLKƏDƏ BİTƏN «DƏMİR» AĞAC",
+   "hook_pick_reason": "Number + rarity + an odd word («dəmir»); beat 1 names the tree and the two countries.",
+   "reel_beats": [
+    "Bu, dəmirağacdır. Təbiətdə yalnız Azərbaycanın cənub-şərqində və İranın şimalında bitir.",
+    "Odunu o qədər bərkdir ki, onu dəmirə bənzədirlər. Ondan körpü, alət sapı və telefon dirəyi düzəldiblər.",
+    "Budaqları bir-birinə toxunanda zamanla bitişir və tor kimi görünür.",
+    "Qışın sonunda qırmızı çiçək açır. Amma bu çiçəklərin ləçəyi yoxdur."
+   ],
+   "twist": "Qırmızı görünən ləçək deyil, çiçəyin erkəkcikləridir.",
+   "payoff": "Harvard Universitetinin bağında 1881-ci ildə əkilən dəmirağac bu gün də böyüyür.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Lənkəranlı dostuna göndər",
+   "caption": "Dəmirağac: təbiətdə cəmi 2 ölkədə bitən ağac\n\nDəmirağac təbiətdə yalnız Azərbaycanın cənub-şərqində və İranın şimalında bitir. Bizdə ona Talış dağlarında və Hirkan meşələrində rast gəlinir. Odunu çox bərkdir, ona görə ondan körpü, alət sapı və telefon dirəyi düzəldiblər. Budaqları bir-birinə toxunanda zamanla bitişir. Qışın sonunda açan qırmızı çiçəklərin ləçəyi yoxdur. Harvard Universitetinin bağındakı dəmirağac 1881-ci ildə əkilib.\n\n📩 Lənkəranlı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Harvard Arnold Arboretum, Cambridge University Botanic Garden\nFoto: Waheed butt (CC BY-SA 4.0), Salicyna (CC BY-SA 4.0), AnRo0002 (CC0), Vaflilit (CC BY-SA 4.0) — Wikimedia Commons\n\n#dəmirağac #Hirkan #Lənkəran #təbiət #bilirdinizmi",
+   "first_comment": "Dəmirağacı meşədə görmüsünüz? 👇",
+   "youtube_title": "Dəmirağac: təbiətdə cəmi 2 ölkədə bitən ağac #Hirkan #Lənkəran #təbiət",
+   "photo": {
+    "path": "fetch/img/1225_1_iran.jpg",
+    "credit": "Foto: Waheed butt, CC BY-SA 4.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:درخت_انجیلی.jpg",
+    "cx": 0.5,
+    "cy": 0.45,
+    "full": true,
+    "note": "1944×2592 portrait, old Parrotia in the forest at Ramsar, Iran. Looked at: no watermark seen."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1225_1_bark.jpg",
+     "credit": "Salicyna, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Parrotia_persica_2020-02-08_8086.jpg",
+     "note": "3864×5152 trunk and bark, Berlin → beat 2."
+    },
+    {
+     "path": "fetch/img/1225_1_flower2.jpg",
+     "credit": "AnRo0002, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:20180213Parrotia_persica1.jpg",
+     "note": "3000×2250 red winter flowers → beat 4 + twist."
+    },
+    {
+     "path": "fetch/img/1225_1_hirkan.jpg",
+     "credit": "Vaflilit, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Hirkan_National_Park_(Sipiapart).jpg",
+     "note": "4000×3000 Hirkan National Park, river → place shot for beat 1; don't label a tree in it as dəmirağac."
+    }
+   ],
+   "sources": [
+    "https://arboretum.harvard.edu/plant-bios/persian-ironwood/",
+    "https://arboretum.harvard.edu/stories/into-the-valley-of-parrotia/",
+    "https://www.botanic.cam.ac.uk/the-garden/gardens-plantings/trees/persian-ironwood",
+    "https://en.wikipedia.org/wiki/Parrotia_persica"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Mədəniyyət / Ənənə (çövkən, UNESCO 2013)",
+   "subject": "Chovqan: horse-riding game on Karabakh horses, UNESCO List of ICH in Need of Urgent Safeguarding, Dec 2013, session held in Baku. Two teams of five riders (two fullbacks, three forwards), wooden mallets, small leather or wooden ball, janghi folk music, astrakhan hats and long coats (UNESCO). Decline: youth losing interest, migration, shortage of players, trainers and Karabakh horses (UNESCO). Appears in Nizami's «Xosrov və Şirin» and «Kitabi-Dədə Qorqud» (preslib.az, Google Arts). President's Cup since 2006, each December near Şəki (Wikipedia); 8 regions in 2006.",
+   "context_check": "(1) Origin: Wikipedia places it in ancient Iran; relatives across Asia → never 'Azərbaycan icad edib'. (2) Team size: UNESCO 5, Wikipedia 6 → use UNESCO's 5 and name UNESCO. (3) Beylagan vessel dated 9th or 11th century by source → leave out. (4) Relation to polo: say 'poloya bənzəyir', not 'polo bundan yaranıb'. (5) Horse breed only, no conflict framing. (6) It is the URGENT list, not the Representative List. (7) No claim that a 2026 cup is happening: not checked.",
+   "hook_options": [
+    "5-Ə 5, AMMA AT ÜSTÜNDƏ: ÇÖVKƏN",
+    "NİZAMİNİN YAZDIĞI AT OYUNU: ÇÖVKƏN",
+    "2013: UNESCO «TƏCİLİ QORUYUN» DEDİ — ÇÖVKƏN",
+    "10 ATLI, 1 TOP: ÇÖVKƏN",
+    "OYUNÇU DA AZDIR, AT DA: ÇÖVKƏN"
+   ],
+   "reel_hook": "10 ATLI, 1 TOP: ÇÖVKƏN",
+   "hook_pick_reason": "Shortest, number first, instantly drawable, names the game on frame 0.",
+   "reel_beats": [
+    "Çövkəndə iki komanda at üstündə oynayır. Hər komandada 5 atlı var.",
+    "Atlılar ağac çubuqla kiçik topu rəqibin qapısına vururlar.",
+    "Oyun Qarabağ atlarında, cəngi musiqisi altında keçirilir.",
+    "Nizami Gəncəvi «Xosrov və Şirin» poemasında çövkəndən yazıb."
+   ],
+   "twist": "2013-cü ildə UNESCO çövkəni təcili qorunmalı irs siyahısına saldı.",
+   "payoff": "Səbəb: oyunçu, məşqçi və Qarabağ atı azalırdı.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "On atlı, bir top. Bu, çövkəndir. Hər komandada beş atlı var. Onlar ağac çubuqla topu rəqibin qapısına vururlar. Oyun Qarabağ atlarında, cəngi musiqisi altında keçir. Nizami də çövkəndən yazıb. Amma oyunçu da, at da azalırdı. Ona görə UNESCO iki min on üçdə çövkəni təcili qorunan irs siyahısına saldı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 At sevən dostuna göndər",
+   "caption": "Çövkən: Qarabağ atlarında 10 atlı və 1 top\n\nUNESCO-nun təsvirinə görə, çövkəndə hər komandada 5 atlı olur. Onlar ağac çubuqla kiçik topu rəqibin qapısına vururlar. Oyun poloya bənzəyir və cəngi musiqisi ilə müşayiət olunur. Nizami Gəncəvi «Xosrov və Şirin» poemasında çövkəndən yazıb. 2013-cü ildə UNESCO çövkəni təcili qorunmalı irs siyahısına saldı, çünki oyunçu, məşqçi və Qarabağ atı azalırdı.\n\n📩 At sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: UNESCO, Azərbaycan Prezident Kitabxanası, Wikipedia\nFoto: Sefer azeri (CC0), «Xosrov və Şirin» miniatürü, 1543–1544 (ictimai mülkiyyət), İran Milli Kitabxanası və Arxivi (ictimai mülkiyyət) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#çövkən #QarabağAtı #UNESCO #Nizami #bilirdinizmi",
+   "first_comment": "Çövkən oyununu canlı izləmisiniz? 👇",
+   "youtube_title": "Çövkən: 10 atlı, 1 top və Qarabağ atları #çövkən #QarabağAtı #UNESCO",
+   "visual_ideas": [
+    "Frame 0: the 1543–44 «Xosrov və Şirin» miniature full-bleed, '10 ATLI · 1 TOP', slow push-in to the ball.",
+    "Top-down field: 5 v 5 horse icons, ball moves between them into the goal.",
+    "Şəki horses photo full-bleed with label 'QARABAĞ ATI'.",
+    "Second miniature + 'NİZAMİ GƏNCƏVİ' label.",
+    "'2013 · UNESCO' stamp, then icons for player, trainer and horse fade; CTA + send line."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1225_2_xosrov.jpg",
+     "credit": "Naməlum müəllif, Şiraz, 1543–1544 (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Xosrov_və_Şirin_çovkan_oyunu_zamanı.JPG",
+     "note": "2152×3015 portrait: riders, mallets, ball."
+    },
+    {
+     "path": "fetch/img/1225_2_seki.jpg",
+     "credit": "Sefer azeri, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Qarabağ_atları_Şəki_Atçılıq_Mərkəzində.jpg",
+     "note": "1080×720 Karabakh horses, Şəki Equestrian Centre."
+    },
+    {
+     "path": "fetch/img/1225_2_mini15.jpg",
+     "credit": "National Library and Archives of Iran (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Playing_Chovgan,_15th-century_Persian_miniature.jpg",
+     "note": "1080×1919, 15th-c. Persian miniature from a Divan of Hafez → crop to the picture; not a Nizami illustration."
+    },
+    {
+     "path": "fetch/img/1225_2_mdb.jpg",
+     "credit": "Qarabağ atı, 2025 MDB oyunları (CC BY 4.0, Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Qarabağ_atı._2025_MDB_oyunları_açılış_mərasimi.jpg",
+     "note": "1340×886 trick rider, not chovqan → optional, only for the horse breed; add author to the caption if used."
+    }
+   ],
+   "sources": [
+    "https://ich.unesco.org/en/RL/chovqan-a-traditional-karabakh-horse-riding-game-in-the-republic-of-azerbaijan-00905",
+    "https://unesco.preslib.az/en/page/94cplMWz5U",
+    "https://artsandculture.google.com/story/EQVhE_Q1ng4kLA",
+    "https://en.wikipedia.org/wiki/Chovgan"
+   ]
+  }
+ ]
+}

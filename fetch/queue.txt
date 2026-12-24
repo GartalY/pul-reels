@@ -3005,3 +3005,7 @@ ns1224_snopes.html https://www.snopes.com/holidays/christmas/santa/norad.asp
 ns1224_milt.jpg https://one.sightlinemg.com/wp-content/uploads/2026/08/8815429.jpg.jpg?w=2048
 ns1224_shoup2.jpg https://upload.wikimedia.org/wikipedia/commons/e/e5/The_Santa_Colonel%2C_US_Air_Force_Colonel_Harry_Shoup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ns1224_shoup3.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/Air_Force_Col._Harry_Shoup%2C_the_operations_officer_at_the_Continental_Air_Defense_Command_Operations_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+1225_1_millau.jpg https://upload.wikimedia.org/wikipedia/commons/8/83/Parrotia_persica_in_Millau_%281%29.jpg
+1225_1_sisangan.jpg https://upload.wikimedia.org/wikipedia/commons/6/6a/%D8%AF%D8%B1%D8%AE%D8%AA_%D8%AC%D9%86%DA%AF%D9%84%DB%8C_%D8%B9%D8%AC%DB%8C%D8%A8_-_panoramio.jpg
+1225_1_rouen.jpg https://upload.wikimedia.org/wikipedia/commons/5/50/2025-06-01_Parrotia_persica_%28Rouen%29_1170730.JPG
+1225_1_ljub.jpg https://upload.wikimedia.org/wikipedia/commons/1/1f/Parrotia_persica_in_Ljubljana_BG_%281%29.jpg

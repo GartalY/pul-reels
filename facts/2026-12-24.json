@@ -298,7 +298,7 @@
   "word_count": 49,
   "language_check": "Section L: 6 short sentences, everyday words; numbers written out; 'vergi və sığorta çıxılmamış məbləğ' replaces the draft's 'vergidən və sığortadan əvvəldir' (clearer when spoken); no Turkish/Russian forms.",
   "voice": "arif",
-  "status": "voice_ready",
+  "status": "scheduled",
   "voice_error": null,
   "arif_mp3": "reels/arif/2026-12-24_1830.mp3",
   "arif_raw_mp3": "reels/arif/2026-12-24_1830_raw.mp3",
@@ -316,6 +316,44 @@
    "generated_at": "14:52 Baku",
    "note": "account_get_usage right after generation showed 2242 used (= before this run's 304); remaining_after = 7758 − 304"
   },
-  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Voice is 20.4 s → add up to 0.35 s sentence pauses + end hold."
- }
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Voice is 20.4 s → add up to 0.35 s sentence pauses + end hold.",
+  "metricool": {
+   "instagram": 484087305,
+   "tiktok": 484087329,
+   "youtube": 484087351
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-24_1830_minimum_emekhaqqi_500.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-24_1830_minimum_emekhaqqi_500_thumb_yt.jpg",
+  "yt_thumb_note": "Metricool accepted it; the 13:00 Short today was published but Metricool logged 'Could not upload video thumbnail'.",
+  "voice_check": {
+   "result": "PASS",
+   "db_vs_raw_rel_200_500": {
+    "500-1000": -0.02,
+    "1000-2000": -0.2,
+    "2000-4000": -0.48,
+    "4000-6000": -0.37,
+    "6000-8000": -0.27,
+    "8000-10000": -0.35,
+    "10000-12000": -0.3
+   },
+   "loudness_lufs": -14.8,
+   "peak_dbfs": -1.4,
+   "chain": "raw mp3 -> highpass 60 + atempo 0.92 -> +0.35 s inserted in the middle of 5 sentence pauses -> constant gain -> limiter"
+  },
+  "build": "60 fps 9x16, 25.4 s, 10.9 MB. 4 pictures (five 100-manat notes, bar chart 130→500, calculator + manat, wallet with manat) + end card; one sentence per screen; 3 critique rounds in reels/2026-12-24_1830/docs/critique.md. tools/pauses.py finds real pauses with silencedetect: the ElevenLabs word times were up to 0.4 s late at sentence ends.",
+  "photos": {
+   "P1": "Azərbaycan Mərkəzi Bankı — File:100 manat.jpg (CC BY 4.0, Wikimedia Commons; NÜMUNƏ stamp kept)",
+   "P2": "Azərbaycan Mərkəzi Bankı — File:10 manat 2022.jpg (public domain, Wikimedia Commons)",
+   "P3": "TodayPress.tv (news site, no photographer named)",
+   "P4": "JAMnews (news site, no photographer named)"
+  },
+  "agency_photos": [
+   "P3 https://todaypress.tv/uploads/news/6b1106d1d87d2.webp",
+   "P4 https://jam-news.net/app/uploads/2024/12/salary.jpg"
+  ],
+  "send_line": "📩 Yeni işə başlayan dostuna göndər",
+  "first_comment": "Sizcə, ilk maaş nəyə xərclənməlidir? 👇",
+  "youtube_title": "Minimum əməkhaqqı 500 manat olur: ələ nə qədər çatacaq? #maaş #manat #Azərbaycan"
+ },
+ "voice_check": "18:30: PASS (max 0.48 dB off the raw recording, 500 Hz–12 kHz)"
 }

@@ -1,0 +1,32 @@
+{
+ "hook": "TƏBİƏTDƏ CƏMİ 2 ÖLKƏDƏ BİTƏN «DƏMİR» AĞAC",
+ "beats": [
+  "Dəmirağac təbiətdə yalnız Azərbaycanın cənub-şərqində və İranın şimalında bitir.",
+  "Oduncağı o qədər bərkdir ki, onu dəmirə bənzədirlər. Ondan körpü, alət sapı və telefon dirəyi düzəldiblər.",
+  "Budaqları bir-birinə toxunanda zamanla bitişir.",
+  "Qışın sonunda qırmızı çiçək açır. Amma bu çiçəklərin ləçəyi yoxdur.",
+  "Qırmızı görünən ləçək deyil, çiçəyin erkəkcikləridir.",
+  "Harvard Universitetinin bağında 1881-ci ildə əkilən dəmirağac indi 19 metrdir."
+ ],
+ "pills": [
+  "CƏMİ 2 ÖLKƏ",
+  "DƏMİR KİMİ",
+  "BİTİŞƏN BUDAQLAR",
+  "0 LƏÇƏK",
+  "ƏSLİNDƏ…",
+  "1881-Cİ İL"
+ ],
+ "cy": 0.5,
+ "photo_beats": {
+  "0": "out/2026-12-25/p1_hirkan.jpg",
+  "1": "out/2026-12-25/p2_bark.jpg",
+  "2": "out/2026-12-25/p3_branches.jpg",
+  "3": "out/2026-12-25/p4_flowers.jpg",
+  "4": "out/2026-12-25/p5_stamens.jpg",
+  "5": "out/2026-12-25/p6_old.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -34,16 +34,16 @@
    "reel_hook": "TƏBİƏTDƏ CƏMİ 2 ÖLKƏDƏ BİTƏN «DƏMİR» AĞAC",
    "hook_pick_reason": "Number + rarity + an odd word («dəmir»); beat 1 names the tree and the two countries.",
    "reel_beats": [
-    "Bu, dəmirağacdır. Təbiətdə yalnız Azərbaycanın cənub-şərqində və İranın şimalında bitir.",
-    "Odunu o qədər bərkdir ki, onu dəmirə bənzədirlər. Ondan körpü, alət sapı və telefon dirəyi düzəldiblər.",
-    "Budaqları bir-birinə toxunanda zamanla bitişir və tor kimi görünür.",
+    "Dəmirağac təbiətdə yalnız Azərbaycanın cənub-şərqində və İranın şimalında bitir.",
+    "Oduncağı o qədər bərkdir ki, onu dəmirə bənzədirlər. Ondan körpü, alət sapı və telefon dirəyi düzəldiblər.",
+    "Budaqları bir-birinə toxunanda zamanla bitişir.",
     "Qışın sonunda qırmızı çiçək açır. Amma bu çiçəklərin ləçəyi yoxdur."
    ],
    "twist": "Qırmızı görünən ləçək deyil, çiçəyin erkəkcikləridir.",
-   "payoff": "Harvard Universitetinin bağında 1881-ci ildə əkilən dəmirağac bu gün də böyüyür.",
+   "payoff": "Harvard Universitetinin bağında 1881-ci ildə əkilən dəmirağac indi 19 metrdir.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Lənkəranlı dostuna göndər",
-   "caption": "Dəmirağac: təbiətdə cəmi 2 ölkədə bitən ağac\n\nDəmirağac təbiətdə yalnız Azərbaycanın cənub-şərqində və İranın şimalında bitir. Bizdə ona Talış dağlarında və Hirkan meşələrində rast gəlinir. Odunu çox bərkdir, ona görə ondan körpü, alət sapı və telefon dirəyi düzəldiblər. Budaqları bir-birinə toxunanda zamanla bitişir. Qışın sonunda açan qırmızı çiçəklərin ləçəyi yoxdur. Harvard Universitetinin bağındakı dəmirağac 1881-ci ildə əkilib.\n\n📩 Lənkəranlı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Harvard Arnold Arboretum, Cambridge University Botanic Garden\nFoto: Waheed butt (CC BY-SA 4.0), Salicyna (CC BY-SA 4.0), AnRo0002 (CC0), Vaflilit (CC BY-SA 4.0) — Wikimedia Commons\n\n#dəmirağac #Hirkan #Lənkəran #təbiət #bilirdinizmi",
+   "caption": "Dəmirağac: təbiətdə cəmi 2 ölkədə bitən ağac\n\nDəmirağac təbiətdə yalnız Azərbaycanın cənub-şərqində və İranın şimalında bitir. Bizdə ona Talış dağlarında və Hirkan meşələrində rast gəlinir. Oduncağı çox bərkdir, ona görə ondan körpü, alət sapı və telefon dirəyi düzəldiblər. Budaqları bir-birinə toxunanda zamanla bitişir. Qışın sonunda açan qırmızı çiçəklərin ləçəyi yoxdur: qırmızı görünən erkəkciklərdir. Harvard Universitetinin bağında 1881-ci ildə əkilən dəmirağac indi 19 metrdir.\n\n📩 Lənkəranlı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Harvard Arnold Arboretum, Cambridge University Botanic Garden\nFoto: Waheed butt, Vaflilit, Salicyna, Bärbel Miemietz (CC BY-SA 4.0), Tournasol7 (CC BY 4.0), SB Johnny (CC BY-SA 3.0), AnRo0002 (CC0) — Wikimedia Commons\n\n#dəmirağac #Hirkan #Lənkəran #təbiət #bilirdinizmi",
    "first_comment": "Dəmirağacı meşədə görmüsünüz? 👇",
    "youtube_title": "Dəmirağac: təbiətdə cəmi 2 ölkədə bitən ağac #Hirkan #Lənkəran #təbiət",
    "photo": {
@@ -80,7 +80,19 @@
     "https://arboretum.harvard.edu/stories/into-the-valley-of-parrotia/",
     "https://www.botanic.cam.ac.uk/the-garden/gardens-plantings/trees/persian-ironwood",
     "https://en.wikipedia.org/wiki/Parrotia_persica"
-   ]
+   ],
+   "language_fix": "'Odunu' (firewood) → 'Oduncağı' (the wood); hook subject named in beat 1.",
+   "verified_evening": "Harvard page re-read: range, wood uses, no petals/crimson stamens, self-grafting, 1881 planting (a cutting), 19 m.",
+   "photos_used": [
+    "iran (Waheed butt)",
+    "hirkan (Vaflilit)",
+    "bark (Salicyna)",
+    "ljub (Tournasol7)",
+    "flower2 (AnRo0002)",
+    "flower (SB Johnny)",
+    "rouen (Bärbel Miemietz)"
+   ],
+   "photo_note": "1225_1_sisangan.jpg has a photographer signature → not used."
   },
   {
    "n": 2,
@@ -156,5 +168,23 @@
     "https://en.wikipedia.org/wiki/Chovgan"
    ]
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Dəmirağac (static, music, IG REEL)": 484501621
+ },
+ "tiktok": {
+  "13:00 Dəmirağac": 484501669
+ },
+ "youtube": {
+  "13:00 Dəmirağac": 484501723
+ },
+ "media": {
+  "13:00 Dəmirağac": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-25_1300_demiragac.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-25_1300_demiragac_thumb_yt.jpg",
+ "music_seed": 77122,
+ "yt_thumb_note": "Both 24 Dec YouTube Shorts published but Metricool warned 'Could not upload video thumbnail'.",
+ "audio_check": {
+  "integrated_lufs": -30.0
+ }
 }

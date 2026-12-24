@@ -297,7 +297,25 @@
   "voice_text": "Dörd yüz manatdan beş yüz manata! Yanvarın birindən Azərbaycanda minimum əməkhaqqı artır. İki min on səkkizinci ildə bu, yüz otuz manat idi. Amma beş yüz manat vergi və sığorta çıxılmamış məbləğdir. Özəl sektorda ələ təxminən dörd yüz otuz altı manat çatacaq. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 49,
   "language_check": "Section L: 6 short sentences, everyday words; numbers written out; 'vergi və sığorta çıxılmamış məbləğ' replaces the draft's 'vergidən və sığortadan əvvəldir' (clearer when spoken); no Turkish/Russian forms.",
-  "voice": "pending",
-  "status": "script_ready"
+  "voice": "arif",
+  "status": "voice_ready",
+  "voice_error": null,
+  "arif_mp3": "reels/arif/2026-12-24_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-24_1830_raw.mp3",
+  "words_json": "reels/arif/2026-12-24_1830.words.json",
+  "arif_duration_s": 20.376,
+  "atempo": 0.92,
+  "arif_credits": {
+   "charged": 304,
+   "remaining_before": 7758,
+   "remaining_after": 7454,
+   "monthly_quota": 10000,
+   "attempts": 1,
+   "generation_id": "hxBxYZRi9oPRGP0cdQAR",
+   "flow_id": "1Dn5ETyRJqg89SQUKaTl",
+   "generated_at": "14:52 Baku",
+   "note": "account_get_usage right after generation showed 2242 used (= before this run's 304); remaining_after = 7758 − 304"
+  },
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Voice is 20.4 s → add up to 0.35 s sentence pauses + end hold."
  }
 }

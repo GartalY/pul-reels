@@ -3184,3 +3184,12 @@ ws1225d_logo.svg https://upload.wikimedia.org/wikipedia/en/f/f4/Met_Office.svg
 ws1225d_gain1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Gainford_-_geograph.org.uk_-_6036679.jpg?width=2560
 ws1225d_metpage.html https://en.wikipedia.org/wiki/Met_Office
 ws1225d_aberpage.html https://en.wikipedia.org/wiki/Abergwyngregyn
+ws1225e_g1.jpg https://upload.wikimedia.org/wikipedia/commons/3/31/Gainford_-_geograph.org.uk_-_6036679.jpg
+ws1225e_g4.jpg https://upload.wikimedia.org/wikipedia/commons/7/75/High_Row%2C_Gainford_-_geograph.org.uk_-_3423723.jpg
+ws1225e_g3.jpg https://upload.wikimedia.org/wikipedia/commons/2/26/Terrace_in_Gainford_-_geograph.org.uk_-_5578375.jpg
+ws1225e_g2.jpg https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Green%2C_Gainford_-_geograph.org.uk_-_5578383.jpg
+ws1225e_church.jpg https://upload.wikimedia.org/wikipedia/commons/8/8f/Church_of_St_Bodfan%2C_Abergwyngregyn_-_geograph.org.uk_-_6110981.jpg
+ws1225e_mwd.jpg https://upload.wikimedia.org/wikipedia/commons/e/e2/Pen_y_Mwd%2C_Abergwyngregyn%2C_Gwynedd%2C_Cymru.jpg
+ws1225e_vil1.png https://upload.wikimedia.org/wikipedia/commons/b/bf/Pentref_Abergwyngregyn.png
+ws1225e_vil2.png https://upload.wikimedia.org/wikipedia/commons/d/d0/Awyrlun_o_bentref_Abergwyngregyn%2C_Gwynedd%2C_Cymru.png
+ws1225e_f1.jpg https://upload.wikimedia.org/wikipedia/commons/e/ee/Aber_Falls_2020_034.jpg

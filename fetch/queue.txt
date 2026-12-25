@@ -3108,3 +3108,5 @@ wv1225_pbs.html https://www.pbs.org/newshour/science/meet-earths-newest-wild-cat
 wv1225_phys.html https://phys.org/news/2026-09-earth-wild-cat-species-century.html
 wv1225_sciencealert.html https://www.sciencealert.com/first-new-wild-cat-species-identified-in-over-100-years-is-an-adorably-tiny-tiger
 wv1225_euronews.html https://www.euronews.com/2026/09/18/remarkable-scientists-discover-new-wild-cat-species-for-first-time-in-100-years
+wv1225_p1.jpg https://upload.wikimedia.org/wikipedia/commons/8/84/Leopardus_tilcayo.jpg
+search_wv1225_yungas2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Yungas+Bolivia+forest

@@ -3083,3 +3083,15 @@ r1226_k3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&p
 r1226_k4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&generator=categorymembers&gcmtype=file&gcmlimit=50&gcmtitle=Category:Garry%20Kasparov%20by%20year
 r1226_k5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&generator=categorymembers&gcmtype=file&gcmlimit=50&gcmtitle=Category:Garry%20Kasparov%20in%201985
 r1226_k6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&generator=categorymembers&gcmtype=file&gcmlimit=50&gcmtitle=Category:IBM%20Deep%20Blue
+1226_t_az23.jpg https://www.azernews.az/media/2026/12/24/23.jpg
+1226_t_az25.jpg https://www.azernews.az/media/2026/12/24/25.jpg
+1226_t_az27.jpg https://www.azernews.az/media/2026/12/24/27.jpg
+1226_t_az29.jpg https://www.azernews.az/media/2026/12/24/29.jpg
+1226_t_page6.html https://en.apa.az/energy-and-industry/first-solar-panel-installed-at-azerbaijans-largest-solar-power-plant-photo-updated-479478
+1226_t_page7.html https://news.az/news/first-solar-panel-installed-at-azerbaijan-s-largest-solar-power-plant
+1226_t_page8.html https://masdar.ae/en/renewables/our-projects/bilasuvar-solar-power-plant
+1226_t_page9.html https://www.azernews.az/analysis/246051.html
+1226_t_page10.html https://www.pv-tech.org/masdar-starts-building-760mw-solar-pv-projects-in-azerbaijan
+1226_2_kasparov1.jpg https://upload.wikimedia.org/wikipedia/commons/f/f2/Kasparov_%28rechts%29_met_zijn_gezicht_in_zijn_handen%2C_Bestanddeelnr_933-5214.jpg
+1226_2_kasparov2.jpg https://upload.wikimedia.org/wikipedia/commons/4/44/KRO_schaaktweekamp_Timman_tegen_Kasparov_%28l%29_Garri_Kasparov%2C_Bestanddeelnr_933-5170.jpg
+1226_2_kasparov3.jpg https://upload.wikimedia.org/wikipedia/commons/b/b2/KRO_schaaktweekamp_Timman_tegen_Kasparov_Garri_Kasparov%2C_Bestanddeelnr_933-5171.jpg

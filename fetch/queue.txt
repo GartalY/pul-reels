@@ -3095,3 +3095,7 @@ r1226_k6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&p
 1226_2_kasparov1.jpg https://upload.wikimedia.org/wikipedia/commons/f/f2/Kasparov_%28rechts%29_met_zijn_gezicht_in_zijn_handen%2C_Bestanddeelnr_933-5214.jpg
 1226_2_kasparov2.jpg https://upload.wikimedia.org/wikipedia/commons/4/44/KRO_schaaktweekamp_Timman_tegen_Kasparov_%28l%29_Garri_Kasparov%2C_Bestanddeelnr_933-5170.jpg
 1226_2_kasparov3.jpg https://upload.wikimedia.org/wikipedia/commons/b/b2/KRO_schaaktweekamp_Timman_tegen_Kasparov_Garri_Kasparov%2C_Bestanddeelnr_933-5171.jpg
+1226_t_panel1.jpg https://en.apa.az/storage/news/2025/october/02/big/68de54d728ec668de54d728ec7175940117568de54d728ec468de54d728ec5.jpeg
+1226_t_panel2.jpg https://en.apa.az/storage/news/2025/october/02/big/68de54d73243b68de54d73243c175940117568de54d73243868de54d73243a.jpeg
+1226_t_masdar.jpg https://masdar.ae/-/media/corporate-revamp/banner/inner-page-banner/desktop/projects/bilasuvar-solar-power-plant/bilasuvar-solar-power-plant.jpg
+1226_t_azan.jpg https://www.azernews.az/media/2025/08/14/6738bd0ee58d11bf8b8a868ecabea2c7.jpg

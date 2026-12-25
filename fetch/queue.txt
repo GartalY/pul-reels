@@ -3099,3 +3099,12 @@ r1226_k6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&p
 1226_t_panel2.jpg https://en.apa.az/storage/news/2025/october/02/big/68de54d73243b68de54d73243c175940117568de54d73243868de54d73243a.jpeg
 1226_t_masdar.jpg https://masdar.ae/-/media/corporate-revamp/banner/inner-page-banner/desktop/projects/bilasuvar-solar-power-plant/bilasuvar-solar-power-plant.jpg
 1226_t_azan.jpg https://www.azernews.az/media/2025/08/14/6738bd0ee58d11bf8b8a868ecabea2c7.jpg
+search_wv1225_tilcayo.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=tilcayo
+search_wv1225_tigrinus.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Leopardus+tigrinus
+search_wv1225_pardinoides.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Leopardus+pardinoides
+search_wv1225_yungas.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Yungas+cloud+forest+Bolivia
+wv1225_wiki_tilcayo.json https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts|images|pageimages&explaintext=1&piprop=original&titles=Leopardus_tilcayo&redirects=1
+wv1225_pbs.html https://www.pbs.org/newshour/science/meet-earths-newest-wild-cat-species-living-in-bolivia-and-the-first-named-in-over-a-century
+wv1225_phys.html https://phys.org/news/2026-09-earth-wild-cat-species-century.html
+wv1225_sciencealert.html https://www.sciencealert.com/first-new-wild-cat-species-identified-in-over-100-years-is-an-adorably-tiny-tiger
+wv1225_euronews.html https://www.euronews.com/2026/09/18/remarkable-scientists-discover-new-wild-cat-species-for-first-time-in-100-years

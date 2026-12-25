@@ -339,6 +339,43 @@
    "generated_at": "14:57 Baku",
    "note": "remaining_before read from the account (2546 used); remaining_after = 7454 − 327"
   },
-  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. ElevenLabs word ends can be late at sentence ends → use reels/2026-12-24_1830/tools/pauses.py for the real pauses."
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. ElevenLabs word ends can be late at sentence ends → use reels/2026-12-24_1830/tools/pauses.py for the real pauses.",
+  "status": "scheduled",
+  "metricool": {
+   "instagram": 485451200,
+   "tiktok": 485451224,
+   "youtube": 485451241
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-25_1830_bilesuvar_gunes_stansiyasi.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-25_1830_bilesuvar_gunes_stansiyasi_thumb_yt.jpg",
+  "yt_thumb_note": "Metricool accepted it at scheduling; the 24 Dec 18:30 and 25 Dec 13:00 Shorts were published with 'Could not upload video thumbnail'.",
+  "voice_check": {
+   "result": "PASS",
+   "db_vs_raw_rel_200_500": {
+    "500-1000": -0.05,
+    "1000-2000": -0.18,
+    "2000-4000": -0.31,
+    "4000-6000": -0.46,
+    "6000-8000": -0.43,
+    "8000-10000": -0.41,
+    "10000-12000": -0.47
+   },
+   "loudness_lufs": -14.7,
+   "peak_dbfs": -1.5,
+   "chain": "raw mp3 -> highpass 60 + atempo 0.92 -> +0.35 s inserted in the middle of 5 sentence pauses -> constant gain -> limiter"
+  },
+  "build": "60 fps 9x16, 28.0 s, 19.6 MB. Real panel rows (hook + superlative), zoom-out to 2 000 football pitches, animated sun-tracking panels, station building with its sign + bars 445 vs ≈382 MVt, end card on the real rows. 3 critique rounds in reels/2026-12-25_1830/docs/critique.md.",
+  "photos": {
+   "P1": "Azernews 29.jpg (panel rows)",
+   "P2": "Azernews 25.jpg (station building with sign)",
+   "P3": "Azernews 17981074004563837807_1200x630.jpg (panel rows from the road, cropped; no people)"
+  },
+  "photo_edit_note": "Only empty sky and bare ground were extended to fill 9:16; P1 panels sharpened x2 with ESRGAN.",
+  "agency_photos": [
+   "https://www.azernews.az/nation/269836.html (P1, P2, P3)"
+  ],
+  "send_line": "📩 Biləsuvarlı dostuna göndər",
+  "first_comment": "Evinizin damına günəş paneli qoyardınız? 👇",
+  "youtube_title": "Biləsuvar: Cənubi Qafqazın ən böyük günəş stansiyası, 943 000 panel #Biləsuvar #enerji"
  }
 }

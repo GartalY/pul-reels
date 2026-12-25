@@ -3110,3 +3110,11 @@ wv1225_sciencealert.html https://www.sciencealert.com/first-new-wild-cat-species
 wv1225_euronews.html https://www.euronews.com/2026/09/18/remarkable-scientists-discover-new-wild-cat-species-for-first-time-in-100-years
 wv1225_p1.jpg https://upload.wikimedia.org/wikipedia/commons/8/84/Leopardus_tilcayo.jpg
 search_wv1225_yungas2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Yungas+Bolivia+forest
+search_wv1225_yungas3a.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gcmtitle=Category:Yungas
+search_wv1225_yungas3b.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gcmtitle=Category:Bolivian_Yungas
+search_wv1225_yungas3c.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gcmtitle=Category:Coroico
+search_wv1225_yungas3d.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gcmtitle=Category:Leopardus_tilcayo
+search_wv1225_yungas3e.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Yungas+cloud+forest
+search_wv1225_yungas3f.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Coroico+Yungas
+search_wv1225_yungas3g.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gcmtitle=Category:Cotapata_National_Park_and_Integrated_Management_Natural_Area
+wv1225_yungaswiki.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&titles=Bolivian_Yungas|Yungas

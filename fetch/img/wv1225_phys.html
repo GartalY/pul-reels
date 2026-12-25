@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- 
+  ERROR PAGE: 400 Bad Request
+  This page is displayed when a client sends a malformed request that cannot be processed.
+  Reason: Invalid request syntax or security policy violation
+  For bot/crawler information: This is a client-side error and should not be retried without modification.
+  Status: 400 - Bad Request
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>400 Bad Request</title>
+    <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:#f4f4f4;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+    .container{background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.3);max-width:500px;padding:60px 40px;text-align:center}
+    .error-code{font-size:72px;font-weight:700;background:linear-gradient(135deg,#1537a4 0%,#e62a59 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:20px}
+    h1{font-size:28px;color:#1a1a1a;margin-bottom:15px;font-weight:600}
+    p{font-size:16px;color:#555;line-height:1.6;margin-bottom:30px}
+    .suggestion{font-size:14px;color:#888;background:#f5f5f5;padding:15px;border-radius:4px;margin-top:30px;text-align:left}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="error-code">400</div>
+        <h1>Bad Request</h1>
+        <p>Your request has been blocked by our server's security policies.</p>
+        <div class="suggestion">
+            <strong>What to do:</strong> If you believe this is an error, please contact our <a href="https://sciencex.com/help/feedback/" rel="nofollow">support team</a>.
+        </div>
+    </div>
+</body>
+</html>

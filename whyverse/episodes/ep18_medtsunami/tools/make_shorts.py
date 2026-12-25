@@ -10,7 +10,9 @@ s = open(TLF).read(); TL = json.loads(s[s.index('=') + 1:s.index(';if(')]); L = 
 def wt(i, w, n=0, end=False):
     k = [x for x in L[i]['words'] if re.sub(r'\W', '', x['w'].lower()).startswith(w)][n]; return k['end' if end else 't']
 NAME, TITLE = 'ep18_s1_song_saved_island', ['78,000 PEOPLE.', 'A GIANT TSUNAMI.', '7 DEATHS.']
-AUDIO = [(L['c6_1h']['t'] - 0.08, L['c6_1h']['end'] + 0.15), (L['c6_2']['t'] - 0.05, wt('c6_2', 'began', 0, True) + 0.12), (L['c6_3']['t'] - 0.05, wt('c6_3', 'land', 0, True) + 0.12), (L['c6_4']['t'] - 0.05, L['c6_4']['end'] + 0.25)]
+# last word of each range (word times are estimates, the cut sits in the measured pause)
+LAST = {'c6_2': 'began.', 'c6_3': 'land.'}
+AUDIO = [(L['c6_1h']['t'] - 0.08, L['c6_1h']['end'] + 0.15), (L['c6_2']['t'] - 0.05, wt('c6_2', 'in', 2) - 0.5), (L['c6_3']['t'] - 0.05, wt('c6_3', 'land', 0, True) + 0.12), (L['c6_4']['t'] - 0.05, L['c6_4']['end'] + 0.25)]
 HOLD = 1.5
 def ev(k): return float(subprocess.run(['node', '-e', f"console.log(require('{os.path.abspath(os.path.dirname(TLF))}/score').ev.{k})"], capture_output=True, text=True).stdout)
 d = [b - a for a, b in AUDIO]
@@ -23,8 +25,10 @@ def words():
     out = []; off = 0
     for a, b in AUDIO:
         for l in TL['lines']:
+            if not (a - 0.2 <= l['t'] < b): continue
             for w in l['words']:
-                if a <= w['t'] < b: out.append({'w': w['w'], 't': w['t'] - a + off, 'end': min(w['end'], b) - a + off})
+                out.append({'w': w['w'], 't': min(w['t'], b - 0.35) - a + off, 'end': min(w['end'], b) - a + off})
+                if w['w'] == LAST.get(l['id']): break
         off += b - a
     r = []; i = 0
     while i < len(out):
@@ -37,7 +41,7 @@ def ass(path, tot):
     ws = words(); cues = []; cur = []
     for i, w in enumerate(ws):
         cur.append(w); full = re.search(r'[.?!]$', w['w']); com = re.search(r'[,:;]$', w['w'])
-        if full or (com and len(cur) >= 4) or len(cur) >= 9 or i == len(ws) - 1: cues.append(cur); cur = []
+        if full or (com and len(cur) >= 3) or len(cur) >= 11 or i == len(ws) - 1: cues.append(cur); cur = []
     ts = lambda x: f'{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}'
     hdr = '[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: Cap,Inter,66,&H00FFFFFF,&H00FFFFFF,&H30662B12,&H30662B12,-1,0,0,0,100,100,0,0,3,20,0,8,90,90,1345,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
     ev_ = []; stop = tot - HOLD

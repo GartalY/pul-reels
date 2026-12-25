@@ -1,6 +1,6 @@
 # Ep18 — Why a Mediterranean Tsunami Is Called "Inevitable" — NOTES
 
-status: IN PROGRESS (film complete, rendering)
+status: DONE — SCHEDULED Sat 26 Dec 2026 19:00 London / 23:00 Baku (Metricool 486132528); cut Short Sun 27 Dec 23:00 London / Mon 28 Dec 03:00 Baku (YT 486132549 with thumb_yt / IG 486132563 / TT 486132575). Media: whyverse-media/ep18/
 
 - **Timing:** run started Sat 26 Dec 00:23 Baku (checked against an HTTP Date header).
 - **Topic choice (trend first):** stories of the last days checked (trend scouts 21–25 Dec, Euronews bulletins of 25 Dec, ScienceDaily / Live Science top stories, web searches). War, crime, deaths and politics have no lasting "why"
@@ -39,3 +39,10 @@ RESEARCH.md (every number with its link).
 - "Inevitable" is the headline word; UNESCO's own wording is a chance close to 100 % for ≥ 1 m somewhere in the basin. The film says so in chapter 3 and in the description.
 - 7 deaths on Simeulue is the local officials' count; a UN count was higher. AD 365: one quake or several is disputed (both told). Stromboli's run-up is given as ~10 to 20 m in different sources.
 - Cross-sections are not to scale. Music is synthesised and measured, not listened to; pronunciation was checked in phonemes, not by ear.
+
+## Render + checks
+- Resumable 22.5 s chunks (tools/render_chunks.sh), 27 chunks, ≈ 200–250 s each with 2 Chromium workers, ≈ 97 min, no restarts. Final: film/out/ep18_medtsunami.mp4 (not in git), libx264 medium CRF 30 -r 60 (CRF 29 gave 93 MB), AAC 160k, +faststart.
+  ffprobe: h264 1920×1080, 60/1 fps, 35,969 frames, 599.5 s, 85.8 MB. The sandbox ffmpeg swaps "-preset medium" for veryfast; set SANDBOX_FFMPEG_VERYFAST_FOR_NAMED_PRESET=0 to get the named preset.
+- voice_check on the final mp4: 0.16 dB (PASS).
+- verify: title_2 / title_3 pictures +1 f ✓; title_1 and logo pictures −16 f ✗ because the tile-flip transition starts before the marker (same cosmetic pattern as earlier episodes); the title sounds are "unclear" (brass and slam overlap). Not re-rendered.
+- Frames checked from every chapter in the final mp4. Cut Short: 34.1 s, 1080×1920, 60 fps, −14.6 LUFS, thumb_yt = its frame at 0.3 s.

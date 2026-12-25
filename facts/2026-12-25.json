@@ -339,6 +339,6 @@
    "generated_at": "14:57 Baku",
    "note": "remaining_before read from the account (2546 used); remaining_after = 7454 − 327"
   },
-  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. ElevenLabs word ends can be late at sentence ends → use tools/pauses.py for the real pauses."
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. ElevenLabs word ends can be late at sentence ends → use reels/2026-12-24_1830/tools/pauses.py for the real pauses."
  }
 }

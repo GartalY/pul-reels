@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -43,7 +43,7 @@
    "payoff": "Ən azı 201, ən çoxu 985 dənə çıxıb. Orta hesabla 488.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Göyçaylı dostuna göndər",
-   "caption": "Göyçay narı: bayramın qalibi 1 kq 250 qram gəlib\n\nGöyçayda Nar bayramı 2006-cı ildən keçirilir. Bayramda ən böyük nar da seçilir. 2014-cü ildə qalib narın çəkisi 1 kq 250 qram olub. Müqayisə üçün: bir elmi tədqiqatda «Wonderful» sortundan olan narların orta çəkisi 345 qram çıxıb. Alimlər həmin narların dənələrini də sayıblar: 201-dən 985-ə qədər, orta hesabla 488. 2020-ci ildə UNESCO Nar bayramını qeyri-maddi mədəni irs siyahısına saldı.\n\n📩 Göyçaylı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: UNESCO, Azernews, Prezident Kitabxanası, HortScience\nFoto: PEPE GADEIRAS (CC BY 4.0), Fernando Espí (CC0), Olaolsl (CC BY 4.0), Abilqosimova (CC BY 4.0), Gary Todd (ictimai mülkiyyət) — Wikimedia Commons\n\n#nar #Göyçay #Narbayramı #UNESCO #bilirdinizmi",
+   "caption": "Göyçay narı: bayramın qalibi 1 kq 250 qram gəlib\n\nGöyçayda Nar bayramı 2006-cı ildən keçirilir. Bayramda ən böyük nar da seçilir. 2014-cü ildə qalib narın çəkisi 1 kq 250 qram olub. Müqayisə üçün: bir elmi tədqiqatda «Wonderful» sortundan olan narların orta çəkisi 345 qram çıxıb. Alimlər həmin narların dənələrini də sayıblar: 201-dən 985-ə qədər, orta hesabla 488. 2020-ci ildə UNESCO Nar bayramını qeyri-maddi mədəni irs siyahısına saldı.\n\n📩 Göyçaylı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: UNESCO, Azernews, Prezident Kitabxanası, HortScience\nFoto (illüstrativ): PEPE GADEIRAS, Olaolsl, Abilqosimova (CC BY 4.0), George E. Koronaios (CC BY-SA 2.0), Fernando Espí (CC0), Jebulon, Gary Todd (ictimai mülkiyyət) — Wikimedia Commons\n\n#nar #Göyçay #Narbayramı #UNESCO #bilirdinizmi",
    "first_comment": "Narı necə yeyirsiniz: dənələyib, yoxsa sıxıb? 👇",
    "youtube_title": "Göyçay narı: 1 kq 250 qram! Bir narda neçə dənə var? #nar #Göyçay #UNESCO",
    "photo": {
@@ -88,7 +88,18 @@
     "https://www.azernews.az/travel/89590.html",
     "https://www.azadliq.org/a/27350974.html",
     "https://crec.ifas.ufl.edu/media/crecifasufledu/extension/pomegranates/pdf/hortscience_46_6_908-912.pdf"
-   ]
+   ],
+   "verified_evening": "Azernews (9 Nov 2015) re-read: 2015 winner 1.165 kg, 'last year' 1.250 kg. HortScience page re-read: 'Wonderful', 48 fruit, up to 985 arils; the 345 g / 201 / 488 table values were not visible there, they come from the 09:10 check of the PDF.",
+   "photos_used": [
+    "market (PEPE GADEIRAS)",
+    "pompeii (Gary Todd)",
+    "deux (Jebulon, PD)",
+    "tree (Abilqosimova)",
+    "athens (George E. Koronaios, CC BY-SA 2.0)",
+    "seed (Fernando Espí)",
+    "arils (Olaolsl)"
+   ],
+   "photo_note": "None is from Göyçay → caption says 'Foto (illüstrativ)'."
   },
   {
    "n": 2,
@@ -163,5 +174,23 @@
    "voice_note": "Shortened from ~70 to the 40–50-word limit (VIEWER FEEDBACK 24 Nov).",
    "photo_note": "1980s match against Timman, not Deep Blue. No Deep Blue machine photo found yet."
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Göyçay narı (static, music, IG REEL)": 485747982
+ },
+ "tiktok": {
+  "13:00 Göyçay narı": 485748012
+ },
+ "youtube": {
+  "13:00 Göyçay narı": 485748038
+ },
+ "media": {
+  "13:00 Göyçay narı": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-26_1300_goycay_nari.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-26_1300_goycay_nari_thumb_yt.jpg",
+ "yt_thumb_note": "Both 25 Dec YouTube Shorts published but Metricool warned 'Could not upload video thumbnail' (same as 24 Dec).",
+ "music_seed": 27314,
+ "audio_check": {
+  "integrated_lufs": -30.0
+ }
 }

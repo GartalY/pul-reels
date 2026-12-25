@@ -1,0 +1,25 @@
+{
+ "hook": "1 KQ 250 QRAM: GÖYÇAYIN QALİB NARI",
+ "beats": [
+  "Göyçayda Nar bayramı 2006-cı ildən keçirilir. Orada ən böyük nar da seçilir.",
+  "2014-cü ildə qalib narın çəkisi 1 kq 250 qram olub.",
+  "Müqayisə üçün: bir tədqiqatda narların orta çəkisi 345 qram çıxıb.",
+  "2020-ci ildə UNESCO Nar bayramını qeyri-maddi mədəni irs siyahısına saldı.",
+  "Bəs bir narda neçə dənə var? Alimlər oturub sayıblar.",
+  "Ən azı 201, ən çoxu 985 dənə çıxıb. Orta hesabla 488."
+ ],
+ "pills": ["GÖYÇAY, 2006", "1 KQ 250 Q", "ORTA ÇƏKİ: 345 Q", "UNESCO, 2020", "NEÇƏ DƏNƏ?", "201–985 DƏNƏ"],
+ "cy": 0.5,
+ "photo_beats": {
+  "0": "out/2026-12-26/p1_branch.jpg",
+  "1": "out/2026-12-26/p2_two.jpg",
+  "2": "out/2026-12-26/p3_one.jpg",
+  "3": "out/2026-12-26/p4_hang.jpg",
+  "4": "out/2026-12-26/p5_seed.jpg",
+  "5": "out/2026-12-26/p6_arils.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

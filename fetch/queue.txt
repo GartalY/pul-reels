@@ -3142,3 +3142,12 @@ wv1225_y4.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/COROICO.jpg
 1226_u_az21.jpg https://www.azernews.az/media/2026/12/24/21.jpg
 1226_u_trend.html https://az.trend.az/azerbaijan/politics/4261216.html
 1226_u_masdarnews.html https://masdar.ae/en/news/newsroom
+1226_v_21.jpg https://az.trend.az/media/2026/12/24/prezident_ges_21.jpg
+1226_v_22.jpg https://az.trend.az/media/2026/12/24/prezident_ges_22.jpg
+1226_v_23.jpg https://az.trend.az/media/2026/12/24/prezident_ges_23.jpg
+1226_v_24.jpg https://az.trend.az/media/2026/12/24/prezident_ges_24.jpg
+1226_v_25.jpg https://az.trend.az/media/2026/12/24/prezident_ges_25.jpg
+1226_v_26.jpg https://az.trend.az/media/2026/12/24/prezident_ges_26.jpg
+1226_v_27.jpg https://az.trend.az/media/2026/12/24/prezident_ges_27.jpg
+1226_v_28.jpg https://az.trend.az/media/2026/12/24/prezident_ges_28.jpg
+1226_v_29.jpg https://az.trend.az/media/2026/12/24/prezident_ges_29.jpg

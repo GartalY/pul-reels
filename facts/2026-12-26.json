@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-26",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-25 09:10 run. Sat 26 Dec. facts[0] = Göyçay narı (food/culture, new). facts[1] = Kasparov–Deep Blue (technology/chess), spare re-used from 21 Dec. Other spares: Çövkən (2026-12-25 facts[1]) if today's solar trend runs, Xəzər (24 Dec), Batabat, Azersky, Gəmiqaya, Qara Qarayev. Idea for next week when the space quota resets: Kərim Kərimov (Baku-born head of the Soviet space State Commission), not verified yet.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "format_13": "fact",
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Yemək / Mədəniyyət (nar, Göyçay Nar bayramı)",
+   "subject": "Goychay Pomegranate Festival: first held 3 Nov 2006 (Göyçay encyclopedia, Presidential Library), every year in Oct/Nov, UNESCO Representative List 16 Dec 2020 (UNESCO, Presidential Library). It has a 'largest pomegranate' contest: the 2014 winner weighed 1 kg 250 g (Azernews, Azadlıq), 2013 1 kg 225 g (lent.az), 2015 1 kg 165 g (Azernews, Azadlıq). Scientific comparison: 'Wonderful' pomegranates in a HortScience study averaged 345 g (114–623 g) and held 201–985 arils, mean 488.",
+   "context_check": "(1) Do NOT say 'record': gomap.az reports 1 kg 400 g in 2012 (single source), and FreshPlaza reports a 2.60 kg Guinness fruit from China (2017, single source) → say 'qalib nar', year 2014. (2) 345 g and 201–985 are from one study of one variety ('Wonderful') → 'bir tədqiqatda'. (3) The '613 seeds' story is not a fact → skip. (4) Number of varieties differs (about 40 / about 70) → skip. (5) No health claims. (6) Festival was not held every single year (pause around 2020) → don't say 'hər il fasiləsiz'. (7) None of the photos is from Göyçay → never label them as Göyçay.",
+   "hook_options": [
+    "1 KQ 250 QRAM: GÖYÇAYIN QALİB NARI",
+    "BİR NARDA NEÇƏ DƏNƏ VAR? 201-DƏN 985-Ə QƏDƏR",
+    "ADİ NARDAN 3 DƏFƏ AĞIR: GÖYÇAY NARI",
+    "ƏN BÖYÜK NARA MÜKAFAT VERƏN ŞƏHƏR: GÖYÇAY",
+    "NARIN DA BAYRAMI VAR: GÖYÇAY, 2006"
+   ],
+   "reel_hook": "1 KQ 250 QRAM: GÖYÇAYIN QALİB NARI",
+   "hook_pick_reason": "Number first, easy to picture in the hand, names Göyçay on frame 0; the seed count is kept as the payoff.",
+   "reel_beats": [
+    "Göyçayda Nar bayramı 2006-cı ildən keçirilir. Orada ən böyük nar da seçilir.",
+    "2014-cü ildə qalib narın çəkisi 1 kq 250 qram olub.",
+    "Müqayisə üçün: bir tədqiqatda narların orta çəkisi 345 qram çıxıb.",
+    "2020-ci ildə UNESCO Nar bayramını qeyri-maddi mədəni irs siyahısına saldı."
+   ],
+   "twist": "Bəs bir narda neçə dənə var? Alimlər oturub sayıblar.",
+   "payoff": "Ən azı 201, ən çoxu 985 dənə çıxıb. Orta hesabla 488.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Göyçaylı dostuna göndər",
+   "caption": "Göyçay narı: bayramın qalibi 1 kq 250 qram gəlib\n\nGöyçayda Nar bayramı 2006-cı ildən keçirilir. Bayramda ən böyük nar da seçilir. 2014-cü ildə qalib narın çəkisi 1 kq 250 qram olub. Müqayisə üçün: bir elmi tədqiqatda «Wonderful» sortundan olan narların orta çəkisi 345 qram çıxıb. Alimlər həmin narların dənələrini də sayıblar: 201-dən 985-ə qədər, orta hesabla 488. 2020-ci ildə UNESCO Nar bayramını qeyri-maddi mədəni irs siyahısına saldı.\n\n📩 Göyçaylı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: UNESCO, Azernews, Prezident Kitabxanası, HortScience\nFoto: PEPE GADEIRAS (CC BY 4.0), Fernando Espí (CC0), Olaolsl (CC BY 4.0), Abilqosimova (CC BY 4.0), Gary Todd (ictimai mülkiyyət) — Wikimedia Commons\n\n#nar #Göyçay #Narbayramı #UNESCO #bilirdinizmi",
+   "first_comment": "Narı necə yeyirsiniz: dənələyib, yoxsa sıxıb? 👇",
+   "youtube_title": "Göyçay narı: 1 kq 250 qram! Bir narda neçə dənə var? #nar #Göyçay #UNESCO",
+   "photo": {
+    "path": "fetch/img/1226_1_market.jpg",
+    "credit": "Foto: PEPE GADEIRAS, CC BY 4.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:GRANADAS.jpg",
+    "cx": 0.6,
+    "cy": 0.65,
+    "full": true,
+    "note": "3472×4624 portrait, two big pomegranates on the tree. Opened at full frame: no watermark, sharp. Not from Göyçay."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1226_1_seed.jpg",
+     "credit": "Fernando Espí, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Graine_de_grenadier.JPG",
+     "note": "8000×4500 split fruit with red seeds → twist/payoff."
+    },
+    {
+     "path": "fetch/img/1226_1_arils.jpg",
+     "credit": "Olaolsl, CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Eksplozja_granatu.jpg",
+     "note": "4288×2848 burst fruit, Croatia → payoff."
+    },
+    {
+     "path": "fetch/img/1226_1_tree.jpg",
+     "credit": "Abilqosimova, CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Anor_daraxti_mevasi.jpg",
+     "note": "3072×4096 portrait single fruit → beat 3."
+    },
+    {
+     "path": "fetch/img/1226_1_pompeii.jpg",
+     "credit": "Gary Todd, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Fruit_in_Pompeii_Ruins_(48445438611).jpg",
+     "note": "6000×4000 branch → beat 1 or 4."
+    }
+   ],
+   "sources": [
+    "https://ich.unesco.org/en/RL/nar-bayrami-traditional-pomegranate-festivity-and-culture-01511",
+    "https://unesco.preslib.az/az/page/SuiYoVlUOq",
+    "https://goychay-encyclopedia.az/nar-bayrami/",
+    "https://www.azernews.az/travel/89590.html",
+    "https://www.azadliq.org/a/27350974.html",
+    "https://crec.ifas.ufl.edu/media/crecifasufledu/extension/pomegranates/pdf/hortscience_46_6_908-912.pdf"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Texnologiya / Məşhur insanlar (Kasparov vs Deep Blue)",
+   "subject": "Garry Kasparov, born 13 April 1963 in Baku (chess.com; snl.no; history.com 'Azerbaijan'). World champion 1985 at 22 by beating Anatoly Karpov, youngest ever at the time (chess.com '22 years, 7 months'; history.com; snl.no). 1996: six-game match v IBM Deep Blue, Philadelphia (Pennsylvania Convention Center), from 10 Feb; Deep Blue won game 1, Kasparov won the match 4–2, final game 17 Feb (IBM; history.com; chess.com; snl.no). Upgrade: 100 million positions/s (1996) → 200 million (1997) (history.com; IBM: 200 million). 1997 rematch, Equitable Center New York, from 3 May; Kasparov won game 1, Deep Blue game 2, games 3–5 drawn, Deep Blue won game 6 on 11 May → 3½–2½ (IBM; history.com; snl.no). Kasparov suspected human help; never resolved (snl.no). IBM retired Deep Blue after 1997 (chess.com; IBM: to the Smithsonian). 32 processors (IBM). Gukesh became world champion at 18 on 12 Dec 2024, breaking Kasparov's youngest record (already verified in facts/used.md 2026-12-11 trend).",
+   "context_check": "(1) Kasparov is today a political figure in Russia — NOTHING about politics; chess + computer only. (2) Say 'Bakıda doğulub', not 'azərbaycanlı'. (3) 'Positions', not 'moves' (mövqe, not gediş). (4) 'First computer to beat a reigning world champion in a classical game' is widely said but not double-sourced here → say only 'ilk oyunu maşın uddu'. (5) Cheating: only 'Kasparov şübhələndi, sübut olunmadı' — no accusation of IBM. (6) Smithsonian = IBM page only → caption 'IBM-ə görə'. (7) Youngest-record years: 1985 → 2024 = 39 years.",
+   "hook_options": [
+    "SANİYƏDƏ 200 MİLYON MÖVQE: BAKIDA DOĞULAN KASPAROV MAŞINA UDUZDU (1997)",
+    "3½ – 2½: KOMPÜTER KASPAROVU UDDU",
+    "1996-DA 4–2 UDDU, 1997-DƏ UDUZDU: KASPAROV vs DEEP BLUE",
+    "22 YAŞDA ÇEMPİON, 34 YAŞDA MAŞINA MƏĞLUB: KASPAROV",
+    "6 OYUN, 1 MAŞIN: BAKILI KASPAROVUN ƏN MƏŞHUR MƏĞLUBİYYƏTİ"
+   ],
+   "reel_hook": "SANİYƏDƏ 200 MİLYON MÖVQE: BAKIDA DOĞULAN KASPAROV MAŞINA UDUZDU (1997)",
+   "hook_pick_reason": "Shocking number first + world-famous NAME + Baku surprise; the 1996 win → 1997 loss reversal and the 39-year record are the payoffs.",
+   "reel_beats": [
+    "Harri Kasparov 1963-cü il aprelin 13-də Bakıda doğulub. 1985-də, 22 yaşında, Anatoli Karpovu udub tarixin ən gənc dünya çempionu oldu.",
+    "1996-cı ilin fevralında Filadelfiyada IBM-in «Deep Blue» kompüteri ilə 6 oyun oynadı. İlk oyunu maşın uddu, amma matçı Kasparov 4–2 qazandı.",
+    "IBM maşını gücləndirdi: saniyədə 100 milyon mövqedən 200 milyon mövqeyə.",
+    "1997-ci ilin mayında Nyu-Yorkda revanş: 11 mayda 6-cı oyunu da maşın uddu. Hesab 3½–2½ — kompüterin xeyrinə."
+   ],
+   "twist": "Kasparov maşına insanların kömək etdiyindən şübhələndi — bu heç vaxt sübut olunmadı. IBM isə Deep Blue-nu bir daha oynatmadı və təqaüdə göndərdi.",
+   "payoff": "Kasparovun «ən gənc çempion» rekordu isə 39 il yaşadı: 2024-də onu 18 yaşlı Qukeş qırdı.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Saniyədə iki yüz milyon mövqe! Bakıda doğulan Harri Kasparov bu kompüterlə oynadı. Min doqquz yüz doxsan altıda Kasparov qalib gəldi. Bir il sonra isə güclənmiş Deep Blue onu uddu. Kasparov insan köməyindən şübhələndi, amma bu, sübut olunmadı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Şahmat oynayan dostuna göndər",
+   "caption": "Kasparov vs Deep Blue: Bakıda doğulan dünya çempionu saniyədə 200 milyon mövqe hesablayan kompüterə uduzdu (1997)\n\nHarri Kasparov 13 aprel 1963-də Bakıda doğulub və 1985-də, 22 yaşında, tarixin ən gənc dünya çempionu olub. 1996-cı ilin fevralında Filadelfiyada IBM-in Deep Blue kompüteri ilə 6 oyunluq matçda ilk oyunu uduzsa da, matçı 4–2 qazandı. IBM maşını gücləndirdi: saniyədə 100 milyon mövqedən 200 milyona. 1997-ci ilin mayında Nyu-Yorkda revanşda Deep Blue 11 mayda 6-cı oyunu udaraq matçı 3½–2½ qazandı. Kasparov insan köməyindən şübhələndi, bu sübut olunmadı. IBM-ə görə, Deep Blue sonra Smitson muzeyinə verildi. Kasparovun ən gənc çempion rekordunu isə 2024-də 18 yaşlı Qukeş qırdı.\n\n📩 Şahmat oynayan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: IBM, History.com, Chess.com, SNL\nFoto: Rob Bogaerts / Anefo (CC0) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#Kasparov #DeepBlue #şahmat #Bakı #bilirdinizmi",
+   "first_comment": "Sizcə bu gün hansısa insan ən güclü şahmat proqramını uda bilərmi? 👇",
+   "youtube_title": "Kasparov vs Deep Blue: kompüter Bakıda doğulan çempionu necə uddu (1997) #Kasparov #şahmat",
+   "visual_ideas": [
+    "Frame 0: '200 000 000' counter racing up beside a chessboard; hook text word-by-word; Kasparov silhouette (curly hair outline, suit) on one side, a tall black server cabinet with blinking lights on the other.",
+    "Baku beat: map pin 'BAKI 1963' → calendar '1985 · 22 YAŞ' with a crown dropping onto the silhouette.",
+    "1996 scoreboard: 6 game slots fill (0-1, then Kasparov wins) → '4–2 KASPAROV'.",
+    "Upgrade beat: server cabinet doubles in size, counter 100 M → 200 M with a spring pop.",
+    "1997 scoreboard: games 1–6 fill (1-0, 0-1, ½, ½, ½, 0-1) → '3½–2½ DEEP BLUE', date '11 MAY 1997' stamps in.",
+    "Twist: a question mark over the server; then the server is wheeled into a museum case ('TƏQAÜD').",
+    "Payoff: record bar 1985 → 2024 grows to '39 İL', a new young silhouette takes the crown; CTA end card; loop back to the counter."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1226_2_kasparov2.jpg",
+     "credit": "Rob Bogaerts / Anefo, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:KRO_schaaktweekamp_Timman_tegen_Kasparov_(l)_Garri_Kasparov,_Bestanddeelnr_933-5170.jpg",
+     "note": "2419×3649 portrait, Kasparov staring over the board, match v Timman → frame 0."
+    },
+    {
+     "path": "fetch/img/1226_2_kasparov3.jpg",
+     "credit": "Rob Bogaerts / Anefo, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:KRO_schaaktweekamp_Timman_tegen_Kasparov_Garri_Kasparov,_Bestanddeelnr_933-5171.jpg",
+     "note": "2419×3649 portrait, same match; 'J. Timman' card at the bottom → crop."
+    },
+    {
+     "path": "fetch/img/1226_2_kasparov1.jpg",
+     "credit": "Anefo, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Kasparov_(rechts)_met_zijn_gezicht_in_zijn_handen,_Bestanddeelnr_933-5214.jpg",
+     "note": "3649×2419 Kasparov with his face in his hands, v Timman → only as mood; never caption it as the Deep Blue match."
+    }
+   ],
+   "sources": [
+    "https://ibm.com/history/deep-blue",
+    "https://www.history.com/this-day-in-history/February-17/kasparov-defeats-chess-playing-computer",
+    "https://www.chess.com/players/garry-kasparov",
+    "https://snl.no/Garri_Kasparov"
+   ],
+   "reused_from": "2026-12-21 facts[1] (planned 20 Dec, not published); facts verified then, not re-checked today. Fits 26 Dec: the World Rapid Championship starts in Istanbul.",
+   "voice_note": "Shortened from ~70 to the 40–50-word limit (VIEWER FEEDBACK 24 Nov).",
+   "photo_note": "1980s match against Timman, not Deep Blue. No Deep Blue machine photo found yet."
+  }
+ ]
+}

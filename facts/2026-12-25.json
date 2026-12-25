@@ -186,5 +186,111 @@
  "yt_thumb_note": "Both 24 Dec YouTube Shorts published but Metricool warned 'Could not upload video thumbnail'.",
  "audio_check": {
   "integrated_lufs": -30.0
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "format_log": "trend",
+  "cat": "Texnologiya / Enerji (Biləsuvar Günəş Elektrik Stansiyası)",
+  "picked_at": "09:11–10:00 Baku 25 Dec (1st trend check)",
+  "rule_note": "Positive national news, 24 Dec, AZ record ('largest in the South Caucasus'). AZ POLITICS RULE: facts only, no praise, no politician in voice or pictures. Not football → no TikTok swap. Today is also the 2nd anniversary of the AZAL crash: not our topic (tragedy + conflict); keep the tone calm, no party effects.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "source_scan": "25 Dec: apa.az feed (to 08:58), axar.az ticker (to 09:15), news.az (to 09:11), anews.az (24 Dec), report.az search hits, AZ and world news searches, AZ sport searches. Google Trends AZ and the oxu.az front page not opened. Skipped: AZAL anniversary, wars (Ukraine, Iran, Cuba), accidents, President's birthday, court cases, Bitcoin. No fresh AZ world-level win found.",
+  "subject": "Biləsuvar Solar Power Plant opened 24 Dec 2026: 445 MW, called the largest solar plant in the South Caucasus (Trend, Report, APA). More than 943,000 double-sided panels, 8,131 single-axis trackers that turn the panels after the sun (Report 2 Oct 2025, Masdar COO). 1,454 ha (APA) ≈ 2,000 football pitches (1,454 / 0.714 = 2,036; konkret.az also says about 2,000). First panel installed October 2025 (APA). More than 961 M kWh a year (Report, APA, Masdar). National solar capacity 381.9 → 826.9 MW, so this one plant exceeds all earlier solar plants together (APA total; onestopesg.com). Expected to cover 4–5% of electricity demand (Renewable Energy Agency director, Oct 2025, sia.az). Developer Masdar (UAE), SOCAR share 25%, investment $385.8 M (APA). Earlier Qaradağ plant: 230 MW, 26 Oct 2023.",
+  "context_check": "(1) 445 MW is peak capacity: it works only when the sun shines → caption says 'günəşli saatlarda'; compare capacity, never 'real power all day'. (2) 'Largest' = South Caucasus, not the world, not the Caspian region. (3) Homes: Report/APA say 320,000+, Masdar's own project page 190,000+ → LEFT OUT everywhere. (4) 1news.az has older numbers (897 M kWh, 467,000 t) → use 961 M. (5) 4–5% is a 2025 forecast → 'gözlənilir'. (6) Built mainly by Masdar with SOCAR's 25% → say so in the caption; not 'we built it alone'. (7) Always write 'günəş stansiyası': 'GES' is also read as hydro plant.",
+  "hook_options": [
+   "943 000 PANEL: CƏNUBİ QAFQAZIN ƏN BÖYÜK GÜNƏŞ STANSİYASI BİLƏSUVARDA",
+   "2 000 FUTBOL MEYDANÇASI QƏDƏR GÜNƏŞ PANELİ: BİLƏSUVAR",
+   "1 STANSİYA ƏVVƏLKİLƏRİN HAMISINDAN GÜCLÜDÜR: BİLƏSUVAR",
+   "445 MEQAVAT: BİLƏSUVAR GÜNƏŞ STANSİYASI AÇILDI",
+   "GÜNƏŞİN ARDINCA DÖNƏN 943 000 PANEL: BİLƏSUVAR"
+  ],
+  "reel_hook": "943 000 PANEL: CƏNUBİ QAFQAZIN ƏN BÖYÜK GÜNƏŞ STANSİYASI BİLƏSUVARDA",
+  "hook_pick_reason": "Huge number + superlative + the place name on frame 0; option 2 gives the scale, option 3 is the payoff.",
+  "reel_beats": [
+   "Dekabrın 24-də Biləsuvarda 445 meqavatlıq günəş stansiyası açıldı.",
+   "Sahəsi 1 454 hektardır. Bu, təxminən 2 000 futbol meydançası deməkdir.",
+   "Burada 943 mindən çox panel var. İlk panel 2025-ci ilin oktyabrında quraşdırılıb.",
+   "Stansiya ildə 961 milyon kilovat-saatdan çox elektrik verəcək."
+  ],
+  "twist": "Panellər yerində durmur: gün ərzində günəşin ardınca dönür.",
+  "payoff": "Bu bir stansiya ölkənin əvvəlki bütün günəş stansiyalarının cəmindən güclüdür: 445 meqavat, əvvəlkilər birlikdə təxminən 382.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Doqquz yüz qırx üç min panel! Cənubi Qafqazın ən böyük günəş stansiyası Biləsuvarda açıldı. Sahəsi təxminən iki min futbol meydançası qədərdir. Panellər günəşin ardınca dönür. Bu bir stansiya ölkənin əvvəlki bütün günəş stansiyalarının cəmindən güclüdür. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "send_line": "📩 Biləsuvarlı dostuna göndər",
+  "caption": "Biləsuvar: Cənubi Qafqazın ən böyük günəş stansiyası açıldı\n\nDekabrın 24-də Biləsuvarda 445 meqavatlıq günəş elektrik stansiyası açıldı. 1 454 hektar sahədə 943 mindən çox panel var. Bu, təxminən 2 000 futbol meydançası deməkdir. Panellər gün ərzində günəşin ardınca dönür. Stansiya ildə 961 milyon kilovat-saatdan çox elektrik verəcək. Tam gücünə günəşli saatlarda çatır.\n\nAzərbaycanda günəş stansiyalarının ümumi gücü təxminən 382 meqavatdan 827 meqavata qalxdı. Layihəni BƏƏ-nin Masdar şirkəti qurub, SOCAR-ın payı 25%-dir.\n\n📩 Biləsuvarlı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Report, APA, Trend, Masdar\nFoto: Azernews\nSəs: elevenlabs.io\n\n#Biləsuvar #günəşenerjisi #enerji #Azərbaycan #bilirdinizmi",
+  "first_comment": "Evinizin damına günəş paneli qoyardınız? 👇",
+  "youtube_title": "Biləsuvar: Cənubi Qafqazın ən böyük günəş stansiyası, 943 000 panel #Biləsuvar #enerji",
+  "visual_ideas": [
+   "Frame 0: real Biləsuvar panel photo full-bleed, counter rolls to 943 000, 'BİLƏSUVAR' under it.",
+   "Top-down map: Azerbaijan, pin on Biləsuvar; a grid of football pitches fills the field to 2 000.",
+   "Tracker beat: side view of a panel row turning east to west as the sun crosses the sky.",
+   "Two bars: 'əvvəlki bütün stansiyalar ≈382 MVt' against 'Biləsuvar 445 MVt'; the second one overtakes.",
+   "End: 382 → 827 MVt, CTA + send line. 4–5 pictures, 5–7 s each, one sentence per subtitle screen. No politicians."
+  ],
+  "photos_extra": [
+   {
+    "path": "fetch/img/1226_t_az29.jpg",
+    "credit": "Azernews",
+    "source": "https://www.azernews.az/nation/269836.html",
+    "note": "1057×630 the real panel rows at Biləsuvar → frame 0 and tracker beat."
+   },
+   {
+    "path": "fetch/img/1226_t_az25.jpg",
+    "credit": "Azernews",
+    "source": "https://www.azernews.az/nation/269836.html",
+    "note": "930×630 station building with the sign '445 MVt gücündə «Biləsuvar» Günəş Elektrik Stansiyası' → proves the place."
+   },
+   {
+    "path": "fetch/img/1226_t_az27.jpg",
+    "credit": "Azernews",
+    "source": "https://www.azernews.az/nation/269836.html",
+    "note": "945×630 transformers → output beat."
+   },
+   {
+    "path": "fetch/img/1226_t_az24.jpg",
+    "credit": "Azernews",
+    "source": "https://www.azernews.az/nation/269836.html",
+    "note": "868×630 power lines, evening light."
+   }
+  ],
+  "sources": [
+   "https://report.az/energetika/bilesuvar-ges-in-hesabina-ilde-195-milyon-kubmetr-qaza-qenaet-edilecek",
+   "https://az.trend.az/azerbaijan/politics/4261216.html",
+   "https://en.apa.az/official-news/president-ilham-aliyev-and-first-lady-mehriban-aliyeva-attended-inauguration-of-bilasuvar-solar-power-plant-updated-544191",
+   "https://report.az/en/energy/masdar-bilasuvar-solar-plant-key-to-azerbaijan-s-energy-transformation",
+   "https://onestopesg.com/esg-news/masdar-socar-bilasuvar-solar-azerbaijan",
+   "https://masdar.ae/en/renewables/our-projects/bilasuvar-solar-power-plant",
+   "https://sia.az/en/news/economy/1288626.html"
+  ],
+  "runner_ups": [
+   {
+    "story": "Novruz 2027 = 9 days off in a row, 20–28 March (20–24 Novruz, 25–26 moved rest days, 27–28 weekend). Strongest send potential, but the news is from 16 Dec, not 23 Dec as yesterday's note said → not fresh. Use if nothing bigger holds at 15:23, or as a 13:00 fact. 241 working days in 2027 is HR sites' count, official norm still pending.",
+    "sources": [
+     "https://axar.az/news/toplum/1159080.html",
+     "https://lent.az/xeber/sosial/gelen-il-novruz-bayraminda-ardicil-9-gun-is-olmayacaq-40700757",
+     "https://hrx.az/qeyri-is-gunleri/2027"
+    ]
+   },
+   {
+    "story": "World Rapid & Blitz Chess, Istanbul: rapid 26–28 Dec, blitz 29–30 Dec. Rəcəbov is missing from the updated list (no reason given), Xəzər Babazadə added; Rauf Məmmədov top AZ seed (28th in rapid). Better from 26 Dec, once there are results.",
+    "sources": [
+     "https://www.idman.biz/az/news/chess/173046",
+     "https://www.idman.biz/az/news/chess/171144"
+    ]
+   }
+  ],
+  "photo_note": "All four are only 630 px high → sharp photo over a blurred fill, or zoomed crops. No people in them. NOT for use: 1226_t_masdar.jpg and 1226_t_azan.jpg (look like stock pictures, not shown to be Biləsuvar), 1226_t_panel1/2.jpg (APA watermark), ceremony photos (politicians), 1226_t_mid3.jpg (unrelated).",
+  "photo_credit_note": "Page does not name a photographer; the ceremony gallery is assumed to be the presidential press service's. In the caption write 'Foto: Azernews'.",
+  "agency_photos": [
+   "fetch/img/1226_t_az29.jpg",
+   "fetch/img/1226_t_az25.jpg",
+   "fetch/img/1226_t_az27.jpg",
+   "fetch/img/1226_t_az24.jpg"
+  ]
  }
 }

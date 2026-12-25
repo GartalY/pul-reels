@@ -3151,3 +3151,6 @@ wv1225_y4.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/COROICO.jpg
 1226_v_27.jpg https://az.trend.az/media/2026/12/24/prezident_ges_27.jpg
 1226_v_28.jpg https://az.trend.az/media/2026/12/24/prezident_ges_28.jpg
 1226_v_29.jpg https://az.trend.az/media/2026/12/24/prezident_ges_29.jpg
+1226_w_m0.jpg https://masdar.ae/-/media/corporate-revamp/images/newsroom/news/2026/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant.jpg
+1226_w_m1.jpg https://masdar.ae/-/media/corporate-revamp/images/newsroom/news/2026/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant-1016-x-458-v2-1.jpg
+1226_w_m2.jpg https://masdar.ae/-/media/corporate-revamp/images/newsroom/news/2026/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant-1016-x-458-v2-2.jpg

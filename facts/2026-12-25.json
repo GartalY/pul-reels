@@ -321,6 +321,24 @@
   "voice_text": "Doqquz yüz qırx üç min panel! Dünən Biləsuvarda Cənubi Qafqazın ən böyük günəş stansiyası açıldı. Sahəsi təxminən iki min futbol meydançası qədərdir. Panellər yerində durmur, günəşin ardınca dönür. Bu stansiya təkbaşına ölkənin əvvəlki bütün günəş stansiyalarının cəmindən güclüdür. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 46,
   "language_check": "Section L: short everyday sentences, numbers written out. 'Bu bir stansiya' → 'Bu stansiya təkbaşına'; 'dünən' = 24 Dec, correct on posting day 25 Dec.",
-  "voice": "pending"
+  "voice": "arif",
+  "voice_error": null,
+  "arif_mp3": "reels/arif/2026-12-25_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-25_1830_raw.mp3",
+  "words_json": "reels/arif/2026-12-25_1830.words.json",
+  "arif_duration_s": 23.327,
+  "atempo": 0.92,
+  "arif_credits": {
+   "charged": 327,
+   "remaining_before": 7454,
+   "remaining_after": 7127,
+   "monthly_quota": 10000,
+   "attempts": 1,
+   "generation_id": "eBL0MqNEqMCx8SKo2YhE",
+   "flow_id": "EUVUh8Dj50rDC1t6LAZx",
+   "generated_at": "14:57 Baku",
+   "note": "remaining_before read from the account (2546 used); remaining_after = 7454 − 327"
+  },
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. ElevenLabs word ends can be late at sentence ends → use tools/pauses.py for the real pauses."
  }
 }

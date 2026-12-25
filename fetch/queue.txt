@@ -3038,3 +3038,8 @@ r1226_tc1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&
 r1226_ts1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=Garadagh%20Solar%20Power%20Plant
 r1226_tc2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&generator=categorymembers&gcmtype=file&gcmlimit=50&gcmtitle=Category:Bilasuvar
 r1226_ns3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=Punica%20granatum%20opened%20fruit
+1226_t_page1.html https://en.apa.az/official-news/president-ilham-aliyev-and-first-lady-mehriban-aliyeva-attended-inauguration-of-bilasuvar-solar-power-plant-updated-544191
+1226_t_page2.html https://www.azernews.az/nation/269836.html
+1226_t_page3.html https://report.az/energetika/bilesuvar-ges-in-hesabina-ilde-195-milyon-kubmetr-qaza-qenaet-edilecek
+1226_t_page4.html https://1news.az/en/news/20261224160046768-The-largest-in-the-region-Bilasuvar-boosts-Azerbaijan-s-solar-energy-potential
+1226_t_page5.html https://mid-east.info/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant-in-the-presence-of-president-ilham-aliyev/

@@ -292,5 +292,35 @@
    "fetch/img/1226_t_az27.jpg",
    "fetch/img/1226_t_az24.jpg"
   ]
+ },
+ "reel_1830": {
+  "topic": "Biləsuvar Günəş Elektrik Stansiyası opened 24 Dec 2026: 445 MW, largest solar plant in the South Caucasus, 943,000+ sun-tracking panels, 1,454 ha; stronger than all earlier AZ solar plants together (381.9 → 826.9 MW)",
+  "format": "trend",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "trend_check_2": "14:55 Baku: searches 'Azərbaycan xəbərləri 25 dekabr 2026', 'Azerbaijan news December 25 2026', 'world news today December 25 2026', AZ world-champion searches + apa.az feed (to 14:42) and report.az feed (to 14:47). oxu.az and Google Trends AZ not opened. No fresh AZ world-level win found. 09:10 pick kept.",
+  "runner_ups": [
+   "ADY: record 12 million rail passengers in 2026 (10 M in 2025, 2.8 M in 2021), apa.az 25 Dec 13:37, one source so far. Good for a data animation: https://apa.az/infrastructure/ady-2026-ci-ilde-12-milyon-sernisine-xidmet-gosterib-rekord-gosterici-1026071",
+   "MERS in China (3 cases, WHO): no AZ angle, health scare → skipped"
+  ],
+  "sources": [
+   "https://report.az/en/energy/masdar-bilasuvar-solar-plant-key-to-azerbaijan-s-energy-transformation",
+   "https://lent.az/xeber/siyaset/prezidentle-xanimi-acilisda-fotolent-yenilenib-40701858",
+   "https://bakunews.az/gundem/36942-lham-eliyev-ve-mehriban-eliyeva-bilesuvar-gunes-elektrik-stansiyasinin-acilisinda-istirak-edibler-yenilenib.html",
+   "https://az.trend.az/azerbaijan/politics/4261216.html"
+  ],
+  "hooks": [
+   "Doqquz yüz qırx üç min panel! (943 000 PANEL: CƏNUBİ QAFQAZIN ƏN BÖYÜK GÜNƏŞ STANSİYASI BİLƏSUVARDA)",
+   "2 000 futbol meydançası qədər günəş paneli: Biləsuvar",
+   "1 stansiya əvvəlkilərin hamısından güclüdür: Biləsuvar",
+   "445 meqavat: Biləsuvar günəş stansiyası açıldı",
+   "Günəşin ardınca dönən 943 000 panel: Biləsuvar"
+  ],
+  "hook_pick": "#1: biggest number first, superlative and place named in the 2nd sentence.",
+  "context_check": "Panels 943,000+ (Report, lent.az, bakunews.az); 1,454 ha / 0.714 ≈ 2,036 pitches → 'təxminən'; single-axis trackers 8,131 (Report, Oct 2025, Masdar); 826.9 − 445 = 381.9 MW, so 'cəmindən güclüdür' is about capacity (güc), not yearly output. 'Largest' = South Caucasus only. Full power only in sunny hours, built by Masdar (SOCAR 25%) → caption. No politicians. See `trend.context_check`.",
+  "voice_text": "Doqquz yüz qırx üç min panel! Dünən Biləsuvarda Cənubi Qafqazın ən böyük günəş stansiyası açıldı. Sahəsi təxminən iki min futbol meydançası qədərdir. Panellər yerində durmur, günəşin ardınca dönür. Bu stansiya təkbaşına ölkənin əvvəlki bütün günəş stansiyalarının cəmindən güclüdür. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 46,
+  "language_check": "Section L: short everyday sentences, numbers written out. 'Bu bir stansiya' → 'Bu stansiya təkbaşına'; 'dünən' = 24 Dec, correct on posting day 25 Dec.",
+  "voice": "pending"
  }
 }

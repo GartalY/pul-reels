@@ -3175,3 +3175,12 @@ ws1225c_enwiki.json https://en.wikipedia.org/w/api.php?action=query&format=json&
 ws1225c_geo.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=geosearch&ggsnamespace=6&ggscoord=53.2345|-4.0135&ggsradius=1500&ggslimit=100&prop=imageinfo&iiprop=url|size|extmetadata
 ws1225c_aber.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Abergwyngregyn
 ws1225c_gainsub.html https://commons.wikimedia.org/wiki/Category:Met_Office
+ws1225d_v24.jpg https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&FORMAT=image/jpeg&WIDTH=1620&HEIGHT=2880&BBOX=39,-17,62,4&TIME=2026-12-24&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor,Coastlines_15m
+ws1225d_v24s.jpg https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&FORMAT=image/jpeg&WIDTH=1620&HEIGHT=2880&BBOX=39,-17,62,4&TIME=2026-12-24&LAYERS=VIIRS_SNPP_CorrectedReflectance_TrueColor
+ws1225d_v23.jpg https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&FORMAT=image/jpeg&WIDTH=1620&HEIGHT=2880&BBOX=39,-17,62,4&TIME=2026-12-23&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor
+ws1225d_m24.jpg https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&FORMAT=image/jpeg&WIDTH=1620&HEIGHT=2880&BBOX=39,-17,62,4&TIME=2026-12-24&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor
+ws1225d_logo.png https://en.wikipedia.org/wiki/Special:FilePath/Met_Office.svg?width=1200
+ws1225d_logo.svg https://upload.wikimedia.org/wikipedia/en/f/f4/Met_Office.svg
+ws1225d_gain1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Gainford_-_geograph.org.uk_-_6036679.jpg?width=2560
+ws1225d_metpage.html https://en.wikipedia.org/wiki/Met_Office
+ws1225d_aberpage.html https://en.wikipedia.org/wiki/Abergwyngregyn

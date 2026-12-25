@@ -3168,3 +3168,10 @@ ws1225_menai.json https://commons.wikimedia.org/w/api.php?action=query&format=js
 ws1225_screen.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=640&gsrsearch=Met+Office+Stevenson+screen+weather+station
 ws1225_wiki.json https://en.wikipedia.org/w/api.php?action=query&format=json&titles=Met_Office|Abergwyngregyn|Gainford,_County_Durham|Killerton&prop=images|pageimages&piprop=original&imlimit=100
 ws1225b_aber.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Abergwyngregyn
+ws1225c_cataber.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=100&gcmtitle=Category:Abergwyngregyn&prop=imageinfo&iiprop=url|size|extmetadata
+ws1225c_catfalls.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Aber_Falls&prop=imageinfo&iiprop=url|size|extmetadata
+ws1225c_catmet.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Met_Office&prop=imageinfo&iiprop=url|size|extmetadata
+ws1225c_enwiki.json https://en.wikipedia.org/w/api.php?action=query&format=json&titles=Met_Office|Abergwyngregyn&prop=images&imlimit=100
+ws1225c_geo.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=geosearch&ggsnamespace=6&ggscoord=53.2345|-4.0135&ggsradius=1500&ggslimit=100&prop=imageinfo&iiprop=url|size|extmetadata
+ws1225c_aber.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Abergwyngregyn
+ws1225c_gainsub.html https://commons.wikimedia.org/wiki/Category:Met_Office

@@ -1,0 +1,19 @@
+{
+ "hook": "103 YEARS",
+ "hook_sub": "without a new living wild cat species. Then, in 2026, science named this one: the tilcayo.",
+ "first_pill": "HIDDEN IN PLAIN SIGHT",
+ "beats": [
+  "A Bolivian man took him home as a kitten, thinking he was a house cat.",
+  "DNA showed a separate species: its line split off about 1.4 million years ago.",
+  "He weighs about 1.4 kg. How many live in these Bolivian forests? Unknown."
+ ],
+ "credit": "Source: Lescroart et al., Current Biology, Sept 2026; National Geographic; PBS · Photos: Paola Nogales Ascarrunz (CC BY-SA 4.0), forest: CLAUDIOLD (CC BY 4.0) / Wikimedia Commons",
+ "cta": "Send this to your friend with a cat",
+ "seed": 1225,
+ "out_dur": 1.5,
+ "preview_at": [0, 2.5, 7.0, 10.5, 14.3],
+ "photos": [
+  {"file": "fetch/img/wv1225_p1.jpg", "from_beat": 0, "cx": 0.13, "cx_to": 0.42, "cy": 0.5},
+  {"file": "fetch/img/wv1225_y2.jpg", "from_beat": 2, "cx": 1.0, "cy": 0.5}
+ ]
+}

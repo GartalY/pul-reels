@@ -3167,3 +3167,4 @@ ws1225_sat.json https://commons.wikimedia.org/w/api.php?action=query&format=json
 ws1225_menai.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=640&gsrsearch=Abergwyngregyn+Lavan+Sands+Carneddau
 ws1225_screen.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=640&gsrsearch=Met+Office+Stevenson+screen+weather+station
 ws1225_wiki.json https://en.wikipedia.org/w/api.php?action=query&format=json&titles=Met_Office|Abergwyngregyn|Gainford,_County_Durham|Killerton&prop=images|pageimages&piprop=original&imlimit=100
+ws1225b_aber.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Abergwyngregyn

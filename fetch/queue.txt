@@ -3118,3 +3118,7 @@ search_wv1225_yungas3e.json https://commons.wikimedia.org/w/api.php?action=query
 search_wv1225_yungas3f.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Coroico+Yungas
 search_wv1225_yungas3g.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gcmtitle=Category:Cotapata_National_Park_and_Integrated_Management_Natural_Area
 wv1225_yungaswiki.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&titles=Bolivian_Yungas|Yungas
+wv1225_y1.jpg https://upload.wikimedia.org/wikipedia/commons/5/51/Bosques_nubosos.jpg
+wv1225_y2.jpg https://upload.wikimedia.org/wikipedia/commons/6/65/Coroico2.jpg
+wv1225_y3.jpg https://upload.wikimedia.org/wikipedia/commons/e/e5/SandillanicampamentoChoro.jpg
+wv1225_y4.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/COROICO.jpg

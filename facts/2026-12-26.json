@@ -358,6 +358,24 @@
   "first_comment": "Bakıdan Sumqayıta nə ilə gedirsiniz: qatarla, yoxsa avtobusla? 👇",
   "youtube_title": "12 milyon sərnişin: Azərbaycan qatarlarında əhalidən çox #qatar #Bakı #Sumqayıt",
   "visual_note": "Use trend.photos_extra, but NOT 1227_t_night2.jpg (Tbilisi night train). Payoff picture = 1227_t_esh2.jpg (train at Xırdalan) with '28 DEKABR' + 'XIRDALAN – SUMQAYIT'. Skip the 1990 rewind.",
-  "voice": "pending"
+  "voice": "arif",
+  "voice_error": null,
+  "arif_mp3": "reels/arif/2026-12-26_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-26_1830_raw.mp3",
+  "words_json": "reels/arif/2026-12-26_1830.words.json",
+  "arif_duration_s": 24.633,
+  "atempo": 0.92,
+  "arif_credits": {
+   "charged": 337,
+   "remaining_before": 7127,
+   "remaining_after": 6790,
+   "monthly_quota": 10000,
+   "attempts": 1,
+   "generation_id": "ZQm2Wq2DrLZIOSs5a1Mx",
+   "flow_id": "ObAsqzMSXHy94xijLSVK",
+   "generated_at": "14:58 Baku",
+   "note": "remaining_after = 7127 − 337"
+  },
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. ElevenLabs word ends can be late at sentence ends → use reels/2026-12-24_1830/tools/pauses.py for the real pauses."
  }
 }

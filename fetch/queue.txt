@@ -3154,3 +3154,15 @@ wv1225_y4.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/COROICO.jpg
 1226_w_m0.jpg https://masdar.ae/-/media/corporate-revamp/images/newsroom/news/2026/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant.jpg
 1226_w_m1.jpg https://masdar.ae/-/media/corporate-revamp/images/newsroom/news/2026/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant-1016-x-458-v2-1.jpg
 1226_w_m2.jpg https://masdar.ae/-/media/corporate-revamp/images/newsroom/news/2026/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant-1016-x-458-v2-2.jpg
+1227_s1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Baku+New+Year+tree
+1227_s2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=New+Year+tree+Soviet+Union+1930s
+1227_s3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=новогодняя+ёлка+1950
+1227_s4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Azerbaijan+Railways+Stadler
+1227_s5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Baku+railway+station
+1227_s6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Pavel+Postyshev
+1227_s7.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Bakı+Yeni+il+yolka
+1227_s8.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Azerbaijan+Railways+KISS+train
+1227_t_apa.webp https://apa.az/storage/news/2026/december/25/big/6b2e38f0819866b2e38f08198717981913446b2e38f0819846b2e38f081985.webp
+1227_t_dern1.jpg https://az.trend.az/media/2026/05/08/trend_dernegul_stansiya_1.jpg
+1227_t_dern2.jpg https://az.trend.az/media/2026/05/08/trend_dernegul_stansiya_2.jpg
+1227_t_dern3.jpg https://az.trend.az/media/2026/05/08/trend_yeni_stansiya.jpg

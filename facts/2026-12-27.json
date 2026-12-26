@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-27",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-26 09:10 run. Sun 27 Dec. facts[0] = 1 yanvar / yolka (history, new, timely before New Year and the 28 Dec anniversary of the Pravda article). facts[1] = Çövkən (culture/horses), spare re-used from 25 Dec. Other spares: Kasparov–Deep Blue (26 Dec facts[1]) if today's railway trend runs, Xəzər (24 Dec), Batabat, Azersky, Gəmiqaya, Qara Qarayev. Idea for 28 Dec on (new space quota week): Kərim Kərimov, not verified yet.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "format_13": "fact",
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Tarix / Adət (Yeni il, yolka, 1 yanvar)",
+   "subject": "New Year in the USSR, Azerbaijan included. 1 January was removed from the holidays on 24 Sep 1929 (Wikipedia 'Soviet calendar'; gw2ru: abolished in 1929). Selling New Year/Christmas trees was banned from 1929 (gw2ru; aif.ru). On 28 Dec 1935 Pravda printed Pavel Postyshev's short article asking for New Year trees for children (aif.ru, ukraina.ru, Wikipedia; scan at Glavarkhiv Moscow). First official Soviet tree in Kharkiv within days (30 Dec per ukraina.ru, 31 Dec per rg.ru). 1 January became a day off again by the decree of 23 Dec 1947 (calend.ru, gw2ru, aif.ru), in force from 1948 (rg.ru). 1 Jan 1930 … 1 Jan 1947 = 18 New Year's Days. Azerbaijan today: 1–2 January are holidays (president.az, Report 2027 calendar).",
+   "context_check": "(1) The rules were for the whole USSR; no Baku-specific source → 'SSRİ-də, o cümlədən Azərbaycanda', no Baku anecdotes. (2) 18 is our own count from the dates (1930–1947). (3) First tree is 30 or 31 Dec by source → 'bir neçə gün sonra'. (4) Milli.az's 'trees at Parapet in the 1870s' is one source → left out. (5) No religion: talk about the tree and the day off only. (6) Postyshev was a high Stalin-era official with a dark record → no praise, name only in the caption. (7) Report's 2027 calendar lists 1–2 January as holidays; 4 January is a moved rest day → left out.",
+   "hook_options": [
+    "18 İL 1 YANVAR İŞ GÜNÜ OLUB",
+    "YOLKA SATMAQ QADAĞAN İDİ: 1929–1935",
+    "YENİ İL YOLKASI 1 QƏZET MƏQALƏSİ İLƏ QAYITDI",
+    "1 YANVARDA HAMI İŞƏ GEDİRDİ: 1930–1947",
+    "YOLKANIN QADAĞAN OLDUĞU 6 İL"
+   ],
+   "reel_hook": "18 İL 1 YANVAR İŞ GÜNÜ OLUB",
+   "hook_pick_reason": "Number first, short, hard to believe four days before New Year, and easy to send to parents and grandparents.",
+   "reel_beats": [
+    "1929-cu ildə SSRİ-də 1 yanvar bayram günləri siyahısından çıxarıldı. Bu, Azərbaycana da aid idi.",
+    "Yolka satmaq da qadağan edildi.",
+    "1935-ci il dekabrın 28-də «Pravda» qəzeti yazdı: uşaqlar üçün yolka quraq.",
+    "Bir neçə gün sonra Xarkovda ilk sovet yolkası bəzədildi."
+   ],
+   "twist": "Yolka qayıtdı, amma 1 yanvar yenə iş günü idi.",
+   "payoff": "1 yanvar yalnız 1948-ci ildən yenidən istirahət günü oldu.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Nənənə, babana göndər: onlar xatırlayır?",
+   "caption": "Yeni il: 1 yanvar 18 il iş günü olub\n\n1929-cu ildə SSRİ-də, o cümlədən Azərbaycanda 1 yanvar bayram günləri siyahısından çıxarıldı. Yolka satmaq da qadağan edildi. 1935-ci il dekabrın 28-də «Pravda» qəzetində Pavel Postışevin kiçik məqaləsi çıxdı: uşaqlar üçün yolka qurmaq təklif olunurdu. Bir neçə gün sonra Xarkovda ilk sovet yolkası bəzədildi. Amma 1 yanvar hələ də iş günü idi. O, yalnız 1947-ci il dekabrın 23-də verilən fərmanla, 1948-ci ildən istirahət günü oldu. Bu gün Azərbaycanda yanvarın 1-i və 2-si bayramdır.\n\n📩 Nənənə, babana göndər: onlar xatırlayır?\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Rossiyskaya Qazeta, AiF, Gateway to Russia, Calend.ru, president.az\nFoto: Funknendai, Brandmeister (CC0), Urek Meniashvili (CC BY-SA 3.0) — Wikimedia Commons\n\n#YeniIl #yolka #1yanvar #tarix #bilirdinizmi",
+   "first_comment": "Evdə yolkanı artıq bəzəmisiniz? 👇",
+   "youtube_title": "Yeni il: 1 yanvar 18 il iş günü olub, yolka isə qadağan idi #YeniIl #yolka #tarix",
+   "photo": {
+    "path": "fetch/img/1227_1_tins.jpg",
+    "credit": "Foto: Funknendai, CC0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Soviet_New_Year%27s_tree_and_gift_tins.jpg",
+    "cx": 0.45,
+    "cy": 0.45,
+    "full": true,
+    "note": "2723×3812 portrait: Soviet-era New Year tree with ornaments from the 1930s–1950s and gift tins, Museum of Russian Art, Minneapolis. Exactly the period. Opened: no watermark."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1227_1_baku2013.jpg",
+     "credit": "Urek Meniashvili, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Christmas_tree_in_Azerbaijan_2013.JPG",
+     "note": "3168×4752 portrait, decorations close up → tree beats."
+    },
+    {
+     "path": "fetch/img/1227_1_baku.jpg",
+     "credit": "Urek Meniashvili, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Christmas_tree_in_Baku.JPG",
+     "note": "4752×3168 lit trees in Baku, 29 Dec 2013 → payoff."
+    },
+    {
+     "path": "fetch/img/1227_1_bakucc0.jpg",
+     "credit": "Brandmeister, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Baku_New_Year_tree.jpg",
+     "note": "1280×1024 tree in İçərişəhər; car plates tiny, crop to the tree → last beat."
+    }
+   ],
+   "photo_note": "NOT for use: 1227_1_anti.jpg (1928 cartoon with bottles and a church).",
+   "sources": [
+    "https://gw2ru.com/history/225496-january-1-non-working-day-ussr",
+    "https://www.gw2ru.com/history/1011-how-stalin-banned-christmas",
+    "https://rg.ru/2015/12/28/elka.html",
+    "https://aif.ru/society/history/taynye-yolki-deficit-i-ironiya-sudby-kak-vstrechali-novyy-god-v-sssr",
+    "https://ukraina.ru/exclusive/20201231/1029665867.html",
+    "https://www.calend.ru/events/4653",
+    "https://wikiwand.com/en/Soviet_calendar",
+    "https://president.az/az/pages/view/azerbaijan/holidays"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Mədəniyyət / Ənənə (çövkən, UNESCO 2013)",
+   "subject": "Chovqan: horse-riding game on Karabakh horses, UNESCO List of ICH in Need of Urgent Safeguarding, Dec 2013, session held in Baku. Two teams of five riders (two fullbacks, three forwards), wooden mallets, small leather or wooden ball, janghi folk music, astrakhan hats and long coats (UNESCO). Decline: youth losing interest, migration, shortage of players, trainers and Karabakh horses (UNESCO). Appears in Nizami's «Xosrov və Şirin» and «Kitabi-Dədə Qorqud» (preslib.az, Google Arts). President's Cup since 2006, each December near Şəki (Wikipedia); 8 regions in 2006.",
+   "context_check": "(1) Origin: Wikipedia places it in ancient Iran; relatives across Asia → never 'Azərbaycan icad edib'. (2) Team size: UNESCO 5, Wikipedia 6 → use UNESCO's 5 and name UNESCO. (3) Beylagan vessel dated 9th or 11th century by source → leave out. (4) Relation to polo: say 'poloya bənzəyir', not 'polo bundan yaranıb'. (5) Horse breed only, no conflict framing. (6) It is the URGENT list, not the Representative List. (7) No claim that a 2026 cup is happening: not checked.",
+   "hook_options": [
+    "5-Ə 5, AMMA AT ÜSTÜNDƏ: ÇÖVKƏN",
+    "NİZAMİNİN YAZDIĞI AT OYUNU: ÇÖVKƏN",
+    "2013: UNESCO «TƏCİLİ QORUYUN» DEDİ — ÇÖVKƏN",
+    "10 ATLI, 1 TOP: ÇÖVKƏN",
+    "OYUNÇU DA AZDIR, AT DA: ÇÖVKƏN"
+   ],
+   "reel_hook": "10 ATLI, 1 TOP: ÇÖVKƏN",
+   "hook_pick_reason": "Shortest, number first, instantly drawable, names the game on frame 0.",
+   "reel_beats": [
+    "Çövkəndə iki komanda at üstündə oynayır. Hər komandada 5 atlı var.",
+    "Atlılar ağac çubuqla kiçik topu rəqibin qapısına vururlar.",
+    "Oyun Qarabağ atlarında, cəngi musiqisi altında keçirilir.",
+    "Nizami Gəncəvi «Xosrov və Şirin» poemasında çövkəndən yazıb."
+   ],
+   "twist": "2013-cü ildə UNESCO çövkəni təcili qorunmalı irs siyahısına saldı.",
+   "payoff": "Səbəb: oyunçu, məşqçi və Qarabağ atı azalırdı.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "On atlı, bir top. Bu, çövkəndir. Atlılar ağac çubuqla topu rəqibin qapısına vururlar. Oyun Qarabağ atlarında keçir. Nizami də çövkəndən yazıb. Amma oyunçu da, at da azalırdı. Ona görə UNESCO iki min on üçdə çövkəni təcili qorunan irs siyahısına saldı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 At sevən dostuna göndər",
+   "caption": "Çövkən: Qarabağ atlarında 10 atlı və 1 top\n\nUNESCO-nun təsvirinə görə, çövkəndə hər komandada 5 atlı olur. Onlar ağac çubuqla kiçik topu rəqibin qapısına vururlar. Oyun poloya bənzəyir və cəngi musiqisi ilə müşayiət olunur. Nizami Gəncəvi «Xosrov və Şirin» poemasında çövkəndən yazıb. 2013-cü ildə UNESCO çövkəni təcili qorunmalı irs siyahısına saldı, çünki oyunçu, məşqçi və Qarabağ atı azalırdı.\n\n📩 At sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: UNESCO, Azərbaycan Prezident Kitabxanası, Wikipedia\nFoto: Sefer azeri (CC0), «Xosrov və Şirin» miniatürü, 1543–1544 (ictimai mülkiyyət), İran Milli Kitabxanası və Arxivi (ictimai mülkiyyət) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#çövkən #QarabağAtı #UNESCO #Nizami #bilirdinizmi",
+   "first_comment": "Çövkən oyununu canlı izləmisiniz? 👇",
+   "youtube_title": "Çövkən: 10 atlı, 1 top və Qarabağ atları #çövkən #QarabağAtı #UNESCO",
+   "visual_ideas": [
+    "Frame 0: the 1543–44 «Xosrov və Şirin» miniature full-bleed, '10 ATLI · 1 TOP', slow push-in to the ball.",
+    "Top-down field: 5 v 5 horse icons, ball moves between them into the goal.",
+    "Şəki horses photo full-bleed with label 'QARABAĞ ATI'.",
+    "Second miniature + 'NİZAMİ GƏNCƏVİ' label.",
+    "'2013 · UNESCO' stamp, then icons for player, trainer and horse fade; CTA + send line."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1225_2_xosrov.jpg",
+     "credit": "Naməlum müəllif, Şiraz, 1543–1544 (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Xosrov_və_Şirin_çovkan_oyunu_zamanı.JPG",
+     "note": "2152×3015 portrait: riders, mallets, ball."
+    },
+    {
+     "path": "fetch/img/1225_2_seki.jpg",
+     "credit": "Sefer azeri, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Qarabağ_atları_Şəki_Atçılıq_Mərkəzində.jpg",
+     "note": "1080×720 Karabakh horses, Şəki Equestrian Centre."
+    },
+    {
+     "path": "fetch/img/1225_2_mini15.jpg",
+     "credit": "National Library and Archives of Iran (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Playing_Chovgan,_15th-century_Persian_miniature.jpg",
+     "note": "1080×1919, 15th-c. Persian miniature from a Divan of Hafez → crop to the picture; not a Nizami illustration."
+    },
+    {
+     "path": "fetch/img/1225_2_mdb.jpg",
+     "credit": "Qarabağ atı, 2025 MDB oyunları (CC BY 4.0, Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Qarabağ_atı._2025_MDB_oyunları_açılış_mərasimi.jpg",
+     "note": "1340×886 trick rider, not chovqan → optional, only for the horse breed; add author to the caption if used."
+    }
+   ],
+   "sources": [
+    "https://ich.unesco.org/en/RL/chovqan-a-traditional-karabakh-horse-riding-game-in-the-republic-of-azerbaijan-00905",
+    "https://unesco.preslib.az/en/page/94cplMWz5U",
+    "https://artsandculture.google.com/story/EQVhE_Q1ng4kLA",
+    "https://en.wikipedia.org/wiki/Chovgan"
+   ],
+   "reused_from": "2026-12-25 facts[1] (planned 24 Dec, not published); verified then, not re-checked today."
+  }
+ ]
+}

@@ -9,7 +9,7 @@
  "planned_note": "Planned in the 2026-12-25 09:10 run. Sat 26 Dec. facts[0] = Göyçay narı (food/culture, new). facts[1] = Kasparov–Deep Blue (technology/chess), spare re-used from 21 Dec. Other spares: Çövkən (2026-12-25 facts[1]) if today's solar trend runs, Xəzər (24 Dec), Batabat, Azersky, Gəmiqaya, Qara Qarayev. Idea for next week when the space quota resets: Kərim Kərimov (Baku-born head of the Soviet space State Commission), not verified yet.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend — or fact if facts[1] is used"
+  "18:30": "trend"
  },
  "pending_schedule": [],
  "format_13": "fact",
@@ -192,5 +192,124 @@
  "music_seed": 27314,
  "audio_check": {
   "integrated_lufs": -30.0
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "format_log": "trend",
+  "cat": "Nəqliyyat / Rəqəmlər (ADY, 12 milyon sərnişin)",
+  "picked_at": "09:12–10:00 Baku 26 Dec (1st trend check)",
+  "rule_note": "Neutral/positive national news published 25 Dec 13:20–15:01. AZ POLITICS RULE: facts only, no officials in voice or pictures. Not football → no TikTok swap.",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "source_scan": "26 Dec: en.apa.az feed (to 08:09), axar.az ticker (to 09:18), report.az search hits, AZ/world news, sport and chess searches. apa.az and oxu.az front pages could not be opened; Google Trends AZ not opened. Skipped: wars (Ukraine, Iran, Kuwait), fires, floods in İmişli, arrests, federation elections, drownings, UK warmest Christmas night (already Whyverse), Wham! No. 1 (no AZ angle found in the headlines), Barcelona €1 bn revenue (no AZ part searched).",
+  "subject": "Azerbaijan Railways (ADY): 12 million rail passengers in 2026 (APA 25 Dec, Report 25 Dec, axar.az). By year: 2.8 M (2021), 5.2 M (2022), 7.1 M (2023), 8.5 M (2024), 10 M (2025). Suburban record: about 52,000 passengers a day. Population 10,262,351 on 1 Jan 2026 (State Statistical Committee via Report). Baku–Tbilisi–Baku passenger train back on 25 May 2026 after a stop since March 2020 (karavan.az); two trains a day each way from 1 Nov, about 9.5–10 h. Dərnəgül stop opened 8 May 2026 (Trend). Face-recognition payment 'SİMA Pay' from 15 May 2026 at Baku, Sumqayıt and Koroğlu, first in AZ public transport per ADY (Trend). Older numbers: 2019 = 3.85 M (State Statistical Committee); 2014–2018 = 1.9–2.8 M and '-83% since 1990' (CAREC railway assessment).",
+  "context_check": "(1) 12 M are TRIPS, not different people → 'sərnişin' in the voice, caption says it plainly. (2) CATCH: do NOT call 12 M an all-time record. APA's headline says 'rekord', but CAREC says passenger numbers fell 83% from 1990 to 2018 (2.8 M), which points to roughly 16 M in 1990 (our own calculation, don't publish it). Only the 52,000 a day is called a historic maximum, by ADY, for suburban trains. (3) 2021 was a pandemic year: don't sell '4 times growth' without it → caption gives 2019 = 3.85 M, so 12 M is about 3 times 2019. (4) axar.az says the count runs to 23 Dec, Report says 'during 2026' → 'təxminən 12 milyon'. (5) Baku Metro is not included. (6) Tbilisi restart date is from one source → voice says only 'bu il qayıtdı'.",
+  "hook_options": [
+   "12 MİLYON SƏRNİŞİN: QATARLARDA ÖLKƏ ƏHALİSİNDƏN ÇOX",
+   "2,8 MİLYONDAN 12 MİLYONA: QATARLAR GERİ QAYITDI",
+   "GÜNDƏ 52 000 SƏRNİŞİN: BAKI QATARLARINDA REKORD",
+   "ƏVVƏLCƏ −83%, İNDİ 12 MİLYON: AZƏRBAYCAN QATARLARI",
+   "5 İLDƏ 4 DƏFƏ ÇOX SƏRNİŞİN: AZƏRBAYCAN DƏMİR YOLLARI"
+  ],
+  "reel_hook": "12 MİLYON SƏRNİŞİN: QATARLARDA ÖLKƏ ƏHALİSİNDƏN ÇOX",
+  "hook_pick_reason": "Big number with a scale everyone understands at once; the 83% fall is kept for the twist.",
+  "reel_beats": [
+   "Azərbaycan Dəmir Yolları 2026-cı ildə təxminən 12 milyon sərnişin daşıyıb.",
+   "Ölkənin əhalisi isə təxminən 10 milyon 260 min nəfərdir.",
+   "2021-ci ildə sərnişin sayı cəmi 2,8 milyon idi.",
+   "Bakıətrafı qatarlarda gündə 52 minə qədər sərnişin olur. ADY bunu tarixi maksimum adlandırır."
+  ],
+  "twist": "Halbuki qatarlar az qala boş qalmışdı: 1990-cı ildən 2018-ci ilə qədər sərnişin sayı 83% azalmışdı.",
+  "payoff": "Bu il Bakı–Tbilisi qatarı da qayıtdı. Əvvəl 2020-ci ilin martında dayanmışdı.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "On iki milyon sərnişin! Bu, Azərbaycanın əhalisindən çoxdur. Azərbaycan Dəmir Yolları ilin rəqəmini açıqladı. Beş il əvvəl iki milyon səkkiz yüz min idi. Halbuki min doqquz yüz doxsandan sonra sərnişin sayı səksən üç faiz azalmışdı. Bu il Bakı–Tbilisi qatarı da qayıtdı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "send_line": "📩 Hər gün qatarla gedən dostuna göndər",
+  "caption": "Azərbaycan Dəmir Yolları: 2026-cı ildə 12 milyon sərnişin\n\nQatarlar bu il təxminən 12 milyon sərnişin daşıyıb. Ölkənin əhalisi isə təxminən 10,26 milyon nəfərdir. Burada hər gediş ayrıca sayılır, yəni bir adam bir neçə dəfə hesaba düşür. 2019-cu ildə bu rəqəm 3,85 milyon, pandemiya dövründə, 2021-ci ildə isə 2,8 milyon idi. ADY-yə görə, Bakıətrafı qatarlarda gündəlik sərnişin sayı 52 minə çatıb.\n\nMaraqlısı budur: 1990-cı ildən 2018-ci ilə qədər sərnişin sayı 83% azalmışdı. Bu il Dərnəgül dayanacağı açıldı, Bakı–Tbilisi qatarı da qayıtdı.\n\n📩 Hər gün qatarla gedən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: ADY, Report, APA, Dövlət Statistika Komitəsi, CAREC\nFoto: shankar s. (CC BY 2.0), Superalbs, Araz Yaquboglu, Nemoralis, Robot8A (CC BY-SA 4.0) — Wikimedia Commons; APA\nSəs: elevenlabs.io\n\n#qatar #Bakı #Sumqayıt #ADY #bilirdinizmi",
+  "first_comment": "Bakıdan Sumqayıta nə ilə gedirsiniz: qatarla, yoxsa avtobusla? 👇",
+  "youtube_title": "12 milyon sərnişin: Azərbaycan qatarlarında əhalidən çox #qatar #Bakı #Sumqayıt",
+  "visual_ideas": [
+   "Frame 0: ES2 double-decker train full-bleed, counter rolls to 12 000 000, label 'AZƏRBAYCAN QATARLARI'.",
+   "Two bars: ƏHALİ 10,26 mln against SƏRNİŞİN 12 mln; the second one overtakes.",
+   "Year counter on the track, one wagon added per year: 2,8 → 5,2 → 7,1 → 8,5 → 10 → 12.",
+   "Twist: rewind to 1990, the line falls by 83% to 2018, night platform photo.",
+   "End: route line Bakı → Tbilisi draws on a map (night train photo, label '2020'), CTA + send line. 4–5 pictures, 5–7 s each, one sentence per subtitle screen."
+  ],
+  "photos_extra": [
+   {
+    "path": "fetch/img/1227_t_es2b.jpg",
+    "credit": "shankar s., CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ES2-020_(2),_Baku,_2017-09.jpg",
+    "note": "4608×3456 ADY double-decker at Baku, 2017 → frame 0."
+   },
+   {
+    "path": "fetch/img/1227_t_es2a.jpg",
+    "credit": "shankar s., CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ES2-003_(1),_Baku,_2017-09.jpg",
+    "note": "4608×3456 same class → year counter."
+   },
+   {
+    "path": "fetch/img/1227_t_apa.webp",
+    "credit": "APA",
+    "source": "https://apa.az/infrastructure/ady-2026-ci-ilde-12-milyon-sernisine-xidmet-gosterib-rekord-gosterici-1026071",
+    "note": "1200×800 passengers from behind between two trains, no faces, no visible watermark → population beat."
+   },
+   {
+    "path": "fetch/img/1227_t_vagzal17.jpg",
+    "credit": "Araz Yaquboglu, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bakı_Dəmir_Yolu_Vağzalı_2017.jpg",
+    "note": "1836×3264 portrait, Baku station sign at night."
+   },
+   {
+    "path": "fetch/img/1227_t_vagzal24.jpg",
+    "credit": "Nemoralis, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baku_railway_station_in_2024.jpg",
+    "note": "8160×3768 old Baku station building → 1990 rewind."
+   },
+   {
+    "path": "fetch/img/1227_t_night2.jpg",
+    "credit": "Robot8A, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Night_train_Tbilisi_Baku_13_34_31_180000.jpeg",
+    "note": "4032×3024 the Tbilisi–Baku night train, Jan 2020, two months before the stop → payoff."
+   },
+   {
+    "path": "fetch/img/1227_t_esh2.jpg",
+    "credit": "Superalbs, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ADY_ESh2_at_Xırdalan.jpg",
+    "note": "5184×3456 Baku–Sumqayıt train at Xırdalan, 2020 → 52 000 beat."
+   }
+  ],
+  "photo_note": "NOT for use: 1227_t_dern1/2/3.jpg (Trend watermark).",
+  "agency_photos": [
+   "fetch/img/1227_t_apa.webp"
+  ],
+  "sources": [
+   "https://apa.az/infrastructure/ady-2026-ci-ilde-12-milyon-sernisine-xidmet-gosterib-rekord-gosterici-1026071",
+   "https://report.az/infrastruktur/bu-il-ady-12-milyon-sernisin-dasiyib",
+   "https://axar.az/news/toplum/1161872.html",
+   "https://report.az/en/domestic-politics/azerbaijan-population-reaches-10-26-million",
+   "https://www.stat.gov.az/menu/6/statistical_yearbooks/source/transport_2024.pdf",
+   "https://www.carecprogram.org/uploads/2020-CAREC-Railway-Assessment_AZE_4th_2021-3-4_WEB.pdf",
+   "https://karavan.az/az/seyahetciler-klubu/tbilisi-baki-qatari-2026/",
+   "https://az.trend.az/azerbaijan/society/4183780.html"
+  ],
+  "runner_ups": [
+   {
+    "story": "World Rapid & Blitz Chess, Istanbul: rapid starts TODAY (26–28 Dec), blitz 29–30 Dec, prize fund €1.05 M. About 15 Azerbaijanis (Rauf Məmmədov, Aydın Süleymanlı, Günay Məmmədzadə …); Rəcəbov replaced by Xəzər Babazadə. No results found at 09:50. Take it at 15:23 only if an Azerbaijani is leading or beats a big name.",
+    "sources": [
+     "https://operativmm.az/az/post/azerbaycanin-15-sahmatcisi-rapid-ve-blits-uzre-dunya-cempionatinda-yarisacaq/91561",
+     "https://www.idman.biz/az/news/chess/173046"
+    ]
+   },
+   {
+    "story": "New Year fireworks in Baku: Dənizkənarı Milli Park, night of 31 Dec to 1 Jan (Baku City Executive Power, 25 Dec). Start time not published. Useful and sendable, but thin; stronger around 29–30 Dec with the time.",
+    "sources": [
+     "https://report.az/daxili-siyaset/dunya-azerbaycanlilarinin-hemreylik-gunu-ve-yeni-il-munasibetile-dekabrin-31-i-atesfesanliq-olacaq"
+    ]
+   }
+  ]
  }
 }

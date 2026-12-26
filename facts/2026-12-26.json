@@ -353,7 +353,7 @@
   "voice_text": "On iki milyon sərnişin! Bu, Azərbaycanın əhalisindən çoxdur. Azərbaycan Dəmir Yolları bu ilin rəqəmini açıqladı. Amma burada hər gediş ayrıca sayılır. İki min iyirmi birdə, pandemiya vaxtı, cəmi iki milyon səkkiz yüz min idi. Dekabrın iyirmi səkkizində Xırdalan–Sumqayıt qatarları da qayıdır. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 50,
   "language_check": "Section L: short everyday sentences, numbers written out, exact date instead of 'iki gün sonra'.",
-  "caption": "Azərbaycan Dəmir Yolları: 2026-cı ildə 12 milyon sərnişin\n\nQatarlar bu il təxminən 12 milyon sərnişin daşıyıb. Ölkənin əhalisi isə təxminən 10,26 milyon nəfərdir. Burada hər gediş ayrıca sayılır, yəni bir adam bir neçə dəfə hesaba düşür. 2019-cu ildə bu rəqəm 3,85 milyon, pandemiya dövründə, 2021-ci ildə isə 2,8 milyon idi. ADY-yə görə, Bakıətrafı qatarlarda gündəlik sərnişin sayı 52 minə çatıb.\n\nMaraqlısı budur: 1990-cı ildən 2018-ci ilə qədər sərnişin sayı 83% azalmışdı. Dekabrın 28-dən Xırdalan–Sumqayıt qatarları da qayıdır. Bu xətt 2025-ci ilin sentyabrından bağlı idi.\n\n📩 Hər gün qatarla gedən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: ADY, Report, APA, AZƏRTAC, Dövlət Statistika Komitəsi, CAREC\nFoto: shankar s. (CC BY 2.0), Superalbs, Araz Yaquboglu, Nemoralis, Robot8A (CC BY-SA 4.0) — Wikimedia Commons; APA\nSəs: elevenlabs.io\n\n#qatar #Bakı #Sumqayıt #ADY #bilirdinizmi",
+  "caption": "Azərbaycan Dəmir Yolları: 2026-cı ildə 12 milyon sərnişin\n\nQatarlar bu il təxminən 12 milyon sərnişin daşıyıb. Ölkənin əhalisi isə təxminən 10,26 milyon nəfərdir. Burada hər gediş ayrıca sayılır, yəni bir adam bir neçə dəfə hesaba düşür. 2019-cu ildə bu rəqəm 3,85 milyon, pandemiya dövründə, 2021-ci ildə isə 2,8 milyon idi. ADY-yə görə, Bakıətrafı qatarlarda gündəlik sərnişin sayı 52 minə çatıb.\n\nMaraqlısı budur: 1990-cı ildən 2018-ci ilə qədər sərnişin sayı 83% azalmışdı. Dekabrın 28-dən Xırdalan–Sumqayıt qatarları da qayıdır. Bu xətt 2025-ci ilin sentyabrından bağlı idi.\n\n📩 Hər gün qatarla gedən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: ADY, Report, APA, AZƏRTAC, Dövlət Statistika Komitəsi, CAREC\nFoto: shankar s. (CC BY 2.0), Superalbs, Araz Yaquboglu, Nemoralis (CC BY-SA 4.0) — Wikimedia Commons; APA\nLoqo: Azərbaycan Dəmir Yolları (ADY)\nSəs: elevenlabs.io\n\n#qatar #Bakı #Sumqayıt #ADY #bilirdinizmi",
   "send_line": "📩 Hər gün qatarla gedən dostuna göndər",
   "first_comment": "Bakıdan Sumqayıta nə ilə gedirsiniz: qatarla, yoxsa avtobusla? 👇",
   "youtube_title": "12 milyon sərnişin: Azərbaycan qatarlarında əhalidən çox #qatar #Bakı #Sumqayıt",
@@ -376,6 +376,43 @@
    "generated_at": "14:58 Baku",
    "note": "remaining_after = 7127 − 337"
   },
-  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. ElevenLabs word ends can be late at sentence ends → use reels/2026-12-24_1830/tools/pauses.py for the real pauses."
- }
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. ElevenLabs word ends can be late at sentence ends → use reels/2026-12-24_1830/tools/pauses.py for the real pauses.",
+  "status": "scheduled",
+  "metricool": {
+   "instagram": 486666451,
+   "tiktok": 486666473,
+   "youtube": 486666504
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-26_1830_ady_12_milyon_sernisin.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-26_1830_ady_12_milyon_sernisin_thumb_yt.jpg",
+  "yt_thumb_note": "Metricool accepted it at scheduling; 25 Dec 18:30 and 26 Dec 13:00 Shorts were published with 'Could not upload video thumbnail'.",
+  "voice_check": {
+   "result": "PASS",
+   "db_vs_raw_rel_200_500": {
+    "500-1000": -0.22,
+    "1000-2000": -0.44,
+    "2000-4000": -1.01,
+    "4000-6000": -0.26,
+    "6000-8000": -0.27,
+    "8000-10000": -0.34,
+    "10000-12000": -0.39
+   },
+   "loudness_lufs": -14.9,
+   "peak_dbfs": -1.5,
+   "chain": "raw mp3 -> highpass 60 + atempo 0.92 -> +0.2 s inserted at the quietest point of 6 sentence pauses -> constant gain -> limiter"
+  },
+  "build": "60 fps 9x16, 28.6 s, 14.7 MB. 4 pictures (ADY double-decker, passengers + ADY logo, Baku station + year bars, Sumqayıt train at Xırdalan) + end card; one sentence per screen; critique rounds in reels/2026-12-26_1830/docs/critique.md.",
+  "photos": {
+   "P1": "1227_t_es2b.jpg shankar s. CC BY 2.0",
+   "P2": "1227_t_apa.webp APA (seen from behind; the child in the photo is cropped out)",
+   "P3": "1227_t_vagzal17.jpg Araz Yaquboglu CC BY-SA 4.0",
+   "P4": "1227_t_esh2.jpg Superalbs CC BY-SA 4.0",
+   "P5": "1227_t_vagzal24.jpg Nemoralis CC BY-SA 4.0",
+   "LOGO": "1226v_ady_logo.svg — File:Azerbaycan Demir Yollari logo.svg (Wikimedia Commons)"
+  },
+  "agency_photos": [
+   "P2 APA"
+  ]
+ },
+ "voice_check": "18:30: PASS (max 1.01 dB off the raw recording, 500 Hz–12 kHz)"
 }

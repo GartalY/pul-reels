@@ -1,6 +1,6 @@
 # Ep18 — Why a Mediterranean Tsunami Is Called "Inevitable" — NOTES
 
-status: DONE — SCHEDULED Sat 26 Dec 2026 19:00 London / 23:00 Baku (Metricool 486132528); cut Short Sun 27 Dec 23:00 London / Mon 28 Dec 03:00 Baku (YT 486132549 with thumb_yt / IG 486132563 / TT 486132575). Media: whyverse-media/ep18/
+status: DONE — PUBLISHED Sat 26 Dec 2026 19:00 London / 23:00 Baku (https://www.youtube.com/watch?v=eZ6cHQjqHN0; thumbnail + .srt sent to Gartal 19:15 London; Metricool 486132528); cut Short Sun 27 Dec 23:00 London / Mon 28 Dec 03:00 Baku (YT 486132549 with thumb_yt / IG 486132563 / TT 486132575). Media: whyverse-media/ep18/
 
 - **Timing:** run started Sat 26 Dec 00:23 Baku (checked against an HTTP Date header).
 - **Topic choice (trend first):** stories of the last days checked (trend scouts 21–25 Dec, Euronews bulletins of 25 Dec, ScienceDaily / Live Science top stories, web searches). War, crime, deaths and politics have no lasting "why"

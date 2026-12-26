@@ -7472,11 +7472,12 @@
    "political": false,
    "sports": false,
    "space": false,
-   "status": "scheduled",
+   "status": "published",
    "network": "youtube",
    "metricool_id": 486132528,
    "metricool_uuid": "3747412672399232967",
-   "category": "EDUCATION"
+   "category": "EDUCATION",
+   "url": "https://www.youtube.com/watch?v=eZ6cHQjqHN0"
   },
   {
    "type": "episode_cut_short",

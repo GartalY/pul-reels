@@ -1,5 +1,10 @@
-ws1226_d1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&generator=search&gsrnamespace=6&gsrlimit=50&gsrsearch=humpback+whale+calf+mother
-ws1226_d2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&generator=search&gsrnamespace=6&gsrlimit=50&gsrsearch=HIHWNMS+calf
-ws1226_d3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&generator=categorymembers&gcmtype=file&gcmlimit=200&gcmtitle=Category:Megaptera_novaeangliae_(mother_and_calf)
-ws1226_d4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&generator=categorymembers&gcmtype=file&gcmlimit=200&gcmtitle=Category:Hawaiian_Islands_Humpback_Whale_National_Marine_Sanctuary
-ws1226_d5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&generator=categorymembers&gcmtype=file&gcmlimit=200&gcmtitle=Category:Megaptera_novaeangliae_(juvenile)
+ws1226_c0.jpg https://upload.wikimedia.org/wikipedia/commons/3/3b/HIHWNMS_--_Whale_And_Calf_%2835991441536%29.jpg
+ws1226_c1.jpg https://upload.wikimedia.org/wikipedia/commons/4/41/HIHWNMS_-_Humpback_Mother_And_Calf_%2831136704750%29.jpg
+ws1226_c2.jpg https://upload.wikimedia.org/wikipedia/commons/4/47/HIHWNMS_-_humpback_and_calf-NOAAFisheriesPermit782-1438_%2827657247566%29.jpg
+ws1226_c3.jpg https://upload.wikimedia.org/wikipedia/commons/b/b7/HIHWNMS_-_humpback_and_calf-NOAA_Fisheries_Permit_782-1438_%2827742262712%29.jpg
+ws1226_c4.jpg https://upload.wikimedia.org/wikipedia/commons/4/44/HIHWNMS_-_humpback_and_calf_%2828206860216%29.jpg
+ws1226_c5.jpg https://upload.wikimedia.org/wikipedia/commons/f/f6/HIHWNMS_-_humpback_and_calf_-_Permit14682-37906_%2826491391423%29.jpg
+ws1226_c6.jpg https://upload.wikimedia.org/wikipedia/commons/3/38/HIHWNMS_-_humpback_whale_and_calf_%2830550424163%29.jpg
+ws1226_c7.jpg https://upload.wikimedia.org/wikipedia/commons/f/f1/HIHWNMS_-_whale_and_calf_%2827950524836%29.jpg
+ws1226_c8.jpg https://upload.wikimedia.org/wikipedia/commons/a/a4/Humpback_Whale_And_Calf_%2842854767822%29.jpg
+ws1226_c9.jpg https://upload.wikimedia.org/wikipedia/commons/8/8e/Humpback_Whale_And_Calf_At_Surface_%2830896113778%29.jpg

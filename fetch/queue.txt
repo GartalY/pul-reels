@@ -3187,3 +3187,15 @@ wv1225_y4.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/COROICO.jpg
 1227_v7.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=categorymembers&gcmtype=file&gcmlimit=40&gcmtitle=Category:Baku_railway_station
 1227_v8.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch=Soviet+christmas+ornaments
 1227_v9.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=categorymembers&gcmtype=file&gcmlimit=40&gcmtitle=Category:New_Year_trees_in_the_Soviet_Union
+1227_t_vagzal17.jpg https://upload.wikimedia.org/wikipedia/commons/b/b5/Bak%C4%B1_D%C9%99mir_Yolu_Va%C4%9Fzal%C4%B1_2017.jpg
+1227_t_vagzal24.jpg https://upload.wikimedia.org/wikipedia/commons/2/2a/Baku_railway_station_in_2024.jpg
+1227_t_interior.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/Baku_train_station_interior.jpg
+1227_t_night1.jpg https://upload.wikimedia.org/wikipedia/commons/5/5e/Night_train_Tbilisi_Baku_12_56_58_368000.jpeg
+1227_t_night2.jpg https://upload.wikimedia.org/wikipedia/commons/8/8c/Night_train_Tbilisi_Baku_13_34_31_180000.jpeg
+1227_1_anti.jpg https://upload.wikimedia.org/wikipedia/commons/9/93/Anti_Did_Moroz_soviet_propaganda.jpg
+1227_1_bakucc0.jpg https://upload.wikimedia.org/wikipedia/commons/2/22/Baku_New_Year_tree.jpg
+1227_1_baku2013.jpg https://upload.wikimedia.org/wikipedia/commons/5/58/Christmas_tree_in_Azerbaijan_2013.JPG
+1227_1_baku.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/Christmas_tree_in_Baku.JPG
+1227_1_baku2022.jpg https://upload.wikimedia.org/wikipedia/commons/f/f1/Christmas_tree_with_artifical_candles%2C_flowers_and_other_decoration_in_Baku_at_2022.jpg
+1227_1_baku2011.jpg https://upload.wikimedia.org/wikipedia/commons/5/5e/Yeni_il_yolkas%C4%B1%2C_Bak%C4%B1_30.12.2011.jpg
+1227_1_moscow.jpg https://upload.wikimedia.org/wikipedia/commons/a/a8/History_of_childrens_on_New_Year_in_Moscow_06.jpg

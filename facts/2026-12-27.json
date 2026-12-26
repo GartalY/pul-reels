@@ -43,7 +43,7 @@
    "payoff": "1 yanvar yalnız 1948-ci ildən yenidən istirahət günü oldu.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Nənənə, babana göndər: onlar xatırlayır?",
-   "caption": "Yeni il: 1 yanvar 18 il iş günü olub\n\n1929-cu ildə SSRİ-də, o cümlədən Azərbaycanda 1 yanvar bayram günləri siyahısından çıxarıldı. Yolka satmaq da qadağan edildi. 1935-ci il dekabrın 28-də «Pravda» qəzetində Pavel Postışevin kiçik məqaləsi çıxdı: uşaqlar üçün yolka qurmaq təklif olunurdu. Bir neçə gün sonra Xarkovda ilk sovet yolkası bəzədildi. Amma 1 yanvar hələ də iş günü idi. O, yalnız 1947-ci il dekabrın 23-də verilən fərmanla, 1948-ci ildən istirahət günü oldu. Bu gün Azərbaycanda yanvarın 1-i və 2-si bayramdır.\n\n📩 Nənənə, babana göndər: onlar xatırlayır?\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Rossiyskaya Qazeta, AiF, Gateway to Russia, Calend.ru, president.az\nFoto: Funknendai, Brandmeister (CC0), Urek Meniashvili (CC BY-SA 3.0) — Wikimedia Commons\n\n#YeniIl #yolka #1yanvar #tarix #bilirdinizmi",
+   "caption": "Yeni il: 1 yanvar 18 il iş günü olub\n\n1929-cu ildə SSRİ-də, o cümlədən Azərbaycanda 1 yanvar bayram günləri siyahısından çıxarıldı. Yolka satmaq da qadağan edildi. 1935-ci il dekabrın 28-də «Pravda» qəzetində Pavel Postışevin kiçik məqaləsi çıxdı: uşaqlar üçün yolka qurmaq təklif olunurdu. Bir neçə gün sonra Xarkovda ilk sovet yolkası bəzədildi. Amma 1 yanvar hələ də iş günü idi. O, yalnız 1947-ci il dekabrın 23-də verilən fərmanla, 1948-ci ildən istirahət günü oldu. Bu gün Azərbaycanda yanvarın 1-i və 2-si bayramdır.\n\n📩 Nənənə, babana göndər: onlar xatırlayır?\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Rossiyskaya Qazeta, AiF, Gateway to Russia, Calend.ru, president.az\nFoto: Funknendai, Brandmeister (CC0), Moskva Baş Arxivi (CC BY 4.0), Urek Meniashvili (CC BY-SA 3.0) — Wikimedia Commons\n\n#YeniIl #yolka #1yanvar #tarix #bilirdinizmi",
    "first_comment": "Evdə yolkanı artıq bəzəmisiniz? 👇",
    "youtube_title": "Yeni il: 1 yanvar 18 il iş günü olub, yolka isə qadağan idi #YeniIl #yolka #tarix",
    "photo": {
@@ -53,9 +53,15 @@
     "cx": 0.45,
     "cy": 0.45,
     "full": true,
-    "note": "2723×3812 portrait: Soviet-era New Year tree with ornaments from the 1930s–1950s and gift tins, Museum of Russian Art, Minneapolis. Exactly the period. Opened: no watermark."
+    "note": "2723×3812 portrait: Soviet-era New Year tree with ornaments from the 1930s–1950s and gift tins, Museum of Russian Art, Minneapolis. Exactly the period. Opened: no watermark. One tin says 1962 → crop to the tree, don't date the whole photo to the 1930s."
    },
    "photos_extra": [
+    {
+     "path": "fetch/img/1227_1_pravda.jpg",
+     "credit": "Moskva Baş Arxivi (Главархив Москвы), CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:History_of_childrens_on_New_Year_in_Moscow_06.jpg",
+     "note": "2560×2053 scan of the real Pravda article, 28 Dec 1935, headline 'Let's organise a good New Year tree for the children!' → beat 3, crop to the headline."
+    },
     {
      "path": "fetch/img/1227_1_baku2013.jpg",
      "credit": "Urek Meniashvili, CC BY-SA 3.0",

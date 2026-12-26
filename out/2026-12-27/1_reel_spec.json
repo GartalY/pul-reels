@@ -1,0 +1,31 @@
+{
+ "hook": "SSRİ-DƏ 1 YANVAR 18 İL İŞ GÜNÜ OLUB",
+ "beats": [
+  "1929-cu ildə SSRİ-də 1 yanvar bayram günləri siyahısından çıxarıldı. Bu, Azərbaycana da aid idi.",
+  "Yolka satmaq da qadağan edildi.",
+  "1935-ci il dekabrın 28-də «Pravda» qəzeti yazdı: uşaqlar üçün yolka quraq.",
+  "Bir neçə gün sonra Xarkovda ilk sovet yolkası bəzədildi.",
+  "Yolka qayıtdı, amma 1 yanvar hələ də iş günü idi.",
+  "1 yanvar yalnız 1948-ci ildən yenidən istirahət günü oldu."
+ ],
+ "pills": [
+  "SSRİ, 1929",
+  "YOLKA QADAĞANI",
+  "«PRAVDA», 1935",
+  "XARKOV, 1935",
+  "AMMA…",
+  "1948"
+ ],
+ "photo_beats": {
+  "0": "out/2026-12-27/p1_lights.jpg",
+  "1": "out/2026-12-27/p2_toys.jpg",
+  "2": "out/2026-12-27/p3_pravda.jpg",
+  "3": "out/2026-12-27/p4_ball.jpg",
+  "4": "out/2026-12-27/p5_icheri.jpg",
+  "5": "out/2026-12-27/p6_baku.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

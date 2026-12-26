@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -31,7 +31,7 @@
     "1 YANVARDA HAMI İŞƏ GEDİRDİ: 1930–1947",
     "YOLKANIN QADAĞAN OLDUĞU 6 İL"
    ],
-   "reel_hook": "18 İL 1 YANVAR İŞ GÜNÜ OLUB",
+   "reel_hook": "SSRİ-DƏ 1 YANVAR 18 İL İŞ GÜNÜ OLUB",
    "hook_pick_reason": "Number first, short, hard to believe four days before New Year, and easy to send to parents and grandparents.",
    "reel_beats": [
     "1929-cu ildə SSRİ-də 1 yanvar bayram günləri siyahısından çıxarıldı. Bu, Azərbaycana da aid idi.",
@@ -39,11 +39,11 @@
     "1935-ci il dekabrın 28-də «Pravda» qəzeti yazdı: uşaqlar üçün yolka quraq.",
     "Bir neçə gün sonra Xarkovda ilk sovet yolkası bəzədildi."
    ],
-   "twist": "Yolka qayıtdı, amma 1 yanvar yenə iş günü idi.",
+   "twist": "Yolka qayıtdı, amma 1 yanvar hələ də iş günü idi.",
    "payoff": "1 yanvar yalnız 1948-ci ildən yenidən istirahət günü oldu.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Nənənə, babana göndər: onlar xatırlayır?",
-   "caption": "Yeni il: 1 yanvar 18 il iş günü olub\n\n1929-cu ildə SSRİ-də, o cümlədən Azərbaycanda 1 yanvar bayram günləri siyahısından çıxarıldı. Yolka satmaq da qadağan edildi. 1935-ci il dekabrın 28-də «Pravda» qəzetində Pavel Postışevin kiçik məqaləsi çıxdı: uşaqlar üçün yolka qurmaq təklif olunurdu. Bir neçə gün sonra Xarkovda ilk sovet yolkası bəzədildi. Amma 1 yanvar hələ də iş günü idi. O, yalnız 1947-ci il dekabrın 23-də verilən fərmanla, 1948-ci ildən istirahət günü oldu. Bu gün Azərbaycanda yanvarın 1-i və 2-si bayramdır.\n\n📩 Nənənə, babana göndər: onlar xatırlayır?\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Rossiyskaya Qazeta, AiF, Gateway to Russia, Calend.ru, president.az\nFoto: Funknendai, Brandmeister (CC0), Moskva Baş Arxivi (CC BY 4.0), Urek Meniashvili (CC BY-SA 3.0) — Wikimedia Commons\n\n#YeniIl #yolka #1yanvar #tarix #bilirdinizmi",
+   "caption": "Yeni il: SSRİ-də 1 yanvar 18 il iş günü olub\n\n1929-cu ildə SSRİ-də, o cümlədən Azərbaycanda 1 yanvar bayram günləri siyahısından çıxarıldı. Yolka satmaq da qadağan edildi. 1935-ci il dekabrın 28-də «Pravda» qəzetində Pavel Postışevin kiçik məqaləsi çıxdı: uşaqlar üçün yolka qurmaq təklif olunurdu. Bir neçə gün sonra Xarkovda ilk sovet yolkası bəzədildi. Amma 1 yanvar hələ də iş günü idi. O, yalnız 1947-ci il dekabrın 23-də verilən fərmanla, 1948-ci ildən istirahət günü oldu. Bu gün Azərbaycanda yanvarın 1-i və 2-si bayramdır.\n\n📩 Nənənə, babana göndər: onlar xatırlayır?\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Rossiyskaya Qazeta, AiF, Gateway to Russia, Calend.ru, president.az\nFoto (illüstrativ): Funknendai, Brandmeister (CC0), Moskva Baş Arxivi (CC BY 4.0), Urek Meniashvili (CC BY-SA 3.0) — Wikimedia Commons\n\n#YeniIl #yolka #1yanvar #tarix #bilirdinizmi",
    "first_comment": "Evdə yolkanı artıq bəzəmisiniz? 👇",
    "youtube_title": "Yeni il: 1 yanvar 18 il iş günü olub, yolka isə qadağan idi #YeniIl #yolka #tarix",
    "photo": {
@@ -91,7 +91,10 @@
     "https://www.calend.ru/events/4653",
     "https://wikiwand.com/en/Soviet_calendar",
     "https://president.az/az/pages/view/azerbaijan/holidays"
-   ]
+   ],
+   "language_fix": "Hook '18 İL 1 YANVAR…' → 'SSRİ-DƏ 1 YANVAR 18 İL İŞ GÜNÜ OLUB' (two numbers side by side were confusing; names the USSR). Twist 'yenə' → 'hələ də'.",
+   "verified_evening": "Re-read tonight: gw2ru (1929: New Year became a working day; Dec 1947 day off again; selling conifers prohibited), rg.ru (first tree Kharkiv 31 Dec 1935; day off from 1948), calend.ru (decree 23 Dec 1947).",
+   "photos_used": "tins ×2 crops, baku2013 ×2 crops, pravda (sharp on blurred copy: a 9:16 crop cuts the headline), bakucc0, baku"
   },
   {
    "n": 2,
@@ -168,5 +171,23 @@
    ],
    "reused_from": "2026-12-25 facts[1] (planned 24 Dec, not published); verified then, not re-checked today."
   }
- ]
+ ],
+ "metricool": {
+  "13:00 1 yanvar iş günü (static, music, IG REEL)": 487008997
+ },
+ "tiktok": {
+  "13:00 1 yanvar iş günü": 487009196
+ },
+ "youtube": {
+  "13:00 1 yanvar iş günü": 487009028
+ },
+ "media": {
+  "13:00 1 yanvar iş günü": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-27_1300_1_yanvar_is_gunu.mp4"
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-27_1300_1_yanvar_is_gunu_thumb_yt.jpg",
+ "yt_thumb_note": "Accepted at scheduling; earlier Shorts published with 'Could not upload video thumbnail'.",
+ "music_seed": 25185,
+ "audio_check": {
+  "integrated_lufs": -30.0
+ }
 }

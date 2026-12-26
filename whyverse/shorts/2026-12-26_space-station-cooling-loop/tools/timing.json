@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "text": "The Space Station has lost one of its two cooling loops.",
+   "start": 0.15,
+   "end": 3.451
+  },
+  {
+   "id": "l2",
+   "text": "But space is freezing, so why cool it?",
+   "start": 3.851,
+   "end": 6.134
+  },
+  {
+   "id": "l3",
+   "text": "Because space has no air to carry heat away.",
+   "start": 6.534,
+   "end": 9.084
+  },
+  {
+   "id": "l4",
+   "text": "So ammonia pumps push the heat out to giant radiators.",
+   "start": 9.484,
+   "end": 12.702
+  },
+  {
+   "id": "l5",
+   "text": "On Christmas Eve, a stuck clamp stalled the repair.",
+   "start": 13.102,
+   "end": 16.086
+  },
+  {
+   "id": "l6",
+   "text": "On Sunday, astronauts plan to go back for the 354-kilogram pump.",
+   "start": 16.486,
+   "end": 21.573
+  },
+  {
+   "id": "l7",
+   "text": "Like and follow Whyverse for more.",
+   "start": 21.973,
+   "end": 23.934
+  }
+ ],
+ "total": 25.934
+}

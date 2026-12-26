@@ -311,5 +311,53 @@
     ]
    }
   ]
+ },
+ "reel_1830": {
+  "topic": "Azerbaijan Railways (ADY): 12 million passengers in 2026, more than the country's population (≈10.26 M); 2.8 M in 2021; Xırdalan–Sumqayıt trains return on 28 Dec 2026",
+  "format": "trend",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "trend_check_2": "14:58 Baku: searches 'Azərbaycan xəbərləri 26 dekabr 2026', AZ world-champion medals, world news 26 Dec, World Rapid Chess Istanbul; apa.az headline list to 14:37, Xinhua briefing. Front pages of apa.az/report.az, oxu.az and Google Trends AZ not opened. No chess results found yet. Skipped: wars, tankers, Uludağ cable car (no AZ people named), diplomacy. 09:10 pick kept.",
+  "runner_ups": [
+   {
+    "story": "World Rapid & Blitz Chess, Istanbul: rapid starts TODAY (26–28 Dec), blitz 29–30 Dec, prize fund €1.05 M. About 15 Azerbaijanis (Rauf Məmmədov, Aydın Süleymanlı, Günay Məmmədzadə …); Rəcəbov replaced by Xəzər Babazadə. No results found at 09:50. Take it at 15:23 only if an Azerbaijani is leading or beats a big name.",
+    "sources": [
+     "https://operativmm.az/az/post/azerbaycanin-15-sahmatcisi-rapid-ve-blits-uzre-dunya-cempionatinda-yarisacaq/91561",
+     "https://www.idman.biz/az/news/chess/173046"
+    ]
+   },
+   {
+    "story": "New Year fireworks in Baku: Dənizkənarı Milli Park, night of 31 Dec to 1 Jan (Baku City Executive Power, 25 Dec). Start time not published. Useful and sendable, but thin; stronger around 29–30 Dec with the time.",
+    "sources": [
+     "https://report.az/daxili-siyaset/dunya-azerbaycanlilarinin-hemreylik-gunu-ve-yeni-il-munasibetile-dekabrin-31-i-atesfesanliq-olacaq"
+    ]
+   }
+  ],
+  "sources": [
+   "https://report.az/infrastruktur/bu-il-ady-12-milyon-sernisin-dasiyib",
+   "https://apa.az/infrastructure/ady-2026-ci-ilde-12-milyon-sernisine-xidmet-gosterib-rekord-gosterici-1026071",
+   "https://report.az/en/domestic-politics/azerbaijan-population-reaches-10-26-million",
+   "https://axar.az/news/toplum/1161798.html",
+   "https://azertag.az/xeber/xirdalan_sumqayit_istiqametinde_sernisin_qatarlarinin_hereketi_berpa_edilir-4568640",
+   "https://report.az/infrastruktur/azerbaycanda-stadler-vaqonlarinin-istismari-muveqqeti-dayandirilir"
+  ],
+  "hooks": [
+   "On iki milyon sərnişin! (12 MİLYON SƏRNİŞİN: QATARLARDA ÖLKƏ ƏHALİSİNDƏN ÇOX)",
+   "2,8 MİLYONDAN 12 MİLYONA: QATARLAR GERİ QAYITDI",
+   "GÜNDƏ 52 000 SƏRNİŞİN: BAKI QATARLARINDA REKORD",
+   "12 MİLYON GEDİŞ: AZƏRBAYCAN QATARLARINDA İLİN RƏQƏMİ",
+   "28 DEKABR: XIRDALAN–SUMQAYIT QATARLARI QAYIDIR"
+  ],
+  "hook_pick": "#1: biggest number first, compared with the population.",
+  "context_check": "(1) CHANGED vs the morning draft: the Baku–Tbilisi payoff is OUT. On 25 Dec ADY suspended all Stadler sleeper cars after a fault in one (Report, APA, Trend); the train still runs with other cars. Don't show or praise that train. (2) New payoff: Xırdalan–Sumqayıt trains return 28 Dec (axar.az page; AZƏRTAC, Trend and APA headlines), closed since 15 Sep 2025 for a road overpass; weekday trips on Bakı–Xırdalan–Sumqayıt–Bakı 32 → 47. (3) 12 M = trips, not people, said in the voice (our reading of how passengers are counted, ADY does not spell it out). (4) Never call 12 M an all-time record; only 52,000 a day is ADY's 'tarixi maksimum'. (5) 2021 is named as a pandemic year. (6) The 83% fall (CAREC, one source) left out of the voice.",
+  "voice_text": "On iki milyon sərnişin! Bu, Azərbaycanın əhalisindən çoxdur. Azərbaycan Dəmir Yolları bu ilin rəqəmini açıqladı. Amma burada hər gediş ayrıca sayılır. İki min iyirmi birdə, pandemiya vaxtı, cəmi iki milyon səkkiz yüz min idi. Dekabrın iyirmi səkkizində Xırdalan–Sumqayıt qatarları da qayıdır. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 50,
+  "language_check": "Section L: short everyday sentences, numbers written out, exact date instead of 'iki gün sonra'.",
+  "caption": "Azərbaycan Dəmir Yolları: 2026-cı ildə 12 milyon sərnişin\n\nQatarlar bu il təxminən 12 milyon sərnişin daşıyıb. Ölkənin əhalisi isə təxminən 10,26 milyon nəfərdir. Burada hər gediş ayrıca sayılır, yəni bir adam bir neçə dəfə hesaba düşür. 2019-cu ildə bu rəqəm 3,85 milyon, pandemiya dövründə, 2021-ci ildə isə 2,8 milyon idi. ADY-yə görə, Bakıətrafı qatarlarda gündəlik sərnişin sayı 52 minə çatıb.\n\nMaraqlısı budur: 1990-cı ildən 2018-ci ilə qədər sərnişin sayı 83% azalmışdı. Dekabrın 28-dən Xırdalan–Sumqayıt qatarları da qayıdır. Bu xətt 2025-ci ilin sentyabrından bağlı idi.\n\n📩 Hər gün qatarla gedən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: ADY, Report, APA, AZƏRTAC, Dövlət Statistika Komitəsi, CAREC\nFoto: shankar s. (CC BY 2.0), Superalbs, Araz Yaquboglu, Nemoralis, Robot8A (CC BY-SA 4.0) — Wikimedia Commons; APA\nSəs: elevenlabs.io\n\n#qatar #Bakı #Sumqayıt #ADY #bilirdinizmi",
+  "send_line": "📩 Hər gün qatarla gedən dostuna göndər",
+  "first_comment": "Bakıdan Sumqayıta nə ilə gedirsiniz: qatarla, yoxsa avtobusla? 👇",
+  "youtube_title": "12 milyon sərnişin: Azərbaycan qatarlarında əhalidən çox #qatar #Bakı #Sumqayıt",
+  "visual_note": "Use trend.photos_extra, but NOT 1227_t_night2.jpg (Tbilisi night train). Payoff picture = 1227_t_esh2.jpg (train at Xırdalan) with '28 DEKABR' + 'XIRDALAN – SUMQAYIT'. Skip the 1990 rewind.",
+  "voice": "pending"
  }
 }

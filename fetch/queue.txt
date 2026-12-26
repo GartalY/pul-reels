@@ -3176,3 +3176,4 @@ wv1225_y4.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/COROICO.jpg
 1226v_wiki_az.json https://az.wikipedia.org/w/api.php?action=query&format=json&titles=Az%C9%99rbaycan_D%C9%99mir_Yollar%C4%B1&redirects=1&generator=images&gimlimit=50&prop=imageinfo&iiprop=url|size|extmetadata
 1226v_ady_home.html https://ady.az/az
 1226v_ady_corp.html https://corp.ady.az/en/ady-2
+1226v_ady_logo.svg https://upload.wikimedia.org/wikipedia/commons/9/90/Azerbaycan_Demir_Yollari_logo.svg

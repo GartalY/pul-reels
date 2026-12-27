@@ -320,3 +320,30 @@ No outlier, no flop (IG 0.94–1.09×, YT 0.92–1.72×; Şəkər əsası YT 1 7
 | Gotye 1967 guitar sample | music trivia | 16 Dec 03:00 | IG | 57 | 0.40× | 0 | FLOP |
 → Patterns (≥ 2): (a) **Whyverse IG breakouts = nature / sky / animals** (Geminids, snow monkeys) — nothing else above 200 on IG for 2 weeks. (b) **Whyverse YouTube = named person + first/oldest record** (Eisenkot, Naomi Whitehead) **and discovery** (Pharaoh, snow monkeys; before Alexander, Navajo). (c) **Money/business headline numbers flop on IG + YouTube** (Avengers presale, MacKenzie Scott; before Tesla, Bitcoin, Iran rial) — 4th week running.
 → Whyverse TikTok: every post since 11 Dec at 380–600 (old median ~143) = account-level shift, not content outliers; 0 shares, 0 new followers.
+
+## 2026-12-27 review (pieces 18 – 24 Dec now ≥ 72 h, plus late YouTube syncs; medians 16 Nov – 24 Dec, pieces ≥ 72 h)
+YouTube per video synced through 25 Dec 18:30 (bilirdinizmi) / 23 Dec 03:00 (Whyverse). † = bilirdinizmi IG/TikTok include the 15 Nov paid promo.
+### bilirdinizmi — 13:00 STATIC — medians IG 149 · TikTok 166 · YouTube 1 046 (n 39 each)
+No outlier, no flop (IG 0.85–1.06×, TikTok 0.61–1.46×, YT 0.91–1.55×).
+### bilirdinizmi — 18:30 ANIMATED (Arif) — medians IG 157 · TikTok 191 · YouTube 1 245 (n 38 each)
+| Piece | Topic · hook | Posted (Baku) | Platform | Views | × median | Sends / view | Verdict |
+|---|---|---|---|---|---|---|---|
+| Ramiz Rövşən 80 | named AZ poet, birthday, "he wrote this film too" | 19 Dec 18:30 | YouTube | 5 303 | 4.3× | – | OUTLIER (TikTok 344 = 1.8×, IG 142 = 0.9×) |
+| Rəşid Məmmədəliyev, Masters gold | named person wins world title | 20 Dec 18:30 | YouTube / TikTok † | 8 497 / 390 | 6.8× / 2.04× | TikTok 22 / 390 (5.6 %) | OUTLIER on both (IG 148 = 0.94×) |
+| Van quake: 7 or 5.7? | event people felt, "which number is right" | 21 Dec 18:30 | IG † | 902 | 5.7× | 0 / 902 | OUTLIER (TikTok 118 = 0.62×, YT 1 196 = 0.96×) |
+| Minimum wage 500 manat | everyday money, "how much reaches your hand" | 24 Dec 18:30 | YouTube / TikTok † | 6 061 / 524 | 4.9× / 2.7× | TikTok 7 / 524 (1.3 %) | OUTLIER on both (IG 190 = 1.2×) |
+→ Pattern (≥ 2): **named Azerbaijani at the centre** = YouTube outlier (Rəşid, Rövşən) and TikTok outlier (Rəşid; before Sindarov, Babək). Counter-example: Babək YouTube 712 (0.57×). Van and Minimum wage are one-offs.
+### Whyverse — 19:00 TREND — medians IG 134 · TikTok 162 · YouTube 191.5 (n 38 / 38 / 36)
+| HBO Harry Potter GUESS | famous title + guess | 18 Dec 19:00 | YouTube | 935 | 4.9× | – | OUTLIER (IG 132 = 0.99×) |
+| Sara Duterte removed, "first ever" | named person + first | 19 Dec 19:00 | YouTube / IG | 1 170 / 20 | 6.1× / 0.15× | 0 | YT OUTLIER, IG FLOP |
+| OpenAI agents' wedding | tech oddity | 21 Dec 19:00 | IG | 13 | 0.10× | 0 | FLOP |
+| Frankie Valli dies at 92 | famous name, death, "first Grammy at 90" | 22 Dec 19:00 | YouTube / IG | 921 / 21 | 4.8× / 0.16× | 0 | YT OUTLIER, IG FLOP |
+| Clint Eastwood dies at 96 | famous name, death | 23 Dec 19:00 | IG | 12 | 0.09× | 0 | FLOP (YT not synced) |
+### Whyverse — 03:00 — medians IG 139 · TikTok 148 · YouTube 212.5 (n 38 / 37 / 38)
+| Google $1 B privacy settlement | money headline | 18 Dec 03:00 | IG | 65 | 0.47× | 0 | FLOP (YT 150 = 0.71×) |
+| House of Lords, none elected | politics fact | 19 Dec 03:00 | IG | 53 | 0.38× | 0 | FLOP |
+| Pigeon trick (ep16 cut) | psychology cut | 21 Dec 03:00 | YouTube | 23 | 0.11× | – | FLOP (IG 121 = 0.87×; YouTube had a confirmed Shorts views issue on 21 Dec) |
+| World's loudest meow | animal record | 22 Dec 03:00 | IG | 38 | 0.27× | 0 | FLOP (YT 363 = 1.7×) |
+→ Pattern (≥ 2): **famous name in the title** = Whyverse YouTube outlier (Duterte, Harry Potter, Valli; before Eisenkot, Naomi Whitehead). Counter-example: MacKenzie Scott 84.
+→ The nature / sky / animals IG pattern of 20 Dec did not repeat (polar bears 175, meow 38). IG is falling for the whole account (weekly median 91 → 51).
+→ Whyverse TikTok ≥ 2× the old median on every post again (386–604 since 11 Dec) = account level, not content outliers.

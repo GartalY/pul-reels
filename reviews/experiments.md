@@ -63,3 +63,9 @@ Running next week: bilirdinizmi E2 (→18 Nov), E7 (→22 Nov), E8 · Whyverse E
 ## E15 · Whyverse · 21 Dec → 3 Jan | between similar-size stories, nature/sky/animals beat money headlines | TIE-BREAK only | IG + YouTube views of `tiebreak: "nature_over_money"` picks vs slot medians (IG 03:00 144 / 19:00 142; YT 270 / 190) | — | report Sun 3 Jan
 ## E16 · bilirdinizmi · 21 Dec → 3 Jan | on TikTok, "named person wins at world level" beats other AZ stories of similar size | TikTok 18:30 TIE-BREAK only | TikTok views + shares of `tiebreak: "person_world_level"` picks vs 18:30 TikTok median 179 | — | report Sun 3 Jan
 - Also tracked: Arif voice vs IG views of the 18:30 reel (Gartal expects IG to recover with the voice back since 17 Dec).
+
+## 2026-12-27 Sunday review (REPORT only — nothing started/stopped by the review; WHO DECIDES)
+- No experiment had an end date this week; E15 and E16 are due Sun 3 Jan.
+- Interim E15: 1 pick with `tiebreak: "nature_over_money"` (polar bears, 23 Dec 03:00): IG 175 vs 144 baseline, YouTube 194 vs 270. Interim E16: first `person_world_level` pick on 27 Dec (Süleymanlı–Karlsen), no numbers yet.
+- Arif voice vs IG (18:30 medians): voiced 17–24 Dec 159 (n 8), voiceless 3–16 Dec 145 (n 13), 16 Nov – 2 Dec 1 225 (n 17).
+- Proposals only (Gartal decides) — see reviews/2026-12-27.md: Whyverse IG Account Status check; bilirdinizmi YouTube tie-break for a named Azerbaijani; 2-week "your wallet" tie-break test.

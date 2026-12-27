@@ -3251,3 +3251,7 @@ wv1225_y4.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/COROICO.jpg
 1227u_ist.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Istanbul+Bosphorus+Galata+Tower+portrait+evening
 1227u_wrb.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=World+Rapid+Blitz+chess+2026+Istanbul
 1227u_flag.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Suleymanli+chess+2025
+1227u_idman2.webp https://www.idman.biz/media/2026/12/27/1920x1280/screenshot_2.webp
+1227u_opm.jpg https://operativmedia.az/uploads/images/aydin-suleymanli-rapid-uzre-dunya-cempionatinda-karlsenle-hec-hece-edib.jpg
+1227u_opmm.webp https://operativmm.az/storage/posts/aydin-suleymanli-maqnus-karlsenle-hec-hece-edib-809e5f.webp
+1227u_wc.webp https://broadcasts.worldchess.com/media/7b39aa46a392a95bf9f515b5d06157b6.webp

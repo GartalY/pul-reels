@@ -3255,3 +3255,5 @@ wv1225_y4.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/COROICO.jpg
 1227u_opm.jpg https://operativmedia.az/uploads/images/aydin-suleymanli-rapid-uzre-dunya-cempionatinda-karlsenle-hec-hece-edib.jpg
 1227u_opmm.webp https://operativmm.az/storage/posts/aydin-suleymanli-maqnus-karlsenle-hec-hece-edib-809e5f.webp
 1227u_wc.webp https://broadcasts.worldchess.com/media/7b39aa46a392a95bf9f515b5d06157b6.webp
+1227u_hall.jpg https://en.chessbase.com/portals/all/2026/12/RapidBlitzChampionship/01-o/playing-hall.JPG
+1227u_nc.jpg https://en.chessbase.com/portals/all/2026/12/RapidBlitzChampionship/01-o/niemann-carlsen.jpg

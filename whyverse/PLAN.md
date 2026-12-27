@@ -1,3 +1,10 @@
+## GARTAL 2026-12-28 — NO MORE DAILY REPORT (both brands)
+"Don't send me daily reports ... it's taking usage. Weekly is good enough, or twice a week." The 23:59 daily report task is OFF.
+Reports now come twice a week only: Wednesday 19:13 check and Sunday 21:13 review (Baku). They take over the daily report's checks
+since the previous one: failed/errored posts, missed slots, platform removals/warnings/copyright claims, muted 13:00 reels,
+bilirdinizmi Instagram >= 200 followers. reports/*.md ends with 27 Dec; its last file still holds the metric IDs.
+Any task that notices a failed post or a removal while doing its own work tells Gartal the same day in one line.
+
 ## GARTAL 2026-12-24 — NATURAL VOICE (REPLACES "CLEAN PAUSES" of 2026-12-22; both brands)
 "Voice is incredibly bad. You did something with the voice." Cause, measured on the 23 Dec reel: afftdn + two gates + muted
 pauses cut 4-15 dB of Arif's treble and chopped word endings. The untouched recording is fine.

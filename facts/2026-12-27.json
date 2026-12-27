@@ -327,7 +327,8 @@
    "https://operativmm.az/en/post/aydin-suleymanli-draws-with-magnus-carlsen-at-world-rapid-championship/94409",
    "https://thechessmind.substack.com/p/world-rapid-championship-day-1-6bd",
    "https://www.idman.biz/en/news/chess/142265",
-   "https://www.chess.com/news/view/2026-fide-world-rapid-blitz-team-championships-day-3"
+   "https://www.chess.com/news/view/2026-fide-world-rapid-blitz-team-championships-day-3",
+   "https://bergensjakk.no/2026/12/27/vm-i-hurtigsjakk-2026-dag-1/"
   ],
   "hooks": [
    "5 DƏQİQƏ 46 SANİYƏ: KARLSEN BİR GEDİŞ ÜÇÜN BU QƏDƏR FİKİRLƏŞDİ",
@@ -342,7 +343,7 @@
   "voice_text": "Beş dəqiqə qırx altı saniyə! Maqnus Karlsen bir gediş üçün bu qədər fikirləşdi. Rəqibi iyirmi bir yaşlı bakılı Aydın Süleymanlı idi. Dünən İstanbulda, sürətli şahmat üzrə dünya çempionatında heç-heçə etdilər. İlk gündən sonra xalları bərabər idi. İyunda isə Aydın Karlseni udmuşdu! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 49,
   "language_check": "Section L: 'bir gedişə' → 'bir gediş üçün'; added 'sürətli şahmat üzrə' so chess is named; numbers written out.",
-  "caption": "Aydın Süleymanlı – Maqnus Karlsen: dünya çempionatında heç-heçə\n\nDünən İstanbulda sürətli şahmat üzrə dünya çempionatı başladı. Beşinci turda 21 yaşlı bakılı qrossmeyster Aydın Süleymanlı Maqnus Karlsenlə heç-heçə etdi. «World Chess» yazır ki, Karlsen bu oyunda bir gedişə 5 dəqiqə 46 saniyə sərf edib. Bütün oyuna isə hər şahmatçıya 15 dəqiqə verilir, üstəlik hər gedişə 10 saniyə əlavə olunur. İlk gündən sonra hər ikisinin 5 oyunda 4 xalı var idi.\n\nİyunda Honkonqda, komandalar arasında dünya çempionatında Aydın Karlseni udmuşdu. Düzünü deyək: Karlsen o turnirdə ardıcıl 4 oyun uduzmuşdu.\n\n📩 Şahmat oynayan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: World Chess, ChessBase, İdman və Biz, Report, Trend\nFoto: idman.biz; Vladimir Barskij (CC BY-SA 3.0), Miroslav.vajdic (CC BY 4.0) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#AydınSüleymanlı #Karlsen #şahmat #Bakı #bilirdinizmi",
+  "caption": "Aydın Süleymanlı – Maqnus Karlsen: dünya çempionatında heç-heçə\n\nDünən İstanbulda sürətli şahmat üzrə dünya çempionatı başladı. Beşinci turda 21 yaşlı bakılı qrossmeyster Aydın Süleymanlı Maqnus Karlsenlə heç-heçə etdi. «World Chess» yazır ki, Karlsen bu oyunda bir gedişə 5 dəqiqə 46 saniyə sərf edib. Bütün oyuna isə hər şahmatçıya 15 dəqiqə verilir, üstəlik hər gedişə 10 saniyə əlavə olunur. Norveç mətbuatına görə, Karlsenin mövqeyi daha yaxşı idi, amma vaxtı çatmadı. İlk gündən sonra hər ikisinin 5 oyunda 4 xalı var idi.\n\nİyunda Honkonqda, komandalar arasında dünya çempionatında Aydın Karlseni udmuşdu. Düzünü deyək: Karlsen o turnirdə ardıcıl 4 oyun uduzmuşdu.\n\n📩 Şahmat oynayan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: World Chess, ChessBase, İdman və Biz, Report, Trend, bergensjakk.no\nFoto (illüstrativ): idman.biz; Vladimir Barskij (CC BY-SA 3.0), Miroslav.vajdic (CC BY 4.0) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#AydınSüleymanlı #Karlsen #şahmat #Bakı #bilirdinizmi",
   "send_line": "📩 Şahmat oynayan dostuna göndər",
   "first_comment": "Karlsenə qarşı oynasaydınız, neçə gediş dözərdiniz? 👇",
   "youtube_title": "Aydın Süleymanlı – Karlsen: 1 gedişə 5 dəqiqə 46 saniyə #şahmat #Karlsen #AydınSüleymanlı",
@@ -365,6 +366,42 @@
    "generated_at": "14:58 Baku",
    "note": "remaining_after = 6790 − 326"
   },
-  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. ElevenLabs word ends can be late at sentence ends → check pause points against the waveform."
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. ElevenLabs word ends can be late at sentence ends → check pause points against the waveform.",
+  "status": "scheduled",
+  "metricool": {
+   "instagram": 488072359,
+   "tiktok": 488072385,
+   "youtube": 488072408
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-27_1830_suleymanli_karlsen.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-27_1830_suleymanli_karlsen_thumb_yt.jpg",
+  "voice_check": {
+   "result": "PASS",
+   "db_vs_raw_rel_200_500": {
+    "500-1000": 0.09,
+    "1000-2000": 0.02,
+    "2000-4000": -0.3,
+    "4000-6000": -0.15,
+    "6000-8000": -0.11,
+    "8000-10000": -0.12,
+    "10000-12000": -0.22
+   },
+   "loudness_lufs": -14.9,
+   "peak_dbfs": -1.4,
+   "chain": "raw mp3 -> highpass 60 + atempo 0.92 -> +0.2 s inserted at the quietest point of 6 sentence pauses -> constant gain -> limiter"
+  },
+  "build": "60 fps 9x16, 28.1 s, 10 MB. 4 pictures (Carlsen + 5:46 clock, Süleymanlı thinking, Istanbul hall, Süleymanlı portrait + scores) + end card.",
+  "recheck_result": "15:40–15:50 Baku: round 6 result (Süleymanlı v Niemann) not found in search; day-1 wording kept.",
+  "context_check_2": "Carlsen stood better but was short of time (bergensjakk.no: better continuation missed on move 25; newsminimalist summary of Norwegian news) → added to the caption.",
+  "photos": {
+   "P1": "1227_t_carl2.jpg Miroslav.vajdic CC BY 4.0 (plain wall extended upward)",
+   "P2": "1228s_idman.webp right half, idman.biz",
+   "P3/P5": "1227u_opmm.webp event hall, Istanbul, idman.biz via operativmm.az",
+   "P4": "1227_t_sul2023.jpg Vladimir Barskij CC BY-SA 3.0"
+  },
+  "agency_photos": [
+   "P2 idman.biz",
+   "P3 idman.biz"
+  ]
  }
 }

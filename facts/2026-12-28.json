@@ -43,11 +43,38 @@
    "payoff": "Həmin gün onun 69 yaşı var idi.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Kosmosu sevən dostuna göndər",
-   "caption": "Kərim Kərimov: SSRİ-nin adını gizlətdiyi bakılı general\n\nKərim Kərimov 1917-ci il noyabrın 14-də Bakıda doğulub və burada Sənaye İnstitutunu bitirib. 1966-cı ildə SSRİ-də kosmonavtların uçuşuna cavabdeh Dövlət Komissiyasının sədri oldu və bu işdə 25 il çalışdı. Televizorda kosmonavtları göstərirdilər, onun isə ancaq səsi eşidilirdi. 1967-ci il oktyabrın 30-da pilotsuz «Kosmos-186» və «Kosmos-188» gəmiləri orbitdə birləşdi. NASA bunu kosmosda ilk avtomatik birləşmə adlandırır. Kərimovun adı isə qəzetdə ilk dəfə 1987-ci il avqustun 7-də çıxdı. Onda 69 yaşı var idi.\n\n📩 Kosmosu sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Azerbaijan International, NASA, Modern.az, Milli.az, Wikipedia\n@@CREDIT0@@\n\n#KərimKərimov #kosmos #Bakı #tarix #bilirdinizmi",
+   "caption": "Kərim Kərimov: SSRİ-nin adını gizlətdiyi bakılı general\n\nKərim Kərimov 1917-ci il noyabrın 14-də Bakıda doğulub və burada Sənaye İnstitutunu bitirib. 1966-cı ildə SSRİ-də kosmonavtların uçuşuna cavabdeh Dövlət Komissiyasının sədri oldu və bu işdə 25 il çalışdı. Televizorda kosmonavtları göstərirdilər, onun isə ancaq səsi eşidilirdi. 1967-ci il oktyabrın 30-da pilotsuz «Kosmos-186» və «Kosmos-188» gəmiləri orbitdə birləşdi. NASA bunu kosmosda ilk avtomatik birləşmə adlandırır. Kərimovun adı isə qəzetdə ilk dəfə 1987-ci il avqustun 7-də çıxdı. Onda 69 yaşı var idi.\n\n📩 Kosmosu sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Azerbaijan International, NASA, Modern.az, Milli.az, Wikipedia\nFoto: Milli.az, NASA, Azərbaycan Poçtu (Wikimedia Commons). Kosmos şəkilləri illüstrativdir\n\n#KərimKərimov #kosmos #Bakı #tarix #bilirdinizmi",
    "first_comment": "Kərim Kərimovun adını əvvəl eşitmişdiniz? 👇",
    "youtube_title": "Kərim Kərimov: SSRİ-nin 21 il gizlətdiyi bakılı general #kosmos #Bakı #KərimKərimov",
-   "photo": {},
-   "photos_extra": [],
+   "photo": {
+    "path": "fetch/img/1228_1_milli.jpg",
+    "credit": "Foto: Milli.az (arxiv)",
+    "source": "https://news.milli.az/society/358936.html",
+    "cx": 0.49,
+    "cy": 0.45,
+    "full": true,
+    "note": "800×600 black-and-white portrait of Kərimov in uniform, face centred. Opened at full size: no watermark or logo seen; original author unknown. SMALL: put the sharp photo on a blurred, darkened copy of itself (FULL-SCREEN PHOTOS rule)."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1228_1_stamp.jpg",
+     "credit": "Azərbaycan Poçtu, 2007 (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_2007-813-Miniature_sheet.jpg",
+     "note": "500×640 stamp sheet for his 90th birthday, with his title and name in Azerbaijani → payoff, on a blurred copy."
+    },
+    {
+     "path": "fetch/img/1228_1_soyuz.jpg",
+     "credit": "NASA (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Soyuz_Spacecraft_in_Orbit_-_GPN-2002-000155.jpg",
+     "note": "4084×4164 Soyuz 19 in orbit, 1975 → docking beat, same ship family; it is NOT Kosmos 186/188, don't label it so."
+    },
+    {
+     "path": "fetch/img/1228_1_mir.jpg",
+     "credit": "NASA (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Mir_from_STS-81.jpg",
+     "note": "4157×4157 Mir, 1997 → 'chairman' beat."
+    }
+   ],
    "sources": [
     "https://www.azer.com/aiweb/categories/magazine/33_folder/33_articles/33_sovietaero.html",
     "https://en.wikipedia.org/wiki/Kerim_Kerimov",
@@ -55,7 +82,8 @@
     "https://modern.az/az/reportaj/30943/kerim-kerimovungizli-fealiyyeti/",
     "https://news.milli.az/society/358936.html",
     "https://astronautix.com/k/kerimov.html"
-   ]
+   ],
+   "photo_note": "Not used: 1228_1_astp.jpg (shows an American Apollo too), 1228_1_tsup.jpg (building, weak), 1228_1_milli_51/_53/_54.jpg (too small)."
   },
   {
    "n": 2,
@@ -88,7 +116,7 @@
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "voice_text_draft": "Altı min beş yüz il əvvəl insanlar burada duz çıxarırdılar. Bura Naxçıvandakı Duzdağdır. Onlar duzu daş çəkiclə qırırdılar. Bəzi çəkiclər otuz kiloya çatırdı. Sonralar uçmuş tuneldə dörd qədim mədənçi tapıldı. Alətləri də yanlarında idi. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Naxçıvanlı dostuna göndər",
-   "caption": "Duzdağ, Naxçıvan: burada təxminən 6 500 il əvvəl duz çıxarırdılar\n\nDuzdağ Naxçıvan şəhərindən təxminən 7 kilometr aralıdadır. 2008-ci ildə Azərbaycan və Fransa arxeoloqları burada qazıntıya başladı. Ən qədim tapıntılar eramızdan əvvəl təxminən 4500-cü ilə aiddir. 2010-cu ildə alimlər buranı məlum olan ən qədim daş duz mədəni adlandırdılar. Tunellərin yanında yüzlərlə daş alət tapılıb, bəzi çəkiclərin çəkisi 30 kiloya çatır. 1970-ci illərdə isə uçmuş tuneldən 4 qədim mədənçinin qalıqları və alətləri çıxmışdı. Onlar təxminən 4 000 il əvvəl yaşayıb.\n\n📩 Naxçıvanlı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: CNRS (Phys.org), K. Marro və həmmüəllifləri, BlueSci\n@@CREDIT1@@\nSəs: elevenlabs.io\n\n#Duzdağ #Naxçıvan #arxeologiya #tarix #bilirdinizmi",
+   "caption": "Duzdağ, Naxçıvan: burada təxminən 6 500 il əvvəl duz çıxarırdılar\n\nDuzdağ Naxçıvan şəhərindən təxminən 7 kilometr aralıdadır. 2008-ci ildə Azərbaycan və Fransa arxeoloqları burada qazıntıya başladı. Ən qədim tapıntılar eramızdan əvvəl təxminən 4500-cü ilə aiddir. 2010-cu ildə alimlər buranı məlum olan ən qədim daş duz mədəni adlandırdılar. Tunellərin yanında yüzlərlə daş alət tapılıb, bəzi çəkiclərin çəkisi 30 kiloya çatır. 1970-ci illərdə isə uçmuş tuneldən 4 qədim mədənçinin qalıqları və alətləri çıxmışdı. Onlar təxminən 4 000 il əvvəl yaşayıb.\n\n📩 Naxçıvanlı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: CNRS (Phys.org), K. Marro və həmmüəllifləri, BlueSci\nFoto (Duzdağ, 2015): Mardetanha, CC BY-SA 3.0 — Wikimedia Commons\nSəs: elevenlabs.io\n\n#Duzdağ #Naxçıvan #arxeologiya #tarix #bilirdinizmi",
    "first_comment": "Duzdağda olmusunuz? 👇",
    "youtube_title": "Duzdağ: Naxçıvanda 6 500 illik duz mədəni #Naxçıvan #Duzdağ #tarix",
    "visual_ideas": [
@@ -98,12 +126,44 @@
     "Cross-section of the hill: tunnel digs in, then the roof drops (line drawing, no people).",
     "Payoff: four oil-lamp lights in the dark tunnel, '4 MƏDƏNÇİ · ~4 000 İL ƏVVƏL', sober tone; CTA + send line."
    ],
-   "photos_extra": [],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1228_2_duz13.jpg",
+     "credit": "Mardetanha, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Duzdağ_in_Naxçıvan_By_Mardetanha_(13).JPG",
+     "note": "Lit tunnel at Duzdağ today, portrait after EXIF rotation, distant visitors → frame 0, crop them small."
+    },
+    {
+     "path": "fetch/img/1228_2_duz4.jpg",
+     "credit": "Mardetanha, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Duzdağ_in_Naxçıvan_By_Mardetanha_(4).JPG",
+     "note": "Tunnel with lights, portrait after EXIF rotation."
+    },
+    {
+     "path": "fetch/img/1228_2_duz8.jpg",
+     "credit": "Mardetanha, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Duzdağ_in_Naxçıvan_By_Mardetanha_(8).JPG",
+     "note": "Layered rock wall close up, portrait after EXIF rotation."
+    },
+    {
+     "path": "fetch/img/1228_2_duz10.jpg",
+     "credit": "Mardetanha, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Duzdağ_in_Naxçıvan_By_Mardetanha_(10).JPG",
+     "note": "3264×2448 entrance with the hill behind; crop to the hill."
+    },
+    {
+     "path": "fetch/img/1228_2_duzr1.jpg",
+     "credit": "Mardetanha, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Duzdağ_in_Naxçıvan_rayon_By_Mardetanha_(1).JPG",
+     "note": "Dark corridor → payoff mood."
+    }
+   ],
    "sources": [
     "https://phys.org/news/2010-11-oldest-salt-date-azerbaijan.html",
     "https://www.bluesci.co.uk/posts/oldest-known-salt-mine-found-in-azerbaijan",
     "https://www.academia.edu/3202010/Archaeological_investigations_on_the_salt_mine_of_Duzdagi_Nakhchivan_Azerbaijan_"
-   ]
+   ],
+   "photo_note": "All are the modern tunnels (2015), so label 'Duzdağ bu gün'. Apply EXIF rotation (ImageOps.exif_transpose) before cropping."
   }
  ]
 }

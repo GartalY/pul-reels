@@ -236,7 +236,38 @@
    "Scoreboard after day 1: KARLSEN 4/5 – SÜLEYMANLI 4/5, caption 'İLK GÜN'.",
    "Payoff: 'İYUN · HONKONQ' stamp, 2,5–2,5 flips to 3,5–2,5; CTA + send line; loop back to the clock. 4–5 pictures, 5–7 s each, one sentence per subtitle screen."
   ],
-  "photos_extra": [],
+  "photos_extra": [
+   {
+    "path": "fetch/img/1228s_idman.webp",
+    "credit": "idman.biz (press photo collage)",
+    "source": "https://www.idman.biz/az/news/chess/174008",
+    "note": "1920×1280, two photos side by side: left half Carlsen smiling at the board, right half Süleymanlı thinking at the board. Opened: no watermark. Use each half separately; crop OUT the woman behind Carlsen. Not stated to be the 26 Dec game → don't label it so."
+   },
+   {
+    "path": "fetch/img/1227_t_sul2023.jpg",
+    "credit": "Vladimir Barskij, CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aydin_Suleymanli_2023.jpg",
+    "note": "742×1030 portrait, Dec 2023."
+   },
+   {
+    "path": "fetch/img/1227_t_carl2.jpg",
+    "credit": "Miroslav.vajdic, CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_in_2025.jpg",
+    "note": "1558×1906 Carlsen looking into the camera behind the pieces, July 2025 → best frame 0 for the 5:46 clock."
+   },
+   {
+    "path": "fetch/img/1227_t_carl1.jpg",
+    "credit": "Miroslav.vajdic, CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_at_Rapid_$_Blitz_2025.jpg",
+    "note": "3388×1906, same moment, wider."
+   },
+   {
+    "path": "fetch/img/1227_t_sul2020.jpg",
+    "credit": "Etery Kublashvili, CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aydin_Suleymanli_(Aeroflot_Open_2020)_(1).jpg",
+    "note": "600×400, small, he was 14 → avoid."
+   }
+  ],
   "sources": [
    "https://worldchess.com/news/sarana-leads-world-rapid-2026-day-1",
    "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1",
@@ -264,6 +295,9 @@
      "https://report.az/daxili-siyaset/dunya-azerbaycanlilarinin-hemreylik-gunu-ve-yeni-il-munasibetile-dekabrin-31-i-atesfesanliq-olacaq"
     ]
    }
+  ],
+  "agency_photos": [
+   "fetch/img/1228s_idman.webp"
   ]
  }
 }

@@ -347,6 +347,24 @@
   "first_comment": "Karlsenə qarşı oynasaydınız, neçə gediş dözərdiniz? 👇",
   "youtube_title": "Aydın Süleymanlı – Karlsen: 1 gedişə 5 dəqiqə 46 saniyə #şahmat #Karlsen #AydınSüleymanlı",
   "visual_note": "Use trend.visual_ideas and trend.photos_extra.",
-  "voice": "pending"
+  "voice": "arif",
+  "voice_error": null,
+  "arif_mp3": "reels/arif/2026-12-27_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-27_1830_raw.mp3",
+  "words_json": "reels/arif/2026-12-27_1830.words.json",
+  "arif_duration_s": 24.111,
+  "atempo": 0.92,
+  "arif_credits": {
+   "charged": 326,
+   "remaining_before": 6790,
+   "remaining_after": 6464,
+   "monthly_quota": 10000,
+   "attempts": 1,
+   "generation_id": "8oaiPmIUtf3OP3vJGiur",
+   "flow_id": "7ul5JCGksFJbpfTA34Jp",
+   "generated_at": "14:58 Baku",
+   "note": "remaining_after = 6790 − 326"
+  },
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. ElevenLabs word ends can be late at sentence ends → check pause points against the waveform."
  }
 }

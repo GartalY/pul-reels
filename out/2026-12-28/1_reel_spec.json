@@ -1,0 +1,31 @@
+{
+ "hook": "SSRİ ONUN ADINI 21 İL GİZLƏTDİ: BAKILI KƏRİM KƏRİMOV",
+ "beats": [
+  "Kərim Kərimov 1917-ci ildə Bakıda doğulub.",
+  "1966-cı ildə SSRİ-də kosmonavtların uçuşuna cavabdeh Dövlət Komissiyasının sədri oldu.",
+  "Televizorda kosmonavtları göstərirdilər. Onun isə ancaq səsi eşidilirdi.",
+  "1967-ci ildə onun rəhbərliyi ilə iki gəmi kosmosda ilk dəfə avtomatik birləşdi.",
+  "Adı ilk dəfə 1987-ci il avqustun 7-də «Pravda» qəzetində çıxdı.",
+  "Həmin gün onun 69 yaşı var idi."
+ ],
+ "pills": [
+  "BAKI, 1917",
+  "1966",
+  "GİZLİ SƏDR",
+  "1967",
+  "1987",
+  "69 YAŞ"
+ ],
+ "photo_beats": {
+  "0": "out/2026-12-28/p1_face.jpg",
+  "1": "out/2026-12-28/p5_sheet.jpg",
+  "2": "out/2026-12-28/p2_mir.jpg",
+  "3": "out/2026-12-28/p4_soyuz.jpg",
+  "4": "out/2026-12-28/p3_portrait.jpg",
+  "5": "out/2026-12-28/p6_stamp.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true,
+ "hook_bg": true,
+ "hook_s": 3.0
+}

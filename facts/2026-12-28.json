@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -83,7 +83,9 @@
     "https://news.milli.az/society/358936.html",
     "https://astronautix.com/k/kerimov.html"
    ],
-   "photo_note": "Not used: 1228_1_astp.jpg (shows an American Apollo too), 1228_1_tsup.jpg (building, weak), 1228_1_milli_51/_53/_54.jpg (too small)."
+   "photo_note": "Not used: 1228_1_astp.jpg (shows an American Apollo too), 1228_1_tsup.jpg (building, weak), 1228_1_milli_51/_53/_54.jpg (too small).",
+   "verified_evening": "Re-read tonight: Wikipedia and azer.com (born Baku 14 Nov 1917, chairman 25 years from 1966, only voice broadcast, Pravda 7 Aug 1987), NASA (Kosmos 186/188, 30 Oct 1967, unmanned, first automatic docking).",
+   "photos_used": "milli portrait x3 crops on blurred copy, stamp sheet, Mir, Soyuz, stamp close-up"
   },
   {
    "n": 2,
@@ -165,5 +167,23 @@
    ],
    "photo_note": "All are the modern tunnels (2015), so label 'Duzdağ bu gün'. Apply EXIF rotation (ImageOps.exif_transpose) before cropping."
   }
- ]
+ ],
+ "metricool": {
+  "13:00 Kərim Kərimov (static, music, IG REEL)": 488460457
+ },
+ "tiktok": {
+  "13:00 Kərim Kərimov": 488460482
+ },
+ "youtube": {
+  "13:00 Kərim Kərimov": 488460510
+ },
+ "media": {
+  "13:00 Kərim Kərimov": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-28_1300_kerim_kerimov.mp4"
+ },
+ "music_seed": 86768,
+ "audio_check": {
+  "integrated_lufs": -30.1
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-28_1300_kerim_kerimov_thumb_yt.jpg",
+ "yt_thumb_note": "Accepted at scheduling; 27 Dec Shorts were published with 'Could not upload video thumbnail'."
 }

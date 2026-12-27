@@ -9,7 +9,7 @@
  "planned_note": "Planned in the 2026-12-26 09:10 run. Sun 27 Dec. facts[0] = 1 yanvar / yolka (history, new, timely before New Year and the 28 Dec anniversary of the Pravda article). facts[1] = Çövkən (culture/horses), spare re-used from 25 Dec. Other spares: Kasparov–Deep Blue (26 Dec facts[1]) if today's railway trend runs, Xəzər (24 Dec), Batabat, Azersky, Gəmiqaya, Qara Qarayev. Idea for 28 Dec on (new space quota week): Kərim Kərimov, not verified yet.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend — or fact if facts[1] is used"
+  "18:30": "trend"
  },
  "pending_schedule": [],
  "format_13": "fact",
@@ -189,5 +189,81 @@
  "music_seed": 25185,
  "audio_check": {
   "integrated_lufs": -30.0
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "format_log": "trend",
+  "cat": "İdman / Şahmat (Aydın Süleymanlı – Maqnus Karlsen, dünya çempionatı, İstanbul)",
+  "picked_at": "09:12–10:00 Baku 27 Dec (1st trend check)",
+  "rule_note": "Named Azerbaijani inside a big world event, game played 26 Dec, AZ news 22:36–22:38 the same evening. Not football → no TikTok swap. No betting, no politics.",
+  "tiebreak": "person_world_level",
+  "tiktok_swap": false,
+  "source_scan": "27 Dec: apa.az front page (to 09:19), en.apa.az (to 07:12), axar.az ticker (to 09:00), report.az/en (stored copy, 26 Dec 17:23), Google Trends AZ RSS (Newcastle–Man City, Hull–Liverpool, 'borc', 'işçi'), world news lists. oxu.az gave only an empty page. Skipped: wars, tankers, Beirut, fires, crowd crush, football-only searches with no AZ part, LeBron v Bronny James (no AZ part found in headlines, not searched further).",
+  "subject": "FIDE World Rapid Championship, Istanbul, open event, day 1 (26 Dec 2026). Round 5: Aydın Süleymanlı drew with Magnus Carlsen (idman.biz, operativmm.az, World Chess). After 5 of 13 rounds both have 4/5; Süleymanlı 3 wins + 2 draws, Carlsen 3 wins + 2 draws; leader Aleksey Sarana 5/5 (ChessBase table: Carlsen 5th, Süleymanlı 11th on tiebreak). Carlsen spent 5 min 46 s of THIS game on one move, more than a third of his 15 minutes (World Chess only; re-read twice that 'that game' = the Süleymanlı game). Rapid ratings on the start list 2792 v 2581. 228 players. Süleymanlı born Baku 22 Mar 2005 → 21; grandmaster at 16 (Wikipedia). Carlsen: defending champion, 6 rapid world titles (Wikipedia 2025 event page). On 19 June 2026 Süleymanlı BEAT Carlsen at the World Rapid & Blitz Team Championship, Hong Kong: the match stood 2.5–2.5, his win made it Odlar Yurdu 3.5–2.5 WR Chess (Report, Trend interview, idman.biz).",
+  "context_check": "(1) IT WAS A DRAW, NOT A WIN. Search results for 'Karlseni məğlub etdi' are the JUNE game; never mix them. (2) CATCH on June: idman.biz says it was Carlsen's 4th loss in a row at that event → said in the caption. (3) June game: sources don't say whether it was rapid or blitz → don't say. (4) Day-1 score only: rounds 6–9 are played TODAY from 15:00 Baku (then 16:20, 17:40, 19:00) → voice says 'ilk gündən sonra'. The 15:23 run must re-check and never write 'indi bərabərdir'. (5) 5:46 is one source (World Chess) → name it in the caption. (6) Don't say 'only Azerbaijani to beat Carlsen' or 'unbeaten against Carlsen': not checked. (7) 4/5 is shared by 13 players: say equal points, not 'second place'. (8) Not his only good compatriot: Xaqan Əhməd and Məhəmməd Muradlı 3.5.",
+  "hook_options": [
+   "5 DƏQİQƏ 46 SANİYƏ: KARLSEN BAKILI AYDINA QARŞI 1 GEDİŞƏ BU QƏDƏR FİKİRLƏŞDİ",
+   "21 YAŞLI BAKILI KARLSENİ DAYANDIRDI: AYDIN SÜLEYMANLI",
+   "İYUNDA UDDU, DÜNƏN HEÇ-HEÇƏ ETDİ: AYDIN – KARLSEN",
+   "2792 vs 2581: KARLSEN AYDINI UDA BİLMƏDİ",
+   "4/5 VƏ 4/5: KARLSENLƏ EYNİ XALDA OLAN BAKILI"
+  ],
+  "reel_hook": "5 DƏQİQƏ 46 SANİYƏ: KARLSEN BAKILI AYDINA QARŞI 1 GEDİŞƏ BU QƏDƏR FİKİRLƏŞDİ",
+  "reel_hook_short": "5:46 — KARLSENİN 1 GEDİŞİ",
+  "hook_pick_reason": "An exact, odd number that makes you ask why; world-famous name + Baku on frame 0; the June win is saved for the end.",
+  "reel_beats": [
+   "Dünən İstanbulda sürətli şahmat üzrə dünya çempionatı başladı.",
+   "Beşinci turda 21 yaşlı Aydın Süleymanlı Maqnus Karlsenlə oynadı.",
+   "Hər oyunçuya 15 dəqiqə verilir. Karlsen bir gedişə 5 dəqiqə 46 saniyə sərf etdi.",
+   "Oyun heç-heçə bitdi. İlk gündən sonra hər ikisinin 5 oyunda 4 xalı var idi."
+  ],
+  "twist": "Aydın Karlsenlə bu il birinci dəfə qarşılaşmırdı.",
+  "payoff": "İyunda, Honkonqda onu udmuşdu. Komandası da matçı 3,5–2,5 qazanmışdı.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Beş dəqiqə qırx altı saniyə! Maqnus Karlsen bir gedişə bu qədər fikirləşdi. Rəqibi iyirmi bir yaşlı bakılı Aydın Süleymanlı idi. Dünən İstanbulda, dünya çempionatında heç-heçə etdilər. İlk gündən sonra xalları da bərabər idi. İyunda isə Aydın Karlseni udmuşdu! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "send_line": "📩 Şahmat oynayan dostuna göndər",
+  "caption": "Aydın Süleymanlı – Maqnus Karlsen: dünya çempionatında heç-heçə\n\nDünən İstanbulda sürətli şahmat üzrə dünya çempionatı başladı. Beşinci turda 21 yaşlı bakılı qrossmeyster Aydın Süleymanlı Maqnus Karlsenlə heç-heçə etdi. «World Chess» yazır ki, Karlsen bu oyunda bir gedişə 5 dəqiqə 46 saniyə sərf edib. Bütün oyuna isə hər şahmatçıya 15 dəqiqə verilir, üstəlik hər gedişə 10 saniyə əlavə olunur. İlk gündən sonra hər ikisinin 5 oyunda 4 xalı var idi.\n\nİyunda Honkonqda, komandalar arasında dünya çempionatında Aydın Karlseni udmuşdu. Düzünü deyək: Karlsen o turnirdə ardıcıl 4 oyun uduzmuşdu.\n\n📩 Şahmat oynayan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: World Chess, ChessBase, İdman və Biz, Report, Trend\nFoto: idman.biz; Vladimir Barskij (CC BY-SA 3.0), Miroslav.vajdic (CC BY 4.0) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#AydınSüleymanlı #Karlsen #şahmat #Bakı #bilirdinizmi",
+  "first_comment": "Karlsenə qarşı oynasaydınız, neçə gediş dözərdiniz? 👇",
+  "youtube_title": "Aydın Süleymanlı – Karlsen: 1 gedişə 5 dəqiqə 46 saniyə #şahmat #Karlsen #AydınSüleymanlı",
+  "visual_ideas": [
+   "Frame 0: Carlsen's half of the idman.biz picture full-bleed, a chess clock running up to 5:46.",
+   "Aydın's half of the same picture full-bleed, label 'AYDIN SÜLEYMANLI · 21 YAŞ · BAKI'.",
+   "One 15:00 time bar: 5:46 of it fills in the accent colour (more than a third).",
+   "Scoreboard after day 1: KARLSEN 4/5 – SÜLEYMANLI 4/5, caption 'İLK GÜN'.",
+   "Payoff: 'İYUN · HONKONQ' stamp, 2,5–2,5 flips to 3,5–2,5; CTA + send line; loop back to the clock. 4–5 pictures, 5–7 s each, one sentence per subtitle screen."
+  ],
+  "photos_extra": [],
+  "sources": [
+   "https://worldchess.com/news/sarana-leads-world-rapid-2026-day-1",
+   "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1",
+   "https://www.idman.biz/az/news/chess/174008",
+   "https://operativmm.az/en/post/aydin-suleymanli-draws-with-magnus-carlsen-at-world-rapid-championship/94409",
+   "https://report.az/en/individual/azerbaijani-chess-player-aydin-suleymanli-defeats-magnus-carlsen-at-world-championship",
+   "https://www.trend.az/azerbaijan/4200834.html",
+   "https://www.idman.biz/en/news/chess/142265",
+   "https://en.wikipedia.org/wiki/Aydin_Suleymanli",
+   "https://en.wikipedia.org/wiki/World_Rapid_Chess_Championship_2025",
+   "https://www.ferz.co/blog/world-rapid-and-blitz-championship-2026"
+  ],
+  "recheck_1523": "Look up round 6 (15:00 Baku; round 7 starts 16:20). If Aydın or another Azerbaijani leads or beats a top name, update the hook; if he lost, keep the day-1 wording, which stays true.",
+  "runner_ups": [
+   {
+    "story": "OSCE (ATƏT, 57 countries): Azerbaijan is due to chair it in 2028 under a four-year plan announced 26 Dec (Norway 2027, Azerbaijan 2028, Austria 2029, Armenia 2030). Neutral official news. Catches: final approval was still pending per 1news.az; 'first time' not verified; keep it free of any conflict framing.",
+    "sources": [
+     "https://en.apa.az/europe/azerbaijan-among-four-countries-set-to-chair-osce-over-next-four-years-544695",
+     "https://1news.az/en/news/20261226234506499-Azerbaijan-among-four-countries-set-to-chair-the-OSCE-through-2030"
+    ]
+   },
+   {
+    "story": "New Year fireworks in Baku, Dənizkənarı Milli Park, night of 31 Dec to 1 Jan (carried over from 26 Dec; start time not found then, not re-checked today). Better on 29–30 Dec.",
+    "sources": [
+     "https://report.az/daxili-siyaset/dunya-azerbaycanlilarinin-hemreylik-gunu-ve-yeni-il-munasibetile-dekabrin-31-i-atesfesanliq-olacaq"
+    ]
+   }
+  ]
  }
 }

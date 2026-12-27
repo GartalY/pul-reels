@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-28",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-27 09:10 run. Mon 28 Dec. facts[0] = Kərim Kərimov (space person, new). facts[1] = Duzdağ salt mine (archaeology, new). Unused spares: Çövkən (27 Dec facts[1]) if today's chess trend runs, Kasparov–Deep Blue, Xəzər, Batabat, Azersky, Gəmiqaya, Qara Qarayev.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "format_13": "fact",
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Kosmos / Məşhur insanlar (Kərim Kərimov, Bakı)",
+   "subject": "Kərim Kərimov, born Baku 14 Nov 1917 (Wikipedia, azer.com, modern.az, milli.az), graduated from the Azerbaijan Industrial Institute 1942. Chairman of the USSR State Commission for piloted flights from 1966 (Wikipedia, astronautix, modern.az, milli.az), 25 years. Name and face kept secret: TV showed the cosmonauts, his voice was broadcast without his image (azer.com interview, Wikipedia); first named in Pravda 7 Aug 1987 (azer.com, Wikipedia; modern.az and milli.az: 1987). 30 Oct 1967 Kosmos 186 + 188, first automatic docking in space (NASA), under his commission; he became lieutenant general (azer.com, modern.az). Died Moscow 29 Mar 2003.",
+   "context_check": "(1) Do NOT say he led Gagarin's flight or 'founded' the Soviet space programme: he was one member of that commission. (2) astronautix gives birth year 1919; all others 1917 → 1917. (3) End of the chair: 1990 in his own interview, 1991 elsewhere → say '25 il', no end year. (4) 21 years = our count, 1966 → 1987, as chairman; his work was secret before that too. (5) AZ media say TV showed his back, azer.com and Wikipedia say only the voice → use the voice. (6) modern.az also prints 29 Aug 2003 as death date → leave death out. (7) Azersky, Manarov already used: this is a person story. Space quota: 1st space piece of the week from 28 Dec.",
+   "hook_options": [
+    "SSRİ ONUN ADINI 21 İL GİZLƏTDİ: BAKILI KƏRİM KƏRİMOV",
+    "25 İL KOSMOSA «UÇ» DEYƏN BAKILI: KƏRİM KƏRİMOV",
+    "SƏSİNİ HAMI EŞİDİRDİ, ADINI HEÇ KİM BİLMİRDİ",
+    "ADI 69 YAŞINDA AÇIQLANAN GİZLİ GENERAL",
+    "1966–1987: SSRİ-NİN GİZLİ KOSMOS SƏDRİ BAKILI İDİ"
+   ],
+   "reel_hook": "SSRİ ONUN ADINI 21 İL GİZLƏTDİ: BAKILI KƏRİM KƏRİMOV",
+   "hook_pick_reason": "Number + secret + name + Baku in one line; the age at which he was revealed is kept for the end.",
+   "reel_beats": [
+    "Kərim Kərimov 1917-ci ildə Bakıda doğulub.",
+    "1966-cı ildə SSRİ-də kosmonavtların uçuşuna cavabdeh Dövlət Komissiyasının sədri oldu.",
+    "Televizorda kosmonavtları göstərirdilər. Onun isə ancaq səsi eşidilirdi.",
+    "1967-ci ildə onun rəhbərliyi ilə iki gəmi kosmosda ilk dəfə avtomatik birləşdi."
+   ],
+   "twist": "Adı ilk dəfə 1987-ci il avqustun 7-də «Pravda» qəzetində çıxdı.",
+   "payoff": "Həmin gün onun 69 yaşı var idi.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Kosmosu sevən dostuna göndər",
+   "caption": "Kərim Kərimov: SSRİ-nin adını gizlətdiyi bakılı general\n\nKərim Kərimov 1917-ci il noyabrın 14-də Bakıda doğulub və burada Sənaye İnstitutunu bitirib. 1966-cı ildə SSRİ-də kosmonavtların uçuşuna cavabdeh Dövlət Komissiyasının sədri oldu və bu işdə 25 il çalışdı. Televizorda kosmonavtları göstərirdilər, onun isə ancaq səsi eşidilirdi. 1967-ci il oktyabrın 30-da pilotsuz «Kosmos-186» və «Kosmos-188» gəmiləri orbitdə birləşdi. NASA bunu kosmosda ilk avtomatik birləşmə adlandırır. Kərimovun adı isə qəzetdə ilk dəfə 1987-ci il avqustun 7-də çıxdı. Onda 69 yaşı var idi.\n\n📩 Kosmosu sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Azerbaijan International, NASA, Modern.az, Milli.az, Wikipedia\n@@CREDIT0@@\n\n#KərimKərimov #kosmos #Bakı #tarix #bilirdinizmi",
+   "first_comment": "Kərim Kərimovun adını əvvəl eşitmişdiniz? 👇",
+   "youtube_title": "Kərim Kərimov: SSRİ-nin 21 il gizlətdiyi bakılı general #kosmos #Bakı #KərimKərimov",
+   "photo": {},
+   "photos_extra": [],
+   "sources": [
+    "https://www.azer.com/aiweb/categories/magazine/33_folder/33_articles/33_sovietaero.html",
+    "https://en.wikipedia.org/wiki/Kerim_Kerimov",
+    "https://www.nasa.gov/feature/50-years-ago-the-first-automatic-docking-in-space",
+    "https://modern.az/az/reportaj/30943/kerim-kerimovungizli-fealiyyeti/",
+    "https://news.milli.az/society/358936.html",
+    "https://astronautix.com/k/kerimov.html"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Tarix / Arxeologiya (Duzdağ, Naxçıvan)",
+   "subject": "Duzdağı rock-salt mine, about 7 km north-west of Nakhchivan city (Marro et al., academia.edu). A French–Azerbaijani team (Catherine Marro, Vəli Baxşəliyev) began systematic work in 2008; oldest finds about 4500 BC, reported in 2010 as the oldest known rock-salt exploitation (phys.org/CNRS, BlueSci). Intensive mining by about 3500 BC; hundreds of stone picks and hammers near collapsed tunnel entrances (phys.org). Some hammers up to 30 kg (Marro et al.). In the 1970s Soviet miners found four ancient workers with their tools in a caved-in tunnel, dated to the end of the 3rd / start of the 2nd millennium BC (Marro et al.; phys.org and BlueSci: 2nd millennium BC).",
+   "context_check": "(1) Say 'məlum olan ən qədim DAŞ DUZ mədəni' + '2010-cu ildə açıqlandı', not 'dünyanın ən qədim duz istehsalı': salt was boiled from brine earlier elsewhere; whether an older rock-salt mine was reported after 2010 was not found or ruled out. (2) About 6 500 years = 4500 BC + 2026. (3) 30 kg is the heaviest, not typical → '30 kiloya qədər'. (4) The four miners: respectful, no pictures of remains, and the cause ('tunel uçub') only as the sources put it. (5) NO health claims about the salt sanatorium. (6) Modern photos of Duzdağ are not the ancient tunnels → label 'Duzdağ bu gün'.",
+   "hook_options": [
+    "6 500 İL ƏVVƏL BURADA DUZ ÇIXARIRDILAR: DUZDAĞ, NAXÇIVAN",
+    "30 KİLOLUQ DAŞ ÇƏKİC: 6 500 İLLİK DUZ MƏDƏNİ",
+    "7 KİLOMETR O YANDA 6 500 İLLİK MƏDƏN: DUZDAĞ",
+    "4 MƏDƏNÇİ, 1 UÇMUŞ TUNEL: DUZDAĞIN SİRRİ",
+    "DÜNYANIN MƏLUM OLAN ƏN QƏDİM DAŞ DUZ MƏDƏNİ NAXÇIVANDADIR"
+   ],
+   "reel_hook": "6 500 İL ƏVVƏL BURADA DUZ ÇIXARIRDILAR: DUZDAĞ, NAXÇIVAN",
+   "hook_pick_reason": "Huge number, place named on frame 0, easy to picture; the four miners stay for the end.",
+   "reel_beats": [
+    "Duzdağ Naxçıvan şəhərindən təxminən 7 kilometr aralıdadır.",
+    "2008-ci ildə Azərbaycan və Fransa arxeoloqları burada qazıntıya başladı.",
+    "Tapıntıların ən qədimi təxminən 6 500 il əvvələ aiddir.",
+    "İnsanlar duzu daş çəkiclə qırırdılar. Bəzi çəkiclərin çəkisi 30 kiloya çatırdı."
+   ],
+   "twist": "1970-ci illərdə isə mədənçilər uçmuş bir tunelə rast gəldilər.",
+   "payoff": "İçəridə 4 qədim mədənçi və onların alətləri qalmışdı. Onlar təxminən 4 000 il əvvəl yaşamışdı.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Altı min beş yüz il əvvəl insanlar burada duz çıxarırdılar. Bura Naxçıvandakı Duzdağdır. Onlar duzu daş çəkiclə qırırdılar. Bəzi çəkiclər otuz kiloya çatırdı. Sonralar uçmuş tuneldə dörd qədim mədənçi tapıldı. Alətləri də yanlarında idi. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Naxçıvanlı dostuna göndər",
+   "caption": "Duzdağ, Naxçıvan: burada təxminən 6 500 il əvvəl duz çıxarırdılar\n\nDuzdağ Naxçıvan şəhərindən təxminən 7 kilometr aralıdadır. 2008-ci ildə Azərbaycan və Fransa arxeoloqları burada qazıntıya başladı. Ən qədim tapıntılar eramızdan əvvəl təxminən 4500-cü ilə aiddir. 2010-cu ildə alimlər buranı məlum olan ən qədim daş duz mədəni adlandırdılar. Tunellərin yanında yüzlərlə daş alət tapılıb, bəzi çəkiclərin çəkisi 30 kiloya çatır. 1970-ci illərdə isə uçmuş tuneldən 4 qədim mədənçinin qalıqları və alətləri çıxmışdı. Onlar təxminən 4 000 il əvvəl yaşayıb.\n\n📩 Naxçıvanlı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: CNRS (Phys.org), K. Marro və həmmüəllifləri, BlueSci\n@@CREDIT1@@\nSəs: elevenlabs.io\n\n#Duzdağ #Naxçıvan #arxeologiya #tarix #bilirdinizmi",
+   "first_comment": "Duzdağda olmusunuz? 👇",
+   "youtube_title": "Duzdağ: Naxçıvanda 6 500 illik duz mədəni #Naxçıvan #Duzdağ #tarix",
+   "visual_ideas": [
+    "Frame 0: Duzdağ photo full-bleed, year counter runs back from 2026 to −4500, '6 500 İL'.",
+    "Map: Naxçıvan şəhəri → 7 km line → Duzdağ pin.",
+    "Stone hammer drawn as a simple shape, scale swings to '30 KQ'.",
+    "Cross-section of the hill: tunnel digs in, then the roof drops (line drawing, no people).",
+    "Payoff: four oil-lamp lights in the dark tunnel, '4 MƏDƏNÇİ · ~4 000 İL ƏVVƏL', sober tone; CTA + send line."
+   ],
+   "photos_extra": [],
+   "sources": [
+    "https://phys.org/news/2010-11-oldest-salt-date-azerbaijan.html",
+    "https://www.bluesci.co.uk/posts/oldest-known-salt-mine-found-in-azerbaijan",
+    "https://www.academia.edu/3202010/Archaeological_investigations_on_the_salt_mine_of_Duzdagi_Nakhchivan_Azerbaijan_"
+   ]
+  }
+ ]
+}

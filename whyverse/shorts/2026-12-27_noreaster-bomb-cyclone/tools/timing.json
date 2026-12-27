@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Sixty-four million people are under flood watches for this storm.",
+   "start": 0.15,
+   "end": 3.88
+  },
+  {
+   "id": "l2",
+   "text": "And tonight, it could become a bomb cyclone.",
+   "start": 4.28,
+   "end": 6.724
+  },
+  {
+   "id": "l3",
+   "text": "That means its pressure crashes twenty-four millibars in one day.",
+   "start": 7.124,
+   "end": 10.824
+  },
+  {
+   "id": "l4",
+   "text": "The deeper it falls, the harder the wind blows.",
+   "start": 11.224,
+   "end": 13.815
+  },
+  {
+   "id": "l5",
+   "text": "Forecasters say this one is right on the line.",
+   "start": 14.215,
+   "end": 16.751
+  },
+  {
+   "id": "l6",
+   "text": "But New York should get heavy rain, not a blizzard.",
+   "start": 17.151,
+   "end": 19.839
+  },
+  {
+   "id": "l7",
+   "text": "Like and follow Whyverse for more.",
+   "start": 20.239,
+   "end": 22.2
+  }
+ ],
+ "total": 24.199875
+}

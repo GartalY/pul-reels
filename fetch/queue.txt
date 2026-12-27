@@ -3295,3 +3295,9 @@ wv1227_u_s1.json https://commons.wikimedia.org/w/api.php?action=query&format=jso
 wv1227_u_s2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|ImageDescription|DateTimeOriginal&gsrsearch=rainy+Manhattan
 wv1227_u_s3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|ImageDescription|DateTimeOriginal&gsrsearch=Times+Square+rain+night
 wv1227_u_s4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|ImageDescription|DateTimeOriginal&gsrsearch=storm+waves+pier+Atlantic
+wv1227_p_2018.jpg https://upload.wikimedia.org/wikipedia/commons/4/46/Early_January_2018_Nor%27easter_2018-01-04_1345Z.jpg
+wv1227_p_ny1.jpg https://upload.wikimedia.org/wikipedia/commons/1/16/Rainy_Night_in_Manhattan_%2825827146011%29.jpg
+wv1227_p_ny2.jpg https://upload.wikimedia.org/wikipedia/commons/6/65/Rainy_Night_in_Manhattan_%2825827145301%29.jpg
+wv1227_p_ny3.jpg https://upload.wikimedia.org/wikipedia/commons/f/f5/Rainy_Night_in_Manhattan_%2825293390583%29.jpg
+wv1227_p_ny4.jpg https://upload.wikimedia.org/wikipedia/commons/c/c4/Rainy_Night_%2831381140726%29.jpg
+wv1227_p_ny5.jpg https://upload.wikimedia.org/wikipedia/commons/6/60/Downpour_in_New_York.jpg

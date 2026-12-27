@@ -3197,3 +3197,12 @@ wv1225_y4.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/COROICO.jpg
 1228s_swikiaz.json https://az.wikipedia.org/w/api.php?action=query&format=json&titles=Ayd%C4%B1n_S%C3%BCleymanl%C4%B1&redirects=1&generator=images&gimlimit=50&prop=imageinfo&iiprop=url|size|extmetadata
 1228s_dwikiaz.json https://az.wikipedia.org/w/api.php?action=query&format=json&titles=Duzda%C4%9F&redirects=1&generator=images&gimlimit=50&prop=imageinfo&iiprop=url|size|extmetadata
 1228s_idman.webp https://www.idman.biz/media/2026/12/26/1920x1280/aydin.webp?v=1798310930
+1228u_kwiki.json https://en.wikipedia.org/w/api.php?action=query&format=json&titles=Kerim_Kerimov&redirects=1&generator=images&gimlimit=50&prop=imageinfo&iiprop=url|size|extmetadata
+1228u_kwikiru.json https://ru.wikipedia.org/w/api.php?action=query&format=json&titles=%D0%9A%D0%B5%D1%80%D0%B8%D0%BC%D0%BE%D0%B2%2C_%D0%9A%D0%B5%D1%80%D0%B8%D0%BC_%D0%90%D0%B1%D0%B1%D0%B0%D1%81-%D0%90%D0%BB%D0%B8%D0%B5%D0%B2%D0%B8%D1%87&redirects=1&generator=images&gimlimit=50&prop=imageinfo&iiprop=url|size|extmetadata
+1228u_swikiaz.json https://az.wikipedia.org/w/api.php?action=query&format=json&titles=Ayd%C4%B1n_S%C3%BCleymanl%C4%B1&redirects=1&generator=images&gimlimit=50&prop=imageinfo&iiprop=url|size|extmetadata
+1228u_soyuz.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Soyuz%201967%20spacecraft%20museum
+1228u_mir.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mir%20space%20station
+1228u_tsup.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mission%20control%20Korolyov%20Soviet%201975
+1228u_salt.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Nax%C3%A7%C4%B1van%20duz
+1228u_vostok.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Vostok%20rocket%20launch%201961
+1228u_stamp.json https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AStamps%20of%20Azerbaijan%2C%202007-813-Miniature%20sheet.jpg&prop=imageinfo&iiprop=url|size

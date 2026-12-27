@@ -3241,7 +3241,6 @@ wv1225_y4.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/COROICO.jpg
 1228_2_duzr1.jpg https://upload.wikimedia.org/wikipedia/commons/0/08/Duzda%C4%9F_in_Nax%C3%A7%C4%B1van_rayon_By_Mardetanha_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 1228_2_duz10.jpg https://upload.wikimedia.org/wikipedia/commons/8/86/Duzda%C4%9F_in_Nax%C3%A7%C4%B1van_By_Mardetanha_%2810%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 1228_1_soyuz.jpg https://upload.wikimedia.org/wikipedia/commons/5/5f/Soyuz_Spacecraft_in_Orbit_-_GPN-2002-000155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-1228_2_halite.jpg https://upload.wikimedia.org/wikipedia/commons/9/96/Halite-rock-salt-inowroclaw-poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 1228_1_milli.jpg https://news.milli.az/media/2015/07/25/358936.jpg
 1228_1_milli_51.jpg https://news.milli.az/media/2015/07/25/358936_51.jpg
 1228_1_milli_53.jpg https://news.milli.az/media/2015/07/25/358936_53.jpg

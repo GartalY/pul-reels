@@ -299,5 +299,54 @@
   "agency_photos": [
    "fetch/img/1228s_idman.webp"
   ]
+ },
+ "reel_1830": {
+  "topic": "Aydın Süleymanlı (21, Baku) drew with Magnus Carlsen in round 5 of the FIDE World Rapid Championship, Istanbul, 26 Dec 2026; Carlsen spent 5 min 46 s on one move; both 4/5 after day 1; Süleymanlı beat Carlsen on 19 June 2026 in Hong Kong (World Rapid & Blitz Team Championship)",
+  "format": "trend",
+  "tiebreak": "person_world_level",
+  "tiktok_swap": false,
+  "trend_check_2": "~14:55 Baku: apa.az feed to 14:26, report.az latest list to 14:54, searches 'Azərbaycan xəbərləri 27 dekabr 2026', AZ world medals, World Rapid day 2, world headlines (little that was new). Google Trends AZ and oxu.az not opened. 09:10 pick kept. Runner-up: OSCE 2028 chair, consensus now reached per the Foreign Ministry (Report 13:23, APA 13:20) — official but dry, conflict-adjacent. Skipped: mine blast, poisoning, wars, earthquakes, crowd crush.",
+  "runner_ups": [
+   {
+    "story": "OSCE (ATƏT, 57 countries): Azerbaijan is due to chair it in 2028 under a four-year plan announced 26 Dec (Norway 2027, Azerbaijan 2028, Austria 2029, Armenia 2030). Neutral official news. Catches: final approval was still pending per 1news.az; 'first time' not verified; keep it free of any conflict framing.",
+    "sources": [
+     "https://en.apa.az/europe/azerbaijan-among-four-countries-set-to-chair-osce-over-next-four-years-544695",
+     "https://1news.az/en/news/20261226234506499-Azerbaijan-among-four-countries-set-to-chair-the-OSCE-through-2030"
+    ]
+   },
+   {
+    "story": "New Year fireworks in Baku, Dənizkənarı Milli Park, night of 31 Dec to 1 Jan (carried over from 26 Dec; start time not found then, not re-checked today). Better on 29–30 Dec.",
+    "sources": [
+     "https://report.az/daxili-siyaset/dunya-azerbaycanlilarinin-hemreylik-gunu-ve-yeni-il-munasibetile-dekabrin-31-i-atesfesanliq-olacaq"
+    ]
+   }
+  ],
+  "sources": [
+   "https://worldchess.com/news/sarana-leads-world-rapid-2026-day-1",
+   "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1",
+   "https://operativmm.az/en/post/aydin-suleymanli-draws-with-magnus-carlsen-at-world-rapid-championship/94409",
+   "https://thechessmind.substack.com/p/world-rapid-championship-day-1-6bd",
+   "https://www.idman.biz/en/news/chess/142265",
+   "https://www.chess.com/news/view/2026-fide-world-rapid-blitz-team-championships-day-3"
+  ],
+  "hooks": [
+   "5 DƏQİQƏ 46 SANİYƏ: KARLSEN BİR GEDİŞ ÜÇÜN BU QƏDƏR FİKİRLƏŞDİ",
+   "21 YAŞLI BAKILI KARLSENİ DAYANDIRDI: AYDIN SÜLEYMANLI",
+   "İYUNDA UDDU, DÜNƏN HEÇ-HEÇƏ ETDİ: AYDIN – KARLSEN",
+   "2792 vs 2581: KARLSEN AYDINI UDA BİLMƏDİ",
+   "4/5 VƏ 4/5: KARLSENLƏ EYNİ XALDA OLAN BAKILI"
+  ],
+  "hook_pick": "#1: exact odd number, world-famous name in the 2nd sentence; the June win is saved for the end.",
+  "context_check": "(1) Yesterday was a DRAW; the win is the June game. (2) 5:46 has one source (World Chess, re-read today) → named in the caption. (3) 4/5 is shared by 13 players → 'xalları bərabər', never 'second'. (4) Rounds 6–9 are played TODAY from 15:00 Baku (Süleymanlı v Niemann, black, in round 6); the voice only says 'ilk gündən sonra', so it stays true. Never write that they are level now. (5) June catch: it was Carlsen's 4th loss in a row at that event (chess.com + idman.biz) → stays in the caption. June win confirmed by chess.com (final day, 19 June).",
+  "recheck_1523": "Look up round 6 (15:00 Baku; round 7 starts 16:20). If Aydın or another Azerbaijani leads or beats a top name, update the hook; if he lost, keep the day-1 wording, which stays true.",
+  "voice_text": "Beş dəqiqə qırx altı saniyə! Maqnus Karlsen bir gediş üçün bu qədər fikirləşdi. Rəqibi iyirmi bir yaşlı bakılı Aydın Süleymanlı idi. Dünən İstanbulda, sürətli şahmat üzrə dünya çempionatında heç-heçə etdilər. İlk gündən sonra xalları bərabər idi. İyunda isə Aydın Karlseni udmuşdu! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 49,
+  "language_check": "Section L: 'bir gedişə' → 'bir gediş üçün'; added 'sürətli şahmat üzrə' so chess is named; numbers written out.",
+  "caption": "Aydın Süleymanlı – Maqnus Karlsen: dünya çempionatında heç-heçə\n\nDünən İstanbulda sürətli şahmat üzrə dünya çempionatı başladı. Beşinci turda 21 yaşlı bakılı qrossmeyster Aydın Süleymanlı Maqnus Karlsenlə heç-heçə etdi. «World Chess» yazır ki, Karlsen bu oyunda bir gedişə 5 dəqiqə 46 saniyə sərf edib. Bütün oyuna isə hər şahmatçıya 15 dəqiqə verilir, üstəlik hər gedişə 10 saniyə əlavə olunur. İlk gündən sonra hər ikisinin 5 oyunda 4 xalı var idi.\n\nİyunda Honkonqda, komandalar arasında dünya çempionatında Aydın Karlseni udmuşdu. Düzünü deyək: Karlsen o turnirdə ardıcıl 4 oyun uduzmuşdu.\n\n📩 Şahmat oynayan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: World Chess, ChessBase, İdman və Biz, Report, Trend\nFoto: idman.biz; Vladimir Barskij (CC BY-SA 3.0), Miroslav.vajdic (CC BY 4.0) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#AydınSüleymanlı #Karlsen #şahmat #Bakı #bilirdinizmi",
+  "send_line": "📩 Şahmat oynayan dostuna göndər",
+  "first_comment": "Karlsenə qarşı oynasaydınız, neçə gediş dözərdiniz? 👇",
+  "youtube_title": "Aydın Süleymanlı – Karlsen: 1 gedişə 5 dəqiqə 46 saniyə #şahmat #Karlsen #AydınSüleymanlı",
+  "visual_note": "Use trend.visual_ideas and trend.photos_extra.",
+  "voice": "pending"
  }
 }

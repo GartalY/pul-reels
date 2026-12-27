@@ -3245,3 +3245,9 @@ wv1225_y4.jpg https://upload.wikimedia.org/wikipedia/commons/d/dc/COROICO.jpg
 1228_1_milli_51.jpg https://news.milli.az/media/2015/07/25/358936_51.jpg
 1228_1_milli_53.jpg https://news.milli.az/media/2015/07/25/358936_53.jpg
 1228_1_milli_54.jpg https://news.milli.az/media/2015/07/25/358936_54.jpg
+1227u_cb_live.png https://en.chessbase.com/Portals/all/thumbs/133/133892.png
+1227u_cc_sarana.png https://images.chesscomfiles.com/uploads/v1/news/2324853.bf1c884a.5000x5000o.ab9617e2b72e.png
+1227u_cb_venue.jpg https://en.chessbase.com/Portals/all/thumbs/132/132994.jpeg
+1227u_ist.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Istanbul+Bosphorus+Galata+Tower+portrait+evening
+1227u_wrb.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=World+Rapid+Blitz+chess+2026+Istanbul
+1227u_flag.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Suleymanli+chess+2025

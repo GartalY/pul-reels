@@ -9,7 +9,7 @@
  "planned_note": "Planned in the 2026-12-27 09:10 run. Mon 28 Dec. facts[0] = Kərim Kərimov (space person, new). facts[1] = Duzdağ salt mine (archaeology, new). Unused spares: Çövkən (27 Dec facts[1]) if today's chess trend runs, Kasparov–Deep Blue, Xəzər, Batabat, Azersky, Gəmiqaya, Qara Qarayev.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend — or fact if facts[1] is used"
+  "18:30": "trend"
  },
  "pending_schedule": [],
  "format_13": "fact",
@@ -326,7 +326,7 @@
   "voice_text": "Sürücülər, diqqət! Saatda altmış yox, əlli kilometr! Yeni «Yol hərəkəti haqqında» qanun layihəsi şəhər və kəndlərdə sürət həddini azaldır. Bu gün Milli Məclis onu birinci oxunuşda qəbul etdi. Pulsuz avtomagistralda isə hədd yüz iyirmiyə qalxır. Qanun təsdiqlənsə, gələn ilin iyulunda qüvvəyə minəcək. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 50,
   "language_check": "Section L: 'yaşayış məntəqələri' → 'şəhər və kəndlərdə' in the voice; 'təsdiqlənsə' instead of 'üçüncü oxunuşdan keçsə'; numbers written out.",
-  "caption": "«Yol hərəkəti haqqında» yeni qanun layihəsi: 60 yox, 50 km/saat\n\nBu gün Milli Məclis layihəni birinci oxunuşda qəbul etdi. Yaşayış məntəqələrində sürət həddi saatda 60 km-dən 50 km-ə endirilir. Bəzi yol hissələrində daha yüksək hədd təyin edilə bilər. Pulsuz avtomagistrallarda minik avtomobilləri üçün hədd 110-dan 120-yə, ödənişli yollarda isə 130-a çatır.\n\nDüzünü deyək: bu, hələ qanun deyil. Bu gün hədd yenə 60-dır. Layihə təsdiqlənsə, 2027-ci il iyulun 1-də qüvvəyə minəcək və 1998-ci ilin qanununu əvəz edəcək.\n\nLayihədə bu da var: piyadalar yolu keçəndə qulaqlıq və telefondan istifadə etməməlidir.\n\n📩 Maşını sürətli sürən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: APA, Report, Trend\nSəs: elevenlabs.io\n\n#yolhərəkəti #sürücü #Bakı #Azərbaycan #bilirdinizmi",
+  "caption": "«Yol hərəkəti haqqında» yeni qanun layihəsi: 60 yox, 50 km/saat\n\nBu gün Milli Məclis layihəni birinci oxunuşda qəbul etdi. Yaşayış məntəqələrində sürət həddi saatda 60 km-dən 50 km-ə endirilir. Bəzi yol hissələrində daha yüksək hədd təyin edilə bilər. Pulsuz avtomagistrallarda minik avtomobilləri üçün hədd 110-dan 120-yə qalxır. Ödənişli avtomagistrallarda isə hədd 130-dur.\n\nDüzünü deyək: bu, hələ qanun deyil. Bu gün hədd yenə 60-dır. Layihə təsdiqlənsə, 2027-ci il iyulun 1-də qüvvəyə minəcək və 1998-ci ilin qanununu əvəz edəcək.\n\nLayihədə bu da var: piyadalar yolu keçəndə qulaqlıq və telefondan istifadədən çəkinməlidir.\n\n📩 Maşını sürətli sürən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: APA, Report, Trend\nFoto (illüstrativ): Araz Yaquboglu (CC0), Turkan M. Gudratli (CC BY-SA 4.0), Aykhan Zayedzadeh (CC BY 4.0) — Wikimedia Commons; Interfase — Vikipediya\nSəs: elevenlabs.io\n\n#yolhərəkəti #sürücü #Bakı #Azərbaycan #bilirdinizmi",
   "send_line": "📩 Maşını sürətli sürən dostuna göndər",
   "first_comment": "Sizcə, şəhərdə 50 km/saat azdır, yoxsa normaldır? 👇",
   "youtube_title": "Sürücülər, diqqət: 60 yox, 50 km/saat (yeni qanun layihəsi) #sürücü #Bakı #yolhərəkəti",
@@ -356,6 +356,39 @@
    "generated_at": "14:59 Baku",
    "note": "remaining_after = 6464 − 345"
   },
-  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. Word ends can be late at sentence ends → check pause points against the waveform."
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. Word ends can be late at sentence ends → check pause points against the waveform.",
+  "status": "scheduled",
+  "metricool": {
+   "instagram": 489839919,
+   "tiktok": 489839990,
+   "youtube": 489840049
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-28_1830_yol_qanunu_50.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-28_1830_yol_qanunu_50_thumb_yt.jpg",
+  "atempo": 0.92,
+  "voice_check": {
+   "result": "PASS",
+   "db_vs_raw_rel_200_500": {
+    "500-1000": -0.16,
+    "1000-2000": -0.19,
+    "2000-4000": -0.44,
+    "4000-6000": -0.3,
+    "6000-8000": -0.25,
+    "8000-10000": -0.41,
+    "10000-12000": -0.48
+   },
+   "loudness_lufs": -14.8,
+   "peak_dbfs": -1.5,
+   "chain": "raw mp3 -> highpass 60 + atempo 0.92 -> +0.2 s inserted at the quietest point of 6 sentence pauses -> constant gain -> limiter"
+  },
+  "build": "60 fps 9x16, 28.95 s, 14 MB. 5 pictures (Moskva pr. 60→50, Baku street, Milli Məclis, Baku motorway 110→120, calendar 1 İYUL 2027) + end card.",
+  "recheck_result": "15:30 Baku: APA (13:04) and Trend (13:05) re-read, first reading confirmed, no correction. axar.az 17 Dec: toll motorways stay at 130 → caption wording fixed.",
+  "photos": {
+   "P1/P6": "1228r_moskva.jpg Araz Yaquboglu CC0 (Moskva pr., Bakı, Oct 2026; plates blurred)",
+   "P2": "1228r_hezi.jpg Turkan M. Gudratli CC BY-SA 4.0 (street in Baku)",
+   "P3": "1228r_mm3.jpg Interfase, en.wikipedia (Milli Məclis building; ground extended)",
+   "P4/P5": "1228r_m1a.jpg, 1228r_m1b.jpg Aykhan Zayedzadeh CC BY 4.0 (M1, 2025)"
+  },
+  "agency_photos": []
  }
 }

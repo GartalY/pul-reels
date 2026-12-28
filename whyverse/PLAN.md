@@ -1,3 +1,9 @@
+## GARTAL 2026-12-28 — SCRIPTS + LANDMARKS + 3D (newest, overrides older rules)
+- **Scripts:** may be long (about 60 s) and must explain properly in full, natural sentences that connect to each other. No clipped fragments. This replaces the older 40–50 word limit for animated reels.
+- **Real landmarks must look exactly like in real life**, in animated form (Gartal: very sensitive for Azerbaijani people). Before drawing any real building, look at several real photos, model from them, and compare side by side. Never draw one from memory. Ready models of the Flame Towers and the Maiden Tower, made from photos: `prototypes/3d_xezer_2026-12-28/scene.js`. Buildings may only appear in years when they existed.
+- **3D sample** (one world that changes step by step): `prototypes/3d_xezer_2026-12-28/`. Gartal wants a really good animation with a good voice, about every 2 days, not a rushed one daily. The sample is WAITING FOR HIS APPROVAL: do not post it and do not change the posting schedule until he says yes.
+- **Voice:** unchanged (usual female voice).
+
 ## GARTAL 2026-12-28 — NO MORE DAILY REPORT (both brands)
 "Don't send me daily reports ... it's taking usage. Weekly is good enough, or twice a week." The 23:59 daily report task is OFF.
 Reports now come twice a week only: Wednesday 19:13 check and Sunday 21:13 review (Baku). They take over the daily report's checks

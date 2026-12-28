@@ -3336,3 +3336,5 @@ search_1228c_nak.json https://commons.wikimedia.org/w/api.php?action=query&forma
 search_1229d_absheron.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Absheron%20Peninsula
 search_1229d_ordubad.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Ordubad%20Zangezur
 search_1228d_clock.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=digital%20chess%20clock
+1229_1_zenglogo.jpg https://upload.wikimedia.org/wikipedia/commons/9/91/Z%C9%99ng%C9%99zur_Milli_Park%C4%B1n%C4%B1n_loqosu.jpg
+1228_t_clock.jpg https://upload.wikimedia.org/wikipedia/commons/8/82/DGT_2010_digital_chess_clock.ajb.jpg

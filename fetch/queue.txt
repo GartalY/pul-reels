@@ -3447,3 +3447,5 @@ ref3d_titanicbow.jpg https://upload.wikimedia.org/wikipedia/commons/8/8c/Titanic
 1229e_johan.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&titles=File:Leopard_%28persian%29_%2815098079852%29.jpg
 1229e_bilgeh.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch=Bilg%C9%99h
 1229e_shahdag.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch=Shahdag%20mountain%20Azerbaijan%20winter
+1229_1_bilgah_sea.jpg https://upload.wikimedia.org/wikipedia/commons/6/61/Bilgah_Seaside.jpg
+1229_1_bilgah_qala.jpg https://upload.wikimedia.org/wikipedia/commons/c/c4/Bilg%C9%99h_qalas%C4%B1.jpg

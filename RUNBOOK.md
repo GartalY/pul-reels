@@ -1,6 +1,7 @@
 ## GARTAL 2026-12-28 — SCRIPTS + LANDMARKS + 3D (newest, overrides older rules)
 - **Scripts:** may be long (about 60 s) and must explain properly in full, natural sentences that connect to each other. No clipped fragments such as "ən yüksək səviyyə". This replaces the older 40–50 word limit for animated reels.
 - **Real landmarks must look exactly like in real life**, in animated form (Gartal: very sensitive for Azerbaijani people). Before drawing any real building, look at several real photos, model from them, and compare side by side. Never draw one from memory. Ready models of the Flame Towers and the Maiden Tower, made from photos: `prototypes/3d_xezer_2026-12-28/scene.js`. Buildings may only appear in years when they existed.
+- **Sound effects must never hurt in headphones** (Gartal, 28 Dec): water, wind and similar swells stay at least 20 dB under the voice, with a slow rise and nothing above about 900 Hz; no single effect louder than about -28 dB in a voice gap. Measure it before sending.
 - **3D sample** (one world that changes step by step): `prototypes/3d_xezer_2026-12-28/`. Gartal wants a really good animation with a good voice, about every 2 days, not a rushed one daily. The sample is WAITING FOR HIS APPROVAL: do not post it and do not change the posting schedule until he says yes.
 - **Voice:** Gartal compared Leyla and leaned back to Arif on 28 Dec: keep Arif.
 

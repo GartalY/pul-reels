@@ -3417,3 +3417,12 @@ wv1228_b_clev.jpg https://upload.wikimedia.org/wikipedia/commons/f/f3/Grover_Cle
 wv1228_b_clev2.png https://upload.wikimedia.org/wikipedia/commons/5/55/StephenGroverCleveland.png
 wv1228_b_s_bw.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch=filetype%3Abitmap%20Nvidia%20Blackwell&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata
 wv1228_b_s_clev.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch=filetype%3Abitmap%20Grover%20Cleveland%20president%20portrait&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata
+wv1228_c_const1.jpg https://upload.wikimedia.org/wikipedia/commons/6/6c/Constitution_of_the_United_States%2C_page_1.jpg
+wv1228_c_const2.jpg https://upload.wikimedia.org/wikipedia/commons/0/0d/Constitution_We_the_People.jpg
+wv1228_c_const3.jpg https://upload.wikimedia.org/wikipedia/commons/1/19/Constitution_Pg1of4_AC.jpg
+wv1228_c_const4.jpg https://upload.wikimedia.org/wikipedia/commons/a/a4/Constitution_of_the_United_States%2C_page_2.jpg
+wv1228_c_c1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Constitution%20of%20the%20United%20States&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata
+wv1228_c_c2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Nvidia%20Blackwell&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata
+wv1228_c_c3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Nvidia%20hardware&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata
+wv1228_c_c4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Nvidia%20data%20center%20products&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata
+wv1228_c_c5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Nvidia&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata

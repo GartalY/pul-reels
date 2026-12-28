@@ -1,0 +1,18 @@
+{
+ "hook": "BAKIDAN 25 KM: 1945-Cİ İLDƏ QUYUDA BƏBİR TAPILDI",
+ "beats": [
+  "1945-ci ildə Bilgəhdə quru quyuda bəbir tapıldı.",
+  "Quyunun dərinliyi təxminən 5 metr idi. Heyvan oradan çıxa bilmirdi.",
+  "Alimlərin fikrincə, o, Böyük Qafqazdan gəlmiş və çovğunda quyuya düşmüşdü.",
+  "Kənd sakinləri onu öldürdü. Bu, Abşeronda sənədləşmiş yeganə bəbirdir.",
+  "2007-ci ildə Hirkan meşəsində foto-tələ canlı bəbiri çəkdi. Bu, Azərbaycanda ilk belə foto idi.",
+  "Zəngəzur dağlarında isə son 13 ildə 15-dən çox bəbir balası böyüyüb."
+ ],
+ "pills": ["BİLGƏH", "5 METR", "HARADAN GƏLMİŞDİ?", "1945", "HİRKAN, 2007", "NAXÇIVAN"],
+ "photo_beats": {
+  "0": "out/2026-12-29/p1_bilgah.jpg", "1": "out/2026-12-29/p2_face.jpg", "2": "out/2026-12-29/p3_map.jpg",
+  "3": "out/2026-12-29/p4_sit.jpg", "4": "out/2026-12-29/p5_xanbulan.jpg", "5": "out/2026-12-29/p6_stamps.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true, "hook_bg": true, "hook_s": 3.0
+}

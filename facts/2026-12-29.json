@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -31,7 +31,7 @@
     "BİLGƏHDƏ BƏBİR? BƏLİ, 1945-Cİ İLDƏ",
     "13 İLDƏ 15-DƏN ÇOX BƏBİR BALASI: ZƏNGƏZUR"
    ],
-   "reel_hook": "BAKIDAN 25 KM: 1945-Cİ İLDƏ QUYUDAN BƏBİR ÇIXDI",
+   "reel_hook": "BAKIDAN 25 KM: 1945-Cİ İLDƏ QUYUDA BƏBİR TAPILDI",
    "hook_pick_reason": "Everyone in Baku knows Bilgəh as a beach; a leopard there is unbelievable and true. Number and place on frame 0.",
    "reel_beats": [
     "1945-ci ildə Bilgəhdə quru quyuda bəbir tapıldı.",
@@ -43,17 +43,14 @@
    "payoff": "Zəngəzur dağlarında isə son 13 ildə 15-dən çox bəbir balası böyüyüb.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Bilgəhdə bağı olan dostuna göndər",
-   "caption": "Bilgəh, 1945: Bakıdan 25 kilometr aralıda quyudan bəbir çıxdı\n\n1945-ci ildə Bilgəhdə, təxminən 5 metrlik quru quyuda bəbir tapıldı. Hadisəni araşdıran zooloqların fikrincə, o, Böyük Qafqazdan gəlmiş və çovğun vaxtı quyuya düşmüşdü. Kənd sakinləri heyvanı öldürdü. Bu, Abşeronda sənədləşmiş yeganə bəbirdir. Onun müqəvvası Həsən bəy Zərdabi adına Təbiət Tarixi Muzeyindədir.\n\n2007-ci ildə Hirkan meşəsində foto-tələ canlı bəbiri çəkdi. Azərbaycanda canlı bəbirin ilk fotosu bu idi. Naxçıvanın Ekologiya Nazirliyinin məlumatına görə, Zəngəzur dağlarında 13 ildə 15-dən çox bəbir balası böyüyüb.\n\n📩 Bilgəhdə bağı olan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Wikipedia (Burçak-Abramoviç və Cəfərov, 1949), Zülfü Fərəcli, WWF, AZƏRTAC, Bakıvaxtı\nFoto: SuperJew (CC BY-SA 3.0), Benoit Boudeville, Tumanskaya Sabina, Firuze Nesibli (CC BY-SA 4.0), Tamar Assaf — Wikimedia Commons. Şəkillər illüstrativdir\n\n#bəbir #Bilgəh #Abşeron #Zəngəzur #bilirdinizmi",
+   "caption": "Bilgəh, 1945: Bakıdan 25 kilometr aralıda quyuda bəbir tapıldı\n\nQuyu quru idi, dərinliyi təxminən 5 metr idi. Hadisəni araşdıran zooloqların fikrincə, bəbir Böyük Qafqazdan gəlmiş və çovğun vaxtı quyuya düşmüşdü. Kənd sakinləri heyvanı öldürdü. Bu, Abşeronda sənədləşmiş yeganə bəbirdir. Onun müqəvvası Həsən bəy Zərdabi adına Təbiət Tarixi Muzeyindədir.\n\n2007-ci ildə Hirkan meşəsində foto-tələ canlı bəbiri çəkdi. Azərbaycanda canlı bəbirin ilk fotosu bu idi. Naxçıvanın Ekologiya Nazirliyinin məlumatına görə, Zəngəzur dağlarında 13 ildə 15-dən çox bəbir balası böyüyüb.\n\n📩 Bilgəhdə bağı olan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Wikipedia (Burçak-Abramoviç və Cəfərov, 1949), Zülfü Fərəcli, WWF, AZƏRTAC, Bakıvaxtı\nFoto: Benoit Boudeville, Tumanskaya Sabina (CC BY-SA 4.0), SuperJew, Gasim (CC BY-SA 3.0), Tamar Assaf, NASA MODIS, Azərbaycan Poçtu — Wikimedia Commons. Bəbir şəkilləri illüstrativdir\n\n#bəbir #Bilgəh #Abşeron #Zəngəzur #bilirdinizmi",
    "first_comment": "Bilgəhdə bəbir olduğunu eşitmişdiniz? 👇",
    "youtube_title": "Bilgəhdə bəbir: 1945-ci ildə Bakının yanında nə baş verdi? #bəbir #Bakı #Bilgəh",
    "photo": {
-    "path": "fetch/img/1229_1_face.jpg",
-    "credit": "Foto: SuperJew, CC BY-SA 3.0 (Wikimedia Commons)",
-    "source": "https://commons.wikimedia.org/wiki/File:Persian_Leopard_Face.jpg",
-    "cx": 0.36,
-    "cy": 0.45,
-    "full": true,
-    "note": "2048×1536, leopard looking into the camera, face left of centre. Opened: no watermark."
+    "path": "fetch/img/1229_1_leo4.jpg",
+    "credit": "Benoit Boudeville, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Persian_Leopard_4.jpg",
+    "full": true
    },
    "photos_extra": [
     {
@@ -89,7 +86,8 @@
     "https://azertag.az/en/xeber/birth_of_leopard_cubs_has_been_observed_only_in_azerbaijan_in_the_caucasus-3080854",
     "https://bakivaxti.az/az/posts/detail/zengezur-milli-parkinda-bebir-balalarinin-sayi-artib-1790951667",
     "https://www.researchgate.net/publication/362847612_Distribution_and_status_of_the_Persian_leopard_in_the_Caucasus_Ecoregion"
-   ]
+   ],
+   "build_note": "Evening run: hook 'QUYUDAN … ÇIXDI' -> 'QUYUDA … TAPILDI' (beat 2 says it could not get out). Real Bilgəh beach photo found (Bilgah_Seaside.jpg, Gasim, CC BY-SA 3.0); snarling leopard (leo4) is frame 0 because the hook band covered the eyes in the face photo; Caucasus->Bilgəh drawn on NASA MODIS image; payoff = 2005 Azerbaijan leopard stamps with cubs (PD) instead of Batabat."
   },
   {
    "n": 2,
@@ -175,5 +173,26 @@
   "source": "prototypes/3d_xezer_2026-12-28",
   "media": "2026-12-29_1830_xezer3d.mp4",
   "status": "SCHEDULED — do not build another 18:30 reel"
- }
+ },
+ "media": {
+  "13:00 Bilgəh bəbiri": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-29_1300_bilgeh_bebir.mp4"
+ },
+ "music_seed": 69283,
+ "audio_check": {
+  "integrated_lufs": -30.1
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-29_1300_bilgeh_bebir_thumb_yt.jpg",
+ "metricool": {
+  "13:00 Bilgəh bəbiri (static, music, IG REEL)": 490381928,
+  "18:30 3D Xəzər (IG REEL)": 490242355
+ },
+ "tiktok": {
+  "13:00 Bilgəh bəbiri": 490381963,
+  "18:30 3D Xəzər": 490242524
+ },
+ "youtube": {
+  "13:00 Bilgəh bəbiri": 490381992,
+  "18:30 3D Xəzər": 490242642
+ },
+ "yt_thumb_note": "Accepted at scheduling; both 28 Dec Shorts were published but with 'Could not upload video thumbnail'."
 }

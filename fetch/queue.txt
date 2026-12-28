@@ -3449,3 +3449,9 @@ ref3d_titanicbow.jpg https://upload.wikimedia.org/wikipedia/commons/8/8c/Titanic
 1229e_shahdag.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch=Shahdag%20mountain%20Azerbaijan%20winter
 1229_1_bilgah_sea.jpg https://upload.wikimedia.org/wikipedia/commons/6/61/Bilgah_Seaside.jpg
 1229_1_bilgah_qala.jpg https://upload.wikimedia.org/wikipedia/commons/c/c4/Bilg%C9%99h_qalas%C4%B1.jpg
+1229ep_commons_balance.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=Balance+Rock+Haida+Gwaii&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1000
+1229ep_commons_balance2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=Balance+Rock+Skidegate&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1000
+1229ep_commons_logan.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch=Logan+Rock+Treen&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1000
+1229ep_commons_tandil.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch=Piedra+Movediza+Tandil&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1000
+1229ep_commons_kumma.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=10&gsrsearch=Kummakivi&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1000
+1229ep_emuseum.html https://haidagwaii.emuseum.com/objects/3922/balance-rock

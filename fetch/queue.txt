@@ -3426,3 +3426,6 @@ wv1228_c_c2.json https://commons.wikimedia.org/w/api.php?action=query&format=jso
 wv1228_c_c3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Nvidia%20hardware&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata
 wv1228_c_c4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Nvidia%20data%20center%20products&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata
 wv1228_c_c5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&gcmtitle=Category:Nvidia&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata
+ref3d_s_flame.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1280&gsrsearch=Flame%20Towers%20Baku
+ref3d_s_maiden.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1280&gsrsearch=Maiden%20Tower%20Baku
+ref3d_flame0.jpg https://upload.wikimedia.org/wikipedia/commons/9/91/Flame_Towers_in_Baku.jpg

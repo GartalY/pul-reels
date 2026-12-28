@@ -1,0 +1,39 @@
+{
+ "hook": "503 M",
+ "hook_sub": "deep (1,650 ft): the lava now filling Kīlauea's crater in Hawaii. In 2018 it was an empty pit.",
+ "hook_dur": 1.4,
+ "first_pill": "SAME CRATER, 2019",
+ "beats": [
+  "In 2018 the summit collapsed. The crater got 500 m (1,600 ft) deeper.",
+  "A hot green lake formed here. In 2020, lava boiled it away in about 90 minutes.",
+  "2026: the lava is deeper than the Empire State Building's height."
+ ],
+ "credit": "Source: USGS Hawaiian Volcano Observatory, map of 23 Dec 2026 · Photos: D. Swanson, S. Conway, K. Lynn / USGS (public domain), Aug 2019 and Aug 2026",
+ "cta": "Send this to a friend who loves volcanoes",
+ "seed": 1228,
+ "out_dur": 1.8,
+ "preview_at": [
+  0,
+  2.6,
+  7.0,
+  11.0,
+  14.2
+ ],
+ "photos": [
+  {
+   "file": "whyverse/static/2026-12-28_kilauea-pit-refilled/p1.jpg",
+   "from_beat": 0,
+   "cx": 0.43
+  },
+  {
+   "file": "whyverse/static/2026-12-28_kilauea-pit-refilled/p2.jpg",
+   "from_beat": 1,
+   "cx": 0.52
+  },
+  {
+   "file": "whyverse/static/2026-12-28_kilauea-pit-refilled/p3.jpg",
+   "from_beat": 2,
+   "cx": 0.44
+  }
+ ]
+}

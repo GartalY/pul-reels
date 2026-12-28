@@ -3338,3 +3338,8 @@ search_1229d_ordubad.json https://commons.wikimedia.org/w/api.php?action=query&f
 search_1228d_clock.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=digital%20chess%20clock
 1229_1_zenglogo.jpg https://upload.wikimedia.org/wikipedia/commons/9/91/Z%C9%99ng%C9%99zur_Milli_Park%C4%B1n%C4%B1n_loqosu.jpg
 1228_t_clock.jpg https://upload.wikimedia.org/wikipedia/commons/8/82/DGT_2010_digital_chess_clock.ajb.jpg
+w1228_search_a.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Kilauea%20lava%20fountain%20Halemaumau%202025
+w1228_search_b.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Kilauea%20summit%20collapse%202018%20Halemaumau%20USGS%20aerial
+w1228_search_c.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Halemaumau%20water%20lake%202020
+w1228_search_d.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Kilauea%20episode%20lava%20fountaining%202026%20USGS
+w1228_search_e.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Halema%CA%BBuma%CA%BBu%20crater%202019%20caldera

@@ -3410,3 +3410,10 @@ wv1228_p_cap.jpg https://commons.wikimedia.org/wiki/Special:FilePath/US%20Capito
 1228r_mm1.jpg https://upload.wikimedia.org/wikipedia/commons/5/5b/Baku_15_08_49_404000.jpeg
 1228r_mm2.jpg https://upload.wikimedia.org/wikipedia/commons/1/10/Baku_15_08_56_060000.jpeg
 1228r_mm3.jpg https://upload.wikimedia.org/wikipedia/en/f/f6/The_building_of_National_Assembly_of_Azerbaijan.jpg
+wv1228_b_const.jpg https://upload.wikimedia.org/wikipedia/commons/6/6c/Constitution_of_the_United_States%2C_page_1.jpg
+wv1228_b_nvsign.jpg https://upload.wikimedia.org/wikipedia/commons/8/84/Nvidia_sign.jpg
+wv1228_b_veto.jpg https://upload.wikimedia.org/wikipedia/commons/b/bc/VETO_Hat_on_the_Resolute_Desk_in_the_Oval_Office.jpg
+wv1228_b_clev.jpg https://upload.wikimedia.org/wikipedia/commons/f/f3/Grover_Cleveland_-_NARA_-_518139_%28cropped%29.jpg
+wv1228_b_clev2.png https://upload.wikimedia.org/wikipedia/commons/5/55/StephenGroverCleveland.png
+wv1228_b_s_bw.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch=filetype%3Abitmap%20Nvidia%20Blackwell&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata
+wv1228_b_s_clev.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch=filetype%3Abitmap%20Grover%20Cleveland%20president%20portrait&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata

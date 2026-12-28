@@ -3381,17 +3381,13 @@ s1228r2_s6.json https://commons.wikimedia.org/w/api.php?action=query&format=json
 s1228r2_s7.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=500&gsrsearch=filetype%3Abitmap%20Azerbaijan%20parliament%20building%20Baku
 1228r_m1a.jpg https://commons.wikimedia.org/wiki/Special:FilePath/M1%20highway%20%28Azerbaijan%29%2001.jpg?width=2400
 1228r_m1b.jpg https://commons.wikimedia.org/wiki/Special:FilePath/M1%20highway%20%28Azerbaijan%29%2002.jpg?width=2400
-1228r_aliyev.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Aliyev%20prospekti%2C%20Baku%20%28P1090234%29.jpg?width=2400
 1228r_aliyevx.jpg https://upload.wikimedia.org/wikipedia/commons/c/c7/Aliyev_prospekti%2C_Baku_%28P1090234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 1228r_hw.jpg https://upload.wikimedia.org/wikipedia/commons/5/56/Highway_in_Azerbaijan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 1228r_m2.jpg https://upload.wikimedia.org/wikipedia/commons/1/1b/M2_Azerbaijan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 1228r_m4.jpg https://upload.wikimedia.org/wikipedia/commons/9/99/M4%2C_Sabir_%28P1090289-Pano%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-1228r_m1x.jpg https://upload.wikimedia.org/wikipedia/commons/1/1a/M1_highway_%28Azerbaijan%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-1228r_m1y.jpg https://upload.wikimedia.org/wikipedia/commons/5/5a/M1_highway_%28Azerbaijan%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 1228r_meclis.jpg https://upload.wikimedia.org/wikipedia/commons/0/0b/Police_in_front_of_the_Parliament_building_%28Milli_Majlis%29_of_Azerbaijan_in_Baku_during_a_protest_on_September_30%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 1228r_hezi.jpg https://upload.wikimedia.org/wikipedia/commons/2/25/Hezi_Aslanov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 1228r_moskva.jpg https://upload.wikimedia.org/wikipedia/commons/a/ab/Moskva_pr._Bak%C4%B1_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-1228r_narimanov.jpg https://upload.wikimedia.org/wikipedia/commons/2/2b/Narimanov%2C_Baku_%28P1090201%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 1228r_yasamal.jpg https://upload.wikimedia.org/wikipedia/commons/0/06/Yasamal_rayonunda_k%C3%BC%C3%A7%C9%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 s1228r3_mec.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&gcmtitle=Category%3AParliament%20of%20Azerbaijan
 s1228r3_mec2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&gcmtitle=Category%3AParliament%20building%20of%20Azerbaijan
@@ -3411,3 +3407,6 @@ wv1228_p_const.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Constitut
 wv1228_p_clev.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Grover%20Cleveland%20-%20NARA%20-%20518139%20%28cropped%29.jpg?width=1800
 wv1228_p_clev2.png https://commons.wikimedia.org/wiki/Special:FilePath/StephenGroverCleveland.png?width=1800
 wv1228_p_cap.jpg https://commons.wikimedia.org/wiki/Special:FilePath/US%20Capitol%20west%20side.JPG?width=2400
+1228r_mm1.jpg https://upload.wikimedia.org/wikipedia/commons/5/5b/Baku_15_08_49_404000.jpeg
+1228r_mm2.jpg https://upload.wikimedia.org/wikipedia/commons/1/10/Baku_15_08_56_060000.jpeg
+1228r_mm3.jpg https://upload.wikimedia.org/wikipedia/en/f/f6/The_building_of_National_Assembly_of_Azerbaijan.jpg

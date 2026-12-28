@@ -338,6 +338,24 @@
    "CTA + send line, loop to the sign"
   ],
   "photo_note": "No photos prepared yet: use verified Baku / Azerbaijani road and Milli Məclis photos (Wikimedia). Do not show readable number plates.",
-  "recheck_1523": "Look for any later correction to the reading status or numbers."
+  "recheck_1523": "Look for any later correction to the reading status or numbers.",
+  "voice": "arif",
+  "voice_error": null,
+  "arif_mp3": "reels/arif/2026-12-28_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-28_1830_raw.mp3",
+  "words_json": "reels/arif/2026-12-28_1830.words.json",
+  "arif_duration_s": 24.999,
+  "arif_credits": {
+   "charged": 345,
+   "remaining_before": 6464,
+   "remaining_after": 6119,
+   "monthly_quota": 10000,
+   "attempts": 1,
+   "generation_id": "QW3hCf0nxm4ZqeZhyJzc",
+   "flow_id": "Tb8jMvYtwbI08sCtJalz",
+   "generated_at": "14:59 Baku",
+   "note": "remaining_after = 6464 − 345"
+  },
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. Word ends can be late at sentence ends → check pause points against the waveform."
  }
 }

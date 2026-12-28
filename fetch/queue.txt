@@ -3444,3 +3444,6 @@ ref3d_s_ziphius.json https://commons.wikimedia.org/w/api.php?action=query&format
 ref3d_s_everest.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1280&gsrsearch=Mount%20Everest%20Kala%20Patthar
 ref3d_s_titanic2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1280&gsrsearch=Titanic%20wreck
 ref3d_titanicbow.jpg https://upload.wikimedia.org/wikipedia/commons/8/8c/Titanic_wreck_bow.jpg
+1229e_johan.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&titles=File:Leopard_%28persian%29_%2815098079852%29.jpg
+1229e_bilgeh.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch=Bilg%C9%99h
+1229e_shahdag.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch=Shahdag%20mountain%20Azerbaijan%20winter

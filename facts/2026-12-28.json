@@ -185,5 +185,107 @@
   "integrated_lufs": -30.1
  },
  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-28_1300_kerim_kerimov_thumb_yt.jpg",
- "yt_thumb_note": "Accepted at scheduling; 27 Dec Shorts were published with 'Could not upload video thumbnail'."
+ "yt_thumb_note": "Accepted at scheduling; 27 Dec Shorts were published with 'Could not upload video thumbnail'.",
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "post_format": "trend",
+  "format_log": "trend",
+  "cat": "İdman / Şahmat (Xaqan Əhməd, dünya çempionatı, İstanbul)",
+  "picked_at": "09:13 Baku 28 Dec onwards (1st trend check)",
+  "rule_note": "Biggest fresh AZ-angle story: an Azerbaijani tops a world championship table level with Carlsen (Trend AZ 27 Dec 21:35, FIDE headline). Second chess reel in two days, but a new story and a bigger one (NEVER LOCK A TOPIC). 1st sports piece of the week from 28 Dec. Not football → no TikTok swap. No betting, no politics.",
+  "tiebreak": "person_world_level",
+  "tiktok_swap": false,
+  "source_scan": "28 Dec: apa.az feed (to 08:41), report.az latest list (to 09:12), trend.az, metbuat.az (stored copy of 27 Dec), world headlines. oxu.az, axar.az and Google Trends AZ were NOT opened. Skipped: wars, tankers, church attack, crowd crush, mine blast, crashes, foreign elections.",
+  "subject": "FIDE World Rapid Championship, Istanbul, open event, after day 2 (27 Dec 2026, 9 of 13 rounds). Xaqan Əhməd (Khagan Ahmad), Azerbaijan, 15, international master: 7/9, unbeaten, 1st on tiebreak; also on 7: Erigaisi, Carlsen, Praggnanandhaa, Caruana, Maurizzi (chess-results, Trend, chess.com). Start number 160 of 228, rapid rating 2437 v Carlsen's 2792. Beat Maurizzi, Petrov, Ma Qun, Grandelius, Pranesh (FIDE); drew with Sarana. World U16 champion June 2026, 2nd at the U20 worlds Nov 2026 (idman.biz). On 14 June 2025, aged 13 and rated 2290, he beat Hikaru Nakamura (2837) in an official blitz game in London (chess.com, FIDE).",
+  "context_check": "(1) SIX players share 7 points; he is first only on TIEBREAK → caption says so; never 'xalca qabaqdadır' or 'dünya çempionu'. (2) NOT FINISHED: rounds 10–13 today at 15:00, 16:20, 17:40 and 19:00 Baku (World Chess list 11:00–15:00, read as UTC because FIDE says 14:00 Istanbul), play-offs later → the last round starts AFTER the 18:30 post. All wording must be 'ikinci gündən sonra'. (3) He has not played Carlsen here as far as the sources show; do not suggest he beat him. (4) Yesterday's reel was Süleymanlı–Carlsen: don't mix the two players. (5) Nakamura game was blitz, a team event, and his only loss that day. (6) 'Ən gənc lider' / 'ilk azərbaycanlı' not verified → don't say it. (7) chess.com writes 1 GM norm, IM title → 'beynəlxalq usta', not 'qrossmeyster'.",
+  "minor_rule": "He is 15. RUNBOOK (GARTAL 2026-11-22 REAL PHOTOS): children only in historical/public-domain photos → do NOT show his face or a press photo. Use his name, the score table, the flag, a clock and the adult rivals. No personal details beyond chess results.",
+  "hook_options": [
+   "160-CI NÖMRƏ DÜNYA ÇEMPİONATINDA 1-Cİ OLDU: XAQAN ƏHMƏD, 15 YAŞ",
+   "15 YAŞLI XAQAN ƏHMƏD KARLSENLƏ EYNİ XALDA: 7/9",
+   "9 OYUN, 0 MƏĞLUBİYYƏT: 15 YAŞLI XAQAN ƏHMƏD",
+   "2437 vs 2792, AMMA CƏDVƏLDƏ XAQAN 1-CİDİR",
+   "13 YAŞINDA NAKAMURANI UDMUŞDU, İNDİ KARLSENİN YANINDADIR"
+  ],
+  "reel_hook": "160-CI NÖMRƏ İKİNCİ GÜNDƏN SONRA 1-Cİ OLDU: XAQAN ƏHMƏD, 15 YAŞ",
+  "reel_hook_short": "160 → 1 · XAQAN ƏHMƏD",
+  "hook_pick_reason": "160 → 1 is a shocking jump understood without knowing chess; dated so that it stays true whatever happens today; Nakamura is saved for the end.",
+  "reel_beats": [
+   "İstanbulda sürətli şahmat üzrə dünya çempionatı gedir. Orada 228 şahmatçı oynayır.",
+   "15 yaşlı Xaqan Əhməd turnirə 160-cı nömrə ilə başladı.",
+   "İki gündə 9 oyun oynadı və heç birini uduzmadı.",
+   "İkinci gündən sonra 7 xalı var idi. Maqnus Karlsenin də 7 xalı var idi."
+  ],
+  "twist": "Əlavə göstəricilərə görə cədvəldə birinci Xaqan idi.",
+  "payoff": "O, hələ 13 yaşında blitsdə dünyaca məşhur Hikaru Nakamuranı udmuşdu.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Yüz altmışıncı nömrə birinci oldu! On beş yaşlı Xaqan Əhməd İstanbulda, sürətli şahmat üzrə dünya çempionatında oynayır. İki gündə doqquz oyunun heç birini uduzmadı. Xalı Maqnus Karlsenlə bərabər idi. On üç yaşında isə məşhur Hikaru Nakamuranı udmuşdu! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "send_line": "📩 Şahmat oynayan dostuna göndər",
+  "caption": "Xaqan Əhməd, 15 yaş: dünya çempionatının ikinci günündən sonra birinci\n\nİstanbulda sürətli şahmat üzrə dünya çempionatı gedir. Azərbaycanlı Xaqan Əhməd 228 şahmatçı arasında turnirə 160-cı nömrə ilə başlamışdı. İki gündə 9 oyun oynadı, heç birini uduzmadı və 7 xal topladı. Düzünü deyək: 7 xalı olan 6 şahmatçı var idi, onlardan biri də Maqnus Karlsendir. Xaqan əlavə göstəricilərə görə birinci idi. Son 4 tur bu gün, dekabrın 28-də oynanır.\n\n2025-ci ilin iyununda, 13 yaşında, Xaqan Londonda blits oyununda Hikaru Nakamuranı udmuşdu. Bu ilin iyununda isə 16 yaşadək şahmatçılar arasında dünya çempionu olub.\n\n📩 Şahmat oynayan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: FIDE, Chess.com, Chess-Results, Trend, İdman və Biz\nFoto: Miroslav.vajdic (CC BY 4.0), Frans Peeters (CC BY-SA 2.0), Ajepbah (CC BY-SA 3.0) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#XaqanƏhməd #şahmat #Karlsen #Azərbaycan #bilirdinizmi",
+  "first_comment": "Şahmat oynamağı neçə yaşında öyrənmisiniz? 👇",
+  "youtube_title": "Xaqan Əhməd, 15 yaş: 160-cı nömrədən 1-ci yerə #şahmat #XaqanƏhməd #Karlsen",
+  "visual_ideas": [
+   "Frame 0: chess clock photo full-bleed, a big number rolls 160 → 1, label 'XAQAN ƏHMƏD · 15 YAŞ' (name as text, no face).",
+   "Table of 228 thin rows, camera flies from row 160 up to row 1 with the Azerbaijani flag.",
+   "Nine squares fill one by one: 5 wins, 4 draws, 0 losses (5+4 is our count from 7/9 unbeaten).",
+   "Carlsen photo full-bleed, '7 XAL = 7 XAL'; then Erigaisi photo with '6 NƏFƏR · 7 XAL'.",
+   "Payoff: '2025 · LONDON · BLİTS', rating bars 2290 v 2837, the taller bar tips over; CTA + send line, loop to 160."
+  ],
+  "photos_extra": [
+   {
+    "path": "fetch/img/1227_t_carl2.jpg",
+    "credit": "Miroslav.vajdic, CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_in_2025.jpg",
+    "note": "1558×1906. Was used in yesterday's plan → crop differently."
+   },
+   {
+    "path": "fetch/img/1227_t_carl1.jpg",
+    "credit": "Miroslav.vajdic, CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_at_Rapid_$_Blitz_2025.jpg",
+    "note": "3388×1906, wider, pieces in front."
+   },
+   {
+    "path": "fetch/img/1228_t_arjun25.jpg",
+    "credit": "Frans Peeters, CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arjun_Erigaisi_in_2025.jpg",
+    "note": "1400×2100 portrait, Erigaisi at the board; also on 7 points and Xaqan's round-10 opponent."
+   },
+   {
+    "path": "fetch/img/1228_t_clock.jpg",
+    "credit": "Ajepbah, CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DGT_2010_digital_chess_clock.ajb.jpg",
+    "note": "3758×2818 FIDE-marked chess clock on white → frame 0; shows 2:00, illustrative."
+   }
+  ],
+  "sources": [
+   "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/",
+   "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-2",
+   "https://s2.chess-results.com/tnr1562607.aspx?art=1",
+   "https://az.trend.az/azerbaijan/sports/4262050.html",
+   "https://chessbase.in/news/fide-world-rapid-and-blitz-2026-day-2-in-pictures",
+   "https://www.chess.com/news/view/2025-fide-world-rapid-blitz-team-chess-championships-day-4",
+   "https://www.idman.biz/az/news/chess/143467",
+   "https://www.idman.biz/az/news/chess/168974",
+   "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1",
+   "https://worldchess.com/watch/fide-world-rapid-championship-2026"
+  ],
+  "recheck_1523": "Round 10 (Erigaisi v Xaqan, 15:00 Baku) is being played at 15:23; round 11 starts 16:20. Before rendering look up the result: if he still leads or wins, update hook and caption; if he lost, keep the 'ikinci gündən sonra' wording, which stays true. Never write a final place: the last round starts 19:00.",
+  "runner_ups": [
+   {
+    "story": "New Year fireworks in Baku, Dənizkənarı Milli Park, midnight of 31 Dec (Trend: 'dekabrın 31-i saat 00:00'). Wording of the hour is ambiguous, check before use. Better on 29–30 Dec.",
+    "sources": [
+     "https://az.trend.az/azerbaijan/society/4261462.html",
+     "https://medeniyyettv.az/az/news/90045739/bakida-yeni-il-munasibetile-atesfesanliq-teskil-olunacaq"
+    ]
+   },
+   {
+    "story": "Chinese taikonaut breaks the national record of 210 days in a row in space (27 Dec), staying a year; world record 437 days, Polyakov. No AZ angle searched; one source only so far; would be a space piece.",
+    "sources": [
+     "https://bakivaxti.az/az/posts/detail/cinli-taykonavt-kosmosda-qalma-rekordunu-yenileyib-1798382693"
+    ]
+   }
+  ]
+ }
 }

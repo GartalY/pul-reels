@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-29",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-28 09:10 run. Tue 29 Dec. facts[0] = Bilgəh leopard 1945 (animals, new). facts[1] = Çövkən (culture/horses), spare re-used. Other spares: Duzdağ (28 Dec facts[1]) if today's chess trend runs, Kasparov–Deep Blue, Xəzər, Batabat, Azersky, Gəmiqaya, Qara Qarayev. Trend ideas for 29 Dec: result of the World Rapid (ends 28 Dec), World Blitz 29–30 Dec, New Year fireworks.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "format_13": "fact",
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Heyvanlar / Təbiət (bəbir, Abşeron və Zəngəzur)",
+   "subject": "Leopard (Panthera pardus tulliana) near Baku, 1945: an adult male found trapped in a dry well about 5 m deep near Bilgəh, about 25 km east of Baku; local people killed it. Only documented leopard on the Absheron Peninsula; probably came from the Greater Caucasus and fell in during a snowstorm about ten days earlier; mounted specimen in the Həsən bəy Zərdabi Natural History Museum (Wikipedia, citing Burchak-Abramovich & Jafarov 1949; Zülfü Fərəcli 2024, retelling the same paper). First photo of a live leopard in Azerbaijan: Hirkan forest camera trap, 2007 (Wikipedia; WWF and AZERTAC give the 2007 record). More than 15 cubs born and raised in the Zəngəzur mountains in 13 years of camera monitoring (Nakhchivan ecology ministry via bakivaxti.az, 2 Oct 2026); AZERTAC/WWF earlier: 9 adults and 9 cubs photographed in Nakhchivan.",
+   "context_check": "(1) MONTH DIFFERS: Wikipedia says November, the blog cites a 20 Feb 1945 newspaper → say only '1945-ci ildə'. (2) Both accounts of 1945 rest on ONE 1949 museum paper, which we did not read → name it in the caption as the zoologists' account. (3) The newspaper's version (it attacked farmers) was rejected by the zoologists → don't repeat it. (4) Say how it ended in one sober sentence, no details. (5) 'Yeganə' = 'yeganə sənədləşmiş'. (6) 2007 = first PHOTO of a live one, not the return of an extinct animal. (7) 15+ is cubs over 13 years, not today's population (2022 estimate: 8–19). (8) Leopard photos are zoo/captive animals or elsewhere → 'şəkillər illüstrativdir'.",
+   "hook_options": [
+    "BAKIDAN 25 KM: 1945-Cİ İLDƏ QUYUDAN BƏBİR ÇIXDI",
+    "5 METRLİK QUYUDA BƏBİR: BİLGƏH, 1945",
+    "ABŞERONUN YEGANƏ BƏBİRİ: BİLGƏH, 1945",
+    "BİLGƏHDƏ BƏBİR? BƏLİ, 1945-Cİ İLDƏ",
+    "13 İLDƏ 15-DƏN ÇOX BƏBİR BALASI: ZƏNGƏZUR"
+   ],
+   "reel_hook": "BAKIDAN 25 KM: 1945-Cİ İLDƏ QUYUDAN BƏBİR ÇIXDI",
+   "hook_pick_reason": "Everyone in Baku knows Bilgəh as a beach; a leopard there is unbelievable and true. Number and place on frame 0.",
+   "reel_beats": [
+    "1945-ci ildə Bilgəhdə quru quyuda bəbir tapıldı.",
+    "Quyunun dərinliyi təxminən 5 metr idi. Heyvan oradan çıxa bilmirdi.",
+    "Alimlərin fikrincə, o, Böyük Qafqazdan gəlmiş və çovğunda quyuya düşmüşdü.",
+    "Kənd sakinləri onu öldürdü. Bu, Abşeronda sənədləşmiş yeganə bəbirdir."
+   ],
+   "twist": "2007-ci ildə Hirkan meşəsində foto-tələ canlı bəbiri çəkdi. Bu, Azərbaycanda ilk belə foto idi.",
+   "payoff": "Zəngəzur dağlarında isə son 13 ildə 15-dən çox bəbir balası böyüyüb.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Bilgəhdə bağı olan dostuna göndər",
+   "caption": "Bilgəh, 1945: Bakıdan 25 kilometr aralıda quyudan bəbir çıxdı\n\n1945-ci ildə Bilgəhdə, təxminən 5 metrlik quru quyuda bəbir tapıldı. Hadisəni araşdıran zooloqların fikrincə, o, Böyük Qafqazdan gəlmiş və çovğun vaxtı quyuya düşmüşdü. Kənd sakinləri heyvanı öldürdü. Bu, Abşeronda sənədləşmiş yeganə bəbirdir. Onun müqəvvası Həsən bəy Zərdabi adına Təbiət Tarixi Muzeyindədir.\n\n2007-ci ildə Hirkan meşəsində foto-tələ canlı bəbiri çəkdi. Azərbaycanda canlı bəbirin ilk fotosu bu idi. Naxçıvanın Ekologiya Nazirliyinin məlumatına görə, Zəngəzur dağlarında 13 ildə 15-dən çox bəbir balası böyüyüb.\n\n📩 Bilgəhdə bağı olan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Wikipedia (Burçak-Abramoviç və Cəfərov, 1949), Zülfü Fərəcli, WWF, AZƏRTAC, Bakıvaxtı\nFoto: SuperJew (CC BY-SA 3.0), Benoit Boudeville, Tumanskaya Sabina, Firuze Nesibli (CC BY-SA 4.0), Tamar Assaf — Wikimedia Commons. Şəkillər illüstrativdir\n\n#bəbir #Bilgəh #Abşeron #Zəngəzur #bilirdinizmi",
+   "first_comment": "Bilgəhdə bəbir olduğunu eşitmişdiniz? 👇",
+   "youtube_title": "Bilgəhdə bəbir: 1945-ci ildə Bakının yanında nə baş verdi? #bəbir #Bakı #Bilgəh",
+   "photo": {
+    "path": "fetch/img/1229_1_face.jpg",
+    "credit": "Foto: SuperJew, CC BY-SA 3.0 (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Persian_Leopard_Face.jpg",
+    "cx": 0.36,
+    "cy": 0.45,
+    "full": true,
+    "note": "2048×1536, leopard looking into the camera, face left of centre. Opened: no watermark."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1229_1_leo4.jpg",
+     "credit": "Benoit Boudeville, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Persian_Leopard_4.jpg",
+     "note": "2677×4016 portrait, snarling in a tree. Crop in (about x 900–2300, y 1500–3300) → 'çıxa bilmirdi' beat."
+    },
+    {
+     "path": "fetch/img/1229_1_sit.jpg",
+     "credit": "Tamar Assaf (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Persian_Leopard_sitting.jpg",
+     "note": "2592×1944, lying on a log, head right of centre."
+    },
+    {
+     "path": "fetch/img/1229_1_xanbulan.jpg",
+     "credit": "Tumanskaya Sabina, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Xanbulan_lake.jpg",
+     "note": "6000×4000 Xanbulan lake and forest hills, Hirkan area → 2007 beat."
+    },
+    {
+     "path": "fetch/img/1219_2_batabat_nax.jpg",
+     "credit": "Firuze Nesibli, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Batabat_g%C3%B6l%C3%BC_Nax%C3%A7%C4%B1van.jpg",
+     "note": "2136×2341 Batabat, Nakhchivan mountains → payoff; it is not the national park, label only 'NAXÇIVAN'."
+    }
+   ],
+   "photo_note": "Not used: 1229_1_hirkan (a modern well with a hose), 1229_1_hirk030 (snake), 1229_1_hirk11, 1229_1_johan, 1229_1_leo3, 1229_1_zenglogo. No Bilgəh photo and no photo of the museum specimen: Commons search was too busy. The evening task may try once more.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Persian_leopard",
+    "https://zulfuferecli.com/2024/05/26/abseronun-mu%C9%99mmali-b%C9%99biri/",
+    "https://wwf.panda.org/wwf_offices/azerbaijan/projects/leopard/",
+    "https://azertag.az/en/xeber/birth_of_leopard_cubs_has_been_observed_only_in_azerbaijan_in_the_caucasus-3080854",
+    "https://bakivaxti.az/az/posts/detail/zengezur-milli-parkinda-bebir-balalarinin-sayi-artib-1790951667",
+    "https://www.researchgate.net/publication/362847612_Distribution_and_status_of_the_Persian_leopard_in_the_Caucasus_Ecoregion"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Mədəniyyət / Ənənə (çövkən, UNESCO 2013)",
+   "subject": "Chovqan: horse-riding game on Karabakh horses, UNESCO List of ICH in Need of Urgent Safeguarding, Dec 2013, session held in Baku. Two teams of five riders (two fullbacks, three forwards), wooden mallets, small leather or wooden ball, janghi folk music, astrakhan hats and long coats (UNESCO). Decline: youth losing interest, migration, shortage of players, trainers and Karabakh horses (UNESCO). Appears in Nizami's «Xosrov və Şirin» and «Kitabi-Dədə Qorqud» (preslib.az, Google Arts). President's Cup since 2006, each December near Şəki (Wikipedia); 8 regions in 2006.",
+   "context_check": "(1) Origin: Wikipedia places it in ancient Iran; relatives across Asia → never 'Azərbaycan icad edib'. (2) Team size: UNESCO 5, Wikipedia 6 → use UNESCO's 5 and name UNESCO. (3) Beylagan vessel dated 9th or 11th century by source → leave out. (4) Relation to polo: say 'poloya bənzəyir', not 'polo bundan yaranıb'. (5) Horse breed only, no conflict framing. (6) It is the URGENT list, not the Representative List. (7) No claim that a 2026 cup is happening: not checked.",
+   "hook_options": [
+    "5-Ə 5, AMMA AT ÜSTÜNDƏ: ÇÖVKƏN",
+    "NİZAMİNİN YAZDIĞI AT OYUNU: ÇÖVKƏN",
+    "2013: UNESCO «TƏCİLİ QORUYUN» DEDİ — ÇÖVKƏN",
+    "10 ATLI, 1 TOP: ÇÖVKƏN",
+    "OYUNÇU DA AZDIR, AT DA: ÇÖVKƏN"
+   ],
+   "reel_hook": "10 ATLI, 1 TOP: ÇÖVKƏN",
+   "hook_pick_reason": "Shortest, number first, instantly drawable, names the game on frame 0.",
+   "reel_beats": [
+    "Çövkəndə iki komanda at üstündə oynayır. Hər komandada 5 atlı var.",
+    "Atlılar ağac çubuqla kiçik topu rəqibin qapısına vururlar.",
+    "Oyun Qarabağ atlarında, cəngi musiqisi altında keçirilir.",
+    "Nizami Gəncəvi «Xosrov və Şirin» poemasında çövkəndən yazıb."
+   ],
+   "twist": "2013-cü ildə UNESCO çövkəni təcili qorunmalı irs siyahısına saldı.",
+   "payoff": "Səbəb: oyunçu, məşqçi və Qarabağ atı azalırdı.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "On atlı, bir top. Bu, çövkəndir. Atlılar ağac çubuqla topu rəqibin qapısına vururlar. Oyun Qarabağ atlarında keçir. Nizami də çövkəndən yazıb. Amma oyunçu da, at da azalırdı. Ona görə UNESCO iki min on üçdə çövkəni təcili qorunan irs siyahısına saldı. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 At sevən dostuna göndər",
+   "caption": "Çövkən: Qarabağ atlarında 10 atlı və 1 top\n\nUNESCO-nun təsvirinə görə, çövkəndə hər komandada 5 atlı olur. Onlar ağac çubuqla kiçik topu rəqibin qapısına vururlar. Oyun poloya bənzəyir və cəngi musiqisi ilə müşayiət olunur. Nizami Gəncəvi «Xosrov və Şirin» poemasında çövkəndən yazıb. 2013-cü ildə UNESCO çövkəni təcili qorunmalı irs siyahısına saldı, çünki oyunçu, məşqçi və Qarabağ atı azalırdı.\n\n📩 At sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: UNESCO, Azərbaycan Prezident Kitabxanası, Wikipedia\nFoto: Sefer azeri (CC0), «Xosrov və Şirin» miniatürü, 1543–1544 (ictimai mülkiyyət), İran Milli Kitabxanası və Arxivi (ictimai mülkiyyət) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#çövkən #QarabağAtı #UNESCO #Nizami #bilirdinizmi",
+   "first_comment": "Çövkən oyununu canlı izləmisiniz? 👇",
+   "youtube_title": "Çövkən: 10 atlı, 1 top və Qarabağ atları #çövkən #QarabağAtı #UNESCO",
+   "visual_ideas": [
+    "Frame 0: the 1543–44 «Xosrov və Şirin» miniature full-bleed, '10 ATLI · 1 TOP', slow push-in to the ball.",
+    "Top-down field: 5 v 5 horse icons, ball moves between them into the goal.",
+    "Şəki horses photo full-bleed with label 'QARABAĞ ATI'.",
+    "Second miniature + 'NİZAMİ GƏNCƏVİ' label.",
+    "'2013 · UNESCO' stamp, then icons for player, trainer and horse fade; CTA + send line."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1225_2_xosrov.jpg",
+     "credit": "Naməlum müəllif, Şiraz, 1543–1544 (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Xosrov_və_Şirin_çovkan_oyunu_zamanı.JPG",
+     "note": "2152×3015 portrait: riders, mallets, ball."
+    },
+    {
+     "path": "fetch/img/1225_2_seki.jpg",
+     "credit": "Sefer azeri, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Qarabağ_atları_Şəki_Atçılıq_Mərkəzində.jpg",
+     "note": "1080×720 Karabakh horses, Şəki Equestrian Centre."
+    },
+    {
+     "path": "fetch/img/1225_2_mini15.jpg",
+     "credit": "National Library and Archives of Iran (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Playing_Chovgan,_15th-century_Persian_miniature.jpg",
+     "note": "1080×1919, 15th-c. Persian miniature from a Divan of Hafez → crop to the picture; not a Nizami illustration."
+    },
+    {
+     "path": "fetch/img/1225_2_mdb.jpg",
+     "credit": "Qarabağ atı, 2025 MDB oyunları (CC BY 4.0, Wikimedia Commons)",
+     "source": "https://commons.wikimedia.org/wiki/File:Qarabağ_atı._2025_MDB_oyunları_açılış_mərasimi.jpg",
+     "note": "1340×886 trick rider, not chovqan → optional, only for the horse breed; add author to the caption if used."
+    }
+   ],
+   "sources": [
+    "https://ich.unesco.org/en/RL/chovqan-a-traditional-karabakh-horse-riding-game-in-the-republic-of-azerbaijan-00905",
+    "https://unesco.preslib.az/en/page/94cplMWz5U",
+    "https://artsandculture.google.com/story/EQVhE_Q1ng4kLA",
+    "https://en.wikipedia.org/wiki/Chovgan"
+   ],
+   "reused_from": "2026-12-25 / 2026-12-27 facts[1] (planned, not published); verified 24 Dec, not re-checked on 28 Dec."
+  }
+ ]
+}

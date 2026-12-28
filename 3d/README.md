@@ -1,0 +1,15 @@
+# Daily 3D video — how it works (Gartal, 28 Dec 2026)
+**One 3D video a day, alternating brands.** Days since 2026-12-29 (Asia/Baku): EVEN = bilirdinizmi_az 18:30 (Arif), ODD = Whyverse 19:00 (Kokoro af_heart).
+29 Dec AZ (Caspian, scheduled) · 30 Dec EN · 31 Dec AZ · 1 Jan EN · …
+Only the 05:23 Baku task builds 3D, and only for that same day, so two builds never overlap. On its off day each brand posts its usual photo reel with voice.
+Never translate one brand's video for the other: each audience gets its own topic (Gartal: "something that they can actually be interested in").
+
+**The bar:** `prototypes/3d_xezer_2026-12-28/` (approved). ONE continuous 3D world that changes step by step, a step counter, a live number, a strong first frame, camera always moving, loop end. three.js, 1080x1920, 60 fps.
+Copy the engine from there: scene.js (renderer, sky, water + reflection, fog, bloom, grade, facades), film.js (keyed tracks, overlay), shoot.mjs (test stills), render.mjs (resumable 2 s segments, 2 workers), audio.py (mix).
+- npm i three playwright-core in the work folder. About 0.8 s per 1080p frame per worker; a 60–70 s video needs about 40 min with 2 workers. Test at s=0.4–0.6 first, one contact sheet per 0.7 s, then render once.
+- Colours passed into a Vector3 uniform give a black frame (use THREE.Color). Vertex colours are vec4 in the shader.
+- Script: about 110–130 words, full connected sentences, 60–70 s. Subtitles: one sentence or clause per screen, at the voice's own times.
+- ElevenLabs gives no word times for long texts: align with the pauses in the recording.
+- Real buildings, ships, animals: collect several real photos first and compare side by side. Label the video "Sxematik 3D təsvir" / "Schematic 3D view".
+- Sound: voice untouched (highpass 60, atempo 0.92 for Arif), effects at least 20 dB under the voice, soft, nothing constant, no hiss.
+- Never show a year, number or building that is wrong for that moment.

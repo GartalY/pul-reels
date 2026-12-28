@@ -166,5 +166,14 @@
    ],
    "reused_from": "2026-12-25 / 2026-12-27 facts[1] (planned, not published); verified 24 Dec, not re-checked on 28 Dec."
   }
- ]
+ ],
+ "reel_1830": {
+  "topic": "3D Caspian 1882-2100 (made and scheduled in chat 28 Dec)",
+  "format": "3d",
+  "voice": "arif",
+  "arif_credits": 978,
+  "source": "prototypes/3d_xezer_2026-12-28",
+  "media": "2026-12-29_1830_xezer3d.mp4",
+  "status": "SCHEDULED — do not build another 18:30 reel"
+ }
 }

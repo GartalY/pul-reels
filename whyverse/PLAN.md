@@ -1,8 +1,16 @@
+## GARTAL 2026-12-28 (evening) — ONE 3D VIDEO A DAY, ALTERNATING BRANDS (newest)
+- 3D days: count days from 2026-12-29 (Asia/Baku). EVEN = bilirdinizmi_az 18:30 (Arif), ODD = Whyverse 19:00 (Kokoro af_heart). 29 Dec AZ, 30 Dec EN, 31 Dec AZ, 1 Jan EN, and so on.
+- The 05:23 Baku task builds that day's 3D video, alone, so builds never overlap. How-to and quality bar: `3d/README.md`. Topics: `3d/ideas/`.
+- On its 3D day a brand gets NO usual 18:30 / 19:00 reel. On the other days the usual photo reel with voice goes out as before. The 13:00 and 03:00 posts stay.
+- If the 3D video is not in getScheduledPosts by the time the usual task starts, the usual reel is made as a fallback. Never replace a scheduled 3D video.
+- Never the same video translated for the other brand. Whyverse needs topics a worldwide audience cares about.
+- Arif credits: about 980 per one-minute 3D script. If they run out, tell Gartal the same day; he may buy a plan. Claude never pays.
+
 ## GARTAL 2026-12-28 — SCRIPTS + LANDMARKS + 3D (newest, overrides older rules)
 - **Scripts:** may be long (about 60 s) and must explain properly in full, natural sentences that connect to each other. No clipped fragments. This replaces the older 40–50 word limit for animated reels.
 - **Real landmarks must look exactly like in real life**, in animated form (Gartal: very sensitive for Azerbaijani people). Before drawing any real building, look at several real photos, model from them, and compare side by side. Never draw one from memory. Ready models of the Flame Towers and the Maiden Tower, made from photos: `prototypes/3d_xezer_2026-12-28/scene.js`. Buildings may only appear in years when they existed.
 - **Sound effects must never hurt in headphones** (Gartal, 28 Dec): water, wind and similar swells stay at least 20 dB under the voice, with a slow rise and nothing above about 900 Hz; no single effect louder than about -28 dB in a voice gap. Measure it before sending.
-- **3D sample** (one world that changes step by step): `prototypes/3d_xezer_2026-12-28/`. Gartal wants a really good animation with a good voice, about every 2 days, not a rushed one daily. The sample is WAITING FOR HIS APPROVAL: do not post it and do not change the posting schedule until he says yes.
+- **3D sample** (one world that changes step by step): `prototypes/3d_xezer_2026-12-28/`. Gartal wants a really good animation with a good voice, about every 2 days, not a rushed one daily. APPROVED by Gartal on 28 Dec; scheduled for 29 Dec 18:30.
 - **Voice:** unchanged (usual female voice).
 
 ## GARTAL 2026-12-28 — NO MORE DAILY REPORT (both brands)

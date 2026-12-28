@@ -3463,3 +3463,11 @@ ref3d_titanicbow.jpg https://upload.wikimedia.org/wikipedia/commons/8/8c/Titanic
 1229ep_ref_hgnews.html https://haidagwaiinews.com/articles/balance-rock-falls-after-generations-of-standing-tall-47125
 1229ep_kumma.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Kummakivi_balancing_rock_in_Ruokolahti%2C_Finland.jpg/1280px-Kummakivi_balancing_rock_in_Ruokolahti%2C_Finland.jpg
 1229ep_tandil.jpg https://upload.wikimedia.org/wikipedia/commons/0/0e/Tandil_moving_stone_1890.jpg
+1229ep_r1.jpg https://www.travelgumbo.com/wp-content/uploads/2024/11/Queen20Charlotte20Islands2006-2001201-1.jpg
+1229ep_r2.jpg https://www.travelgumbo.com/wp-content/uploads/2024/11/Queen20Charlotte20Islands2006-2001202.jpg
+1229ep_r3.jpg https://www.ehcanadatravel.com/images/sobipro/entries/4697/img_balance_rock_blue.jpg
+1229ep_r4.jpg https://cdebxlwfqolpbxdleans.supabase.co/storage/v1/object/public/article-images/2026/f79ef159-1798-4c7e-9655-6a8acf0e5878-a6f0bfd9-ee9f-49c8-8b4a-da110e6fa828.jpg
+1229ep_logan.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Logan_Rock_Treen_Cornwall.jpg/1280px-Logan_Rock_Treen_Cornwall.jpg
+1229ep_logan2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Logan_Rock_Treen_closeup.jpg/1280px-Logan_Rock_Treen_closeup.jpg
+1229ep_hg17.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Haida_Gwaii_2015_17.jpg/1280px-Haida_Gwaii_2015_17.jpg
+1229ep_repl.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/R%C3%A9plica_de_la_piedra_movediza_de_Tandil.jpg/1280px-R%C3%A9plica_de_la_piedra_movediza_de_Tandil.jpg

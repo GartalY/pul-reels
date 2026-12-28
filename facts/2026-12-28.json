@@ -287,5 +287,57 @@
     ]
    }
   ]
+ },
+ "reel_1830": {
+  "topic": "New Road Traffic bill («Yol hərəkəti haqqında») passed its FIRST reading in the Milli Məclis on 28 Dec 2026: limit in settlements 60 → 50 km/h; toll-free motorways 110 → 120 km/h; in force 1 July 2027 if adopted, replacing the 1998 law",
+  "format": "trend",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "trend_check_2": "~14:55 Baku. Replaces the 09:10 pick (Xaqan Əhməd, still in `trend`): this vote is from 13:04 today and concerns every driver and pedestrian in the country, so it is judged clearly bigger and the person_world_level tie-break does not apply. Also: chess was yesterday's reel, and the last rounds start at 17:40 and 19:00 Baku, so a day-2 story would age during the evening. Read: apa.az feed to 14:46, report.az, trend.az, searches. oxu.az, Google Trends AZ not opened. Skipped: US strikes on Cuba, Ganja explosion, arrests, poisoning inquiry.",
+  "runner_ups": [
+   {
+    "story": "Xaqan Əhməd (15), World Rapid, Istanbul: 1st on tiebreak after day 2. Full plan with photos in `trend`. If he wins the title tonight, it is a strong 29 Dec topic."
+   },
+   {
+    "story": "Zeynəb Xanlarova: 90th birthday today and the «Şərəf» order (decree 28 Dec). Neutral, everyone knows her. Fallback.",
+    "sources": [
+     "https://report.az/medeniyyet-siyaseti/zeyneb-xanlarova-seref-ordeni-ile-teltif-edilib",
+     "https://az.trend.az/azerbaijan/politics/4262245.html"
+    ]
+   }
+  ],
+  "sources": [
+   "https://apa.az/infrastructure/yasayis-menteqelerinde-hereket-sureti-60-kmsaatdan-50-kmsaata-endirilir-1026404",
+   "https://apa.az/social/yol-hereketi-haqqinda-yeni-qanun-layihesi-hazirlanib-1026357",
+   "https://report.az/milli-meclis/yol-hereketi-haqqinda-yeni-hazirlanan-qanunun-layihesi-ilk-oxunusda-qebul-edilib",
+   "https://report.az/daxili-siyaset/yasayis-menteqelerinde-avtomobiller-ucun-suret-saatda-50-km-mueyyen-edilir",
+   "https://az.trend.az/azerbaijan/society/4262211.html",
+   "https://apa.az/social/yeni-qanun-layihesi-piyadalar-yolu-kecerken-qulaqliq-ve-mobil-telefondan-istifadeden-cekinmelidir-1026429"
+  ],
+  "hooks": [
+   "SÜRÜCÜLƏR, DİQQƏT! SAATDA 60 YOX, 50 KM",
+   "60 → 50: ŞƏHƏRDƏ SÜRƏT HƏDDİ AZALDILIR (LAYİHƏ)",
+   "1998-Cİ İLİN YOL QANUNU DƏYİŞİR: 60 YOX, 50",
+   "ŞƏHƏRDƏ 50, AVTOMAGİSTRALDA 120: YENİ YOL QANUNU",
+   "87 MADDƏ: SÜRÜCÜLƏRİ NƏ GÖZLƏYİR?"
+  ],
+  "hook_pick": "#1: speaks straight to the viewer and carries both numbers; the 120 twist is saved for later.",
+  "context_check": "(1) FIRST READING ONLY: say 'layihə' / 'birinci oxunuş' / 'təsdiqlənsə' in voice, on screen and caption; TODAY'S LIMIT IS STILL 60, say so in the caption. (2) In force 1 July 2027 only if adopted (APA, Report). (3) 50 is for settlements ('yaşayış məntəqələri'); the authority may set a higher limit on some road sections, not in residential zones (APA) → caption. (4) 120 = toll-free motorways, cars and light trucks up to 3.5 t, now 110 (Report 17 Dec; the 120 also APA 28 Dec); toll motorways 130. (5) Pedestrians 'çəkinməlidirlər' from headphones/phones while crossing: a duty to refrain, not 'qadağan', no fine reported. (6) Children under 7 not to be left alone in a parked car. (7) AZ POLITICS RULE: neutral facts, no opinion, no fine amounts.",
+  "voice_text": "Sürücülər, diqqət! Saatda altmış yox, əlli kilometr! Yeni «Yol hərəkəti haqqında» qanun layihəsi şəhər və kəndlərdə sürət həddini azaldır. Bu gün Milli Məclis onu birinci oxunuşda qəbul etdi. Pulsuz avtomagistralda isə hədd yüz iyirmiyə qalxır. Qanun təsdiqlənsə, gələn ilin iyulunda qüvvəyə minəcək. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 50,
+  "language_check": "Section L: 'yaşayış məntəqələri' → 'şəhər və kəndlərdə' in the voice; 'təsdiqlənsə' instead of 'üçüncü oxunuşdan keçsə'; numbers written out.",
+  "caption": "«Yol hərəkəti haqqında» yeni qanun layihəsi: 60 yox, 50 km/saat\n\nBu gün Milli Məclis layihəni birinci oxunuşda qəbul etdi. Yaşayış məntəqələrində sürət həddi saatda 60 km-dən 50 km-ə endirilir. Bəzi yol hissələrində daha yüksək hədd təyin edilə bilər. Pulsuz avtomagistrallarda minik avtomobilləri üçün hədd 110-dan 120-yə, ödənişli yollarda isə 130-a çatır.\n\nDüzünü deyək: bu, hələ qanun deyil. Bu gün hədd yenə 60-dır. Layihə təsdiqlənsə, 2027-ci il iyulun 1-də qüvvəyə minəcək və 1998-ci ilin qanununu əvəz edəcək.\n\nLayihədə bu da var: piyadalar yolu keçəndə qulaqlıq və telefondan istifadə etməməlidir.\n\n📩 Maşını sürətli sürən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: APA, Report, Trend\nSəs: elevenlabs.io\n\n#yolhərəkəti #sürücü #Bakı #Azərbaycan #bilirdinizmi",
+  "send_line": "📩 Maşını sürətli sürən dostuna göndər",
+  "first_comment": "Sizcə, şəhərdə 50 km/saat azdır, yoxsa normaldır? 👇",
+  "youtube_title": "Sürücülər, diqqət: 60 yox, 50 km/saat (yeni qanun layihəsi) #sürücü #Bakı #yolhərəkəti",
+  "visual_ideas": [
+   "Frame 0: Baku street full-bleed, round speed sign rolls 60 → 50",
+   "Milli Məclis building, stamp 'BİRİNCİ OXUNUŞ · 28 DEKABR'",
+   "Azerbaijani motorway, sign 110 → 120, small label 'pulsuz avtomagistral'",
+   "Calendar '1 İYUL 2027 · təsdiqlənsə'",
+   "CTA + send line, loop to the sign"
+  ],
+  "photo_note": "No photos prepared yet: use verified Baku / Azerbaijani road and Milli Məclis photos (Wikimedia). Do not show readable number plates.",
+  "recheck_1523": "Look for any later correction to the reading status or numbers."
  }
 }

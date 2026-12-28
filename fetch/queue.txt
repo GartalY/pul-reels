@@ -3343,3 +3343,11 @@ w1228_search_b.json https://commons.wikimedia.org/w/api.php?action=query&format=
 w1228_search_c.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Halemaumau%20water%20lake%202020
 w1228_search_d.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Kilauea%20episode%20lava%20fountaining%202026%20USGS
 w1228_search_e.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Halema%CA%BBuma%CA%BBu%20crater%202019%20caldera
+w1228_k_ep54.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4703.jpg
+w1228_k_jun30.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4674.jpg
+w1228_k_nov18.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4791.jpg
+w1228_k_ep30.png https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/lava1.png
+w1228_k_2018oct.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/image1-1393.jpg
+w1228_k_2018aug.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/img6989.jpg
+w1228_k_2019aug7.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/img7567.jpg
+w1228_k_2019aug1.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/image1-1423.jpg

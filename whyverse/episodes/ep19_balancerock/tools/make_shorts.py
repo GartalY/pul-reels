@@ -9,18 +9,14 @@ FONTS = os.path.join(os.path.dirname(os.path.abspath(TLF)), 'engine', 'fonts')
 s = open(TLF).read(); TL = json.loads(s[s.index('=') + 1:s.index(';if(')]); L = {l['id']: l for l in TL['lines']}
 def wt(i, w, n=0, end=False):
     k = [x for x in L[i]['words'] if re.sub(r'\W', '', x['w'].lower()).startswith(w)][n]; return k['end' if end else 't']
-NAME, TITLE = 'ep18_s1_song_saved_island', ['78,000 PEOPLE.', 'A GIANT TSUNAMI.', '7 DEATHS.']
-# last word of each range (word times are estimates, the cut sits in the measured pause)
-LAST = {'c6_2': 'began.', 'c6_3': 'land.'}
-AUDIO = [(L['c6_1h']['t'] - 0.08, L['c6_1h']['end'] + 0.15), (L['c6_2']['t'] - 0.05, wt('c6_2', 'in', 2) - 0.5), (L['c6_3']['t'] - 0.05, wt('c6_3', 'land', 0, True) + 0.12), (L['c6_4']['t'] - 0.05, L['c6_4']['end'] + 0.25)]
-HOLD = 1.5
-def ev(k): return float(subprocess.run(['node', '-e', f"console.log(require('{os.path.abspath(os.path.dirname(TLF))}/score').ev.{k})"], capture_output=True, text=True).stdout)
+NAME, TITLE = 'ep19_s1_rock_vs_storm', ['IT SURVIVED AN', '8.1 EARTHQUAKE.', 'THEN THIS CAME.']
+LAST = {}
+AUDIO = [(L['c0_1']['t'] - 0.08, L['c0_1']['end'] + 0.15), (L['c0_4']['t'] - 0.05, L['c0_4']['end'] + 0.2), (L['c7_1']['t'] - 0.05, L['c7_1']['end'] + 0.3)]
+HOLD = 1.6
 d = [b - a for a, b in AUDIO]
-# picture for the hook: the 2004 wave crossing the Indian Ocean, then the villagers watching the sea
-v0 = ev('c5_cross') - 0.75; n0 = min(d[0], ev('c5_dead') - 1.65 - v0)
-VIDEO = [(v0, v0 + n0)] + ([(ev('c6_s1b') + 0.35, ev('c6_s1b') + 0.35 + d[0] - n0)] if d[0] - n0 > 0.05 else []) + AUDIO[1:]
+VIDEO = AUDIO
 print('segments', [round(b - a, 2) for a, b in VIDEO], 'total', round(sum(d) + HOLD, 2))
-NUM = [('seventy-eight thousand', '78,000'), ('seven deaths.', '7 deaths.'), ('two thousand and four', '2004'), ('ninety-seven', '97')]
+NUM = [('twenty twenty-six,', '2026,')]
 def words():
     out = []; off = 0
     for a, b in AUDIO:
@@ -43,7 +39,7 @@ def ass(path, tot):
         cur.append(w); full = re.search(r'[.?!]$', w['w']); com = re.search(r'[,:;]$', w['w'])
         if full or (com and len(cur) >= 3) or len(cur) >= 11 or i == len(ws) - 1: cues.append(cur); cur = []
     ts = lambda x: f'{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}'
-    hdr = '[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: Cap,Inter,66,&H00FFFFFF,&H00FFFFFF,&H30662B12,&H30662B12,-1,0,0,0,100,100,0,0,3,20,0,8,90,90,1345,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
+    hdr = '[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: Cap,Inter,66,&H00FFFFFF,&H00FFFFFF,&H3033271C,&H3033271C,-1,0,0,0,100,100,0,0,3,20,0,8,90,90,1345,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
     ev_ = []; stop = tot - HOLD
     for k, c in enumerate(cues): ev_.append(f"Dialogue: 0,{ts(c[0]['t'])},{ts(min(stop, cues[k + 1][0]['t'] if k + 1 < len(cues) else stop))},Cap,,0,0,0,,{' '.join(x['w'] for x in c)}")
     ev_.append(f'Dialogue: 0,{ts(stop)},{ts(tot)},Cap,,0,0,0,,Full video on our\\NYouTube: Whyverse'); open(path, 'w').write(hdr + '\n'.join(ev_) + '\n')
@@ -53,7 +49,7 @@ def overlay(path):
         sz = 92; f = ImageFont.truetype(f'{FONTS}/Bungee-Regular.ttf', sz)
         while g.textlength(line, font=f) > 920: sz -= 2; f = ImageFont.truetype(f'{FONTS}/Bungee-Regular.ttf', sz)
         w = g.textlength(line, font=f); x = (1080 - w) / 2; hot = i == 2
-        g.rounded_rectangle([x - 26, y - 10, x + w + 26, y + 112], 16, fill=(222, 106, 58, 255) if hot else (251, 249, 240, 255), outline=(18, 43, 102, 255), width=6); g.text((x, y + (92 - sz) * 0.5), line, font=f, fill=(251, 249, 240, 255) if hot else (18, 43, 102, 255)); y += 138
+        g.rounded_rectangle([x - 26, y - 10, x + w + 26, y + 112], 16, fill=(222, 98, 52, 255) if hot else (244, 232, 203, 255), outline=(28, 39, 51, 255), width=6); g.text((x, y + (92 - sz) * 0.5), line, font=f, fill=(244, 232, 203, 255) if hot else (28, 39, 51, 255)); y += 138
     im.save(path)
 tot = sum(d) + HOLD; ov = f'{OUT}/{NAME}_ov.png'; overlay(ov); a_ = f'{OUT}/{NAME}.ass'; ass(a_, tot); out = f'{OUT}/{NAME}.mp4'
 inp = []; fc = ''

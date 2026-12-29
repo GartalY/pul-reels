@@ -14,9 +14,10 @@ LAST = {}
 AUDIO = [(L['c0_1']['t'] - 0.08, L['c0_1']['end'] + 0.15), (L['c0_4']['t'] - 0.05, L['c0_4']['end'] + 0.2), (L['c7_1']['t'] - 0.05, L['c7_1']['end'] + 0.3)]
 HOLD = 1.6
 d = [b - a for a, b in AUDIO]
-VIDEO = AUDIO
+def ev(k): return float(subprocess.run(['node', '-e', f"console.log(require('{os.path.abspath(os.path.dirname(TLF))}/score').ev.{k})"], capture_output=True, text=True).stdout)
+VIDEO = AUDIO[:2] + [(AUDIO[2][0], ev('c7_s2') - 0.45)]   # stop before the next transition, the last picture is held
 print('segments', [round(b - a, 2) for a, b in VIDEO], 'total', round(sum(d) + HOLD, 2))
-NUM = [('twenty twenty-six,', '2026,')]
+NUM = [('december, twenty twenty-six,', 'December 2026,')]
 def words():
     out = []; off = 0
     for a, b in AUDIO:
@@ -59,7 +60,7 @@ for a, b in AUDIO: inp += ['-ss', f'{a:.3f}', '-t', f'{b - a:.3f}', '-i', SRC]
 inp += ['-loop', '1', '-i', ov]
 for i in range(nv): fc += f'[{i}:v]fps=60,setpts=PTS-STARTPTS[v{i}];'
 for i, (a, b) in enumerate(AUDIO): fc += f'[{nv + i}:a]afade=t=in:d=0.04,afade=t=out:st={b - a - 0.06:.3f}:d=0.06,asetpts=PTS-STARTPTS[a{i}];'
-fc += ''.join(f'[v{i}]' for i in range(nv)) + f'concat=n={nv}:v=1:a=0,tpad=stop_mode=clone:stop_duration={HOLD + 0.5}[vv];' + ''.join(f'[a{i}]' for i in range(len(AUDIO))) + f'concat=n={len(AUDIO)}:v=0:a=1,apad=pad_dur={HOLD + 0.5}[a];'
+fc += ''.join(f'[v{i}]' for i in range(nv)) + f'concat=n={nv}:v=1:a=0,tpad=stop_mode=clone:stop_duration={HOLD + 1.5}[vv];' + ''.join(f'[a{i}]' for i in range(len(AUDIO))) + f'concat=n={len(AUDIO)}:v=0:a=1,apad=pad_dur={HOLD + 0.5}[a];'
 fc += f"[vv]split=2[p][q];[p]scale=-2:1920,crop=1080:1920,boxblur=28:2,eq=brightness=-0.10[bg];[q]scale=1080:-2[fg];[bg][fg]overlay=0:706[o1];[o1][{nv + len(AUDIO)}:v]overlay=0:0,subtitles={a_}:fontsdir={FONTS},fade=t=out:st={tot - 0.3:.2f}:d=0.3[v]"
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', fc, '-map', '[v]', '-map', '[a]', '-t', f'{tot:.3f}', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '60', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out], check=True)
 print(out, round(tot, 2), 's')

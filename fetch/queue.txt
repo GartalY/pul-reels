@@ -15,3 +15,7 @@ ws1229_j.json https://en.wikipedia.org/w/api.php?action=query&format=json&genera
 ws1229_k.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=60&prop=imageinfo&iiprop=url|size|extmetadata&titles=Luxor
 ws1229_l.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gcmtitle=Category:Totality%20of%20the%20solar%20eclipse%20of%202024%20April%208
 ws1229_m.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=60&prop=imageinfo&iiprop=url|size|extmetadata&titles=Karnak
+ws1229_t1.jpg https://upload.wikimedia.org/wikipedia/commons/7/76/2024_Total_Solar_Eclipse_%28NHQ202404080101%29.jpg
+ws1229_t2.jpg https://upload.wikimedia.org/wikipedia/commons/5/52/2024_Total_Solar_Eclipse_%28NHQ202404080102%29.jpg
+ws1229_t3.jpg https://upload.wikimedia.org/wikipedia/commons/d/d2/2024_Total_Solar_Eclipse_%28GRC-2024-C-02639%29.jpg
+ws1229_t4.jpg https://upload.wikimedia.org/wikipedia/commons/4/4b/April_8_2024_eclipse_totality_seen_from_Durango%2C_Mexico.jpg

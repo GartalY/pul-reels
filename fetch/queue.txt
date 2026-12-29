@@ -3,3 +3,10 @@ ws1229_b.json https://commons.wikimedia.org/w/api.php?action=query&format=json&g
 ws1229_c.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Luxor%20temple%20Nile%20aerial
 ws1229_d.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=moon%20shadow%20Earth%20eclipse%20ISS%20OR%20EPIC%20NASA
 ws1229_e.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Luxor%20Karnak%20temple%20columns
+ws1229_f.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=total%20solar%20eclipse%20NHQ%20filetype:bitmap
+ws1229_g.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=totality%20eclipse%202024%20corona%20filetype:bitmap
+ws1229_h.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Karnak%20columns%20Luxor%20filetype:bitmap
+ws1229_p2006.jpg https://upload.wikimedia.org/wikipedia/commons/5/5e/Total_Solar_Eclipse_2006_March_29_from_ISS.jpg
+ws1229_p2024.jpg https://upload.wikimedia.org/wikipedia/commons/e/e7/The_2024_Eclipse_Umbra_Pictured_from_Space_%28iss071e002694%29.jpg
+ws1229_nile.jpg https://upload.wikimedia.org/wikipedia/commons/9/97/Crop_limit%2C_Nile_Valley_%281%29.jpg
+ws1229_balloon.jpg https://upload.wikimedia.org/wikipedia/commons/e/ec/Hot_air_balloons_over_the_Valley_of_the_Kings_-_Flickr_-_Mustang_Joe.jpg

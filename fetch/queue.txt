@@ -3449,3 +3449,7 @@ ref3d_titanicbow.jpg https://upload.wikimedia.org/wikipedia/commons/8/8c/Titanic
 1229e_shahdag.json https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch=Shahdag%20mountain%20Azerbaijan%20winter
 1229_1_bilgah_sea.jpg https://upload.wikimedia.org/wikipedia/commons/6/61/Bilgah_Seaside.jpg
 1229_1_bilgah_qala.jpg https://upload.wikimedia.org/wikipedia/commons/c/c4/Bilg%C9%99h_qalas%C4%B1.jpg
+1230_sorge.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Richard%20Sorge
+1230_sorge_baku.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Sorge%20Baku%20monument
+1230_sorge_stamp.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=10&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Sorge%20stamp%20USSR%201965
+1230_sabunchu.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Balakhany%20Sabunchi%20oil%20field%20old

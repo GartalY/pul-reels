@@ -194,5 +194,103 @@
   "13:00 Bilgəh bəbiri": 490381992,
   "18:30 3D Xəzər": 490242642
  },
- "yt_thumb_note": "Accepted at scheduling; both 28 Dec Shorts were published but with 'Could not upload video thumbnail'."
+ "yt_thumb_note": "Accepted at scheduling; both 28 Dec Shorts were published but with 'Could not upload video thumbnail'.",
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "format_log": "trend",
+  "cat": "İdman / Şahmat (Xaqan Əhməd, dünya çempionatı, İstanbul)",
+  "picked_at": "~09:30 Baku 29 Dec (1st trend check)",
+  "slot_note": "TODAY'S 18:30 IS TAKEN by the 3D Xəzər reel (Metricool 490242355 / 490242524 / 490242642, all PENDING at 09:20). Do NOT build or replace it. This trend is the fallback if the 3D post disappears, and a candidate for the 30 Dec 18:30 reel (30 Dec is a Whyverse 3D day, so bilirdinizmi gets its usual reel).",
+  "rule_note": "Biggest fresh AZ-angle story found: final result on 28 Dec evening, still in Trend at 09:03 today. The 28 Dec day-2 version was never published. 1st sports piece of the week. Not football. No betting, no politics.",
+  "tiebreak": "person_world_level",
+  "tiktok_swap": false,
+  "source_scan": "29 Dec: apa.az feed (21:22 on 28 Dec to 08:49), trend.az articles, idman.biz, searches for report.az and oxu.az news, world headlines. NOT opened: report.az and oxu.az front pages (fetch refused), Google Trends AZ. Skipped: US strikes on Cuba, Gaza, Ukraine, found body, burglary, Bitcoin price, central bank forecasts.",
+  "subject": "Xaqan Əhməd (Khagan Ahmad), Azerbaijan, 15, international master, finished 9th of 228 at the FIDE World Rapid Championship, Istanbul (26-28 Dec 2026), 9/13: 6 wins, 6 draws, 1 loss (idman.biz). Start number 160, rating 2437. The only international master in the top ten, the other nine are grandmasters (Trend, idman.biz). Level on 9 points with Praggnanandhaa, Nepomniachtchi and Vachier-Lagrave (FIDE, TWIC). Champion: Pranav Venkatesh 10; Carlsen 2nd and Sarana 3rd, both 9.5. Led on tiebreak after day 2. Beat Nakamura in blitz on 14 Jun 2025 in London, aged 13 (Trend, chess.com).",
+  "context_check": "(1) 9th on TIEBREAK: 8th-11th all had 9 points → say so in the caption. Operativ Media wrote 8th; TWIC, ChessBase India, Trend and idman.biz say 9th. (2) He LOST the lead on the last day: say it honestly. (3) Half a point behind bronze is on points only; seven players had 9.5 or more. (4) RAPID, not classical: always 'sürətli şahmat'. (5) Trend's headline 'dünyanın ən güclü 10 şahmatçısı' overstates it → don't copy. (6) 'İlk azərbaycanlı' / 'ən gənc ... tarixdə' not verified → don't say; 'ilk onluqda ən gənc' is sourced. (7) IM → 'beynəlxalq usta'. (8) Nakamura game was blitz, in a team event.",
+  "minor_rule": "He is 15 → no photo of his face, no prize money, no personal details (RUNBOOK REAL PHOTOS: children only historical/public domain). Name, table, flag, clock and adult rivals only.",
+  "hook_options": [
+   "160-CI NÖMRƏDƏN DÜNYA 9-CUSU: XAQAN ƏHMƏD, 15 YAŞ",
+   "9 QROSSMEYSTER VƏ 15 YAŞLI XAQAN ƏHMƏD",
+   "228 ŞAHMATÇI, 1 MƏĞLUBİYYƏT: XAQAN ƏHMƏD",
+   "BÜRÜNCƏ YARIM XAL QALDI: XAQAN ƏHMƏD, 15 YAŞ",
+   "13 YAŞINDA NAKAMURANI UDDU, 15 YAŞINDA DÜNYA 9-CUSU"
+  ],
+  "reel_hook": "160-CI NÖMRƏDƏN DÜNYA 9-CUSU: XAQAN ƏHMƏD, 15 YAŞ",
+  "hook_pick_reason": "The 160 → 9 jump needs no chess knowledge, is final and stays true; Nakamura is kept for the end.",
+  "reel_beats": [
+   "İstanbulda sürətli şahmat üzrə dünya çempionatı başa çatdı. Orada 228 şahmatçı oynadı.",
+   "15 yaşlı Xaqan Əhməd turnirə 160-cı nömrə ilə başlamışdı.",
+   "13 oyunda cəmi bir dəfə uduzdu və 9 xal topladı.",
+   "Dünya üzrə 9-cu oldu. Bürünc medala yarım xal qalmışdı."
+  ],
+  "twist": "İlk onluqdakı digər 9 şahmatçının hamısı qrossmeysterdir. Xaqan isə hələ beynəlxalq ustadır.",
+  "payoff": "O, 13 yaşında blitsdə məşhur Hikaru Nakamuranı da udmuşdu.",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Yüz altmışıncı nömrədən dünya doqquzuncusu! On beş yaşlı Xaqan Əhməd İstanbulda, sürətli şahmat üzrə dünya çempionatında oynadı. On üç oyunda cəmi bir dəfə uduzdu. Bürünc medala yarım xal qalmışdı. İlk onluqda ondan başqa hamı qrossmeyster idi. On üç yaşında isə məşhur Hikaru Nakamuranı udmuşdu! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "send_line": "📩 Şahmat oynayan dostuna göndər",
+  "caption": "Xaqan Əhməd, 15 yaş: sürətli şahmat üzrə dünya çempionatında 9-cu yer\n\nİstanbulda keçirilən çempionatda 228 şahmatçı oynadı. Azərbaycanlı Xaqan Əhməd turnirə 160-cı nömrə ilə başlamışdı. O, 13 oyunda 6 qələbə qazandı, 6 dəfə heç-heçə etdi, 1 dəfə uduzdu və 9 xal topladı. Düzünü deyək: ikinci gündən sonra cədvəldə birinci idi, son gün isə geri düşdü. 9 xalı olan 4 şahmatçı var idi, Xaqan əlavə göstəricilərə görə 9-cu oldu. Hindistanlı Pranav Venkateş 10 xalla dünya çempionu oldu, Maqnus Karlsen ikinci yeri tutdu.\n\nXaqan ilk onluqda ən gənc şahmatçıdır. 2025-ci ilin iyununda, 13 yaşında, Londonda blitsdə Hikaru Nakamuranı udmuşdu.\n\n📩 Şahmat oynayan dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: FIDE, The Week in Chess, ChessBase India, Trend, İdman və Biz\nFoto: Miroslav.vajdic (CC BY 4.0), Frans Peeters (CC BY-SA 2.0), Ajepbah (CC BY-SA 3.0) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#XaqanƏhməd #şahmat #Karlsen #Azərbaycan #bilirdinizmi",
+  "first_comment": "Şahmat oynamağı neçə yaşında öyrənmisiniz? 👇",
+  "youtube_title": "Xaqan Əhməd, 15 yaş: 160-cı nömrədən dünya 9-cusu #şahmat #XaqanƏhməd",
+  "visual_ideas": [
+   "Frame 0: chess clock full-bleed, number rolls 160 → 9, label 'XAQAN ƏHMƏD · 15 YAŞ' (text, no face).",
+   "Table of 228 thin rows; camera flies from row 160 to row 9 with the Azerbaijani flag.",
+   "13 squares fill: 6 wins, 6 draws, 1 loss (totals only, don't show an order by round).",
+   "Carlsen full-bleed '9,5 XAL', then '9 XAL' beside it: a gap of half a point.",
+   "Ten chess pieces in a row: nine labelled 'QM', one 'BU' lights up.",
+   "Payoff 'LONDON · 2025 · BLİTS'; CTA + send line, loop to 160."
+  ],
+  "photos_extra": [
+   {
+    "path": "fetch/img/1227_t_carl2.jpg",
+    "credit": "Miroslav.vajdic, CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_in_2025.jpg",
+    "note": "1558×1906. Was used in yesterday's plan → crop differently."
+   },
+   {
+    "path": "fetch/img/1227_t_carl1.jpg",
+    "credit": "Miroslav.vajdic, CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_at_Rapid_$_Blitz_2025.jpg",
+    "note": "3388×1906, wider, pieces in front."
+   },
+   {
+    "path": "fetch/img/1228_t_arjun25.jpg",
+    "credit": "Frans Peeters, CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arjun_Erigaisi_in_2025.jpg",
+    "note": "1400×2100 portrait, Erigaisi at the board; also on 7 points and Xaqan's round-10 opponent."
+   },
+   {
+    "path": "fetch/img/1228_t_clock.jpg",
+    "credit": "Ajepbah, CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DGT_2010_digital_chess_clock.ajb.jpg",
+    "note": "3758×2818 FIDE-marked chess clock on white → frame 0; shows 2:00, illustrative."
+   }
+  ],
+  "sources": [
+   "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+   "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026",
+   "https://chessbase.in/news/fide-world-rapid-championship-2026-day-3-report",
+   "https://az.trend.az/azerbaijan/sports/4262419.html",
+   "https://www.idman.biz/az/news/chess/174301",
+   "https://www.idman.biz/az/news/chess/174345"
+  ],
+  "recheck_1523": "World Blitz starts today 15:00 Baku (29-30 Dec). If this story is used on 30 Dec, first look up the blitz standings of Xaqan and the other Azerbaijanis: a strong blitz result would be the fresher hook.",
+  "runner_ups": [
+   {
+    "story": "Baku Metro museum wagons (retro) on track 1 of İçərişəhər station, 27-30 Dec, 10:00-22:00, New Year decorations, open for photos. Very local and visual; LAST DAY is 30 Dec, so an 18:30 reel that day leaves only 3.5 hours. Wagon year/type not in the sources.",
+    "sources": [
+     "https://az.trend.az/azerbaijan/society/4262312.html",
+     "https://report.az/infrastruktur/iceriseher-stansiyasinda-retro-vaqonlar-yeniden-sernisinlere-numayis-olunacaq"
+    ]
+   },
+   {
+    "story": "Ronaldo named best footballer of all time by the Globe Soccer Awards (APA, 28 Dec 22:33). One source only so far, headline only read; football → TikTok swap applies.",
+    "sources": [
+     "https://apa.az/futbol/ronaldo-globe-soccer-awardsin-versiyasina-gore-tarixin-en-yaxsi-futbolcusu-secilib-1026949"
+    ]
+   }
+  ]
+ }
 }

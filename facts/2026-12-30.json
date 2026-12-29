@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-30",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "animated trend reel (09:10/15:23 pick) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-29 09:10 run. Wed 30 Dec = Whyverse 3D day, so bilirdinizmi gets its usual 18:30 reel. facts[0] = Rixard Zorge (history/person, 5 Dec spare). facts[1] = Duzdağ (archaeology, 28 Dec spare). Other spares: Çövkən, Kasparov–Deep Blue, Xəzər (now used by the 3D reel), Batabat, Azersky, Gəmiqaya, Qara Qarayev. Trend ideas: Xaqan Əhməd 9th in the world + blitz result (29 Dec `trend`), retro metro wagons (last day 30 Dec), New Year fireworks in Baku.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "trend — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "format_13": "fact",
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Tarix / Məşhur insanlar (Rixard Zorge, Sabunçu)",
+   "subject": "Richard Sorge, born 4 October 1895 in Baku (Britannica; Spartacus) — Sabunçu (Wikipedia 'Monument to Richard Sorge': monument near Sabunçu). Father Gustav Sorge, German mining engineer for the Caucasian Oil Company; mother Russian; family moved to Germany in 1898 (Spartacus). German Army in WWI (wounded — Commons photo in hospital), PhD Hamburg, KPD 1919 (Britannica). Tokyo from Sept 1933 as a German journalist (Frankfurter Zeitung press pass on Commons), joined the Nazi party as cover, adviser to ambassador Eugen Ott (Britannica, nippon.com). 1941: May warning of the German attack with the date (Britannica: 12 May, 170 divisions, 20 June; Spartacus: 150 divisions, 21 June → DON'T give the division number or exact date; say 'mayda hücum xəbərini verdi'); Stalin disregarded it (Spartacus; Wikipedia). Autumn 1941 (Britannica August, nippon September → say '1941-ci ildə'): Japan will move south, not against the USSR → Soviet troops from the Far East moved west to defend Moscow (Britannica: 'freed Soviet troops'; nippon: 'Stalin shifted forces west to defend Moscow'). Arrested 18 Oct 1941 (Britannica, nippon). Hanged 7 Nov 1944 (nippon, Spartacus), Sugamo. Hero of the Soviet Union 5 Nov 1964 (Britannica 1964, Spartacus 5 Nov 1964) — 20 years after death. Baku: monument 1981, sculptor Vladimir Tsigal, bronze relief with cut-through stone eyes, now in the park named after Sorge (Wikipedia 'Monument to Richard Sorge'; sputnik8/audiala list it). Commons: Baku memorial plaque photo, USSR stamp 1965, USSR envelope 1975, Russia stamp 2025. NOT used: Ian Fleming / le Carré quotes (not found in our sources), Pearl Harbor claims, division numbers, private life.",
+   "context_check": "(1) No exact date or division numbers for the May 1941 warning: sources differ. (2) The troop move had several causes; historians debate how much his message weighed → say 'bundan sonra ... bir hissəsi', never 'Moskvanı xilas etdi'. (3) Hero title: Britannica and Spartacus 1964, encyclopedia.com prints 1962 → 1964, the stamp of 1965 fits. (4) Lived in Baku only until about age 3 (plaque: 1895-1898) → 'Bakıda doğulan', not 'azərbaycanlı casus'. (5) Execution in one sober sentence. (6) Monument is bronze with cut-through eyes (Wikipedia) → the 5 Dec line 'gözləri daşdan oyulub' was wrong, removed. (7) No praise of any side.",
+   "hook_options": [
+    "1941: BAKIDA DOĞULAN CASUS STALİNİ XƏBƏRDAR ETDİ — İNANMADI",
+    "3 YAŞINA QƏDƏR BAKIDA: TARİXİN ƏN MƏŞHUR CASUSLARINDAN BİRİ",
+    "20 İL SONRA QƏHRƏMAN: BAKIDA DOĞULAN CASUS RİXARD ZORGE",
+    "JURNALİST VƏSİQƏSİ, 2 XƏBƏRDARLIQ: RİXARD ZORGENİN SİRRİ",
+    "TOKİODA ALMAN JURNALİSTİ, ƏSLİNDƏ SOVET CASUSU: BAKILI ZORGE"
+   ],
+   "reel_hook": "1941: BAKIDA DOĞULAN CASUS STALİNİ XƏBƏRDAR ETDİ, STALİN İNANMADI",
+   "hook_pick_reason": "Number-first (1941), place + 'spy' + emotion (warned → not believed) in frame 0; the name in beat 1 (ALWAYS NAME IT). Twist = his second warning DID change the war (Moscow); payoff = Hero 20 years after his death + the Baku monument with stone eyes.",
+   "reel_beats": [
+    "Rixard Zorge 1895-ci ildə Bakıda, Sabunçuda doğulub. Atası alman neft mühəndisi idi.",
+    "1933-cü ildən Tokioda alman jurnalisti kimi yaşayırdı. Əslində isə sovet casusu idi.",
+    "1941-ci ilin mayında Moskvaya yazdı: Almaniya SSRİ-yə hücum edəcək. Stalin inanmadı.",
+    "İyunun 22-də hücum başladı."
+   ],
+   "twist": "Həmin il ikinci xəbəri göndərdi: Yaponiya SSRİ-yə hücum etməyəcək. Bundan sonra Uzaq Şərqdəki qoşunların bir hissəsi Moskvaya göndərildi.",
+   "payoff": "Zorge 1944-cü ildə Tokioda edam edildi. 20 il sonra ona Sovet İttifaqı Qəhrəmanı adı verildi.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Tarixi sevən dostuna göndər",
+   "caption": "Rixard Zorge: Bakıda doğulan casus\n\nRixard Zorge 1895-ci ildə Bakıda, Sabunçuda doğulub. Atası alman neft mühəndisi idi. Təxminən 3 yaşında ailəsi ilə Almaniyaya köçdü. 1933-cü ildən Tokioda alman jurnalisti kimi yaşayırdı, əslində isə SSRİ üçün casusluq edirdi.\n\n1941-ci ilin mayında Moskvaya Almaniyanın hücum edəcəyini xəbər verdi, amma Stalin inanmadı. Həmin il ikinci xəbəri göndərdi: Yaponiya SSRİ-yə hücum etməyəcək. Bundan sonra Uzaq Şərqdəki qoşunların bir hissəsi Moskvanın müdafiəsinə göndərildi.\n\nZorge 1941-ci ilin oktyabrında tutuldu, 1944-cü ildə edam edildi. 1964-cü ildə ona Sovet İttifaqı Qəhrəmanı adı verildi. Bakıda 1981-ci ildən abidəsi var.\n\n📩 Tarixi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Britannica, Spartacus Educational, Nippon.com, Wikipedia\nFoto: Bundesarchiv, Bild 183-1985-1003-020 (CC BY-SA 3.0 de), Eva Tilden, Interfase (CC BY-SA 4.0), SSRİ Poçtu — Wikimedia Commons\n\n#RixardZorge #Sabunçu #Bakı #tarix #bilirdinizmi",
+   "first_comment": "Sabunçuda Zorge parkını görmüsünüz? 👇",
+   "youtube_title": "Rixard Zorge: Bakıda doğulan casus Stalini xəbərdar etdi #Bakı #tarix #RixardZorge",
+   "photo": {
+    "path": "fetch/img/2026-12-05_2_sorge_bundesarchiv.jpg",
+    "credit": "Bundesarchiv, Bild 183-1985-1003-020, CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-1003-020,_Richard_Sorge.jpg",
+    "cx": 0.6,
+    "cy": 0.4,
+    "full": true,
+    "note": "542×651, face right of centre, clean. SMALL → sharp photo on a blurred, darkened copy (FULL-SCREEN PHOTOS)."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_presspass.jpg",
+     "credit": "Yaponiya İnformasiya Bürosu (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Richard_Sorge_press_pass.jpg",
+     "note": "975×722 Tokyo press pass with his name and face → beat 2."
+    },
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_ww1.jpg",
+     "credit": "Eva Tilden, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Richard_Sorge_in_the_hospital,_during_World_War_I.jpg",
+     "note": "968×544 young Sorge in hospital, WWI; optional."
+    },
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_plaque_baku_orig.jpg",
+     "credit": "Interfase, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Memorial_plaque_of_Richard_Sorge_in_Baku.jpg",
+     "note": "1668×2242 plaque in Baku: 'В этом доме с 1895 по 1898 жил Рихард Зорге' → beat 1. The fetch that failed on 4 Dec now works; opened today."
+    },
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_pd.jpg",
+     "credit": "SSRİ Poçtu, 1965 (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1965_CPA_3173_stamp_(Richard_Sorge_(1895-1944),_Soviet_Spy_and_Hero_of_the_Soviet_Union._R._Sorge)_300dpi.jpg",
+     "note": "366×512 stamp → payoff, on a blurred copy."
+    }
+   ],
+   "photo_note": "Portrait, press pass, WWI photo, plaque and stamp opened on 29 Dec: no watermark or logo seen.",
+   "sources": [
+    "https://www.britannica.com/biography/Richard-Sorge",
+    "https://spartacus-educational.com/GERsorge.htm",
+    "https://www.nippon.com/en/nipponblog/m00143/tokyo-espionage-legendary-soviet-spy-richard-sorge.html",
+    "https://en.wikipedia.org/wiki/Monument_to_Richard_Sorge",
+    "https://www.sputnik8.com/ru/baku/sights/pamyatnik-rikhardu-zorge/info",
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/sorge-richard"
+   ],
+   "reused_from": "2026-12-05 facts[1] (planned, never published). Verified 4 Dec. On 29 Dec re-read only the Wikipedia monument page and encyclopedia.com (Baku 1895, Tokyo cover, Barbarossa warning doubted by Stalin, arrest Oct 1941); Britannica, Spartacus and nippon.com were not reopened."
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Tarix / Arxeologiya (Duzdağ, Naxçıvan)",
+   "subject": "Duzdağı rock-salt mine, about 7 km north-west of Nakhchivan city (Marro et al., academia.edu). A French–Azerbaijani team (Catherine Marro, Vəli Baxşəliyev) began systematic work in 2008; oldest finds about 4500 BC, reported in 2010 as the oldest known rock-salt exploitation (phys.org/CNRS, BlueSci). Intensive mining by about 3500 BC; hundreds of stone picks and hammers near collapsed tunnel entrances (phys.org). Some hammers up to 30 kg (Marro et al.). In the 1970s Soviet miners found four ancient workers with their tools in a caved-in tunnel, dated to the end of the 3rd / start of the 2nd millennium BC (Marro et al.; phys.org and BlueSci: 2nd millennium BC).",
+   "context_check": "(1) Say 'məlum olan ən qədim DAŞ DUZ mədəni' + '2010-cu ildə açıqlandı', not 'dünyanın ən qədim duz istehsalı': salt was boiled from brine earlier elsewhere; whether an older rock-salt mine was reported after 2010 was not found or ruled out. (2) About 6 500 years = 4500 BC + 2026. (3) 30 kg is the heaviest, not typical → '30 kiloya qədər'. (4) The four miners: respectful, no pictures of remains, and the cause ('tunel uçub') only as the sources put it. (5) NO health claims about the salt sanatorium. (6) Modern photos of Duzdağ are not the ancient tunnels → label 'Duzdağ bu gün'.",
+   "hook_options": [
+    "6 500 İL ƏVVƏL BURADA DUZ ÇIXARIRDILAR: DUZDAĞ, NAXÇIVAN",
+    "30 KİLOLUQ DAŞ ÇƏKİC: 6 500 İLLİK DUZ MƏDƏNİ",
+    "7 KİLOMETR O YANDA 6 500 İLLİK MƏDƏN: DUZDAĞ",
+    "4 MƏDƏNÇİ, 1 UÇMUŞ TUNEL: DUZDAĞIN SİRRİ",
+    "DÜNYANIN MƏLUM OLAN ƏN QƏDİM DAŞ DUZ MƏDƏNİ NAXÇIVANDADIR"
+   ],
+   "reel_hook": "6 500 İL ƏVVƏL BURADA DUZ ÇIXARIRDILAR: DUZDAĞ, NAXÇIVAN",
+   "hook_pick_reason": "Huge number, place named on frame 0, easy to picture; the four miners stay for the end.",
+   "reel_beats": [
+    "Duzdağ Naxçıvan şəhərindən təxminən 7 kilometr aralıdadır.",
+    "2008-ci ildə Azərbaycan və Fransa arxeoloqları burada qazıntıya başladı.",
+    "Tapıntıların ən qədimi təxminən 6 500 il əvvələ aiddir.",
+    "İnsanlar duzu daş çəkiclə qırırdılar. Bəzi çəkiclərin çəkisi 30 kiloya çatırdı."
+   ],
+   "twist": "1970-ci illərdə isə mədənçilər uçmuş bir tunelə rast gəldilər.",
+   "payoff": "İçəridə 4 qədim mədənçi və onların alətləri qalmışdı. Onlar təxminən 4 000 il əvvəl yaşamışdı.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Altı min beş yüz il əvvəl insanlar burada duz çıxarırdılar. Bura Naxçıvandakı Duzdağdır. Onlar duzu daş çəkiclə qırırdılar. Bəzi çəkiclər otuz kiloya çatırdı. Sonralar uçmuş tuneldə dörd qədim mədənçi tapıldı. Alətləri də yanlarında idi. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Naxçıvanlı dostuna göndər",
+   "caption": "Duzdağ, Naxçıvan: burada təxminən 6 500 il əvvəl duz çıxarırdılar\n\nDuzdağ Naxçıvan şəhərindən təxminən 7 kilometr aralıdadır. 2008-ci ildə Azərbaycan və Fransa arxeoloqları burada qazıntıya başladı. Ən qədim tapıntılar eramızdan əvvəl təxminən 4500-cü ilə aiddir. 2010-cu ildə alimlər buranı məlum olan ən qədim daş duz mədəni adlandırdılar. Tunellərin yanında yüzlərlə daş alət tapılıb, bəzi çəkiclərin çəkisi 30 kiloya çatır. 1970-ci illərdə isə uçmuş tuneldən 4 qədim mədənçinin qalıqları və alətləri çıxmışdı. Onlar təxminən 4 000 il əvvəl yaşayıb.\n\n📩 Naxçıvanlı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: CNRS (Phys.org), K. Marro və həmmüəllifləri, BlueSci\nFoto (Duzdağ, 2015): Mardetanha, CC BY-SA 3.0 — Wikimedia Commons\nSəs: elevenlabs.io\n\n#Duzdağ #Naxçıvan #arxeologiya #tarix #bilirdinizmi",
+   "first_comment": "Duzdağda olmusunuz? 👇",
+   "youtube_title": "Duzdağ: Naxçıvanda 6 500 illik duz mədəni #Naxçıvan #Duzdağ #tarix",
+   "visual_ideas": [
+    "Frame 0: Duzdağ photo full-bleed, year counter runs back from 2026 to −4500, '6 500 İL'.",
+    "Map: Naxçıvan şəhəri → 7 km line → Duzdağ pin.",
+    "Stone hammer drawn as a simple shape, scale swings to '30 KQ'.",
+    "Cross-section of the hill: tunnel digs in, then the roof drops (line drawing, no people).",
+    "Payoff: four oil-lamp lights in the dark tunnel, '4 MƏDƏNÇİ · ~4 000 İL ƏVVƏL', sober tone; CTA + send line."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/1228_2_duz13.jpg",
+     "credit": "Mardetanha, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Duzdağ_in_Naxçıvan_By_Mardetanha_(13).JPG",
+     "note": "Lit tunnel at Duzdağ today, portrait after EXIF rotation, distant visitors → frame 0, crop them small."
+    },
+    {
+     "path": "fetch/img/1228_2_duz4.jpg",
+     "credit": "Mardetanha, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Duzdağ_in_Naxçıvan_By_Mardetanha_(4).JPG",
+     "note": "Tunnel with lights, portrait after EXIF rotation."
+    },
+    {
+     "path": "fetch/img/1228_2_duz8.jpg",
+     "credit": "Mardetanha, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Duzdağ_in_Naxçıvan_By_Mardetanha_(8).JPG",
+     "note": "Layered rock wall close up, portrait after EXIF rotation."
+    },
+    {
+     "path": "fetch/img/1228_2_duz10.jpg",
+     "credit": "Mardetanha, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Duzdağ_in_Naxçıvan_By_Mardetanha_(10).JPG",
+     "note": "3264×2448 entrance with the hill behind; crop to the hill."
+    },
+    {
+     "path": "fetch/img/1228_2_duzr1.jpg",
+     "credit": "Mardetanha, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Duzdağ_in_Naxçıvan_rayon_By_Mardetanha_(1).JPG",
+     "note": "Dark corridor → payoff mood."
+    }
+   ],
+   "sources": [
+    "https://phys.org/news/2010-11-oldest-salt-date-azerbaijan.html",
+    "https://www.bluesci.co.uk/posts/oldest-known-salt-mine-found-in-azerbaijan",
+    "https://www.academia.edu/3202010/Archaeological_investigations_on_the_salt_mine_of_Duzdagi_Nakhchivan_Azerbaijan_"
+   ],
+   "photo_note": "All are the modern tunnels (2015), so label 'Duzdağ bu gün'. Apply EXIF rotation (ImageOps.exif_transpose) before cropping.",
+   "reused_from": "2026-12-28 facts[1] (planned, not published); verified 27 Dec, not re-checked on 29 Dec."
+  }
+ ]
+}

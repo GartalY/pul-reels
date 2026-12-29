@@ -1,0 +1,42 @@
+{
+ "hook": "6 MIN 23 S",
+ "hook_sub": "of darkness at midday: 2027 brings the longest total solar eclipse until 2114.",
+ "hook_dur": 1.4,
+ "first_pill": "2 AUGUST 2027",
+ "beats": [
+  "Near Luxor, Egypt, the Sun will vanish in the middle of the day.",
+  "Why so long? The Moon will be close to Earth, so it looks bigger.",
+  "2024's peaked at 4 min 28 s. Nothing will beat 2027's until June 2114."
+ ],
+ "credit": "Sources: NASA eclipse catalog, Space.com, AP · Photos: NASA (April 2024 eclipse), Mustang Joe (Luxor, CC0)",
+ "cta": "Send this to a friend who loves the sky",
+ "seed": 1229,
+ "out_dur": 1.5,
+ "preview_at": [
+  0,
+  3,
+  7,
+  11,
+  14.4
+ ],
+ "photos": [
+  {
+   "file": "whyverse/static/2026-12-29_eclipse-2027-6min23/p1.jpg",
+   "from_beat": 0
+  },
+  {
+   "file": "whyverse/static/2026-12-29_eclipse-2027-6min23/p2.jpg",
+   "from_beat": 0,
+   "cx": 0.42
+  },
+  {
+   "file": "whyverse/static/2026-12-29_eclipse-2027-6min23/p3.jpg",
+   "from_beat": 1,
+   "cx": 0.45
+  },
+  {
+   "file": "whyverse/static/2026-12-29_eclipse-2027-6min23/p4.jpg",
+   "from_beat": 2
+  }
+ ]
+}

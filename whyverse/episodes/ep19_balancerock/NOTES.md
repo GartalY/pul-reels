@@ -1,6 +1,6 @@
 # Ep19 — It Survived an 8.1 Earthquake. Then a Storm Came. (Balance Rock) — NOTES
 
-status: DONE — rendered Tue 29 Dec 2026 ; SCHEDULED: long video YouTube Tue 29 Dec 19:00 London / 23:00 Baku (Metricool 491201000); cut Short Wed 30 Dec 23:00 London / Thu 31 Dec 03:00 Baku (YT 491201047 with thumb_yt / IG 491201067 / TT 491201087). Media: whyverse-media/ep19/
+status: DONE — rendered Tue 29 Dec 2026 — PUBLISHED Tue 29 Dec 2026 19:00 London / 23:00 Baku (https://www.youtube.com/watch?v=FOwpvLqaXzI; thumbnail + .srt sent to Gartal 19:15 London; Metricool 491201000); cut Short Wed 30 Dec 23:00 London / Thu 31 Dec 03:00 Baku (YT 491201047 with thumb_yt / IG 491201067 / TT 491201087). Media: whyverse-media/ep19/
 
 - **Timing:** run started Tue 29 Dec 00:23 Baku (checked against an HTTP Date header).
 - **Topic choice (trend first):** trend scouts 27–28 Dec, ScienceDaily and world briefings of 27–28 Dec, web searches. The top headlines were politics (AI-chip bill, already the 28 Dec Short), floods, war and deaths. Balance Rock on Haida Gwaii fell on

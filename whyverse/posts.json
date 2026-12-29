@@ -8122,11 +8122,12 @@
    "sports": false,
    "space": false,
    "tiebreak": "nature_over_money",
-   "status": "scheduled",
+   "status": "published",
    "network": "youtube",
    "metricool_id": 491201000,
    "metricool_uuid": "-5138496984928074783",
-   "category": "EDUCATION"
+   "category": "EDUCATION",
+   "url": "https://www.youtube.com/watch?v=FOwpvLqaXzI"
   },
   {
    "type": "episode_cut_short",

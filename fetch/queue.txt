@@ -10,3 +10,8 @@ ws1229_p2006.jpg https://upload.wikimedia.org/wikipedia/commons/5/5e/Total_Solar
 ws1229_p2024.jpg https://upload.wikimedia.org/wikipedia/commons/e/e7/The_2024_Eclipse_Umbra_Pictured_from_Space_%28iss071e002694%29.jpg
 ws1229_nile.jpg https://upload.wikimedia.org/wikipedia/commons/9/97/Crop_limit%2C_Nile_Valley_%281%29.jpg
 ws1229_balloon.jpg https://upload.wikimedia.org/wikipedia/commons/e/ec/Hot_air_balloons_over_the_Valley_of_the_Kings_-_Flickr_-_Mustang_Joe.jpg
+ws1229_i.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=60&prop=imageinfo&iiprop=url|size|extmetadata&titles=Solar%20eclipse%20of%20April%208%2C%202024
+ws1229_j.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=60&prop=imageinfo&iiprop=url|size|extmetadata&titles=Solar%20eclipse%20of%20August%2021%2C%202017
+ws1229_k.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=60&prop=imageinfo&iiprop=url|size|extmetadata&titles=Luxor
+ws1229_l.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&gcmtitle=Category:Totality%20of%20the%20solar%20eclipse%20of%202024%20April%208
+ws1229_m.json https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&gimlimit=60&prop=imageinfo&iiprop=url|size|extmetadata&titles=Karnak

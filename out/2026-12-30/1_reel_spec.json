@@ -1,0 +1,20 @@
+{
+ "hook": "1941: BAKIDA DOĞULAN CASUS STALİNİ XƏBƏRDAR ETDİ, STALİN İNANMADI",
+ "beats": [
+  "Rixard Zorge 1895-ci ildə Bakıda, Sabunçuda doğulub. Atası alman neft mühəndisi idi.",
+  "1933-cü ildən Tokioda alman jurnalisti kimi yaşayırdı. Əslində isə sovet casusu idi.",
+  "1941-ci ilin mayında Moskvaya yazdı: Almaniya SSRİ-yə hücum edəcək.",
+  "Stalin inanmadı. İyunun 22-də hücum başladı.",
+  "Həmin il ikinci xəbəri göndərdi: Yaponiya SSRİ-yə hücum etməyəcək.",
+  "Bundan sonra Uzaq Şərqdəki qoşunların bir hissəsi Moskvaya göndərildi.",
+  "Zorge 1944-cü ildə Tokioda edam edildi. 20 il sonra ona Sovet İttifaqı Qəhrəmanı adı verildi."
+ ],
+ "pills": ["BAKI, 1895", "TOKİO", "ZORGENİN TELEQRAMI", "22 İYUN 1941", "İKİNCİ XƏBƏR", "MOSKVA, 1941", "1964"],
+ "photo_beats": {
+  "0": "out/2026-12-30/p1_plaque.jpg", "1": "out/2026-12-30/p2_press.jpg", "2": "out/2026-12-30/p3_telegram.jpg",
+  "3": "out/2026-12-30/p4_stalin.jpg", "4": "out/2026-12-30/p5_portrait.jpg", "5": "out/2026-12-30/p6_map.jpg",
+  "6": "out/2026-12-30/p7_stamp.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true, "hook_bg": true, "hook_s": 3.0
+}

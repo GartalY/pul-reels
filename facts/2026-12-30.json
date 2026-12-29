@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -36,15 +36,15 @@
    "reel_beats": [
     "Rixard Zorge 1895-ci ildə Bakıda, Sabunçuda doğulub. Atası alman neft mühəndisi idi.",
     "1933-cü ildən Tokioda alman jurnalisti kimi yaşayırdı. Əslində isə sovet casusu idi.",
-    "1941-ci ilin mayında Moskvaya yazdı: Almaniya SSRİ-yə hücum edəcək. Stalin inanmadı.",
-    "İyunun 22-də hücum başladı."
+    "1941-ci ilin mayında Moskvaya yazdı: Almaniya SSRİ-yə hücum edəcək.",
+    "Stalin inanmadı. İyunun 22-də hücum başladı."
    ],
    "twist": "Həmin il ikinci xəbəri göndərdi: Yaponiya SSRİ-yə hücum etməyəcək. Bundan sonra Uzaq Şərqdəki qoşunların bir hissəsi Moskvaya göndərildi.",
    "payoff": "Zorge 1944-cü ildə Tokioda edam edildi. 20 il sonra ona Sovet İttifaqı Qəhrəmanı adı verildi.",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Tarixi sevən dostuna göndər",
-   "caption": "Rixard Zorge: Bakıda doğulan casus\n\nRixard Zorge 1895-ci ildə Bakıda, Sabunçuda doğulub. Atası alman neft mühəndisi idi. Təxminən 3 yaşında ailəsi ilə Almaniyaya köçdü. 1933-cü ildən Tokioda alman jurnalisti kimi yaşayırdı, əslində isə SSRİ üçün casusluq edirdi.\n\n1941-ci ilin mayında Moskvaya Almaniyanın hücum edəcəyini xəbər verdi, amma Stalin inanmadı. Həmin il ikinci xəbəri göndərdi: Yaponiya SSRİ-yə hücum etməyəcək. Bundan sonra Uzaq Şərqdəki qoşunların bir hissəsi Moskvanın müdafiəsinə göndərildi.\n\nZorge 1941-ci ilin oktyabrında tutuldu, 1944-cü ildə edam edildi. 1964-cü ildə ona Sovet İttifaqı Qəhrəmanı adı verildi. Bakıda 1981-ci ildən abidəsi var.\n\n📩 Tarixi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Britannica, Spartacus Educational, Nippon.com, Wikipedia\nFoto: Bundesarchiv, Bild 183-1985-1003-020 (CC BY-SA 3.0 de), Eva Tilden, Interfase (CC BY-SA 4.0), SSRİ Poçtu — Wikimedia Commons\n\n#RixardZorge #Sabunçu #Bakı #tarix #bilirdinizmi",
-   "first_comment": "Sabunçuda Zorge parkını görmüsünüz? 👇",
+   "caption": "Rixard Zorge: Bakıda doğulan casus\n\nRixard Zorge 1895-ci ildə Bakıda, Sabunçuda doğulub. Atası alman neft mühəndisi idi. Təxminən 3 yaşında ailəsi ilə Almaniyaya köçdü. 1933-cü ildən Tokioda alman jurnalisti kimi yaşayırdı, əslində isə SSRİ üçün casusluq edirdi.\n\n1941-ci ilin mayında Moskvaya Almaniyanın hücum edəcəyini xəbər verdi, amma Stalin inanmadı. Həmin il ikinci xəbəri göndərdi: Yaponiya SSRİ-yə hücum etməyəcək. Bundan sonra Uzaq Şərqdəki qoşunların bir hissəsi Moskvanın müdafiəsinə göndərildi.\n\nZorge 1941-ci ilin oktyabrında tutuldu, 1944-cü ildə edam edildi. 1964-cü ildə ona Sovet İttifaqı Qəhrəmanı adı verildi. Bakıda 1981-ci ildən abidəsi var.\n\n📩 Tarixi sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Britannica, Spartacus Educational, Nippon.com, Wikipedia\nFoto: Bundesarchiv, Bild 183-1985-1003-020 (CC BY-SA 3.0 de), Interfase (CC BY-SA 4.0), Rusiya Müdafiə Nazirliyi (CC BY 4.0), Yeltsin Prezident Kitabxanası, SSRİ Poçtu — Wikimedia Commons\n\n#RixardZorge #Sabunçu #Bakı #tarix #bilirdinizmi",
+   "first_comment": "Bakıda Zorgenin abidəsini görmüsünüz? 👇",
    "youtube_title": "Rixard Zorge: Bakıda doğulan casus Stalini xəbərdar etdi #Bakı #tarix #RixardZorge",
    "photo": {
     "path": "fetch/img/2026-12-05_2_sorge_bundesarchiv.jpg",
@@ -63,12 +63,6 @@
      "note": "975×722 Tokyo press pass with his name and face → beat 2."
     },
     {
-     "path": "fetch/img/2026-12-05_2_sorge_ww1.jpg",
-     "credit": "Eva Tilden, CC BY-SA 4.0",
-     "source": "https://commons.wikimedia.org/wiki/File:Richard_Sorge_in_the_hospital,_during_World_War_I.jpg",
-     "note": "968×544 young Sorge in hospital, WWI; optional."
-    },
-    {
      "path": "fetch/img/2026-12-05_2_sorge_plaque_baku_orig.jpg",
      "credit": "Interfase, CC BY-SA 4.0",
      "source": "https://commons.wikimedia.org/wiki/File:Memorial_plaque_of_Richard_Sorge_in_Baku.jpg",
@@ -79,6 +73,22 @@
      "credit": "SSRİ Poçtu, 1965 (ictimai mülkiyyət)",
      "source": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1965_CPA_3173_stamp_(Richard_Sorge_(1895-1944),_Soviet_Spy_and_Hero_of_the_Soviet_Union._R._Sorge)_300dpi.jpg",
      "note": "366×512 stamp → payoff, on a blurred copy."
+    },
+    {
+     "path": "fetch/img/1230p_tel0530.jpg",
+     "credit": "Yeltsin Prezident Kitabxanası (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:Ramzai_(Sorge)_telegram_(1941-05-30).jpg",
+     "note": "Sorge's own telegram from Tokyo, 30 May 1941: German attack in the second half of June."
+    },
+    {
+     "path": "fetch/img/1230p_stalin41b.png",
+     "credit": "ictimai mülkiyyət",
+     "source": "https://commons.wikimedia.org/wiki/File:Иосиф_Сталин_(1941).png"
+    },
+    {
+     "path": "fetch/img/2026-12-05_2_sorge_mod1.jpg",
+     "credit": "Rusiya Müdafiə Nazirliyi, CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Richard_Sorge_1.jpg"
     }
    ],
    "photo_note": "Portrait, press pass, WWI photo, plaque and stamp opened on 29 Dec: no watermark or logo seen.",
@@ -90,7 +100,8 @@
     "https://www.sputnik8.com/ru/baku/sights/pamyatnik-rikhardu-zorge/info",
     "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/sorge-richard"
    ],
-   "reused_from": "2026-12-05 facts[1] (planned, never published). Verified 4 Dec. On 29 Dec re-read only the Wikipedia monument page and encyclopedia.com (Baku 1895, Tokyo cover, Barbarossa warning doubted by Stalin, arrest Oct 1941); Britannica, Spartacus and nippon.com were not reopened."
+   "reused_from": "2026-12-05 facts[1] (planned, never published). Verified 4 Dec. On 29 Dec re-read only the Wikipedia monument page and encyclopedia.com (Baku 1895, Tokyo cover, Barbarossa warning doubted by Stalin, arrest Oct 1941); Britannica, Spartacus and nippon.com were not reopened.",
+   "build_note": "Evening run: 7 beats (warning/disbelief and the Japan message/troop move split, one picture each). Real telegram of 30 May 1941 found on Commons. Map drawn from Natural Earth land (npm world-atlas). No combat photos (TikTok weapons rule). WWI photo dropped. First comment changed: monument in Baku, not 'park in Sabunçu' (location not verified). nippon.com re-read tonight: Tokyo Sept 1933, troops moved west after his Sept 1941 report, arrest 18 Oct 1941, hanged 7 Nov 1944."
   },
   {
    "n": 2,
@@ -173,5 +184,23 @@
    "photo_note": "All are the modern tunnels (2015), so label 'Duzdağ bu gün'. Apply EXIF rotation (ImageOps.exif_transpose) before cropping.",
    "reused_from": "2026-12-28 facts[1] (planned, not published); verified 27 Dec, not re-checked on 29 Dec."
   }
- ]
+ ],
+ "media": {
+  "13:00 Rixard Zorge": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-30_1300_rixard_zorge.mp4"
+ },
+ "music_seed": 82327,
+ "audio_check": {
+  "integrated_lufs": -30.0
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-30_1300_rixard_zorge_thumb_yt.jpg",
+ "metricool": {
+  "13:00 Rixard Zorge (static, music, IG REEL)": 492487933
+ },
+ "tiktok": {
+  "13:00 Rixard Zorge": 492488022
+ },
+ "youtube": {
+  "13:00 Rixard Zorge": 492488063
+ },
+ "yt_thumb_note": "Accepted at scheduling; the 29 Dec 13:00 Short was published with 'Could not upload video thumbnail'."
 }

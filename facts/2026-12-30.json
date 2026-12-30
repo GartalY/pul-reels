@@ -330,5 +330,127 @@
     ]
    }
   ]
+ },
+ "reel_1830": {
+  "topic": "Zeynəb Xanlarova, singer, born 28 Dec 1936 in Baku, 90 on 28 Dec 2026. Graduated from the M.Ə. Sabir pedagogical school in 1956, then the Asaf Zeynallı music school in 1961 (Seyid Şuşinski's class) and became a soloist of the Opera and Ballet Theatre the same year; Leyli and Əsli. People's Artist of the Azerbaijan SSR 1975, of the USSR 1980. Order 'Şərəf' by decree of 28 Dec 2026, presented by President Ilham Aliyev on 29 Dec. Open-air concert in Yemen at about +50 °C.",
+  "format": "trend",
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "trend_check_2": "~15:05 Baku: apa.az feed 11:24-14:50, operativmedia.az ticker 09:47-15:00, searches for AZ news, World Blitz, Baku New Year. 09:10 pick kept: a household name, 90 this week, order presented 29 Dec. World Blitz: no result of an Azerbaijani in the title fight found. oxu.az, report.az front page and Google Trends AZ not opened. Skipped: wars, crashes, arrests, fuel prices, storms.",
+  "runner_ups": [
+   {
+    "story": "Minimum labour pension raised to 400 AZN (APA 11:37, 30 Dec). Broad, but very close to the 24 Dec minimum-wage reel."
+   },
+   {
+    "story": "Film «44»: 265 000 viewers in 11 weeks, a record (APA 14:50, 30 Dec). Only the headline was read; verify before use."
+   },
+   {
+    "story": "Xaqan Əhməd (15): 9th at the World Rapid AND, per idman.biz, the highest-rated active international master in the world (2543 classical). Full verified script in facts/2026-12-29.json `trend`, never published. World Blitz day 1 (29 Dec): Niemann leads, Rauf Məmmədov 40th; the blitz ends today. Minor: no face photo.",
+    "sources": [
+     "https://www.idman.biz/az/news/chess/174383",
+     "https://chessever.com/news/921/world-blitz-championship-2026-day-1-niemann-leads-after-round-13-song-tops-women-s-field"
+    ]
+   },
+   {
+    "story": "Baku on New Year's night: fireworks at the Seaside park at 00:00 on 31 December (Baku City Executive Authority; the date is written loosely, confirm it is midnight 31 Dec → 1 Jan), metro open until 02:00. Useful, but thin on facts.",
+    "sources": [
+     "https://www.aztv.az/cemiyyet/xeberler/46076/bakida-yeni-il-munasibetile-atesfesanliq-teskil-olunacaq",
+     "https://az.trend.az/azerbaijan/society/4262129.html"
+    ]
+   }
+  ],
+  "sources": [
+   "https://az.trend.az/azerbaijan/politics/4262609.html",
+   "https://report.az/medeniyyet-siyaseti/zeyneb-xanlarova-seref-ordeni-ile-teltif-edilib",
+   "https://www.aztv.az/medeniyyet/xeberler/46314/zeyneb-xanlarova-seref-ordeni-ile-teltif-edilib",
+   "https://lent.az/xeber/medeniyyet/tanklarin-musayieti-ile-konsert-veren-50-derece-istide-4-saat-oxuyan-90-yasli-zeyneb-40702318",
+   "https://kulis.az/xeber/media/dunyanin-en-boyuk-olkesinin-en-taninmis-senetcisi-colorredzeyneb-nece-zeyneb-olducolor-35878",
+   "https://en.wikipedia.org/wiki/Zeynab_Khanlarova",
+   "https://azertag.az/xeber/Azerbaycan_musiqisinin_canli_klassiki_Zeyneb_Xanlarova-1023116",
+   "https://bakivaxti.az/az/posts/detail/90-yasli-zeyneb-1798437725"
+  ],
+  "hooks": [
+   "90 YAŞ: 50 DƏRƏCƏ İSTİDƏ KONSERT VERƏN ZEYNƏB XANLAROVA",
+   "ZEYNƏB XANLAROVA 90 YAŞINDA: MÜĞƏNNİ YOX, MÜƏLLİM OLACAQDI",
+   "50 DƏRƏCƏ İSTİ, AÇIQ SƏMA, 1 MÜĞƏNNİ: ZEYNƏB XANLAROVA",
+   "1936-DA DOĞULDU, 2026-DA YENƏ GÜNDƏMDƏ: ZEYNƏB XANLAROVA",
+   "90 YAŞLI ZEYNƏB XANLAROVA HAQQINDA BİLMƏDİYİNİZ 3 FAKT"
+  ],
+  "hook_pick": "#1: number and name together, and most people who know her have not heard about the heat.",
+  "context_check": "(1) Yemen at about 50 °C: Kulis 2021 and 2022, Big.az 2021, Lent.az 2026, probably copying each other, no date given -> say 'təxminən 50 dərəcə', don't give a year. (2) '4 hours without a break' and 'more than 50 countries' stand ONLY in Lent.az -> attribute to Lent.az in the caption, never in the hook. (3) Afghanistan concert with tanks: true in the sources but SKIP (TikTok weapons rule). (4) 'First Soviet singer in Japan': not verified, don't say. (5) 'First woman to sing Çahargah': others say 'one of the first' -> 'ilk qadınlardan biri' only. (6) Don't say she is the first holder of 'Şərəf': not found; another person's 'Şərəf' order was in the news the same day. (7) İstiqlal order year differs (2006/2008) -> leave out. (8) Armenian SSR title 1978 exists; leave it out of the reel, answer factually if a commenter raises it. 2nd check: Lent.az re-read (Yemen, 50 dərəcə, open air); Kulis could not be reopened today. AZƏRTAC confirms 1956 pedagogical school, 1961 music school and the Opera from 1961. 28 and 29 Dec 2026 are Monday and Tuesday, so 'bu həftə' is right. Voice says 'pedaqoji məktəbi bitirmişdi', not 'müəllim olacaqdı': Lent.az calls it a preschool-teacher school, so avoid 'müəllim' on screen too and write 'PEDAQOJİ MƏKTƏB · 1956'. The concert was not at age 90: never put '90 yaşında' and '50 dərəcə' together as one event.",
+  "voice_text": "Zeynəb Xanlarova təxminən əlli dərəcə istidə konsert verib! Bu, Yəməndə, açıq səma altında olub. Bu həftə onun doxsan yaşı tamam oldu və Prezident ona Şərəf ordenini təqdim etdi. Amma müğənnilik onun ilk peşəsi deyildi. Əvvəlcə pedaqoji məktəbi bitirmişdi, beş il sonra isə operada oxuyurdu. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 52,
+  "language_check": "Section L: short spoken sentences, numbers written out, name in the 1st sentence; the morning draft was cut to about 50 words.",
+  "caption": "Zeynəb Xanlarova 90 yaşında: təxminən 50 dərəcə istidə konsert verən müğənni\n\nZeynəb Xanlarova 28 dekabr 1936-cı ildə Bakıda doğulub. 90 illik yubileyində «Şərəf» ordeni ilə təltif olundu, dekabrın 29-da Prezident İlham Əliyev ordeni ona təqdim etdi.\n\n1956-cı ildə pedaqoji məktəbi, 1961-ci ildə isə musiqi məktəbini bitirib. Həmin ildən Opera və Balet Teatrının solisti olub, Leylini və Əslini oxuyub. «Çahargah» muğamını oxuyan ilk qadınlardan biridir. 1980-ci ildə SSRİ xalq artisti adını alıb. Yəməndə açıq səma altında, təxminən 50 dərəcə istidə konsert verib. Lent.az yazır ki, həmin konsert 4 saat fasiləsiz davam edib.\n\n📩 Zeynəb Xanlarovanı sevən anana göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Trend, Report, AZTV, Lent.az, Kulis.az\nFoto: Prezidentin Mətbuat Xidməti, Kulis.az, Modern.az\nSəs: elevenlabs.io\n\n#ZeynəbXanlarova #musiqi #muğam #Azərbaycan #bilirdinizmi",
+  "send_line": "📩 Zeynəb Xanlarovanı sevən anana göndər",
+  "first_comment": "Zeynəb Xanlarovanın hansı mahnısını sevirsiniz? 👇",
+  "youtube_title": "Zeynəb Xanlarova 90 yaşında: 50 dərəcə istidə konsert #ZeynəbXanlarova #musiqi",
+  "visual_ideas": [
+   "Frame 0: stage photo k1 full-bleed, thermometer climbs to '50°', name label ('90 YAŞ' only later, with the birthday line).",
+   "Order photo xan_14 (order in its box) with the date '29 DEKABR 2026'; then xan_2 or xan_3.",
+   "Black-and-white portrait k3 crop with '1936 · BAKI', then k7: 'LEYLİ · ƏSLİ · 1961'.",
+   "Simple map line Bakı → Yəmən, sun glare, thermometer to about 50.",
+   "Twist: chalkboard writes 'PEDAQOJİ MƏKTƏB · 1956', wipes to a stage light 'OPERA · 1961'.",
+   "CTA + send line over mod.jpg, loop back to '50°'."
+  ],
+  "photo_note": "No Commons photo found. All opened as thumbnails on a contact sheet at 09:33: look at full size for watermarks before use. Photo dates and places are unknown -> never label them 'Yəmən' or with a year. Most are under 700 px on the short side: use a blurred copy behind.",
+  "photos_extra": [
+   {
+    "path": "fetch/img/1230t_xan_k1.jpg",
+    "credit": "Kulis.az",
+    "note": "1200×800, singing, arm out → frame 0. Opened larger: a sign on the left edge reads 'LOTO BAYİİ' (lottery) → CROP IT OUT or blur (TikTok gambling rule)."
+   },
+   {
+    "path": "fetch/img/1230t_xan_k3.jpg",
+    "credit": "Kulis.az",
+    "note": "720×1080 B/W portrait; crop out the handwriting top left"
+   },
+   {
+    "path": "fetch/img/1230t_xan_k7.jpg",
+    "credit": "Kulis.az",
+    "note": "960×800 colour, young; thin white borders top and bottom → crop."
+   },
+   {
+    "path": "fetch/img/1230t_xan_mod.jpg",
+    "credit": "Modern.az",
+    "note": "800×500 clean portrait"
+   },
+   {
+    "path": "fetch/img/1230t_xan_k2.jpg",
+    "credit": "Kulis.az",
+    "note": "750×482"
+   },
+   {
+    "path": "fetch/img/1230t_xan_m3.jpg",
+    "credit": "Kulis.az",
+    "note": "742×518, arms raised on stage"
+   },
+   {
+    "path": "fetch/img/1230t_xan_k5.jpg",
+    "credit": "Kulis.az",
+    "note": "380×410, small, on stage"
+   },
+   {
+    "path": "fetch/img/1230t_xan_14.jpg",
+    "credit": "Prezidentin Mətbuat Xidməti",
+    "note": "945×630, the order in its box"
+   },
+   {
+    "path": "fetch/img/1230t_xan_3.jpg",
+    "credit": "Prezidentin Mətbuat Xidməti",
+    "note": "858×630, the order being pinned on, 29 Dec 2026"
+   },
+   {
+    "path": "fetch/img/1230t_xan_2.jpg",
+    "credit": "Prezidentin Mətbuat Xidməti",
+    "note": "813×630, 29 Dec 2026"
+   }
+  ],
+  "agency_photos": [
+   "Kulis.az, Modern.az (news sites, Gartal 2026-11-22 01:18)"
+  ],
+  "recheck_1523": "Look for anything new about her (health, statements) and for a bigger AZ story. Blitz play-offs in Istanbul today: check the Azerbaijanis.",
+  "reel_hook": "ZEYNƏB XANLAROVA: 50 DƏRƏCƏ İSTİDƏ KONSERT",
+  "voice": null
  }
 }

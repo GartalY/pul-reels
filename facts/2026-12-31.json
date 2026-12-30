@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-31",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "3D video (31 Dec = bilirdinizmi 3D day, built by the 05:23 task) — if it is missing: trend or facts[1]"
+ },
+ "planned_note": "Planned in the 2026-12-30 09:10 run. Thu 31 Dec = bilirdinizmi 3D day: never replace a scheduled 3D video. facts[0] = Kiritimati, 2027 starts there at 14:00 Baku, so it MUST be posted at 13:00. facts[1] = Murtuza Muxtarov / Səadət sarayı, animated backup. Spares: Çövkən, Kasparov–Deep Blue, Batabat, Azersky, Gəmiqaya, Qara Qarayev, and Duzdağ if unused on 30 Dec.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "3d — or fact if facts[1] is used"
+ },
+ "pending_schedule": [],
+ "format_13": "fact",
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Coğrafiya / Qəribə yerlər (Kiritimati, Kiribati, Yeni il)",
+   "subject": "Kiritimati (Line Islands, Kiribati), UTC+14: enters the new year first of all inhabited places. Baku is UTC+4 all year, so it is 10 hours behind: 2027 starts there at 14:00 Baku on 31 Dec, one hour after this reel goes out. Kiritimati lies almost due south of Hawaii, which is UTC-10, exactly 24 hours behind. Kiribati moved the date line; its Phoenix and Line Islands dropped 31 December 1994. Last inhabited: Niue and American Samoa, UTC-11 (1 Jan 15:00 Baku).",
+   "context_check": "(1) Time arithmetic: midnight UTC+14 = 10:00 UTC = 14:00 Baku; midnight UTC-11 = 11:00 UTC 1 Jan = 15:00 Baku. (2) Only the eastern islands skipped the day, not all Kiribati. (3) Kiritimati shares the hour with other Line Islands → 'ilk girən yerlərdən' is too weak, 'dünyada ilk' refers to the Line Islands time zone. (4) Uninhabited Baker/Howland are an hour later still → always 'insan yaşayan'. (5) 'Bir saat sonra' works ONLY if posted at 13:00; clock time 14:00 is safe at any hour.",
+   "hook_options": [
+    "2027 BU ADADA BAKIDAN 10 SAAT ƏVVƏL BAŞLAYIR",
+    "BU GÜN SAAT 14:00-DA BURADA ARTIQ 2027-Cİ İLDİR",
+    "1994: BU ADADA 31 DEKABR OLMAYIB",
+    "DÜNYANIN YENİ İLƏ İLK GİRƏN ADASI: KİRİTİMATİ",
+    "24 SAAT FƏRQ: QONŞU ADALAR, AYRI İLLƏR"
+   ],
+   "reel_hook": "BU GÜN SAAT 14:00-DA BU ADADA 2027-Cİ İL BAŞLAYIR",
+   "hook_pick_reason": "True and live for exactly one hour after posting; Baku time makes it ours. The missing 31 December is the payoff.",
+   "reel_beats": [
+    "Bu ada Kiritimatidir. O, Sakit okeandakı Kiribati ölkəsinə aiddir.",
+    "Kiritimati Bakıdan 10 saat irəlidədir. Biz yeni ili qarşılayanda orada səhər saat 10 olur.",
+    "Havay adaları ondan şimaldadır, amma tam 24 saat geridədir.",
+    "Orada 2027 başlayanda, Havayda dekabrın 31-i yenicə başlayır."
+   ],
+   "twist": "1994-cü ildə isə Kiribati vaxt qurşağını dəyişdi.",
+   "payoff": "Kiritimatidə dekabrın 30-dan sonra birbaşa yanvarın 1-i gəldi. Həmin il orada 31 dekabr olmadı!",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Yeni ili səbirsizliklə gözləyən dostuna göndər",
+   "caption": "Kiritimati: 2027-ci il burada Bakıdan 10 saat əvvəl başlayır\n\nSakit okeandakı Kiritimati adası Kiribati ölkəsinə aiddir. Burada yeni il Bakı vaxtı ilə dekabrın 31-i saat 14:00-da başlayır. Bakıda gecə saat 12 olanda orada artıq yanvarın 1-i, səhər saat 10-dur.\n\nHavay adaları Kiritimatidən şimaldadır, amma tam 24 saat geridədir. Səbəb tarix dəyişmə xəttidir. Əvvəllər bu xətt Kiribatini iki yerə bölürdü: ölkənin bir hissəsində bazar ertəsi olanda, o biri hissəsində hələ bazar idi. 1994-cü ilin sonunda ölkə vaxt qurşağını dəyişdi və şərq adalarında 31 dekabr ümumiyyətlə olmadı.\n\nİnsan yaşayan yerlər arasında yeni ilə ən son Niue və Amerika Samoası girir: Bakı vaxtı ilə yanvarın 1-i saat 15:00-da.\n\n📩 Yeni ili səbirsizliklə gözləyən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: National Geographic, History (history.co.uk), Wikipedia\nFoto: Astonmc98 (CC BY-SA 4.0), Roo mate (CC BY-SA 4.0), Erin Magee/DFAT (CC BY 2.0), NASA — Wikimedia Commons\n\n#YeniIl #Kiribati #coğrafiya #2027 #bilirdinizmi",
+   "first_comment": "Yeni ili harada qarşılayırsınız? 👇",
+   "youtube_title": "Yeni il 2027: Kiritimati adasında Bakıdan 10 saat əvvəl başlayır #Yeniil #Kiribati",
+   "photo": {
+    "path": "fetch/img/1231_kirlon.jpg",
+    "credit": "Astonmc98, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London,_Kiritimati.jpg",
+    "cx": 0.45,
+    "cy": 0.5,
+    "full": true,
+    "note": "4032×2268 aerial of London village, Kiritimati: reef left, lagoon right. Portrait crop around the strip of land."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1231_kir_nasa.jpg",
+     "credit": "NASA",
+     "source": "https://commons.wikimedia.org/wiki/File:Kiritimati-EO.jpg",
+     "note": "1748×1389, whole island from space → beat 1."
+    },
+    {
+     "path": "fetch/img/1231_kir_air.jpg",
+     "credit": "Roo mate, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cassidy_international_airport_(CXI).jpg",
+     "note": "Kiritimati airport, airline tail visible → crop to the right/terminal."
+    },
+    {
+     "path": "fetch/img/1231_kir_land.jpg",
+     "credit": "Erin Magee/DFAT, CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Landscape,_Kiribati,_2011._Photo-_Erin_Magee_-_DFAT_(12425893525).jpg",
+     "note": "2590×1726 palms; the island is not named → label only 'Kiribati'."
+    },
+    {
+     "path": "fetch/img/1231_kir_idl.png",
+     "credit": "CC BY-SA 3.0 (author line cut in our data, check the file page)",
+     "source": "https://commons.wikimedia.org/wiki/File:International_Date_Line.png",
+     "note": "950×2081 portrait map with the date-line bulge → beats 3–5; if used, add its credit to the caption, or draw our own map."
+    }
+   ],
+   "photo_note": "Opened as thumbnails 30 Dec; no watermark seen. Look at full size before the build.",
+   "build_note": "MUST go out at 13:00 or at least before 14:00 Baku on 31 Dec. If it slips, change 'başlayır' to 'başladı'.",
+   "sources": [
+    "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line",
+    "https://history.co.uk/this-day-in-history/31-december/kiribati-skips-a-day",
+    "https://en.wikipedia.org/wiki/Time_in_Kiribati"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Tarix / Məşhur insanlar (Murtuza Muxtarov, Səadət sarayı)",
+   "subject": "Murtuza Muxtarov, born 1857 in Əmircan to a carter's family; hauled oil by cart, then worked as a labourer in the Zabrat–Balaxanı oil fields (Presidential Library, azerbaijan-news.az). 1890 own drilling office. 1895 state patent for a percussion drilling rig with metal rods, the 'Baku drilling system'. Factory in Bibiheybət, end of the 19th century. Palace in Baku 1911–1912, architect Józef Płoszko, for his wife Liza Tuqanova, inspired by buildings seen in Venice. In Soviet times a marriage registration palace; weddings again from 5 July 2012 after restoration.",
+   "context_check": "(1) Start of his labour: 1870 or 1874 depending on the source → give no year. (2) 'World's first' rig and 'Russia's first' factory are claims of AZ sources only → say only that he got a patent in 1895. (3) His death on 28 April 1920 was violent (suicide after a shooting): LEAVE IT OUT, no hint. (4) Don't say the palace was built in exactly 1 year: '1911–1912'. (5) Real landmark → real photos, never drawn from memory. (6) Lent.az ran a tribute on 29 Dec, so he is also fresh.",
+   "hook_options": [
+    "ARABADAN SARAYA: 1895-DƏ PATENT ALAN BAKILI MURTUZA MUXTAROV",
+    "1895: ARABA İLƏ NEFT DAŞIYAN OĞLAN PATENT ALDI",
+    "BAKININ ƏN GÖZƏL SARAYINI KEÇMİŞ ARABAÇI TİKDİRDİ",
+    "2 İLƏ TİKİLƏN SEVGİ SARAYI: MURTUZA VƏ LİZA",
+    "NEFT FƏHLƏSİ, İXTİRAÇI, MİLYONÇU: MURTUZA MUXTAROV"
+   ],
+   "reel_hook": "ARABA İLƏ NEFT DAŞIYIRDI, 1912-DƏ BAKIDA SARAYI VAR İDİ",
+   "hook_pick_reason": "Rags to riches in one line with a year; the building is known to everyone in Baku, the man behind it is not.",
+   "reel_beats": [
+    "Murtuza Muxtarov 1857-ci ildə Əmircanda, arabaçı ailəsində doğulub.",
+    "Əvvəl araba ilə neft daşıyırdı, sonra neft mədənində fəhlə oldu.",
+    "1895-ci ildə yeni qazma dəzgahı üçün patent aldı. Adını «Bakı qazma sistemi» qoydu.",
+    "Bibiheybətdə qazma avadanlığı zavodu tikdirdi və milyonçu oldu."
+   ],
+   "twist": "Həyat yoldaşı Liza ilə Venesiyada gördükləri binalar onun çox xoşuna gəlmişdi.",
+   "payoff": "1911–1912-ci illərdə Bakıda Liza üçün belə bir saray tikdirdi. Bu, bu gün də toyların qeyd olunduğu «Səadət sarayı»dır.",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Araba ilə neft daşıyan bu adam sonra Bakının ən məşhur saraylarından birini tikdirdi! Murtuza Muxtarov Əmircanda, arabaçı ailəsində doğulmuşdu. Əvvəl neft daşıyırdı, sonra mədəndə fəhlə işlədi. Min səkkiz yüz doxsan beşinci ildə yeni qazma dəzgahı üçün patent aldı, Bibiheybətdə zavod tikdirdi və milyonçu oldu. Bir dəfə həyat yoldaşı Liza ilə Venesiyaya getdi və oradakı binalar çox xoşuna gəldi. Bakıya qayıdanda Liza üçün belə bir saray tikdirdi. Bu gün həmin bina Səadət sarayıdır, orada cütlüklər nikaha girir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Səadət sarayında evlənən dostuna göndər",
+   "caption": "Murtuza Muxtarov və Səadət sarayı: arabaçı ailəsindən milyonçuluğa\n\nMurtuza Muxtarov 1857-ci ildə Bakının Əmircan kəndində, arabaçı ailəsində doğulub. Əvvəl araba ilə neft daşıyırdı, sonra Zabrat və Balaxanı mədənlərində fəhlə işlədi. 1890-cı ildə öz qazma kontorunu açdı. 1895-ci ildə yeni qazma dəzgahı üçün patent aldı və adını «Bakı qazma sistemi» qoydu.\n\n1911–1912-ci illərdə Bakıda həyat yoldaşı Liza üçün saray tikdirdi. Layihənin müəllifi polşalı memar İosif Ploşko idi. Sovet dövründə burada nikah sarayı açıldı. 2012-ci ildə təmirdən sonra toylar yenidən başladı.\n\n📩 Səadət sarayında evlənən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Prezident Kitabxanası, Azərbaycan qəzeti, Caliber.az, Wikipedia\nFoto: Prezidentin Mətbuat və İnformasiya Xidməti (CC BY 4.0), Grandmaster (CC BY-SA 3.0) — Wikimedia Commons; portret: Prezident Kitabxanası\nSəs: elevenlabs.io\n\n#MurtuzaMuxtarov #SəadətSarayı #Bakı #tarix #bilirdinizmi",
+   "first_comment": "Səadət sarayının içində olmusunuz? 👇",
+   "youtube_title": "Murtuza Muxtarov: arabaçı ailəsindən Səadət sarayına #Bakı #tarix #SəadətSarayı",
+   "visual_ideas": [
+    "Frame 0: palace photo full-bleed, small cart silhouette rolls in, '1912'.",
+    "Portrait with 'MURTUZA MUXTAROV · ƏMİRCAN · 1857'.",
+    "Percussion rig as a simple line drawing: rod lifts and drops, depth counter without numbers; stamp 'PATENT · 1895'.",
+    "Map line Venesiya → Bakı.",
+    "Palace old photo → restored photo wipe '2012', CTA + send line."
+   ],
+   "photo": {
+    "path": "fetch/img/1231_muk_palace1.jpg",
+    "credit": "Prezidentin Mətbuat və İnformasiya Xidməti, CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Happines_(Mukhtarov_street).jpg",
+    "cx": 0.45,
+    "cy": 0.45,
+    "full": true,
+    "note": "1643×1259, restored facade."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/1231_muk_p3.jpg",
+     "credit": "Presidential Library / dendrologiya.gov.az (archive portrait, public-domain status not confirmed)",
+     "source": "https://dendrologiya.gov.az/post.php?dil=az&id=139",
+     "note": "600×534 B/W portrait."
+    },
+    {
+     "path": "fetch/img/1231_muk_palace2.jpg",
+     "credit": "Grandmaster, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Saadet_sarayi_2.jpg",
+     "note": "1153×962 before restoration."
+    },
+    {
+     "path": "fetch/img/1231_muk_palace3.jpg",
+     "credit": "CC BY 2.5 (author not machine-readable, check the file page)",
+     "source": "https://commons.wikimedia.org/wiki/File:Saadet_sarayi_1.jpg",
+     "note": "972×1296 portrait, before restoration; add the credit if used."
+    }
+   ],
+   "photo_note": "Opened as thumbnails 30 Dec; look at full size for watermarks before use.",
+   "sources": [
+    "https://www.preslib.az/az/historical/page/wiqmdfo",
+    "https://azerbaijan-news.az/az/posts/detail/arabaci-fehle-milyoncu-murtuza-muxtarov-1680984975",
+    "https://caliber.az/en/post/architectural-legacy-of-early-20th-century-baku-oil-magnate-murtuza-mukhtarov",
+    "https://en.wikipedia.org/wiki/Palace_of_Happiness",
+    "https://en.wikipedia.org/wiki/Murtuza_Mukhtarov"
+   ]
+  }
+ ]
+}

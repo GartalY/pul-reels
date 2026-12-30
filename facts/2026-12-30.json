@@ -451,6 +451,23 @@
   ],
   "recheck_1523": "Look for anything new about her (health, statements) and for a bigger AZ story. Blitz play-offs in Istanbul today: check the Azerbaijanis.",
   "reel_hook": "ZEYNƏB XANLAROVA: 50 DƏRƏCƏ İSTİDƏ KONSERT",
-  "voice": null
+  "voice": "arif",
+  "voice_error": null,
+  "arif_mp3": "reels/arif/2026-12-30_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2026-12-30_1830_raw.mp3",
+  "words_json": "reels/arif/2026-12-30_1830.words.json",
+  "arif_duration_s": 24.372,
+  "arif_credits": {
+   "charged": 336,
+   "remaining_before": 3612,
+   "remaining_after": 3276,
+   "monthly_quota": 10000,
+   "attempts": 2,
+   "generation_id": "iA0sjxgIZgKTPAtRMPdx",
+   "flow_id": "Pwd2WoVaUVsR6r9qcoQm",
+   "generated_at": "15:13 Baku",
+   "note": "remaining_before read from the account (6388 used); attempt 1 was busy, not charged; remaining_after = 3612 − 336"
+  },
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. Word ends can be late at sentence ends → check pause points against the waveform."
  }
 }

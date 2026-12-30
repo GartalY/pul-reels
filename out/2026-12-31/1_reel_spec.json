@@ -1,0 +1,18 @@
+{
+ "hook": "BAKIDA 31 DEKABR, SAAT 14:00. KİRİTİMATİDƏ ARTIQ 2027!",
+ "beats": [
+  "Kiritimati Sakit okeandakı Kiribati ölkəsinə aid adadır.",
+  "Bu ada Bakıdan 10 saat irəlidədir. Biz yeni ili qarşılayanda orada səhər saat 10 olur.",
+  "Havay adaları ondan şimaldadır, amma tam 24 saat geridədir.",
+  "Kiritimatidə 2027 başlayanda, Havayda dekabrın 31-i yenicə başlayır.",
+  "1994-cü ilin sonunda Kiribati burada vaxt qurşağını dəyişdi.",
+  "Kiritimatidə dekabrın 30-dan sonra birbaşa yanvarın 1-i gəldi. Həmin il orada 31 dekabr olmadı!"
+ ],
+ "pills": ["KİRİTİMATİ", "10 SAAT FƏRQ", "24 SAAT FƏRQ", "EYNİ AN, AYRI İL", "KİRİBATİ, 1994", "İTƏN GÜN"],
+ "photo_beats": {
+  "0": "out/2026-12-31/p1_nasa.jpg", "1": "out/2026-12-31/p2_airport.jpg", "2": "out/2026-12-31/p3_map.jpg",
+  "3": "out/2026-12-31/p4_dates.jpg", "4": "out/2026-12-31/p5_palms.jpg", "5": "out/2026-12-31/p6_calendar.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true, "hook_bg": true, "hook_s": 3.0
+}

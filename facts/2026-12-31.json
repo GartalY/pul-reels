@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -31,19 +31,19 @@
     "DÜNYANIN YENİ İLƏ İLK GİRƏN ADASI: KİRİTİMATİ",
     "24 SAAT FƏRQ: QONŞU ADALAR, AYRI İLLƏR"
    ],
-   "reel_hook": "BU GÜN SAAT 14:00-DA BU ADADA 2027-Cİ İL BAŞLAYIR",
+   "reel_hook": "BAKIDA 31 DEKABR, SAAT 14:00. KİRİTİMATİDƏ ARTIQ 2027!",
    "hook_pick_reason": "True and live for exactly one hour after posting; Baku time makes it ours. The missing 31 December is the payoff.",
    "reel_beats": [
-    "Bu ada Kiritimatidir. O, Sakit okeandakı Kiribati ölkəsinə aiddir.",
-    "Kiritimati Bakıdan 10 saat irəlidədir. Biz yeni ili qarşılayanda orada səhər saat 10 olur.",
+    "Kiritimati Sakit okeandakı Kiribati ölkəsinə aid adadır.",
+    "Bu ada Bakıdan 10 saat irəlidədir. Biz yeni ili qarşılayanda orada səhər saat 10 olur.",
     "Havay adaları ondan şimaldadır, amma tam 24 saat geridədir.",
-    "Orada 2027 başlayanda, Havayda dekabrın 31-i yenicə başlayır."
+    "Kiritimatidə 2027 başlayanda, Havayda dekabrın 31-i yenicə başlayır.",
+    "1994-cü ilin sonunda Kiribati burada vaxt qurşağını dəyişdi.",
+    "Kiritimatidə dekabrın 30-dan sonra birbaşa yanvarın 1-i gəldi. Həmin il orada 31 dekabr olmadı!"
    ],
-   "twist": "1994-cü ildə isə Kiribati vaxt qurşağını dəyişdi.",
-   "payoff": "Kiritimatidə dekabrın 30-dan sonra birbaşa yanvarın 1-i gəldi. Həmin il orada 31 dekabr olmadı!",
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Yeni ili səbirsizliklə gözləyən dostuna göndər",
-   "caption": "Kiritimati: 2027-ci il burada Bakıdan 10 saat əvvəl başlayır\n\nSakit okeandakı Kiritimati adası Kiribati ölkəsinə aiddir. Burada yeni il Bakı vaxtı ilə dekabrın 31-i saat 14:00-da başlayır. Bakıda gecə saat 12 olanda orada artıq yanvarın 1-i, səhər saat 10-dur.\n\nHavay adaları Kiritimatidən şimaldadır, amma tam 24 saat geridədir. Səbəb tarix dəyişmə xəttidir. Əvvəllər bu xətt Kiribatini iki yerə bölürdü: ölkənin bir hissəsində bazar ertəsi olanda, o biri hissəsində hələ bazar idi. 1994-cü ilin sonunda ölkə vaxt qurşağını dəyişdi və şərq adalarında 31 dekabr ümumiyyətlə olmadı.\n\nİnsan yaşayan yerlər arasında yeni ilə ən son Niue və Amerika Samoası girir: Bakı vaxtı ilə yanvarın 1-i saat 15:00-da.\n\n📩 Yeni ili səbirsizliklə gözləyən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: National Geographic, History (history.co.uk), Wikipedia\nFoto: Astonmc98 (CC BY-SA 4.0), Roo mate (CC BY-SA 4.0), Erin Magee/DFAT (CC BY 2.0), NASA — Wikimedia Commons\n\n#YeniIl #Kiribati #coğrafiya #2027 #bilirdinizmi",
+   "caption": "Kiritimati: 2027-ci il burada Bakıdan 10 saat əvvəl başlayır\n\nSakit okeandakı Kiritimati adası Kiribati ölkəsinə aiddir. Burada yeni il Bakı vaxtı ilə dekabrın 31-i saat 14:00-da başlayır. Bakıda gecə saat 12 olanda orada artıq yanvarın 1-i, səhər saat 10-dur.\n\nHavay adaları Kiritimatidən şimaldadır, amma tam 24 saat geridədir. Səbəb tarix dəyişmə xəttidir. Əvvəllər bu xətt Kiribatini iki yerə bölürdü: ölkənin bir hissəsində bazar ertəsi olanda, o biri hissəsində hələ bazar idi. 1994-cü ilin sonunda ölkə vaxt qurşağını dəyişdi və şərq adalarında 31 dekabr ümumiyyətlə olmadı.\n\nİnsan yaşayan yerlər arasında yeni ilə ən son Niue və Amerika Samoası girir: Bakı vaxtı ilə yanvarın 1-i saat 15:00-da.\n\n📩 Yeni ili səbirsizliklə gözləyən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: National Geographic, History (history.co.uk), Wikipedia\nFoto: Astonmc98 (CC BY-SA 4.0), Roo mate (CC BY-SA 4.0), Erin Magee/DFAT (CC BY 2.0), NASA — Wikimedia Commons\nXəritə: Natural Earth\n\n#YeniIl #Kiribati #coğrafiya #2027 #bilirdinizmi",
    "first_comment": "Yeni ili harada qarşılayırsınız? 👇",
    "youtube_title": "Yeni il 2027: Kiritimati adasında Bakıdan 10 saat əvvəl başlayır #Yeniil #Kiribati",
    "photo": {
@@ -87,7 +87,8 @@
     "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line",
     "https://history.co.uk/this-day-in-history/31-december/kiribati-skips-a-day",
     "https://en.wikipedia.org/wiki/Time_in_Kiribati"
-   ]
+   ],
+   "build_note_evening": "Hook now names the island and says Baku time; it stays true after 14:00, so the reel does not go out of date. Twist/payoff merged into beats 5-6. Own Natural Earth map instead of the CC date-line map. Airport crop avoids the FIJI tail. Time differences and the missing 31 Dec 1994 checked in the tz database."
   },
   {
    "n": 2,
@@ -168,5 +169,22 @@
     "https://en.wikipedia.org/wiki/Murtuza_Mukhtarov"
    ]
   }
- ]
+ ],
+ "media": {
+  "13:00 Kiritimati": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-31_1300_kiritimati.mp4"
+ },
+ "music_seed": 17372,
+ "audio_check": {
+  "integrated_lufs": -30.1
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-31_1300_kiritimati_thumb_yt.jpg",
+ "metricool": {
+  "13:00 Kiritimati (static, music, IG REEL)": 494504408
+ },
+ "tiktok": {
+  "13:00 Kiritimati": 494504444
+ },
+ "youtube": {
+  "13:00 Kiritimati": 494504488
+ }
 }

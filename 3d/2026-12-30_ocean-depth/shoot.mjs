@@ -1,0 +1,7 @@
+import { chromium } from 'playwright-core'; import http from 'http'; import fs from 'fs'; import path from 'path';
+const [,, times, s='1', out='st'] = process.argv; const types={'.js':'text/javascript','.html':'text/html','.json':'application/json'};
+const srv=http.createServer((q,r)=>{const f=path.join(process.cwd(),decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{if(e){r.writeHead(404);r.end();return}r.writeHead(200,{'content-type':types[path.extname(f)]||'application/octet-stream'});r.end(d)})}).listen(0);
+const b=await chromium.launch({executablePath:'/opt/pw-browsers/chromium-1243/chrome-linux64/chrome',args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox']});
+const p=await b.newPage(); p.on('console',m=>{if(['error','warning'].includes(m.type())&&!/GPU stall|ReadPixels/.test(m.text()))console.log(m.text().slice(0,1500))}); await p.goto(`http://localhost:${srv.address().port}/index.html?s=${s}${process.env.CAM?'&cam='+process.env.CAM:''}`); await p.waitForFunction('window.ready||window.err',null,{timeout:180000}); if(await p.evaluate('window.err')){console.log(await p.evaluate('window.err'));process.exit(1)}
+fs.mkdirSync(out,{recursive:true}); for(const t of times.split(',')){const [d,ms]=await p.evaluate(t=>window.shot(t,.92),+t);fs.writeFileSync(`${out}/${(+t).toFixed(2).padStart(5,'0')}.jpg`,Buffer.from(d,'base64'));console.log(t,Math.round(ms)+'ms')}
+if(process.env.DBG)console.log(await p.evaluate(t=>window.DBG(t),+process.env.DBG)); await b.close();srv.close();

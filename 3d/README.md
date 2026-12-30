@@ -13,3 +13,10 @@ Copy the engine from there: scene.js (renderer, sky, water + reflection, fog, bl
 - Real buildings, ships, animals: collect several real photos first and compare side by side. Label the video "Sxematik 3D təsvir" / "Schematic 3D view".
 - Sound: voice untouched (highpass 60, atempo 0.92 for Arif), effects at least 20 dB under the voice, soft, nothing constant, no hiss.
 - Never show a year, number or building that is wrong for that moment.
+
+## Lessons from 30 Dec 2026 (ocean depth, `3d/2026-12-30_ocean-depth/`)
+- Start the final render with `setsid nohup … < /dev/null &` and wait in calls shorter than 10 minutes: a tool timeout kills plain background workers. Before joining, check that all segments exist (35 of 35) and that the length matches the voice.
+- About 40 min for 68 s with 2 workers. Everything from script to schedule took about 1.5 h.
+- Wikimedia search is often "too busy": use `generator=categorymembers` with a category name in fetch/queue.txt instead.
+- A light that looks right on the submarine burns out whatever it points at: set lamp strength by looking at the target.
+- Keep ropes, signs and bright subjects out of the title area (y under 560) and the subtitle bar (y 1430–1580).

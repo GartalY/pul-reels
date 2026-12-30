@@ -1,0 +1,8 @@
+import json
+S=[(0,3.62,"If you dropped Mount Everest into|the deepest part of the ocean,"),(3.62,7.0,"its peak would still be|two kilometers underwater."),(7.2,9.5,"So how deep does|the ocean really go?"),(9.5,11.5,"Let's sink down and find out."),
+(11.7,15.25,"At two hundred meters,|the sunlight is already fading."),(15.6,17.85,"At three hundred|and thirty-two meters,"),(17.85,20.6,"we pass the deepest|scuba dive in history."),(20.65,22.92,"Going down took|about fifteen minutes,"),(22.92,26.0,"but coming back up took|more than thirteen hours."),
+(26.4,29.8,"At one thousand meters,|the last sunlight is gone,"),(29.8,32.2,"and from here on|it is always night."),(32.65,34.95,"Almost three thousand meters down"),(34.95,37.75,"is the deepest dive ever|recorded for a mammal,"),(37.75,40.3,"made by a|Cuvier's beaked whale."),
+(40.75,42.85,"At thirty-eight hundred meters,"),(42.85,45.65,"the wreck of the Titanic|appears out of the dark,"),(45.65,48.5,"and we are only about|a third of the way there."),(48.85,51.9,"Finally, at almost|eleven thousand meters,"),(51.9,54.65,"we reach the bottom|of the Mariana Trench,"),(54.65,57.87,"where the pressure is more than|a thousand times higher"),(57.87,59.2,"than at the surface."),
+(59.4,63.05,"And even down here,|a camera has found a plastic bag."),(63.26,64.7,"So what scares you more:"),(64.7,68.17,"outer space,|or the deep ocean?")]
+M=dict(two=5.2,**{'in':10.3},m200=13.0,m332=17.7,down=20.8,up=23.1,m1000=27.8,night=29.9,whale=35.3,titanic=43.0,third=46.6,bottom=52.6,press=54.9,bag=60.4,ask=63.3,out=63.9,space=64.9)
+json.dump(dict(dur=68.17,marks=M,subs=[dict(t0=a,t1=b,text=t) for a,b,t in S]),open('timing.json','w'),ensure_ascii=False)

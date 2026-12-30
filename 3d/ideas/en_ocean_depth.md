@@ -1,3 +1,5 @@
+**USED 30 Dec 2026 (3d/2026-12-30_ocean-depth/, posted 19:00).**
+
 # Whyverse, 30 Dec 2026 19:00 — "How deep is the ocean really?"  (topic chosen; build this one first)
 One descent through a single ocean with a small invented yellow research submarine and a live depth counter (m + ft).
 Hook frame: Mount Everest standing inside the Mariana Trench, water still above the peak.

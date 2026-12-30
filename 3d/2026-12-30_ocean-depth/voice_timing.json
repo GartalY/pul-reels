@@ -1,0 +1,169 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "text": "If you dropped Mount Everest into the deepest part of the ocean, its peak would still be two kilometers underwater.",
+   "start": 0.1,
+   "end": 6.718,
+   "pauses": [
+    [
+     3.4,
+     3.88
+    ]
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "So how deep does the ocean really go? Let's sink down and find out.",
+   "start": 7.268,
+   "end": 11.227,
+   "pauses": [
+    [
+     9.28,
+     9.7
+    ]
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "At two hundred meters, the sunlight is already fading.",
+   "start": 11.777,
+   "end": 14.959,
+   "pauses": [
+    [
+     13.03,
+     13.33
+    ]
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "At three hundred and thirty-two meters, we pass the deepest scuba dive in history.",
+   "start": 15.709,
+   "end": 20.448,
+   "pauses": [
+    [
+     17.68,
+     18.05
+    ]
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Going down took about fifteen minutes, but coming back up took more than thirteen hours.",
+   "start": 20.748,
+   "end": 25.772,
+   "pauses": [
+    [
+     22.72,
+     23.13
+    ],
+    [
+     24.71,
+     24.84
+    ]
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "At one thousand meters, the last sunlight is gone, and from here on it is always night.",
+   "start": 26.472,
+   "end": 31.832,
+   "pauses": [
+    [
+     27.78,
+     28.07
+    ],
+    [
+     29.62,
+     30.03
+    ]
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "Almost three thousand meters down is the deepest dive ever recorded for a mammal, made by a Cuvier's beaked whale.",
+   "start": 32.732,
+   "end": 39.946,
+   "pauses": [
+    [
+     34.78,
+     35.03
+    ],
+    [
+     37.54,
+     38.01
+    ]
+   ]
+  },
+  {
+   "id": "l8",
+   "text": "At thirty-eight hundred meters, the wreck of the Titanic appears out of the dark, and we are only about a third of the way there.",
+   "start": 40.846,
+   "end": 48.139,
+   "pauses": [
+    [
+     42.59,
+     42.95
+    ],
+    [
+     45.46,
+     45.9
+    ]
+   ]
+  },
+  {
+   "id": "l9",
+   "text": "Finally, at almost eleven thousand meters, we reach the bottom of the Mariana Trench, where the pressure is more than a thousand times higher than at the surface.",
+   "start": 48.939,
+   "end": 58.954,
+   "pauses": [
+    [
+     49.55,
+     49.71
+    ],
+    [
+     51.69,
+     52.1
+    ],
+    [
+     54.4,
+     54.92
+    ],
+    [
+     56.26,
+     56.39
+    ],
+    [
+     57.76,
+     57.97
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "text": "And even down here, a camera has found a plastic bag.",
+   "start": 59.504,
+   "end": 62.76,
+   "pauses": [
+    [
+     60.55,
+     60.85
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "text": "So what scares you more: outer space, or the deep ocean?",
+   "start": 63.36,
+   "end": 66.669,
+   "pauses": [
+    [
+     64.51,
+     64.89
+    ]
+   ]
+  }
+ ],
+ "total": 68.1695
+}

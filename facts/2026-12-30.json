@@ -9,7 +9,7 @@
  "planned_note": "Planned in the 2026-12-29 09:10 run. Wed 30 Dec = Whyverse 3D day, so bilirdinizmi gets its usual 18:30 reel. facts[0] = Rixard Zorge (history/person, 5 Dec spare). facts[1] = Duzdağ (archaeology, 28 Dec spare). Other spares: Çövkən, Kasparov–Deep Blue, Xəzər (now used by the 3D reel), Batabat, Azersky, Gəmiqaya, Qara Qarayev. Trend ideas: Xaqan Əhməd 9th in the world + blitz result (29 Dec `trend`), retro metro wagons (last day 30 Dec), New Year fireworks in Baku.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend — or fact if facts[1] is used"
+  "18:30": "trend"
  },
  "pending_schedule": [],
  "format_13": "fact",
@@ -381,10 +381,10 @@
   "voice_text": "Zeynəb Xanlarova təxminən əlli dərəcə istidə konsert verib! Bu, Yəməndə, açıq səma altında olub. Bu həftə onun doxsan yaşı tamam oldu və Prezident ona Şərəf ordenini təqdim etdi. Amma müğənnilik onun ilk peşəsi deyildi. Əvvəlcə pedaqoji məktəbi bitirmişdi, beş il sonra isə operada oxuyurdu. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 52,
   "language_check": "Section L: short spoken sentences, numbers written out, name in the 1st sentence; the morning draft was cut to about 50 words.",
-  "caption": "Zeynəb Xanlarova 90 yaşında: təxminən 50 dərəcə istidə konsert verən müğənni\n\nZeynəb Xanlarova 28 dekabr 1936-cı ildə Bakıda doğulub. 90 illik yubileyində «Şərəf» ordeni ilə təltif olundu, dekabrın 29-da Prezident İlham Əliyev ordeni ona təqdim etdi.\n\n1956-cı ildə pedaqoji məktəbi, 1961-ci ildə isə musiqi məktəbini bitirib. Həmin ildən Opera və Balet Teatrının solisti olub, Leylini və Əslini oxuyub. «Çahargah» muğamını oxuyan ilk qadınlardan biridir. 1980-ci ildə SSRİ xalq artisti adını alıb. Yəməndə açıq səma altında, təxminən 50 dərəcə istidə konsert verib. Lent.az yazır ki, həmin konsert 4 saat fasiləsiz davam edib.\n\n📩 Zeynəb Xanlarovanı sevən anana göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Trend, Report, AZTV, Lent.az, Kulis.az\nFoto: Prezidentin Mətbuat Xidməti, Kulis.az, Modern.az\nSəs: elevenlabs.io\n\n#ZeynəbXanlarova #musiqi #muğam #Azərbaycan #bilirdinizmi",
+  "caption": "Zeynəb Xanlarova: təxminən 50 dərəcə istidə konsert vermiş müğənni\n\nZeynəb Xanlarova 28 dekabr 1936-cı ildə Bakıda doğulub. 90 illik yubileyində «Şərəf» ordeni ilə təltif olundu, dekabrın 29-da Prezident İlham Əliyev ordeni ona təqdim etdi.\n\n1956-cı ildə pedaqoji məktəbi, 1961-ci ildə isə musiqi məktəbini bitirib. Həmin ildən Opera və Balet Teatrının solisti olub, Leylini və Əslini oxuyub. «Çahargah» muğamını oxuyan ilk qadınlardan biridir. 1980-ci ildə SSRİ xalq artisti adını alıb. Yəməndə açıq səma altında, təxminən 50 dərəcə istidə konsert verib. Lent.az yazır ki, həmin konsert 4 saat fasiləsiz davam edib.\n\n📩 Zeynəb Xanlarovanı sevən anana göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Trend, Report, AZTV, Lent.az, Kulis.az\nFoto: Prezidentin Mətbuat Xidməti, Kulis.az, Sefer azeri (CC BY-SA 4.0, Wikimedia Commons)\nXəritə: Natural Earth\nSəs: elevenlabs.io\n\n#ZeynəbXanlarova #musiqi #muğam #Azərbaycan #bilirdinizmi",
   "send_line": "📩 Zeynəb Xanlarovanı sevən anana göndər",
   "first_comment": "Zeynəb Xanlarovanın hansı mahnısını sevirsiniz? 👇",
-  "youtube_title": "Zeynəb Xanlarova 90 yaşında: 50 dərəcə istidə konsert #ZeynəbXanlarova #musiqi",
+  "youtube_title": "Zeynəb Xanlarova təxminən 50 dərəcə istidə konsert verib #ZeynəbXanlarova #musiqi",
   "visual_ideas": [
    "Frame 0: stage photo k1 full-bleed, thermometer climbs to '50°', name label ('90 YAŞ' only later, with the birthday line).",
    "Order photo xan_14 (order in its box) with the date '29 DEKABR 2026'; then xan_2 or xan_3.",
@@ -447,7 +447,7 @@
    }
   ],
   "agency_photos": [
-   "Kulis.az, Modern.az (news sites, Gartal 2026-11-22 01:18)"
+   "Kulis.az"
   ],
   "recheck_1523": "Look for anything new about her (health, statements) and for a bigger AZ story. Blitz play-offs in Istanbul today: check the Azerbaijanis.",
   "reel_hook": "ZEYNƏB XANLAROVA: 50 DƏRƏCƏ İSTİDƏ KONSERT",
@@ -468,6 +468,41 @@
    "generated_at": "15:13 Baku",
    "note": "remaining_before read from the account (6388 used); attempt 1 was busy, not charged; remaining_after = 3612 − 336"
   },
-  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. Word ends can be late at sentence ends → check pause points against the waveform."
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold. Word ends can be late at sentence ends → check pause points against the waveform.",
+  "status": "scheduled",
+  "metricool": {
+   "instagram": 493951820,
+   "tiktok": 493951848,
+   "youtube": 493951786
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-30_1830_zeyneb_xanlarova.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-30_1830_zeyneb_xanlarova_thumb_yt.jpg",
+  "atempo": 0.92,
+  "title_fix": "Prepared title/caption line 1 read as if the concert was at age 90; reworded right after scheduling (post ids are the ones after the update).",
+  "voice_check": {
+   "result": "PASS",
+   "db_vs_raw_rel_200_500": {
+    "500-1000": -0.02,
+    "1000-2000": -0.2,
+    "2000-4000": -0.47,
+    "4000-6000": -0.28,
+    "6000-8000": -0.33,
+    "8000-10000": -0.25,
+    "10000-12000": -0.33
+   },
+   "loudness_lufs": -14.8,
+   "peak_dbfs": -1.5,
+   "chain": "raw mp3 -> highpass 60 + atempo 0.92 -> +0.2 s at the quietest point of 5 sentence pauses -> constant gain -> limiter"
+  },
+  "build": "60 fps 9x16, 28.1 s, 15 MB. Stage photo ≈50°, map Bakı→Yəmən, order photo, young portrait, Opera theatre + end card.",
+  "recheck_result": "15:41 Baku: search shows only the congratulations and the order (president.az, APA, Trend, AZTV); nothing new.",
+  "photos": {
+   "P1": "1230t_xan_k1.jpg Kulis.az (lottery sign cropped out)",
+   "P2": "map, Natural Earth 50m (world-atlas)",
+   "P3": "1230t_xan_3.jpg Prezidentin Mətbuat Xidməti",
+   "P4": "1230t_xan_k3.jpg Kulis.az",
+   "P5": "2026-12-16_1_opera_facade.jpg Sefer azeri CC BY-SA 4.0",
+   "P6": "1230t_xan_k8.jpg Kulis.az"
+  }
  }
 }

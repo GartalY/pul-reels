@@ -20,3 +20,9 @@ Copy the engine from there: scene.js (renderer, sky, water + reflection, fog, bl
 - Wikimedia search is often "too busy": use `generator=categorymembers` with a category name in fetch/queue.txt instead.
 - A light that looks right on the submarine burns out whatever it points at: set lamp strength by looking at the target.
 - Keep ropes, signs and bright subjects out of the title area (y under 560) and the subtitle bar (y 1430–1580).
+
+## Lessons from 31 Dec 2026 (Göygöl, `3d/2026-12-31_goygol/`)
+- Real landscapes: build from real height tiles + Sentinel-2 cloudless (see NOTES.md there). The lake, the scar and the slide track were all in the data.
+- eleven_v4 returns word times now, so subtitles no longer need to be matched by ear.
+- Check brightness jumps with the overlay off: a big number that ticks looks like a picture jump in the measurement.
+- 5 s a frame per worker with 100,000 trees: start the render before 07:00.

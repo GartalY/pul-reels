@@ -186,5 +186,13 @@
  },
  "youtube": {
   "13:00 Kiritimati": 494504488
+ },
+ "reel_1830": {
+  "topic": "3D: Göygöl necə yaranıb (1139 zəlzələsi, Kəpəz uçqunu, 96 m)",
+  "format": "3d",
+  "voice": "arif",
+  "arif_credits": 746,
+  "source": "3d/2026-12-31_goygol",
+  "status": "RENDERING since 06:06, will be scheduled this morning — do not build another 18:30 reel unless it is missing at 15:23"
  }
 }

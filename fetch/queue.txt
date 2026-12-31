@@ -3761,3 +3761,9 @@ ref3d_titanicbow.jpg https://upload.wikimedia.org/wikipedia/commons/8/8c/Titanic
 0101_1_pecten.jpg https://upload.wikimedia.org/wikipedia/commons/b/b3/Pecten_maximus_Pilgermuschel.jpg
 1231t_kitchiner.jpg https://upload.wikimedia.org/wikipedia/commons/8/85/William_Kitchiner.jpg
 1231t_crum.jpg https://upload.wikimedia.org/wikipedia/commons/a/a6/Georg_Crum_NYH.jpg
+ws1231_s1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=jaguar%20Arizona%20trail%20camera
+ws1231_s2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Panthera%20onca%20portrait
+ws1231_s3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=jaguar%20rosettes%20fur%20Panthera%20onca
+ws1231_s4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Santa%20Rita%20Mountains%20Arizona
+ws1231_s5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=Santa%20Catalina%20Mountains%20sky%20island%20Arizona%20landscape
+ws1231_s6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&gsrsearch=jaguar%20walking%20Pantanal%20Panthera%20onca

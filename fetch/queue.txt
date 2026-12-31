@@ -3731,3 +3731,12 @@ ref3d_titanicbow.jpg https://upload.wikimedia.org/wikipedia/commons/8/8c/Titanic
 3d1231_sat13_5152_3092.jpg https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/13/3092/5152.jpg
 3d1231_dem13_5152_3093.png https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/5152/3093.png
 3d1231_sat13_5152_3093.jpg https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/13/3093/5152.jpg
+0101_s_murex.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=700&gsrsearch=Murex+tanker+1892
+0101_s_samuel.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=700&gsrsearch=Marcus+Samuel+Viscount+Bearsted
+0101_s_shell.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=700&gsrsearch=Pecten+maximus+shell
+0101_s_baku.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=700&gsrsearch=Baku+oil+fields+Balakhani+1890
+0101_s_station.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=700&gsrsearch=Shell+petrol+station+sign+pecten
+1231t_s_chips.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=700&gsrsearch=potato+chips+bowl
+1231t_s_kitch.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=700&gsrsearch=William+Kitchiner+Cook's+Oracle
+1231t_s_crum.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=10&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=700&gsrsearch=George+Crum+Speck+Saratoga
+1231t_s_cola.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=700&gsrsearch=cola+glass+ice+soft+drink

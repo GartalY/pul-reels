@@ -9,7 +9,7 @@
  "planned_note": "Planned in the 2026-12-30 09:10 run. Thu 31 Dec = bilirdinizmi 3D day: never replace a scheduled 3D video. facts[0] = Kiritimati, 2027 starts there at 14:00 Baku, so it MUST be posted at 13:00. facts[1] = Murtuza Muxtarov / Səadət sarayı, animated backup. Spares: Çövkən, Kasparov–Deep Blue, Batabat, Azersky, Gəmiqaya, Qara Qarayev, and Duzdağ if unused on 30 Dec.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "3d — or fact if facts[1] is used"
+  "18:30": "3d"
  },
  "pending_schedule": [],
  "format_13": "fact",
@@ -171,7 +171,8 @@
   }
  ],
  "media": {
-  "13:00 Kiritimati": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-31_1300_kiritimati.mp4"
+  "13:00 Kiritimati": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-31_1300_kiritimati.mp4",
+  "18:30 Göygöl 3D": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-31_1830_goygol3d.mp4"
  },
  "music_seed": 17372,
  "audio_check": {
@@ -193,6 +194,26 @@
   "voice": "arif",
   "arif_credits": 746,
   "source": "3d/2026-12-31_goygol",
-  "status": "RENDERING since 06:06, will be scheduled this morning — do not build another 18:30 reel unless it is missing at 15:23"
+  "media": "2026-12-31_1830_goygol3d.mp4",
+  "status": "SCHEDULED",
+  "note": "do not build another 18:30 reel",
+  "metricool": 495496981,
+  "tiktok": 495497007,
+  "youtube": 495497031,
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2026-12-31_1830_goygol3d_thumb_yt.jpg",
+  "audio_check": {
+   "integrated_lufs": -14.7,
+   "peak_dbtp": -1.5,
+   "sfx_under_voice_db": 27,
+   "loudest_gap_db": -28.6
+  },
+  "voice_check": "500 Hz-12 kHz within 0.5 dB of the raw recording",
+  "sources": [
+   "https://goygol-ih.gov.az/az/goygol-milli-parki.html",
+   "https://portal.azertag.az/az/encyclopedia/post/3105",
+   "https://news.milli.az/country/468339.html",
+   "https://en.wikipedia.org/wiki/1139_Ganja_earthquake",
+   "https://icherisheher.gov.az/en/monuments/show/qiz-qalasi"
+  ]
  }
 }

@@ -3823,3 +3823,16 @@ wv1231c_eq.jpg https://commons.wikimedia.org/w/thumb.php?f=Equestrienne%2C_Flora
 wv1231c_fs59.jpg https://commons.wikimedia.org/w/thumb.php?f=Historical_Forest_Service_Photos_%2819590101-FS-California-DKP-488849%29.png&w=2000
 wv1231c_rain06.json https://api.openverse.org/v1/images/?page_size=5&q=Pickerington%20Tournament%20of%20Roses%202006
 wv1231c_webm.json https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File:Magic%20in%20LAAFB%20teamwork,%202026%20Rose%20Parade%20(992130).webm&prop=imageinfo&iiprop=url|size|extmetadata
+wv1231d_p2017.jpg https://upload.wikimedia.org/wikipedia/commons/f/fb/Rose_Parade_2017_%2832465317371%29.jpg
+wv1231d_sf1.jpg https://upload.wikimedia.org/wikipedia/commons/6/6d/Tournament_of_Roses_Parade_%284064874%29.jpg
+wv1231d_blm.jpg https://upload.wikimedia.org/wikipedia/commons/5/5a/Rose_Parade_in_the_Palm_Springs-South_Coast_Field_Office_%2847494928691%29.jpg
+wv1231d_f2010.jpg https://upload.wikimedia.org/wikipedia/commons/4/48/Tournament_of_Roses_Parade_2010_Float.jpg
+wv1231d_prep.jpg https://upload.wikimedia.org/wikipedia/commons/5/5b/TOR_volunteers_prepping_flowers.jpg
+wv1231d_h1905.jpg https://upload.wikimedia.org/wikipedia/commons/9/99/Horse-pulled_float_in_the_Pasadena_Tournament_of_Roses_parade%2C_1905_%28CHS-1189%29.jpg
+wv1231d_h1930.jpg https://upload.wikimedia.org/wikipedia/commons/6/6e/Christmas_Day_float_in_the_Tournament_of_Roses_Parade%2C_Pasadena%2C_1930.jpg
+wv1231d_b2006.jpg https://upload.wikimedia.org/wikipedia/commons/1/1f/Pickerington_Marching_Tiger_Band_during_the_2006_Tournament_of_Roses_Parade.jpg
+wv1231d_og2009.jpg https://upload.wikimedia.org/wikipedia/commons/d/da/Orange_Grove_before_Rose_Parade_2009_%283161420256%29.jpg
+wv1231d_vol.jpg https://upload.wikimedia.org/wikipedia/commons/0/04/TOR_float_volunteers.jpg
+wv1231d_wh.jpg https://upload.wikimedia.org/wikipedia/commons/9/9f/TOR_float_with_white_coat.jpg
+wv1231d_band.jpg https://upload.wikimedia.org/wikipedia/commons/7/78/Bands_of_America_Honor_Band_%2833508344974%29.jpg
+wv1231d_2026.webm https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Magic_in_LAAFB_teamwork%2C_2026_Rose_Parade_%28992130%29.webm/Magic_in_LAAFB_teamwork%2C_2026_Rose_Parade_%28992130%29.webm.720p.vp9.webm

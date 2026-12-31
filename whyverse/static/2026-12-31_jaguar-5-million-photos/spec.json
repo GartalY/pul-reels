@@ -1,0 +1,22 @@
+{
+ "hook": "5 MILLION",
+ "hook_sub": "wildlife camera photos in 15 years showed just 6 different jaguars.",
+ "hook_dur": 1.3,
+ "first_pill": "MEET SEIS",
+ "beats": [
+  "On 21 December, wild jaguar number six walked past a camera in Arizona.",
+  "How do they know he's new? Spots work like fingerprints: no two jaguars match.",
+  "So he's called Seis, Spanish for six. He's the third new one in under 18 months."
+ ],
+ "credit": "Photos: an earlier Arizona jaguar, 2012–14, not Seis (UA/USFWS) · Sources: Univ. of Arizona, AP, PetaPixel",
+ "cta": "Send this to your cat-loving friend",
+ "seed": 1231,
+ "out_dur": 1.4,
+ "preview_at": [0, 2.5, 5.6, 9, 14.6],
+ "photos": [
+  {"file": "whyverse/static/2026-12-31_jaguar-5-million-photos/p1.jpg", "from_beat": 0, "cx": 0.0},
+  {"file": "whyverse/static/2026-12-31_jaguar-5-million-photos/p2.jpg", "from_beat": 0, "cx": 0.5},
+  {"file": "whyverse/static/2026-12-31_jaguar-5-million-photos/p3.jpg", "from_beat": 1, "cx": 0.2, "cx_to": 0.55},
+  {"file": "whyverse/static/2026-12-31_jaguar-5-million-photos/p4.jpg", "from_beat": 2, "cx": 0.85}
+ ]
+}

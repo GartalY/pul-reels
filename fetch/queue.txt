@@ -3755,3 +3755,9 @@ ref3d_titanicbow.jpg https://upload.wikimedia.org/wikipedia/commons/8/8c/Titanic
 0101_samuel_bain.jpg https://commons.wikimedia.org/w/thumb.php?f=Baron_Bearstead_(i.e.,_Bearsted)_LCCN2014699728.jpg&w=1600
 1231t_chips_trad.jpg https://upload.wikimedia.org/wikipedia/commons/e/ef/Traditionelle_kartoffelchips.jpg
 1231t_chips_papas.jpg https://commons.wikimedia.org/w/thumb.php?f=Papas_fritas_bowl.jpg&w=1920
+0101_1_baku1903.jpg https://upload.wikimedia.org/wikipedia/commons/7/74/1903_Baku_Oil_Wells.jpg
+0101_1_balakhani.png https://upload.wikimedia.org/wikipedia/commons/b/b0/Balakhani_oil_wells.png
+0101_1_suez.jpg https://upload.wikimedia.org/wikipedia/commons/5/56/Canal_de_Suez%2C_navire_entrant_depuis_la_Mer_Rouge_LCCN2017656981.jpg
+0101_1_pecten.jpg https://upload.wikimedia.org/wikipedia/commons/b/b3/Pecten_maximus_Pilgermuschel.jpg
+1231t_kitchiner.jpg https://upload.wikimedia.org/wikipedia/commons/8/85/William_Kitchiner.jpg
+1231t_crum.jpg https://upload.wikimedia.org/wikipedia/commons/a/a6/Georg_Crum_NYH.jpg

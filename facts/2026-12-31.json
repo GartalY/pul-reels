@@ -215,5 +215,103 @@
    "https://en.wikipedia.org/wiki/1139_Ganja_earthquake",
    "https://icherisheher.gov.az/en/monuments/show/qiz-qalasi"
   ]
+ },
+ "trend": {
+  "n": "T",
+  "type": "reel",
+  "format": "animated_1830",
+  "content_format": "trend",
+  "format_log": "trend",
+  "cat": "Gündəlik həyat / Yemək (çips və şirin qazlı içki aksizi, 1 yanvar 2027)",
+  "picked_at": "~09:40 Baku 31 Dec (1st trend check)",
+  "slot_note": "31 Dec 18:30 is ALREADY FILLED by the scheduled 3D Göygöl video: do NOT build this today. The rule starts on 1 January, so this is the ready candidate for 1 Jan 18:30 (Whyverse 3D day → bilirdinizmi has its usual Arif reel), if nothing bigger breaks.",
+  "rule_note": "Neutral official news. State rate and date only: no opinion on the tax, no 'bahalaşacaq' as a fact.",
+  "tiktok_swap": false,
+  "source_scan": "31 Dec: web searches (AZ news 31 Dec, records, 2027 changes, baby names, World Blitz, New Year in Baku), article and ticker pages of az.trend.az, apa.az, report.az, banker.az, bakues.az. NOT opened: oxu.az and report.az front pages (fetch not allowed), Google Trends AZ. Skipped: Erzurum bus crash (tragedy), Serbian plant blast, arrests, cargo-tax news.",
+  "subject": "From 1 January 2027 chips and sweetened mineral/carbonated drinks are excise goods in Azerbaijan: 1 AZN per kg of chips, 0.10 AZN per litre of drinks, on domestic production. Tax Code amendments passed in 3rd reading 15 Dec 2026; presidential decree reported 29 Dec 2026. Our arithmetic: 100 g = 10 qəpik, 1 litre = 10 qəpik, 1.5 l = 15 qəpik. WHO (Jan 2026): at least 116 countries tax sugary drinks. Chips: 1853 Saratoga legend (George Crum), but the earliest known recipe is in Dr William Kitchiner's «The Cook's Oracle», 1817.",
+  "context_check": "(1) Qəpik per pack is OUR arithmetic from the rate; the shelf price is set by producers and shops and VAT may add to it → never say 'qiymət 10 qəpik artacaq'. (2) Sources give the rate for DOMESTIC production; the rate on imports was not found → say 'ölkədə istehsal olunan'. (3) 116 countries is about sugary DRINKS, not chips. (4) Crum story = legend ('rəvayətə görə'); a New York Herald item of 1849 already mentions fried potatoes there. (5) Kitchiner: 'ən qədim məlum resept', not 'ixtira etdi'. (6) Hungary's 2011 chips tax and its mixed results were found but left out: it would read as criticism. (7) No brand names, packs or logos. (8) Energy drinks are not covered by this story.",
+  "hook_options": [
+   "1 KİLO ÇİPS = 1 MANAT VERGİ: 1 YANVARDAN",
+   "100 QRAM ÇİPSƏ 10 QƏPİK VERGİ!",
+   "1 YANVARDAN ÇİPS «AKSİZLİ MAL» OLDU",
+   "ÇİPS, KOLA VƏ 10 QƏPİK: 2027-NİN YENİ QAYDASI",
+   "ÇİPSİN İLK RESEPTİNİ HƏKİM YAZIB, İNDİ ONA VERGİ VAR"
+  ],
+  "reel_hook": "1 KİLO ÇİPS = 1 MANAT VERGİ: 1 YANVARDAN",
+  "hook_pick_reason": "Two equal numbers, a product everyone buys and the date the rule starts. The doctor's recipe is kept for the end.",
+  "reel_beats": [
+   "Yanvarın 1-dən Azərbaycanda çips və şirin qazlı içkilər aksizli mal sayılır.",
+   "Ölkədə istehsal olunan çipsin hər kiloqramına 1 manat vergi düşür. Bu, 100 qramlıq paket üçün 10 qəpik deməkdir.",
+   "Şirin qazlı içkinin hər litrinə də 10 qəpik vergi var.",
+   "Şirin içkilərdən ən azı 116 ölkə vergi alır."
+  ],
+  "twist": "Rəvayətə görə, çipsi 1853-cü ildə Amerikada aşpaz Corc Kram təsadüfən kəşf edib.",
+  "payoff": "Amma ən qədim məlum resept daha köhnədir: 1817-ci ildə çap olunub. Onu yazan isə həkim idi — ingilis Uilyam Kitçiner!",
+  "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "voice_text_draft": "Bir kilo çipsə bir manat vergi! Yanvarın birindən Azərbaycanda çips və şirin qazlı içkilər aksizli mal sayılır. Ölkədə istehsal olunan çipsin hər kiloqramına bir manat vergi düşür. Yəni yüz qramlıq paket üçün bu, on qəpik edir. Şirin qazlı içkinin hər litrinə də on qəpik vergi var. Belə içkilərdən dünyada ən azı yüz on altı ölkə vergi alır. Bəs çipsi kim fikirləşib? Rəvayətə görə, onu min səkkiz yüz əlli üçüncü ildə Amerikada aşpaz Corc Kram təsadüfən kəşf edib. Amma ən qədim məlum resept min səkkiz yüz on yeddinci ildə, İngiltərədə çap olunub. Ən maraqlısı isə odur ki, həmin resepti həkim yazmışdı! Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "send_line": "📩 Çipssiz film izləməyən dostuna göndər",
+  "caption": "Çips və qazlı içkiyə aksiz: 1 yanvar 2027-dən nə dəyişir?\n\nYanvarın 1-dən çips və şirinləşdirilmiş qazlı içkilər aksizli mal sayılır. Ölkədə istehsal olunan çipsin hər kiloqramına 1 manat, içkinin hər litrinə 10 qəpik vergi tətbiq olunur. Hesablasaq, 100 qram çipsə 10 qəpik düşür. Mağazadakı qiyməti isə istehsalçı və satıcı müəyyən edir.\n\nÜST-nin məlumatına görə, şirin içkilərdən ən azı 116 ölkə vergi alır.\n\nÇipsin ən qədim məlum resepti 1817-ci ildə ingilis həkimi Uilyam Kitçinerin kitabında çıxıb. Məşhur Corc Kram əhvalatı isə 1853-cü ilə aiddir və tarixçilər ona şübhə ilə yanaşır.\n\n📩 Çipssiz film izləməyən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: APA, Report, Banker.az, ÜST, Smithsonian Magazine, History.com\nFoto: GeoTrinity (CC BY 3.0), Armando Olivo Martín del Campo (CC BY-SA 4.0), Joseph William Rubidge / Wellcome Collection (CC BY 4.0) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#çips #aksiz #Azərbaycan #2027 #bilirdinizmi",
+  "first_comment": "Həftədə neçə paket çips yeyirsiniz? 👇",
+  "youtube_title": "Çipsə 1 manat aksiz: 1 yanvar 2027-dən yeni qayda #çips #Azərbaycan",
+  "visual_ideas": [
+   "Frame 0: chips photo full-bleed, kitchen scale swings to '1 KQ', tag flips to '1 MANAT'.",
+   "Calendar page 31 → 1 YANVAR 2027.",
+   "Plain unbranded pack '100 q' → ten 1-qəpik coins drop; plain bottle '1 L' → '10 qəpik'.",
+   "World map fills, counter to 116, label 'şirin içkilər'.",
+   "1853: kitchen, knife slicing potato thinner and thinner, label 'RƏVAYƏT'.",
+   "Timeline rolls BACK 1853 → 1817, Kitchiner portrait, label 'HƏKİM'; CTA + send line over the chips, loop to '1 KQ'."
+  ],
+  "photos_extra": [
+   {
+    "path": "fetch/img/1231t_chips_trad.jpg",
+    "credit": "GeoTrinity, CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Traditionelle_kartoffelchips.jpg",
+    "note": "1493×1437, bowl of chips, clean → frame 0."
+   },
+   {
+    "path": "fetch/img/1231t_chips_papas.jpg",
+    "credit": "Armando Olivo Martín del Campo, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Papas_fritas_bowl.jpg",
+    "note": "1920×1281, ridged chips close-up."
+   },
+   {
+    "path": "fetch/img/1231t_kitchiner.jpg",
+    "credit": "Joseph William Rubidge, CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:William_Kitchiner.jpg",
+    "note": "KNOTE"
+   },
+   {
+    "path": "fetch/img/1231t_crum.jpg",
+    "credit": "Naməlum müəllif (ictimai mülkiyyət)",
+    "source": "https://commons.wikimedia.org/wiki/File:Georg_Crum_NYH.jpg",
+    "note": "CNOTE"
+   }
+  ],
+  "sources": [
+   "https://en.apa.az/finance/azerbaijan-to-impose-azn-1-excise-tax-per-kilogram-of-chips-542315",
+   "https://en.apa.az/official-news/azerbaijan-to-impose-excise-tax-on-sweetened-mineral-and-carbonated-beverages-545227",
+   "https://lent.az/xeber/iqtisadiyyat/cipsinin-her-kiloqrami-ucun-vergi-alinacaq-40702546",
+   "https://bakues.az/azerbaycanda-2027-ci-ilden-yeni-qaydalar-quvveye-minir-hansi-sahelerde-deyisiklik-olacaq",
+   "https://www.who.int/news/item/13-01-2026-cheaper-drinks-will-see-a-rise-in-noncommunicable-diseases-and-injuries",
+   "https://www.smithsonianmag.com/arts-culture/curious-history-potato-chip-180979232/",
+   "https://www.history.com/articles/who-invented-potato-chip-saratoga"
+  ],
+  "recheck_1523": "31 Dec: only confirm the 3D video is still scheduled. 1 Jan: re-check the import rate and any clarification by the State Tax Service, and look for a bigger story of New Year's night.",
+  "runner_ups": [
+   {
+    "story": "Film «44»: 265 000+ viewers in 11 weeks since 15 Oct, a record for Azerbaijani cinema release (Trend, APA, Report, 30 Dec), shown only in Baku, Gəncə and Sumqayıt. Bigger as pure news, but the film is about the 2020 war: the AZ POLITICS RULE excludes conflicts with neighbours, so not picked.",
+    "sources": [
+     "https://az.trend.az/azerbaijan/culture/4262956.html",
+     "https://apa.az/art/44-filmi-11-hefte-erzinde-265-minden-cox-tamasaci-toplayaraq-rekorda-imza-atib-1027557"
+    ]
+   },
+   {
+    "story": "Magnus Carlsen wins his 10th World Blitz title (22nd world title), Istanbul, 30 Dec. Everywhere in AZ feeds; AZ angle = Süleymanlı beat him in June 2026 (already told on 27 Dec).",
+    "sources": [
+     "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships",
+     "https://news.az/news/carlsen-wins-record-10th-world-blitz-chess-title-in-istanbul"
+    ]
+   }
+  ]
  }
 }

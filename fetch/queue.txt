@@ -3836,3 +3836,12 @@ wv1231d_vol.jpg https://upload.wikimedia.org/wikipedia/commons/0/04/TOR_float_vo
 wv1231d_wh.jpg https://upload.wikimedia.org/wikipedia/commons/9/9f/TOR_float_with_white_coat.jpg
 wv1231d_band.jpg https://upload.wikimedia.org/wikipedia/commons/7/78/Bands_of_America_Honor_Band_%2833508344974%29.jpg
 wv1231d_2026.webm https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Magic_in_LAAFB_teamwork%2C_2026_Rose_Parade_%28992130%29.webm/Magic_in_LAAFB_teamwork%2C_2026_Rose_Parade_%28992130%29.webm.720p.vp9.webm
+wv1231e_tally.jpg https://upload.wikimedia.org/wikipedia/commons/b/bd/Decorated_carriage%2C_%22Tallyho%22%2C_drawn_by_six_black_horses_during_the_Tournament_of_the_Roses_Parade%2C_ca.1895-1899_%28CHS-1186%29.jpg
+wv1231e_dole1.jpg https://upload.wikimedia.org/wikipedia/commons/f/f2/Rhythm_of_Hawaii_by_Dole_Foods_%2815570077533%29.jpg
+wv1231e_dole2.jpg https://upload.wikimedia.org/wikipedia/commons/0/08/Rhythm_of_Hawaii_by_Dole_Foods_%2816190051375%29.jpg
+wv1231e_dole3.jpg https://upload.wikimedia.org/wikipedia/commons/8/8d/Rhythm_of_Hawaii_by_Dole_Foods_%2816002863000%29.jpg
+wv1231e_ups.jpg https://upload.wikimedia.org/wikipedia/commons/0/07/The_UPS_Store_-_Books_Bring_Us_Together_%2831983992510%29.jpg
+wv1231e_p2017b.jpg https://upload.wikimedia.org/wikipedia/commons/b/b2/ROSE_PARADE_2017_%2831217574634%29.jpg
+wv1231e_2015.jpg https://upload.wikimedia.org/wikipedia/commons/0/07/%D8%B1%DA%98%D9%87_%DA%AF%D9%84_%D8%B1%D8%B2_2015.JPG
+wv1231e_hawaii17.jpg https://upload.wikimedia.org/wikipedia/commons/0/0f/DOLE_-_Spirit_of_Hawaii_%2832684514486%29.jpg
+wv1231e_altadena.jpg https://upload.wikimedia.org/wikipedia/commons/0/01/The_motorized_Altadena_float_parading_down_the_street_in_the_Pasadena%27s_Tournament_of_Roses_Parade%2C_ca.1906_%28CHS-5579%29.jpg

@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -94,7 +94,8 @@
     "https://pilipinas.shell.com.ph/about-us/the-shell-brand.html",
     "https://davidwilsonpublications.com/the-genesis-of-royal-dutch-shell-part-1-of-2/",
     "https://en.wikipedia.org/wiki/Bnito"
-   ]
+   ],
+   "build_note_evening": "Frame 0 = Balaxanı derricks (Baku oil); Samuel's painting and photo on beats 1-2. Pill '9 İLLİK MÜQAVİLƏ' because the photo is in Lord Mayor's robes, not 1891. Re-checked on Wikipedia 31 Dec: 1891 nine-year Bnito deal, Batum loading, first bulk oil tanker through Suez, 1897 company."
   },
   {
    "n": 2,
@@ -171,5 +172,27 @@
    ],
    "reused_from": "2026-12-25 / 27 / 29 facts[1] (planned, not published); verified 24 Dec, not re-checked 31 Dec. Voice text rewritten in full sentences (Gartal 28 Dec rule)."
   }
- ]
+ ],
+ "media": {
+  "13:00 Shell": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2027-01-01_1300_shell.mp4"
+ },
+ "music_seed": 90303,
+ "audio_check": {
+  "integrated_lufs": -30.1
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2027-01-01_1300_shell_thumb_yt.jpg",
+ "metricool": {
+  "13:00 Shell (static, music, IG REEL)": 496498193
+ },
+ "tiktok": {
+  "13:00 Shell": 496498487
+ },
+ "youtube": {
+  "13:00 Shell": 496498242
+ },
+ "tag": {
+  "13:00": "not confirmed",
+  "note": "Shell's Instagram handle was not found on a readable page of shell.com or in reliable media, so no tag and no @handle."
+ },
+ "status_note": "Only 13:00 is scheduled. 18:30 is still to be built on 1 Jan (14:47 + 15:23 tasks)."
 }

@@ -1,0 +1,18 @@
+{
+ "hook": "1892: «SHELL»İN İLK TANKERİNDƏ BAKI NEFTİ",
+ "beats": [
+  "Markus Samuel londonlu tacir idi. O, sonradan «Shell» şirkətini qurdu.",
+  "1891-ci ildə Rotşildlərlə müqavilə bağladı: onların kerosinini Asiyada satacaqdı.",
+  "Bu kerosin Bakı neftindən alınırdı. Batumiyə qatarla gedirdi.",
+  "1892-ci ildə onun «Murex» tankeri Batumidən kerosin götürdü. Bu gəmi Süveyş kanalından keçən ilk neft tankeri sayılır.",
+  "Bəs niyə «Shell»? İngiliscə bu söz «balıqqulağı» deməkdir.",
+  "Markusun atası balıqqulağı ilə bəzədilmiş qutular satırdı. Şirkətin adı da oradan qalıb!"
+ ],
+ "pills": ["MARKUS SAMUEL", "9 İLLİK MÜQAVİLƏ", "BAKI, 1903", "SÜVEYŞ KANALI", "SHELL NƏ DEMƏKDİR?", "ADIN SİRRİ"],
+ "photo_beats": {
+  "0": "out/2027-01-01/p1_samuel.jpg", "1": "out/2027-01-01/p2_samuel_photo.jpg", "2": "out/2027-01-01/p3_baku1903.jpg",
+  "3": "out/2027-01-01/p4_suez.jpg", "4": "out/2027-01-01/p5_shell.jpg", "5": "out/2027-01-01/p6_shell2.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true, "hook_bg": true, "hook_s": 3.0
+}

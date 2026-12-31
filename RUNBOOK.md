@@ -1,3 +1,8 @@
+## GARTAL 2026-12-31 (late evening) — ELEVENLABS STARTER IS ACTIVE + 2 JAN TOPIC (newest)
+- Gartal bought the ElevenLabs Starter plan: 32 530 credits, renews 31 Jan 2027. Overrides every older "free plan" note. Still only one take per script; Arif only, AZ only. If credits run low, tell Gartal the same day. Claude never pays.
+- Recordings made BEFORE this were on the free plan: never pick those reels for a paid boost (Göygöl included). New recordings are fine.
+- 2 Jan 2027, 18:30 3D = Səbayıl, `3d/ideas/az_sebayil.md` (approved by Gartal). No other task uses Səbayıl before then.
+
 ## GARTAL 2026-12-31 — TAG WHO THE VIDEO IS ABOUT (bilirdinizmi_az, Instagram, newest)
 Approved by Gartal after @zeynebxanlarovamusic shared our reel in her stories without being tagged. Small accounts too: "even small accounts people will be interested to see what people share about them".
 - From 1 Jan 2027, every Instagram reel (13:00, 18:30 photo, 3D) about a living public person or an organisation tags them, big or small account: the person or club, theatre, museum, federation, company or creator the video is ABOUT. One tag, two at most. Nobody who is only mentioned in passing.

@@ -8,6 +8,12 @@ Approved by Gartal after @zeynebxanlarovamusic shared our reel in her stories wi
 - No tags on TikTok or YouTube for now. No messages or comments to these people; Gartal does that himself.
 - Log `tag` in facts/<date>.json. The daily message to Gartal names who was tagged, so he can watch for a reshare. Sunday review: how many reshared or replied, as far as Gartal has told us.
 
+## GARTAL 2026-12-31 — BOOST PICKS: NOTHING THAT CAN LOOK POLITICAL
+Meta rejected the $2 boost of the Zeynəb Xanlarova reel on 31 Dec ("ad in the European Union about politics or an election"). Likely cause: the reel shows and the caption names the President (order ceremony). The reel itself stays online.
+- When the Sunday review names a boost pick, check the video AND the caption first. Never pick a reel that shows or names a president, minister, party, parliament, law, election, wages, pensions, taxes, war or another social issue.
+- Remind Gartal to set the audience to Azerbaijan only (he may be travelling in the EU).
+- Log rejected boosts in reviews/. Gartal does the boosts himself.
+
 ## GARTAL 2026-12-31 — LOVED AZERBAIJANI FIRST (photo days, newest)
 Approved by Gartal in chat after the Zeynəb Xanlarova reel (30 Dec: about 9 800 YouTube, 5 868 TikTok, 1 783 Instagram in 13 hours).
 - On every 18:30 PHOTO day, the topic search starts here: is there a famous, well-loved Azerbaijani (singer, actor, poet, athlete, scientist, composer) with REAL news this week: a birthday or jubilee, an award, a win, a premiere, a world-level result? If yes, that is the topic, ahead of other trends and ahead of the format day. This overrides "the biggest story always wins".

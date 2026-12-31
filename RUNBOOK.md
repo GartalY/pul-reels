@@ -1,3 +1,13 @@
+## GARTAL 2026-12-31 — LOVED AZERBAIJANI FIRST (photo days, newest)
+Approved by Gartal in chat after the Zeynəb Xanlarova reel (30 Dec: about 9 800 YouTube, 5 868 TikTok, 1 783 Instagram in 13 hours).
+- On every 18:30 PHOTO day, the topic search starts here: is there a famous, well-loved Azerbaijani (singer, actor, poet, athlete, scientist, composer) with REAL news this week: a birthday or jubilee, an award, a win, a premiere, a world-level result? If yes, that is the topic, ahead of other trends and ahead of the format day. This overrides "the biggest story always wins".
+- The 09:10 task lists such people first in the day's trend pick; the 14:47 task checks again.
+- Household names first: someone parents and grandparents know too. Name and real face on frame 0, one surprising number or fact as the hook, the news of the week in the script.
+- The news must be real, from this week, with 2 sources. If nobody fits, use the usual topic rules; never force or invent a reason. No repeat of the same person within 60 days.
+- Positive or neutral only (AZ POLITICS RULE). A death only soberly, confirmed by official sources, never as a cheerful hook.
+- Log `loved_person: true/false` in facts/<date>.json so the Sunday review can compare the results.
+- Does not change 3D days, the 13:00 reel or Whyverse.
+
 ## GARTAL 2026-12-28 (evening) — ONE 3D VIDEO A DAY, ALTERNATING BRANDS (newest)
 - 3D days: count days from 2026-12-29 (Asia/Baku). EVEN = bilirdinizmi_az 18:30 (Arif), ODD = Whyverse 19:00 (Kokoro af_heart). 29 Dec AZ, 30 Dec EN, 31 Dec AZ, 1 Jan EN, and so on.
 - The 05:23 Baku task builds that day's 3D video, alone, so builds never overlap. How-to and quality bar: `3d/README.md`. Topics: `3d/ideas/`.

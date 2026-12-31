@@ -1,3 +1,13 @@
+## GARTAL 2026-12-31 — TAG WHO THE VIDEO IS ABOUT (bilirdinizmi_az, Instagram, newest)
+Approved by Gartal after @zeynebxanlarovamusic shared our reel in her stories without being tagged. Small accounts too: "even small accounts people will be interested to see what people share about them".
+- From 1 Jan 2027, every Instagram reel (13:00, 18:30 photo, 3D) about a living public person or an organisation tags them, big or small account: the person or club, theatre, museum, federation, company or creator the video is ABOUT. One tag, two at most. Nobody who is only mentioned in passing.
+- How: Metricool instagramData.carouselTags = {"0": [{"username": "<handle without @>"}]} AND one natural @handle in the Instagram caption. Not as collaborator, unless Gartal says so for that person.
+- Only the OFFICIAL account. Confirm the handle with web search: linked from the official website, or named as official by reliable media or Wikipedia. Never guess a handle or tag a fan page. Not sure = no tag, and log `tag: "not confirmed"`.
+- Only positive or neutral stories. NEVER tag: politicians, state officials or state bodies; anyone in a story about a death, accident, illness, crime, dispute or defeat; children (under 18, incl. young athletes; tag their club or federation instead); private people who are not public figures; accounts of people who have died.
+- If Metricool rejects the tag, post without it and keep the @handle in the caption. A tag must never delay or block a post.
+- No tags on TikTok or YouTube for now. No messages or comments to these people; Gartal does that himself.
+- Log `tag` in facts/<date>.json. The daily message to Gartal names who was tagged, so he can watch for a reshare. Sunday review: how many reshared or replied, as far as Gartal has told us.
+
 ## GARTAL 2026-12-31 — LOVED AZERBAIJANI FIRST (photo days, newest)
 Approved by Gartal in chat after the Zeynəb Xanlarova reel (30 Dec: about 9 800 YouTube, 5 868 TikTok, 1 783 Instagram in 13 hours).
 - On every 18:30 PHOTO day, the topic search starts here: is there a famous, well-loved Azerbaijani (singer, actor, poet, athlete, scientist, composer) with REAL news this week: a birthday or jubilee, an award, a win, a premiere, a world-level result? If yes, that is the topic, ahead of other trends and ahead of the format day. This overrides "the biggest story always wins".

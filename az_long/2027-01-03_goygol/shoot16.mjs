@@ -1,0 +1,3 @@
+import fs from 'fs'; import { open } from './srv.mjs'; const [,,ids='',n='4',s='0.4']=process.argv; const {p,close}=await open(s); fs.mkdirSync('work/st',{recursive:true});
+for(const [id,a,b] of await p.evaluate('window.LIST')){ if(ids&&ids!=='all'&&!ids.split(',').includes(id))continue; for(let i=0;i<+n;i++){const t=a+(b-a-.05)*i/(+n-1); const [d,ms]=await p.evaluate(([i,t])=>window.shot(i,t,.9),[id,t]); const f=await p.evaluate(([i,t])=>window.info(i,t),[id,t]); fs.writeFileSync(`work/st/${id}_${i}.jpg`,Buffer.from(d,'base64')); console.log(id,t.toFixed(1),Math.round(ms)+'ms','clear',f.clear,'depth',f.depth)}}
+await close(); process.exit(0);

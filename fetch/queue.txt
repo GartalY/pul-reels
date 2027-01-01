@@ -18,3 +18,12 @@
 3d0101_p17.png https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Trolling_illustration%2C_Historic_American_Engineering_Record.png/1280px-Trolling_illustration%2C_Historic_American_Engineering_Record.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 3d0101_wp.html https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami
 3d0101_nasa.html https://science.nasa.gov/?p=1058994
+s0101_eldeniz.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Eld%C9%99niz%20Zeynalov
+s0101_eldeniz2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Eldaniz%20Zeynalov
+s0102_melikov.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Arif%20Melikov
+s0102_legend.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Legend%20of%20Love%20ballet%20Melikov
+s0102_grig.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Yuri%20Grigorovich
+s0102_arshin.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Arshin%20mal%20alan%20film
+s0102_vurgun.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Samad%20Vurgun
+0101t_eldeniz_kinobiz.jpg https://kinobiz.az/storage/filmmakers/November2025/kZRXTVMTo56AuDt7aqcb.jpg
+0101t_eldeniz_filmfond.jpg https://filmfond.az/wp-content/uploads/2022/01/0-31-768x1024.jpg

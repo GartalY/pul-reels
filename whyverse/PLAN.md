@@ -1,3 +1,17 @@
+## GARTAL 2027-01-01 — ONLY THE USA (Whyverse, newest, overrides every older topic and time rule)
+Gartal: "Azerbaijani page is only about Azerbaijan, English page is only about the USA. For the long YouTube videos, for the English one, let's keep it in USA also."
+From 2 Jan 2027, EVERY Whyverse video (3D, trend Short, static fact, long episode and its cut Short) is about the USA.
+- What counts: a US place, state, city, nature, history, event, or an American person. A world story does not count just because Americans talk about it. The US must be the subject.
+- ONE state or ONE famous place per video, named in the first line, the first subtitle, the title, the caption and a hashtag (#Oregon, #Chicago). Same lesson as Göygöl: people watch their own home.
+- Best shapes: "how did this place become what it is" (before -> change -> today), and loved American people with real news (birthday, award, record, farewell). On YouTube so far: American people about 970 views (median of 7), American companies/tech about 100 (median of 10). So company, AI and money headlines are the last choice.
+- Go round the country: no state twice within 14 days. Log `state` in posts.json.
+- US units first: feet, miles, pounds, °F; metric small or in the caption. American spelling.
+- US politics: neutral facts only, at most one political Short a week, never election persuasion. AZ POLITICS RULE and the TikTok banned topics stay.
+- TIMES in America/New_York (set that timezone in Metricool): main Short or 3D video 12:00, static fact 19:00 (same New York day), cut Short 19:00. Long episode 14:00, as before (19:00 London). The old slots 19:00 Baku and 23:00 London are closed. New York 12:00 = 21:00 Baku, 19:00 = 04:00 Baku the next day (one hour earlier in Baku in summer).
+- 1 Jan posts already scheduled (Lituya Bay, penguin) stay as they are.
+- End question for locals: "Are you from here?", "Which state should we do next?"
+- TEST until 31 Jan (reviews/experiments.md, E-USA). Reviews only report and suggest.
+
 ## GARTAL 2026-12-28 (evening) — ONE 3D VIDEO A DAY, ALTERNATING BRANDS (newest)
 - 3D days: count days from 2026-12-29 (Asia/Baku). EVEN = bilirdinizmi_az 18:30 (Arif), ODD = Whyverse 19:00 (Kokoro af_heart). 29 Dec AZ, 30 Dec EN, 31 Dec AZ, 1 Jan EN, and so on.
 - The 05:23 Baku task builds that day's 3D video, alone, so builds never overlap. How-to and quality bar: `3d/README.md`. Topics: `3d/ideas/`.

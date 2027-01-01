@@ -1,7 +1,8 @@
 # Daily 3D video — how it works (Gartal, 28 Dec 2026)
 **LOCKED TOPIC: 2 Jan 2027 (AZ, 18:30) = `3d/ideas/az_sebayil.md`, approved by Gartal. It wins over every other idea and over the "no repeats" rule.**
+**EN ORDER (Gartal 1 Jan 2027: English page only USA, one state or place per video, 12:00 New York):** 3 Jan `en_crater_lake.md`, 5 Jan `en_niagara_1969.md`, 7 Jan `en_chicago_raised.md`, 9 Jan `en_st_helens.md`. Files marked PARKED are never used.
 **AZ ORDER AFTER THAT (Gartal 1 Jan 2027: one named region per video):** 4 Jan `az_sheki_1772.md`, 6 Jan `az_batabat.md`, 8 Jan `az_xinaliq.md`, 10 Jan `az_mingecevir.md` (Mingəçevir had a 13:00 photo reel on 23 Dec, so it waits). These beat the "no repeats" rule. A change by Gartal in chat or in the newest RUNBOOK section wins. Older AZ ideas wait.
-**One 3D video a day, alternating brands.** Days since 2026-12-29 (Asia/Baku): EVEN = bilirdinizmi_az 18:30 (Arif), ODD = Whyverse 19:00 (Kokoro af_heart).
+**One 3D video a day, alternating brands.** Days since 2026-12-29 (Asia/Baku): EVEN = bilirdinizmi_az 18:30 (Arif), ODD = Whyverse 12:00 New York, 21:00 Baku in winter (Kokoro af_heart).
 29 Dec AZ (Caspian, scheduled) · 30 Dec EN · 31 Dec AZ · 1 Jan EN · …
 Only the 05:23 Baku task builds 3D, and only for that same day, so two builds never overlap. On its off day each brand posts its usual photo reel with voice.
 Never translate one brand's video for the other: each audience gets its own topic (Gartal: "something that they can actually be interested in").

@@ -69,3 +69,8 @@ Running next week: bilirdinizmi E2 (→18 Nov), E7 (→22 Nov), E8 · Whyverse E
 - Interim E15: 1 pick with `tiebreak: "nature_over_money"` (polar bears, 23 Dec 03:00): IG 175 vs 144 baseline, YouTube 194 vs 270. Interim E16: first `person_world_level` pick on 27 Dec (Süleymanlı–Karlsen), no numbers yet.
 - Arif voice vs IG (18:30 medians): voiced 17–24 Dec 159 (n 8), voiceless 3–16 Dec 145 (n 13), 16 Nov – 2 Dec 1 225 (n 17).
 - Proposals only (Gartal decides) — see reviews/2026-12-27.md: Whyverse IG Account Status check; bilirdinizmi YouTube tie-break for a named Azerbaijani; 2-week "your wallet" tie-break test.
+
+## E-AZ and E-USA (Gartal, 1 Jan 2027) — one country per page
+Start 2 Jan, end 31 Jan 2027. bilirdinizmi_az only Azerbaijan; Whyverse only the USA with New York times (12:00 and 19:00).
+Baseline Whyverse 31 Dec: YouTube 37 subscribers, TikTok 43, Instagram 42 (30 Dec). YouTube Shorts 14 Nov–29 Dec: US subjects mean 416 / median 231 (33 videos), others mean 353 / median 197 (58). TikTok about 400–530 on almost every post since 11 Dec.
+Judge on 31 Jan: median views per platform, followers gained, views by state/topic type, US share of YouTube viewers (17% at start). Topic and posting time change together, so do not claim which one caused a difference. Report and suggest only.

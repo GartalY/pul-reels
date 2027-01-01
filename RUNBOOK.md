@@ -1,3 +1,11 @@
+## GARTAL 2027-01-01 — ONLY AZERBAIJAN (bilirdinizmi_az, newest, overrides every older topic rule)
+Gartal: "Azerbaijani page is only about Azerbaijan."
+From 2 Jan 2027 EVERY reel (13:00, 18:30 photo, 3D) has Azerbaijan as its subject: a place, region, person, nature, food, music, sport, science or history of Azerbaijan, or an Azerbaijani (or someone born here) who did something in the world.
+- World stories are out (Kiritimati, Carlsen, space, foreign films), also as countdown, myth or trend, unless the story itself is about Azerbaijan. A weak link ("you can see it from Baku too") does not count.
+- The older format days, space/sports quotas and "world stories in AZ feeds" now only work with Azerbaijani subjects.
+- Name the region whenever there is one (ONE REGION PER VIDEO below). LOVED AZERBAIJANI FIRST and the AZ POLITICS RULE stay.
+- Times stay 13:00 and 18:30 Baku.
+
 ## GARTAL 2027-01-01 — ONE REGION PER VIDEO (bilirdinizmi_az, newest)
 Gartal, after Göygöl (209.8K TikTok, 17K YouTube in 19 hours): "it's something they experience themselves. That's their houses, that's their place, that's their region. So we have to be very specific about the regions."
 - Every AZ 3D video is about ONE named place people live in or visit: a lake, river, mountain, village or town of one region. The region is named in the first line, the first subtitle, the caption and the hashtags (#Mingəçevir, #Şəki…).

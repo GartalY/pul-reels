@@ -1,3 +1,5 @@
+PARKED 1 Jan 2027: not about the USA (Gartal: English page only USA). Do not use.
+
 # Whyverse — "The deepest hole humans ever drilled" (Kola)
 Cutaway of the ground: a 23 cm steel cap on a rusty field -> camera falls down the hole -> Burj Khalifa, Grand Canyon, Titanic depth, Everest upside down pass by -> 12,262 m, 180 C -> pull back to the whole Earth: the hole is a scratch.
 Hook frame: a dinner-plate-sized cap and under it a 12 km shaft in cross-section. Live number: depth.

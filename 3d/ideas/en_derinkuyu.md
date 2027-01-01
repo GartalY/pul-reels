@@ -1,3 +1,5 @@
+PARKED 1 Jan 2027: not about the USA (Gartal: English page only USA). Do not use.
+
 # Whyverse — "The city hidden under a house" (Derinkuyu, Turkey)
 Ordinary street in Cappadocia -> a basement wall is knocked down -> cutaway: level after level of rooms, stables, wells, a rolling stone door closing -> people with oil lamps -> back up to the street: nothing to see.
 Hook frame: a small stone house with a whole city in cross-section under it. Live number: depth and level.

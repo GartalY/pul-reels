@@ -1,0 +1,197 @@
+{
+ "date": "2027-01-02",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "3D video Səbayıl (2 Jan = bilirdinizmi 3D day, built by the 05:23 task, topic approved by Gartal) — if it is missing: trend or facts[1]"
+ },
+ "planned_note": "Planned in the 2027-01-01 09:10 run. Sat 2 Jan = bilirdinizmi 3D day (Səbayıl, 3d/ideas/az_sebayil.md): never replace a scheduled 3D video. facts[0] = Arif Məlikov, «Məhəbbət əfsanəsi»; Yuri Grigorovich, who staged it, was born exactly 100 years ago on 2 Jan 1927. facts[1] = Bakı–Şollar water pipeline, animated backup. Other spares: Çövkən (if unused 1 Jan), Murtuza Muxtarov, Duzdağ, Kasparov–Deep Blue, Batabat, Azersky, Gəmiqaya, Qara Qarayev.",
+ "format_log": {
+  "13:00": "fact",
+  "18:30": "3d"
+ },
+ "pending_schedule": [],
+ "format_13": "fact",
+ "loved_person_soon": [
+  {
+   "who": "Səməndər Rzayev, actor",
+   "date": "2 Jan (born 2 Jan 1945 in Ağsu, 82 years)",
+   "note": "Not a round number and 2 Jan is a 3D day. He died at 41: sober tone.",
+   "sources": [
+    "https://medeniyyet.info.az/page/news/42139/Teqvim--31-dekabr--4-yanvar.html",
+    "https://en.wikipedia.org/wiki/Samandar_Rzayev"
+   ]
+  },
+  {
+   "who": "Kövkəb Səfərəliyeva, pianist",
+   "date": "3 Jan (born 3 Jan 1907, 120 years)",
+   "note": "Jubilee, but less of a household name. 3 Jan is a photo day. Needs a second source.",
+   "sources": [
+    "https://medeniyyet.info.az/page/news/42139/Teqvim--31-dekabr--4-yanvar.html"
+   ]
+  },
+  {
+   "who": "Üzeyir Hacıbəyov / first film «Arşın mal alan»",
+   "date": "3 Jan (first shown in Baku 3 Jan 1917, 110 years)",
+   "note": "Strongest candidate for the 3 Jan photo day: a name everyone knows + round date. Date agreed by the culture calendar and Wikipedia. Silent film of a musical comedy; Hüseynqulu Sarabski as Əsgər, and a man, Əhməd Ağdamski, as Gülçöhrə (Wikipedia). The 1945 film was already told: use only the 1917 one.",
+   "sources": [
+    "https://medeniyyet.info.az/page/news/42139/Teqvim--31-dekabr--4-yanvar.html",
+    "https://en.wikipedia.org/wiki/The_Cloth_Peddler_(1917_film)"
+   ]
+  },
+  {
+   "who": "Rafael Dadaşov, actor",
+   "date": "4 Jan (born 4 Jan 1946, 81 years)",
+   "note": "4 Jan is a 3D day. Needs a second source; check his current status first.",
+   "sources": [
+    "https://medeniyyet.info.az/page/news/42139/Teqvim--31-dekabr--4-yanvar.html"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "cat": "Musiqi / Balet (Arif Məlikov, «Məhəbbət əfsanəsi»)",
+   "subject": "Arif Məlikov (born Baku 13 Sep 1933, d. 2019), ballet «Məhəbbət əfsanəsi», premiere 23 March 1961, Kirov (Mariinsky) Theatre, Leningrad, when he was 27; choreography Yuri Grigorovich (born 2 Jan 1927: centenary on posting day), first conductor Niyazi (Heydar Aliyev Foundation). Libretto by Nazim Hikmət from his play about Fərhad and Şirin, written in prison in 1948. Staged in more than 60 theatres (Foundation); Məlikov himself said 64 in 1995. Hikmət told him that it would be staged in Istanbul one day, 'you will see it, I will not'; he died in 1963 and it was staged in Istanbul in 2002, his centenary year.",
+   "context_check": "(1) Age: 13 Sep 1933 → 23 Mar 1961 = 27. Interviews say 26 or 28, both wrong by the dates. (2) Date: Foundation and a theatre listing say 23 March, the Bolshoi page 23 May → use only the year on screen. (3) Azerbaijan International once says the Bolshoi danced it first: wrong, it was Leningrad. (4) The Istanbul words are Məlikov's own memory → 'Məlikovun danışdığına görə'. (5) 60+ stagings comes from Azerbaijani sources → 'deyilənə görə' is not needed, but never 'ən çox səhnələşdirilən'. (6) Hikmət's prison: one neutral word, no politics. (7) The Məlikov photo is from his later years → label only his name, never '27 yaş' on it.",
+   "hook_options": [
+    "27 YAŞLI BAKILI, 60-DAN ÇOX TEATR: «MƏHƏBBƏT ƏFSANƏSİ»",
+    "1961: BAKILI BƏSTƏKAR LENİNQRAD SƏHNƏSİNDƏ",
+    "NAZİM HİKMƏT DEDİ: «SƏN GÖRƏCƏKSƏN, MƏN YOX»",
+    "HƏBSXANADA YAZILAN PYES, BAKIDA YAZILAN MUSİQİ",
+    "1 BALET, 60-DAN ÇOX TEATR: ARİF MƏLİKOV"
+   ],
+   "reel_hook": "27 YAŞLI BAKILI, 60-DAN ÇOX TEATR: «MƏHƏBBƏT ƏFSANƏSİ»",
+   "hook_pick_reason": "Two numbers, Baku and the ballet's name; Hikmət's prediction is kept for the end.",
+   "reel_beats": [
+    "1961-ci ildə Leninqradda «Məhəbbət əfsanəsi» baletinin premyerası oldu.",
+    "Musiqini bakılı Arif Məlikov yazmışdı. Onun cəmi 27 yaşı var idi.",
+    "Balet Fərhad və Şirindən danışır. Süjet Nazim Hikmətin həbsxanada yazdığı pyesdən götürülüb.",
+    "Əsəri Yuri Qriqoroviç səhnəyə qoydu. Yanvarın 2-si onun 100 illiyidir.",
+    "Balet sonra dünyada 60-dan çox teatrda göstərildi.",
+    "Nazim Hikmət Məlikova demişdi: «Bu balet İstanbulda da oynanacaq. Sən görəcəksən, mən yox». 2002-ci ildə bu, həqiqət oldu!"
+   ],
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Teatrı sevən dostuna göndər",
+   "caption": "Arif Məlikov və «Məhəbbət əfsanəsi»: Bakıdan 60-dan çox teatra\n\nArif Məlikov 1933-cü ildə Bakıda doğulub. «Məhəbbət əfsanəsi» baletinin premyerası 1961-ci ildə Leninqradda, indiki Mariinski teatrında olanda onun 27 yaşı var idi. Tamaşaya ilk dəfə maestro Niyazi dirijorluq edib.\n\nBaletin librettosunu Nazim Hikmət yazıb. O, Fərhad və Şirin haqqında pyesi 1948-ci ildə həbsxanada qələmə almışdı. Baleti səhnəyə qoyan Yuri Qriqoroviç 1927-ci il yanvarın 2-də doğulub, yəni bu gün onun 100 illiyidir.\n\nMəlikovun danışdığına görə, Nazim Hikmət ona baletin bir gün İstanbulda da göstəriləcəyini demişdi. Şair 1963-cü ildə vəfat etdi. Balet isə 2002-ci ildə, onun 100 illiyində İstanbulda səhnəyə qoyuldu.\n\n📩 Teatrı sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Heydər Əliyev Fondu, Azerbaijan International, Wikipedia\nFoto: Ramin Kuliev (CC BY-SA 4.0), Hans-Joachim Koch (CC BY-SA 4.0), E. Minçenokun şəxsi arxivi (CC BY 4.0) — Wikimedia Commons\n\n#ArifMəlikov #balet #NazimHikmət #Bakı #bilirdinizmi",
+   "first_comment": "Siz hansı Azərbaycan baletinə baxmısınız? 👇",
+   "youtube_title": "Arif Məlikov: 27 yaşlı bakılının baleti 60-dan çox teatrda #ArifMəlikov #balet #Bakı",
+   "tag": "none — the people in the story have died",
+   "photo": {
+    "path": "fetch/img/0102_1_melikov.jpg",
+    "credit": "Ramin Kuliev, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arif_Malikov.jpg",
+    "cx": 0.45,
+    "cy": 0.35,
+    "full": true,
+    "note": "1010×1400 colour portrait, later years, no watermark seen."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/0102_1_legenda.jpg",
+     "credit": "E. Minçenokun şəxsi arxivi, CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Э._Минченок_(Ширин),_Б._Брегвадзе_(Ферхад)._Балет_«Легенда_о_любви».jpg",
+     "note": "424×670, Minçenok (Şirin) and Breqvadze (Fərhad) in this very ballet; small → sharp copy on a blurred fill. Best story picture."
+    },
+    {
+     "path": "fetch/img/0102_1_hikmet.jpg",
+     "credit": "Hans-Joachim Koch, 1956, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Nâzım_Hikmet,_Berlin_1956_(1).jpg",
+     "note": "1600×2263 B/W, excellent → beats 3 and 6."
+    }
+   ],
+   "sources": [
+    "https://heydar-aliyev-foundation.org/en/content/view/59/5373",
+    "https://en.wikipedia.org/wiki/Arif_Malikov",
+    "https://azer.com/aiweb/categories/magazine/ai131_folder/131_articles/131_malikov_arif.html",
+    "https://azer.com/aiweb/categories/magazine/31_folder/31_articles/31_immortalmusic.html",
+    "https://en.wikipedia.org/wiki/Yury_Grigorovich",
+    "https://www.bolshoi.ru/en/performances/ballet/Legend-of-Love"
+   ],
+   "build_note": "Post on 2 Jan: 'bu gün onun 100 illiyidir' is true only that day. If it slips, change that sentence."
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Mühəndislik / Şəhər tarixi (Bakı–Şollar su kəməri)",
+   "subject": "Bakı–Şollar water pipeline: 187 km from the springs near Xudat (Xaçmaz) to Baku, put into use February 1917. British engineer William Heerlein Lindley invited in 1899; real work started 1904, stopped after the 1905 revolution, main building about 1911–1917. First about 16 000 m³ a day, 109 000 m³ by the 1930s. Still working. Lindley (1853–1917), who also worked on water systems in Warsaw, Prague and Iași, died on 30 Dec 1917, the year the water arrived.",
+   "context_check": "(1) Opening day: 18 or 20 February 1917 by source; people may have used the water from January → 'fevralında' in the caption, only '1917' in the voice. (2) Length: 187 km (AZ sources) vs 110 miles = 177 km (Azerbaijan International) → '187 km', source named in the caption. (3) Tağıyev: popular stories say he paid for the line; one historian says the money was a 27 M rouble city loan → say only that he invited/supported Lindley, or leave him out. (4) Invited in 1899; '1889' in one article is a slip. (5) 'Longest in Europe' not verified → don't say it. (6) 'The whole 187 km by gravity' not verified → don't say it. (7) Cholera: one short neutral mention at most. (8) In the group photos the exact position of Lindley is not stated → label 'ŞOLLAR TİKİNTİSİ', not one face.",
+   "hook_options": [
+    "187 KM: BAKIYA İÇMƏLİ SU BELƏ GƏLDİ",
+    "18 İL GÖZLƏYƏN SU: BAKI–ŞOLLAR KƏMƏRİ",
+    "1917: BAKININ KRANINDAN DAĞ SUYU AXDI",
+    "187 KM BORU, 110 YAŞ: ŞOLLAR HƏLƏ DƏ İŞLƏYİR",
+    "BAKIYA SU GƏTİRƏN İNGİLİS: 18 İL, 187 KM"
+   ],
+   "reel_hook": "187 KM, 18 İL: BAKIYA ŞOLLAR SUYU BELƏ GƏLDİ",
+   "hook_pick_reason": "Two numbers plus a word every Baku family uses; the engineer's fate is the payoff.",
+   "reel_beats": [
+    "XIX əsrin sonunda Bakı böyüyürdü, amma şəhərdə təmiz su çatmırdı.",
+    "1899-cu ildə şəhər ingilis mühəndis Vilyam Lindleyi dəvət etdi.",
+    "O, bol və təmiz suyu Bakıdan 187 kilometr uzaqda, Xudat yaxınlığındakı Şollarda tapdı.",
+    "İnqilab və müharibə işi dəfələrlə ləngitdi."
+   ],
+   "twist": "Su Bakıya yalnız 1917-ci ildə, 18 il sonra çatdı.",
+   "payoff": "Lindley həmin ilin dekabrında vəfat etdi. Onun layihə etdiyi kəmər isə bu gün də işləyir!",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Şollar suyu Bakıya yüz səksən yeddi kilometr yol gəlir. Amma şəhər bu suyu düz on səkkiz il gözləyib. On doqquzuncu əsrin sonunda Bakı sürətlə böyüyürdü və təmiz su çatmırdı. Min səkkiz yüz doxsan doqquzuncu ildə şəhər ingilis mühəndis Vilyam Lindleyi dəvət etdi. O, bol və təmiz suyu Xudat yaxınlığında, Şollarda tapdı. Lakin inqilab, sonra da müharibə işi ləngitdi. Su Bakıya yalnız min doqquz yüz on yeddinci ildə çatdı. Lindley həmin ilin dekabrında vəfat etdi. Onun layihə etdiyi kəmər isə bu gün də işləyir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 «Şollar suyu kimisi yoxdur» deyən dostuna göndər",
+   "caption": "Şollar suyu Bakıya necə gəldi: 187 km və 18 il\n\nXIX əsrin sonunda Bakıda təmiz su çatmırdı. 1899-cu ildə şəhər ingilis mühəndis Vilyam Lindleyi dəvət etdi. O, suyu Xudat yaxınlığındakı Şollar bulaqlarında tapdı. 1905-ci il inqilabı və Birinci Dünya müharibəsi işi ləngitdi. 187 kilometrlik kəmər 1917-ci ilin fevralında istifadəyə verildi.\n\nLindley Varşava və Praqada da su və kanalizasiya sistemləri üzərində işləmişdi. O, 1917-ci il dekabrın 30-da vəfat etdi. Kəmər isə bu gün də işləyir.\n\n📩 «Şollar suyu kimisi yoxdur» deyən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Azerbaijan International, Bakı-Xəbər, Sizinyol, Wikipedia\nFoto: naməlum müəlliflər (ictimai mülkiyyət) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#Şollar #Bakı #su #tarix #bilirdinizmi",
+   "first_comment": "Evinizə Şollar suyu gəlir? 👇",
+   "youtube_title": "Şollar suyu Bakıya necə gəldi: 187 km, 18 il #Şollar #Bakı #tarix",
+   "tag": "none — historical",
+   "visual_ideas": [
+    "Frame 0: water fills a glass, pipe line behind it, '187 KM · 18 İL'.",
+    "Lindley portrait full-bleed, label 'VİLYAM LİNDLEY'.",
+    "Map Xudat–Şollar → Bakı, blue line grows with a km counter to 187.",
+    "Construction group photo and the 1910s car on the road to the works.",
+    "Year counter 1899 → 1917, a tap opens; CTA + send line."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/0102_2_eng1.jpg",
+     "credit": "Naməlum müəllif (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:William_Heerlein_Lindley,_Mammad_Hasan_Hajinski_and_other_engineers_in_the_construction_of_the_Shollar_water_system.jpg",
+     "note": "2048×1293, engineers on site; crop off the handwriting at the top."
+    },
+    {
+     "path": "fetch/img/0102_2_eng2.jpg",
+     "credit": "Naməlum müəllif (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:William_Heerlein_Lindley,_Mammad_Hasan_Hajinski_and_other_engineers_in_the_construction_of_the_Shollar-Baku_water_system.jpg",
+     "note": "2048×1327, second shot; crop off the handwriting at the top."
+    },
+    {
+     "path": "fetch/img/0102_2_way.jpg",
+     "credit": "Naməlum müəllif (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:On_the_way_to_irrigation_structures_of_the_Shollar-Baku_water_system.jpg",
+     "note": "1912×1368, old car on the way to the works."
+    },
+    {
+     "path": "fetch/img/0102_2_lindley.jpg",
+     "credit": "Naməlum müəllif (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:W_H_Lindley_(1853_1917)_COV_Praha_Bubenec.jpg",
+     "note": "2636×3828, photo of a framed portrait at an angle with reflections → crop tightly to the face, no frame."
+    }
+   ],
+   "sources": [
+    "https://azer.com/aiweb/categories/magazine/ai102_folder/102_articles/102_shollar_zelichowski.html",
+    "https://azer.com/aiweb/categories/magazine/ai102_folder/102_articles/102_shollar_chronology.html",
+    "https://www.baki-xeber.com/iqtisadiyyat/58306.html",
+    "https://sizinyol.org/108-ildir-isl%C9%99y%C9%99n-sollar-su-k%C9%99m%C9%99rinin-baslangic-noqt%C9%99si-fotolar/",
+    "https://en.wikipedia.org/wiki/William_Heerlein_Lindley"
+   ]
+  }
+ ],
+ "photo_note": "All photos opened on 1 Jan as a contact sheet; no watermark seen. Look at full size before the build."
+}

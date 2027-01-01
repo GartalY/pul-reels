@@ -1,3 +1,11 @@
+## GARTAL 2027-01-01 — TRIAL REELS ARE ON (bilirdinizmi_az, Instagram, newest)
+The page reached 200 followers; Gartal asked to start. Overrides "TRIAL REELS DON'T WORK FOR US" and both older "paused/suspended" notes.
+- The 13:00 static reel goes to Instagram as instagramData.type "TRIAL_REEL" (non-followers see it first; not on the grid). 18:30 reels, photo and 3D, stay normal REELs. TikTok and YouTube unchanged.
+- The connector ignores shareTrialAutomatically (it came back false on 1 Jan). So a winner is shared by Gartal by hand: open the trial reel in the app, "Share to everyone". Tell him only when one is clearly above the page's usual 13:00 result after 72 hours.
+- Instagram checks the follower count at publishing time. If it refuses a trial, the same reel goes out once as a normal REEL that day, and the next one is normal until followers are back at 200.
+- Judge after two weeks (Sunday review, 17 Jan): trial views vs the earlier 13:00 normal reels. Report and suggest only.
+- Whyverse: not yet, until its own Instagram has 200 followers.
+
 ## GARTAL 2026-12-31 (late evening) — ELEVENLABS STARTER IS ACTIVE + 2 JAN TOPIC (newest)
 - Gartal bought the ElevenLabs Starter plan: 32 530 credits, renews 31 Jan 2027. Overrides every older "free plan" note. Still only one take per script; Arif only, AZ only. If credits run low, tell Gartal the same day. Claude never pays.
 - Recordings made BEFORE this were on the free plan: never pick those reels for a paid boost (Göygöl included). New recordings are fine.

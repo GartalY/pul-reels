@@ -182,7 +182,7 @@
  },
  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2027-01-01_1300_shell_thumb_yt.jpg",
  "metricool": {
-  "13:00 Shell (static, music, IG REEL)": 496498193
+  "13:00 Shell (static, music, IG TRIAL_REEL)": 497044020
  },
  "tiktok": {
   "13:00 Shell": 496498487
@@ -194,5 +194,6 @@
   "13:00": "not confirmed",
   "note": "Shell's Instagram handle was not found on a readable page of shell.com or in reliable media, so no tag and no @handle."
  },
- "status_note": "Only 13:00 is scheduled. 18:30 is still to be built on 1 Jan (14:47 + 15:23 tasks)."
+ "status_note": "Only 13:00 is scheduled. 18:30 is still to be built on 1 Jan (14:47 + 15:23 tasks).",
+ "ig_trial": true
 }

@@ -1,0 +1,22 @@
+{
+ "hook": "100+ YEARS",
+ "hook_sub": "since anyone named a new living penguin species. Then came this one.",
+ "hook_dur": 1.3,
+ "first_pill": "MEET THE NEW ONE",
+ "beats": [
+  "The southeastern gentoo, from the remote Kerguelen Islands. It looks like any other gentoo.",
+  "In 2026, scientists compared 64 genomes. Their answer: gentoos are four species, not one.",
+  "The catch: climate models say it could lose much of its habitat by 2050."
+ ],
+ "credit": "Photos: Antoine Lamielle, Kerguelen 2020 (CC BY-SA 4.0) · Sources: Communications Biology, UC Berkeley",
+ "cta": "Send this to a penguin lover",
+ "seed": 101,
+ "out_dur": 1.4,
+ "preview_at": [0, 3, 7, 12, 14.6],
+ "photos": [
+  {"file": "whyverse/static/2027-01-01_new-penguin-species/p1.jpg", "from_beat": 0, "cx": 0.5},
+  {"file": "whyverse/static/2027-01-01_new-penguin-species/p2.jpg", "from_beat": 0, "cx": 0.6},
+  {"file": "whyverse/static/2027-01-01_new-penguin-species/p3.jpg", "from_beat": 1, "cx": 0.62},
+  {"file": "whyverse/static/2027-01-01_new-penguin-species/p4.jpg", "from_beat": 2, "cx": 0.72}
+ ]
+}

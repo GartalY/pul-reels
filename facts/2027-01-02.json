@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "status": "planned",
+ "status": "scheduled",
  "format": "quality_reset_2026-11-12",
  "content_format": {
   "13:00": "static factgen reel (facts[0])",
@@ -67,19 +67,20 @@
     "HƏBSXANADA YAZILAN PYES, BAKIDA YAZILAN MUSİQİ",
     "1 BALET, 60-DAN ÇOX TEATR: ARİF MƏLİKOV"
    ],
-   "reel_hook": "27 YAŞLI BAKILI, 60-DAN ÇOX TEATR: «MƏHƏBBƏT ƏFSANƏSİ»",
+   "reel_hook": "ARİF MƏLİKOV: 27 YAŞINDA PREMYERA, SONRA 60-DAN ÇOX TEATR",
    "hook_pick_reason": "Two numbers, Baku and the ballet's name; Hikmət's prediction is kept for the end.",
    "reel_beats": [
     "1961-ci ildə Leninqradda «Məhəbbət əfsanəsi» baletinin premyerası oldu.",
     "Musiqini bakılı Arif Məlikov yazmışdı. Onun cəmi 27 yaşı var idi.",
     "Balet Fərhad və Şirindən danışır. Süjet Nazim Hikmətin həbsxanada yazdığı pyesdən götürülüb.",
-    "Əsəri Yuri Qriqoroviç səhnəyə qoydu. Yanvarın 2-si onun 100 illiyidir.",
-    "Balet sonra dünyada 60-dan çox teatrda göstərildi.",
-    "Nazim Hikmət Məlikova demişdi: «Bu balet İstanbulda da oynanacaq. Sən görəcəksən, mən yox». 2002-ci ildə bu, həqiqət oldu!"
+    "Baleti Yuri Qriqoroviç səhnəyə qoydu. O, 1927-ci il yanvarın 2-də, düz 100 il əvvəl doğulub.",
+    "Sonra balet dünyada 60-dan çox teatrda göstərildi.",
+    "Məlikov danışırdı ki, Nazim Hikmət ona belə deyib: «Bu balet İstanbulda da göstəriləcək. Sən görəcəksən, mən yox».",
+    "Şair 1963-cü ildə vəfat etdi. 2002-ci ildə isə balet İstanbulda səhnəyə qoyuldu."
    ],
    "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
    "send_line": "📩 Teatrı sevən dostuna göndər",
-   "caption": "Arif Məlikov və «Məhəbbət əfsanəsi»: Bakıdan 60-dan çox teatra\n\nArif Məlikov 1933-cü ildə Bakıda doğulub. «Məhəbbət əfsanəsi» baletinin premyerası 1961-ci ildə Leninqradda, indiki Mariinski teatrında olanda onun 27 yaşı var idi. Tamaşaya ilk dəfə maestro Niyazi dirijorluq edib.\n\nBaletin librettosunu Nazim Hikmət yazıb. O, Fərhad və Şirin haqqında pyesi 1948-ci ildə həbsxanada qələmə almışdı. Baleti səhnəyə qoyan Yuri Qriqoroviç 1927-ci il yanvarın 2-də doğulub, yəni bu gün onun 100 illiyidir.\n\nMəlikovun danışdığına görə, Nazim Hikmət ona baletin bir gün İstanbulda da göstəriləcəyini demişdi. Şair 1963-cü ildə vəfat etdi. Balet isə 2002-ci ildə, onun 100 illiyində İstanbulda səhnəyə qoyuldu.\n\n📩 Teatrı sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Heydər Əliyev Fondu, Azerbaijan International, Wikipedia\nFoto: Ramin Kuliev (CC BY-SA 4.0), Hans-Joachim Koch (CC BY-SA 4.0), E. Minçenokun şəxsi arxivi (CC BY 4.0) — Wikimedia Commons\n\n#ArifMəlikov #balet #NazimHikmət #Bakı #bilirdinizmi",
+   "caption": "Arif Məlikov və «Məhəbbət əfsanəsi»: Bakıdan 60-dan çox teatra\n\nArif Məlikov 1933-cü ildə Bakıda doğulub. «Məhəbbət əfsanəsi» baletinin premyerası 1961-ci ildə Leninqradda, indiki Mariinski teatrında olanda onun 27 yaşı var idi. Tamaşaya ilk dəfə maestro Niyazi dirijorluq edib.\n\nBaletin librettosunu Nazim Hikmət yazıb. O, Fərhad və Şirin haqqında pyesi 1948-ci ildə həbsxanada qələmə almışdı. Baleti səhnəyə qoyan Yuri Qriqoroviç 1927-ci il yanvarın 2-də doğulub, yəni bu gün onun 100 illiyidir.\n\nMəlikovun danışdığına görə, Nazim Hikmət ona baletin bir gün İstanbulda da göstəriləcəyini demişdi. Şair 1963-cü ildə vəfat etdi. Balet isə 2002-ci ildə, onun 100 illiyində İstanbulda səhnəyə qoyuldu.\n\n📩 Teatrı sevən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Heydər Əliyev Fondu, Azerbaijan International, Wikipedia\nFoto: Ramin Kuliev (CC BY-SA 4.0), Hans-Joachim Koch (CC BY-SA 4.0), ICOLEF / visualtravelguide.com (CC BY-SA 4.0), E. Minçenokun şəxsi arxivi (CC BY 4.0), Bernard Gotfryd (ictimai mülkiyyət) — Wikimedia Commons\n\n#ArifMəlikov #balet #NazimHikmət #Bakı #bilirdinizmi",
    "first_comment": "Siz hansı Azərbaycan baletinə baxmısınız? 👇",
    "youtube_title": "Arif Məlikov: 27 yaşlı bakılının baleti 60-dan çox teatrda #ArifMəlikov #balet #Bakı",
    "tag": "none — the people in the story have died",
@@ -104,6 +105,21 @@
      "credit": "Hans-Joachim Koch, 1956, CC BY-SA 4.0",
      "source": "https://commons.wikimedia.org/wiki/File:Nâzım_Hikmet,_Berlin_1956_(1).jpg",
      "note": "1600×2263 B/W, excellent → beats 3 and 6."
+    },
+    {
+     "path": "fetch/img/0102_1_grig_crop.jpg",
+     "credit": "Bernard Gotfryd, 1979, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Yuri_Grigorovich,_Art_Director_of_Bolshoi_(cropped,_retouched).jpg"
+    },
+    {
+     "path": "fetch/img/0102_1_mariinsky.jpg",
+     "credit": "ICOLEF / visualtravelguide.com, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Théâtre_Mariinsky,_place_du_Théâtre,_Saint-Pétersbourg_(2006).jpg"
+    },
+    {
+     "path": "fetch/img/0102_1_hikmet3.jpg",
+     "credit": "Hans-Joachim Koch, 1956, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Nâzım_Hikmet,_Berlin_1956.jpg"
     }
    ],
    "sources": [
@@ -114,7 +130,8 @@
     "https://en.wikipedia.org/wiki/Yury_Grigorovich",
     "https://www.bolshoi.ru/en/performances/ballet/Legend-of-Love"
    ],
-   "build_note": "Post on 2 Jan: 'bu gün onun 100 illiyidir' is true only that day. If it slips, change that sentence."
+   "build_note": "Post on 2 Jan: 'bu gün onun 100 illiyidir' is true only that day. If it slips, change that sentence.",
+   "build_change": "Hook now names Arif Məlikov and says 27 was his age at the premiere (the photo is from his later years). Hikmət quote attributed to Məlikov; the last beat split in two. Real photos added: Grigorovich 1979, Mariinsky Theatre, second Hikmət portrait."
   },
   {
    "n": 2,
@@ -193,5 +210,28 @@
    ]
   }
  ],
- "photo_note": "All photos opened on 1 Jan as a contact sheet; no watermark seen. Look at full size before the build."
+ "photo_note": "All photos opened on 1 Jan as a contact sheet; no watermark seen. Look at full size before the build.",
+ "status_note": "Only 13:00 is scheduled. 18:30 (3D Səbayıl) is still to be built by the 05:23 task on 2 Jan; empty in getScheduledPosts at 20:59 on 1 Jan.",
+ "media": {
+  "13:00 Arif Məlikov": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2027-01-02_1300_arif_melikov.mp4"
+ },
+ "music_seed": 45743,
+ "audio_check": {
+  "integrated_lufs": -30.0
+ },
+ "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2027-01-02_1300_arif_melikov_thumb_yt.jpg",
+ "metricool": {
+  "13:00 Arif Məlikov (static, music, IG REEL)": 498005223
+ },
+ "tiktok": {
+  "13:00 Arif Məlikov": 498005245
+ },
+ "youtube": {
+  "13:00 Arif Məlikov": 498005277
+ },
+ "tag": {
+  "13:00": "none — the people in the story have died"
+ },
+ "ig_trial": false,
+ "ig_trial_note": "Normal REEL: trial refused on 1 Jan, last follower count in Metricool 198 (30 Dec), below the 210 retry rule."
 }

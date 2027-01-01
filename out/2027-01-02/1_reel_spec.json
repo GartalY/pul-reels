@@ -1,0 +1,19 @@
+{
+ "hook": "ARİF MƏLİKOV: 27\u00a0YAŞINDA PREMYERA, SONRA 60-DAN\u00a0ÇOX TEATR",
+ "beats": [
+  "1961-ci ildə Leninqradda «Məhəbbət əfsanəsi» baletinin premyerası oldu.",
+  "Musiqini bakılı Arif Məlikov yazmışdı. Onun cəmi 27 yaşı var idi.",
+  "Balet Fərhad və Şirindən danışır. Süjet Nazim Hikmətin həbsxanada yazdığı pyesdən götürülüb.",
+  "Baleti Yuri Qriqoroviç səhnəyə qoydu. O, 1927-ci il yanvarın 2-də, düz 100 il əvvəl doğulub.",
+  "Sonra balet dünyada 60-dan çox teatrda göstərildi.",
+  "Məlikov danışırdı ki, Nazim Hikmət ona belə deyib: «Bu balet İstanbulda da göstəriləcək. Sən görəcəksən, mən yox».",
+  "Şair 1963-cü ildə vəfat etdi. 2002-ci ildə isə balet İstanbulda səhnəyə qoyuldu."
+ ],
+ "pills": ["MARİİNSKİ TEATRI", "ARİF MƏLİKOV", "NAZİM HİKMƏT", "YURİ QRİQOROVİÇ", "60-DAN ÇOX TEATR", "NAZİM HİKMƏT", "ARİF MƏLİKOV"],
+ "photo_beats": {
+  "0": "out/2027-01-02/p1_mariinski.jpg", "1": "out/2027-01-02/p2_melikov.jpg", "2": "out/2027-01-02/p3_hikmet.jpg",
+  "3": "out/2027-01-02/p4_grigorovich.jpg", "4": "out/2027-01-02/p5_legenda.jpg", "5": "out/2027-01-02/p6_hikmet.jpg", "6": "out/2027-01-02/p7_melikov.jpg"
+ },
+ "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+ "full": true, "hook_bg": true, "hook_s": 3.0
+}

@@ -9,7 +9,7 @@
  "planned_note": "Planned in the 2026-12-31 09:10 run. Fri 1 Jan = Whyverse 3D day, so bilirdinizmi gets its usual 18:30 Arif reel. READY candidate: `trend` in facts/2026-12-31.json (chips and sweet fizzy drinks become excise goods on 1 January), full script and photos. facts[0] = Shell + Baku oil (business, new). facts[1] = Çövkən (culture), chosen over the Muxtarov spare so the day is not oil twice. Other spares: Murtuza Muxtarov / Səadət sarayı (31 Dec facts[1]), Duzdağ if unused, Kasparov–Deep Blue, Batabat, Azersky, Gəmiqaya, Qara Qarayev.",
  "format_log": {
   "13:00": "fact",
-  "18:30": "trend — or fact if facts[1] is used"
+  "18:30": "trend"
  },
  "pending_schedule": [],
  "format_13": "fact",
@@ -432,6 +432,42 @@
    "generated_at": "14:58 Baku",
    "note": "Starter plan; remaining_after = 32530 - 354 (calculated)"
   },
-  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold; Arif pauses little between sentences. On-screen film title in quotes: «Bir cənub şəhərində»."
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold; Arif pauses little between sentences. On-screen film title in quotes: «Bir cənub şəhərində».",
+  "status": "scheduled",
+  "metricool": {
+   "instagram": 497585661,
+   "tiktok": 497585678,
+   "youtube": 497585695
+  },
+  "media": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2027-01-01_1830_eldeniz_zeynalov.mp4",
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2027-01-01_1830_eldeniz_zeynalov_thumb_yt.jpg",
+  "agency_photos": [
+   "Kulis.az",
+   "Bizim Yol",
+   "Kinobiz.az"
+  ],
+  "voice_check": {
+   "result": "PASS",
+   "db_vs_raw_rel_200_500": {
+    "500-1000": -0.37,
+    "1000-2000": -0.76,
+    "2000-4000": -0.98,
+    "4000-6000": -0.49,
+    "6000-8000": -0.51,
+    "8000-10000": -0.41,
+    "10000-12000": -0.62
+   },
+   "loudness_lufs": -14.8,
+   "peak_dbfs": -1.4,
+   "chain": "raw mp3 -> highpass 60 + atempo 0.92 -> +0.3 s in 4 sentence pauses -> constant gain -> limiter"
+  },
+  "build": "60 fps 9x16, 28.9 s, 11 MB. Portrait, Səməd Vurğun, young photo, colour photo, Mikayıl Mirzə, portrait + end card.",
+  "photos": {
+   "P1": "0101t_eldeniz_filmfond.jpg",
+   "P2": "0101t_vurgun47.jpg",
+   "P3": "0101t_eldeniz_bizimyol.jpg (film not named on it)",
+   "P4": "0101t_eldeniz_kulis.jpg",
+   "P5": "0101t_mirze_kinobiz.jpg"
+  }
  }
 }

@@ -9,6 +9,7 @@ From 2 Jan 2027, EVERY Whyverse video (3D, trend Short, static fact, long episod
 - US politics: neutral facts only, at most one political Short a week, never election persuasion. AZ POLITICS RULE and the TikTok banned topics stay.
 - TIMES in America/New_York (set that timezone in Metricool): main Short or 3D video 12:00, static fact 19:00 (same New York day), cut Short 19:00. Long episode 14:00, as before (19:00 London). The old slots 19:00 Baku and 23:00 London are closed. New York 12:00 = 21:00 Baku, 19:00 = 04:00 Baku the next day (one hour earlier in Baku in summer).
 - 1 Jan posts already scheduled (Lituya Bay, penguin) stay as they are.
+- ONE main video per New York day. On 1 Jan the Lituya Bay 3D video (10:00 New York) is that video: build no other main Short for 1 Jan.
 - End question for locals: "Are you from here?", "Which state should we do next?"
 - TEST until 31 Jan (reviews/experiments.md, E-USA). Reviews only report and suggest.
 

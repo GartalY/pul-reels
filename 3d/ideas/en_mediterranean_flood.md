@@ -1,3 +1,5 @@
+PARKED 1 Jan 2027: not about the USA (Gartal: English page only USA). Do not use.
+
 # Whyverse — "When the Mediterranean was a desert" (Zanclean megaflood)
 Dry salt basin far below sea level, islands standing as mountains -> the Atlantic breaks through near Gibraltar -> torrent and a giant fall near Sicily -> the basin fills -> today's coast.
 Hook frame: a salt desert with the Atlantic pouring over the edge. Live number: water level, years.

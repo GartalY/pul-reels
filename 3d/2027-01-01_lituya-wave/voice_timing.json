@@ -1,0 +1,157 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "text": "In 1958, a wave in Alaska climbed higher than the Empire State Building.",
+   "start": 0.1,
+   "end": 5.708,
+   "pauses": [
+    [
+     1.49,
+     1.9
+    ],
+    [
+     3.16,
+     3.32
+    ]
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "This is Lituya Bay on a calm July evening, with three small fishing boats near its mouth.",
+   "start": 6.258,
+   "end": 11.717,
+   "pauses": [
+    [
+     8.89,
+     9.35
+    ],
+    [
+     9.44,
+     9.58
+    ]
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "At ten sixteen, a powerful earthquake shook the mountains,",
+   "start": 12.317,
+   "end": 15.685,
+   "pauses": [
+    [
+     13.24,
+     13.53
+    ]
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "and tens of millions of tons of rock broke loose, from up to nine hundred meters high, and fell into the water at the far end of the bay.",
+   "start": 15.905,
+   "end": 23.939,
+   "pauses": [
+    [
+     18.04,
+     18.16
+    ],
+    [
+     18.9,
+     19.31
+    ],
+    [
+     21.08,
+     21.48
+    ]
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "The splash shot up the opposite slope, ripping out the forest down to bare rock, and it stopped five hundred and twenty-four meters above the sea.",
+   "start": 24.689,
+   "end": 32.959,
+   "pauses": [
+    [
+     26.74,
+     27.14
+    ],
+    [
+     29.27,
+     29.71
+    ]
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "That is still the highest wave run-up ever recorded.",
+   "start": 33.659,
+   "end": 36.602,
+   "pauses": [
+    [
+     35.64,
+     35.75
+    ]
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "Then the wave raced down the bay at about one hundred and sixty kilometers an hour, and within minutes it reached the boats.",
+   "start": 37.352,
+   "end": 44.391,
+   "pauses": [
+    [
+     41.88,
+     42.42
+    ],
+    [
+     43.19,
+     43.33
+    ]
+   ]
+  },
+  {
+   "id": "l8",
+   "text": "One boat was lost with two people on board, but a father and his seven-year-old son rode over the wave and survived.",
+   "start": 45.091,
+   "end": 52.328,
+   "pauses": [
+    [
+     47.54,
+     48.04
+    ],
+    [
+     50.19,
+     50.47
+    ]
+   ]
+  },
+  {
+   "id": "l9",
+   "text": "Decades later, a clear line in the forest still showed how high the water had reached.",
+   "start": 53.078,
+   "end": 57.822,
+   "pauses": [
+    [
+     53.79,
+     54.04
+    ],
+    [
+     55.46,
+     55.57
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "text": "So, would you spend a night on a boat in this bay?",
+   "start": 58.472,
+   "end": 61.0,
+   "pauses": [
+    [
+     58.86,
+     59.01
+    ]
+   ]
+  }
+ ],
+ "total": 62.899541666666664
+}

@@ -53,7 +53,8 @@ def photo(n,a,b,k,bright=1.,sat=1.):
 _cap={}
 def clip(i,t):
     d=INFO[i]; f=int(round(t*FPS))-d['f0']; f=max(0,min(len(d['d'])-1,f)); k,r=divmod(f,60); p=f'work/seg/{i}_{k:02d}.mp4'
-    if not os.path.exists(p): return np.full((H,W,3),(90,110,70),np.float32),d['d'][f]
+    if not os.path.exists(p):
+        q=f"work/prev/{i}_{f+d['f0']}.jpg"; return (cv2.imread(q).astype(np.float32) if os.path.exists(q) else np.full((H,W,3),(90,110,70),np.float32)),d['d'][f]
     c=_cap.get(i)
     if not c or c[0]!=k or r<c[2]: c=[k,cv2.VideoCapture(p),-1,None]; _cap[i]=c
     while c[2]<r:
@@ -129,8 +130,8 @@ def quake(im,p,t,t0,t1):
     for k in range(6):
         u=(t-t0-k*.75)/2.6
         if 0<u<1:
-            r=20+430*u**.8; a=(1-u)**1.4*(1-ss(t1-1,t1,t))
-            aa(im,lambda d,S:d.ellipse(((p[0]-r)*S,(p[1]-r)*S,(p[0]+r)*S,(p[1]+r)*S),outline=(255,120,70,255),width=int((3+6*(1-u))*S)),a*.85)
+            r=20+430*u**.8; a=(1-u)**.9*(1-ss(t1-1,t1,t))
+            aa(im,lambda d,S:d.ellipse(((p[0]-r)*S,(p[1]-r)*S,(p[0]+r)*S,(p[1]+r)*S),outline=(255,96,48,255),width=int((5+9*(1-u))*S)),min(1,a*1.5))
 def lab(im,p,s,al,dx=22,dy=-26,size=40,col=WHT): text(im,s,p[0]+dx,p[1]+dy,size,col=col,al=al)
 _fish=None
 def fish(im,cx,cy,L,ph,flip,tint,al=1.):   # the real trout, swimming: its body bends along a wave
@@ -224,7 +225,7 @@ def over(im,i,t,ex):
     if a==181.3: name(im,t,182.9,186.0,'Çay foreli','Axar suda yaşayır')
     if id_=='s9':
         top=ex['deep'][1]
-        for j,(x0,d,v,L) in enumerate(((.20,.16,26,170),(.80,.24,-30,190),(.42,.34,24,210),(.62,.50,-22,230),(.36,.62,20,200),(.55,.17,34,150))):
+        for j,(x0,d,v,L) in enumerate(((.20,.16,26,170),(.72,.20,-30,190),(.40,.38,18,210),(.64,.37,-9,230),(.47,.58,12,200),(.34,.08,28,150))):
             L=L*(1+.25*ss(190.5,195.6,t)); xc=x0*W+v*(t-191.3); y=top+36+d*560+7*math.sin(t*.9+j); e=ss(186.2+j*.22,187.1+j*.22,t)
             fish(im,xc,y,L,t*6.2+j*1.7,v>0,.10+.36*d,e)
         name(im,t,187.3,191.0,'Bənddən sonra','Balıqlar gölün içində qalıb'); k=ss(192.6,193.2,t); name(im,t,191.2,196.4,'Çay foreli  →  Göl foreli' if t>193 else 'Nəsillər dəyişir','Uzun illər ərzində'); text(im,'Balıqlar böyüdülüb',W-92,1010,26,'u',(225,235,240),.85*ss(186.6,187,t),anchor='r')
@@ -235,7 +236,7 @@ def over(im,i,t,ex):
             aa(im,lambda d,S:(d.ellipse(((X-180)*S,(Y-180)*S,(X+180)*S,(Y+180)*S),outline=(214,40,40,255),width=28*S),d.line(((X-118)*S,(Y-118)*S,(X+118)*S,(Y+118)*S),fill=(214,40,40,255),width=26*S)),u)
     if a==200.6: name(im,t,201.2,204.6,'Kəpəz dağı',None)
     # ---- chapter 5
-    if id_=='s6': pin(im,ex['gol'] if ex['gol'] and ex['gol'][1]<1000 else None,'Göygöl',ss(212.4,212.9,t)*(1-ss(213.3,213.9,t)),110,sub='1 556 m'); pin(im,ex['maral'],'Maralgöl',ss(215.7,216.3,t),130,sub='təxminən 1 900 m')
+    if id_=='s6': pin(im,ex['gols'] if ex['gols'] and ex['gols'][1]<1060 else None,'Göygöl',ss(211.7,212.1,t)*(1-ss(213.4,213.8,t)),110,sub='1 556 m'); pin(im,ex['maral'],'Maralgöl',ss(215.7,216.3,t),130,sub='təxminən 1 900 m')
     if a==218.2: name(im,t,218.5,221.1,'Maralgöl','Həmin zəlzələdən sonra yaranıb')
     if a==221.2: name(im,t,221.6,224.0,'Maralgöl qışda',None)
     if a==224.1: name(im,t,226.3,230.0,'Buz: 10 sm','Yanvar 2025 (arxiv fotosu)',size=84,y=770)
@@ -243,7 +244,7 @@ def over(im,i,t,ex):
         u=ss(231.0,231.5,t); x,y=scarpt(t); pin(im,(x,y),'Uçqunun izi',u,120,46)
     if a==235.5: name(im,t,236.3,240.9,'1925','Azərbaycanın ilk qoruğu',size=112,y=860)
     if a==241.05: name(im,t,242.0,245.2,'Göygöl Milli Parkı','2008-ci ildən')
-    if id_=='s7': pin(im,ex['gol'],'Ağsu çayının suyu',ss(249.4,249.9,t)*(1-ss(251.2,251.6,t)),110); pin(im,ex['dam'],'Qaya bənd',ss(251.5,252,t),80); pin(im,ex['kepez'],'Kəpəz',ss(252.1,252.6,t),50)
+    if id_=='s7': pin(im,ex['gol'],'Ağsu çayının suyu',ss(249.4,249.9,t)*(1-ss(251.2,251.6,t)),110); pin(im,ex['dam7'],'Qaya bənd',ss(251.5,252,t),80); pin(im,ex['kepez'],'Kəpəz',ss(252.1,252.6,t),50)
     if a==254.0: name(im,t,254.5,256.6,'Gəncə',None)
     if kind=='m4':
         p,q=ex(GOL),ex(GENCE); k=ss(257.5,260.0,t); R=route(ex); n=len(R); m=max(2,int(k*(n-1))+1)
@@ -266,7 +267,7 @@ def over(im,i,t,ex):
     text(im,'@bilirdinizmi_az',92,44,28,'u',al=.9)
     if kind=='3': text(im,'Sxematik 3D təsvir',W-92,44,28,'u',al=.9,anchor='r')
     elif kind=='p': text(im,CRED[str(s[1])],W-92,46,24,'u',al=.85,anchor='r')
-    elif kind[0]=='m': text(im,'Relyef xəritəsi',W-92,46,24,'u',al=.85,anchor='r')
+    elif kind[0]=='m': text(im,'Sxematik xəritə' if kind=='m4' else 'Relyef xəritəsi',W-92,46,24,'u',al=.85,anchor='r')
 def smoothline(t):
     d=INFO['s8']; f=max(0,min(len(d['d'])-1,int(round(t*FPS))-d['f0'])); return [tuple(q) for q in d['d'][f]['line'] if q]
 def scarpt(t):

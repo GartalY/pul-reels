@@ -6,7 +6,7 @@ STATUS (Gartal 1 Jan 2027, 12:55 Budapest, final): ONE Azerbaijani and ONE Engli
 - After 4 AZ videos: compare views, minutes watched and new subscribers, AZ against EN. Report and suggest; Gartal decides.
 - He verifies the channel (covers) after he lands in Baku on 2 Jan. If the cover is missing, send him the jpg to upload in YouTube Studio.
 
-TOPIC ORDER: 1 Göygöl (full story) · 2 Zeynəb Xanlarova (life story, no politics) · 3 the best region video of January · then from comments.
+TOPIC ORDER: ~~1 Göygöl (full story)~~ DONE, scheduled 3 Jan 2027 20:00 Baku (az_long/2027-01-03_goygol/, Metricool 498566041, 3,378 credits) · 2 Zeynəb Xanlarova (life story, no politics) · 3 the best region video of January · then from comments.
 
 - YouTube only, 16:9, 1920x1080, about 5 minutes, Arif. Only Azerbaijan, one region or loved person.
 - #1: the full story of Göygöl ("Göygöl necə yaranıb?"), from 3d/2026-12-31_goygol/ (the 60 s Short: 209.8K TikTok, 17K YouTube in 19 h). New script with new parts, not a stretched Short: Kəpəz and the 1139 earthquake, the river that was blocked, the lake under the water, Maralgöl and the other lakes, today. Every new fact from 2 sources. Sober about the earthquake.
@@ -16,3 +16,4 @@ TOPIC ORDER: 1 Göygöl (full story) · 2 Zeynəb Xanlarova (life story, no poli
 - One 18:30 Short of the same week points to it (caption, first comment).
 - Goal: watch hours. YouTube ads need 1,000 subscribers + 8,000 watch hours in 365 days for new channels from 1 Feb 2027 (4,000 until 31 Jan); fan funding 500 + 3,000. Shorts-feed watching does not count.
 - After 4 videos: report average views and minutes watched, suggest going on, weekly, or stopping. Gartal decides.
+- CREDITS 2 Jan 03:40: 15,607 left, next reset 31 Jan. The daily voice alone needs about 18,900, so there is no room for a second Arif long video in January unless Gartal adds credits.

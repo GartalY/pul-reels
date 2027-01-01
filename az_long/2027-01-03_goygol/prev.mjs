@@ -1,0 +1,2 @@
+import fs from 'fs'; import { open } from './srv.mjs'; const {p,close}=await open('0.5'); fs.mkdirSync('work/prev',{recursive:true});
+for(const t of process.argv[2].split(',').map(Number)){ for(const [id,a,b] of await p.evaluate('window.LIST')) if(t>=a+.25&&t<=b-.2){const [d]=await p.evaluate(([i,t])=>window.shot(i,t,.9),[id,t]); fs.writeFileSync(`work/prev/${id}_${Math.round(t*30)}.jpg`,Buffer.from(d,'base64'));}} await close(); process.exit(0);

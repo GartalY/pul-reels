@@ -312,5 +312,108 @@
    }
   ]
  },
- "ig_trial_error": "13:00 trial refused: Trial Reel Not Enough Followers; reposted once as normal REEL 13:30 (already reposted, do not post again)"
+ "ig_trial_error": "13:00 trial refused: Trial Reel Not Enough Followers; reposted once as normal REEL 13:30 (already reposted, do not post again)",
+ "reel_1830": {
+  "topic": "Eldəniz Zeynalov (1 Jan 1937 Baku – 5 Nov 2001), comedy actor. Born on New Year's night 31 Dec 1936 → 1 Jan 1937 in Yuxarı Dağlı street. Səməd Vurğun was celebrating New Year at the neighbour Abdulla Şaiq's home; told a boy was born next door, he named him Eldəniz. At 13 on the Academic Drama Theatre stage as Gündüz in «Sevil». Film debut «Əhməd haradadır?» (1963); breakthrough Tofiq in «Bir cənub şəhərində» (1969). 30+ films and 100+ stage productions (State Film Fund). Honoured Artist 1974, People's Artist 2000. Friend Mikayıl Mirzə, People's Artist, actor and reciter, was born on the same day ten years later: 1 Jan 1947 (d. 2006).",
+  "format": "trend",
+  "loved_person": true,
+  "tiebreak": false,
+  "tiktok_swap": false,
+  "trend_check_2": "~14:55-15:05 Baku: searches for AZ news 1 Jan 2027, jubilees and birthdays, AZ athletes/awards, world news 1 Jan; report.az/apa.az/lent.az results. No living loved Azerbaijani with bigger news today, so the 09:10 pick stays. No 2027 jubilee article about Zeynalov found. oxu.az, report.az front page and Google Trends AZ not opened. Skipped: first babies of 2027, fireworks, fires, road accidents.",
+  "runner_ups": [
+   {
+    "story": "Mikayıl Mirzə, 80 years since his birth, also TODAY (1 Jan 1947). Could be its own reel, but he is the payoff of this one; fewer verified details and only one small photo.",
+    "loved_person": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Mikayil_Mirza",
+     "https://kinobiz.az/az/filmmaker/mikayil-mirza"
+    ]
+   },
+   {
+    "story": "Chips and sweet fizzy drinks are excise goods from today: full script and photos ready in `trend` of facts/2026-12-31.json. Re-check the import rate first. Note: taxes → never a boost pick.",
+    "loved_person": false,
+    "sources": [
+     "https://en.apa.az/finance/azerbaijan-to-impose-azn-1-excise-tax-per-kilogram-of-chips-542315",
+     "https://en.apa.az/official-news/azerbaijan-to-impose-excise-tax-on-sweetened-mineral-and-carbonated-beverages-545227"
+    ]
+   }
+  ],
+  "sources": [
+   "https://filmfond.az/2022/01/10/eld%C9%99niz-zeynalov-85/",
+   "https://kulis.az/xeber/media/bosqabindaki-kufteleri-qardasina-satan-aktyor-eldeniz-zeynalovun-heyat-hekayeti-20202",
+   "https://www.kinobiz.az/az/filmmaker/eldeniz-zeynalov",
+   "https://bizimyol.info/az/news/371351.html",
+   "https://en.wikipedia.org/wiki/Eldaniz_Zeynalov",
+   "https://en.wikipedia.org/wiki/Mikayil_Mirza",
+   "https://kinobiz.az/az/filmmaker/mikayil-mirza",
+   "https://medeniyyet.info.az/page/news/42139/Teqvim--31-dekabr--4-yanvar.html",
+   "https://news.milli.az/culture/1071849.html",
+   "https://qebulol.az/eldeniz-zeynalov/"
+  ],
+  "hooks": [
+   "90 İL: ELDƏNİZ ZEYNALOVUN ADINI SƏMƏD VURĞUN QOYUB",
+   "90 İL ƏVVƏL, YENİ İL GECƏSİ: ELDƏNİZ ZEYNALOV",
+   "13 YAŞINDA SƏHNƏDƏ, 30-DAN ÇOX FİLMDƏ: ELDƏNİZ ZEYNALOV",
+   "1 YANVAR: 2 DOST, 2 AKTYOR, EYNİ AD GÜNÜ",
+   "90 VƏ 80: BU GÜN 2 SEVİMLİ AKTYORUN AD GÜNÜDÜR"
+  ],
+  "reel_hook": "90 İL: ELDƏNİZ ZEYNALOVUN ADINI SƏMƏD VURĞUN QOYUB",
+  "hook_pick": "Number, a face every parent knows and a second household name; hardly anyone knows the story, and it happened on New Year's night.",
+  "context_check": "(1) He is no longer alive → '90 yaşı tamam olardı', never '90 yaşı tamam oldu' or a cheerful 'təbrik edirik'. (2) Death year 2001 (Film Fund, kinobiz, Wikipedia, Bizim Yol) vs 2003 (Kulis): leave the year out. Illness, money and family troubles: LEAVE OUT. (3) People's Artist: Kulis says he never got it; Film Fund, kinobiz say he did and Bizim Yol says only on his deathbed → don't build a beat on the title. (4) Film count: 30+ (Film Fund) or about 50 (Bizim Yol) → '30-dan çox'. (5) The naming story: kulis.az has the New Year party, Film Fund and kinobiz confirm that Vurğun named him. (6) «Əhməd haradadır?»: sources disagree on which role he played → only 'ilk filmi'. (7) «Yol əhvalatı» and «Bizim Cəbiş müəllim»: small roles, don't call him the lead. (8) Mikayıl Mirzə as his friend: one source (Bizim Yol); same birthday: Wikipedia, kinobiz, culture calendar. 2nd check 1 Jan ~15:00: Film Fund (born 1 Jan 1937, Vurğun named him, Tofiq = first big film role, 30+ films), Milli.az (New Year's night 31 Dec to 1 Jan, Şaiq next door, stage at 13, Mirzə called 'sənət dostu'), kinobiz (Vurğun, stage at 13; Mirzə born 1 Jan 1947). So the friendship now has 2 sources.",
+  "voice_text": "Doxsan il əvvəl, Yeni il gecəsi doğulan Eldəniz Zeynalovun adını Səməd Vurğun qoyub! Bu sevimli aktyor on üç yaşında səhnəyə çıxdı, Bir cənub şəhərində filmindəki Tofiq rolu ilə isə məşhurlaşdı. Bu gün onun doxsan yaşı tamam olardı. Dostu, aktyor Mikayıl Mirzə də yanvarın birində, düz on il sonra doğulmuşdu. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+  "word_count": 57,
+  "language_check": "Section L: full connected sentences, numbers written out, name in the 1st sentence, 'tamam olardı' because he has died.",
+  "caption": "Eldəniz Zeynalov: 90 il əvvəl, Yeni il gecəsi doğulan aktyor\n\nEldəniz Zeynalov 1937-ci il yanvarın 1-də Bakıda doğulub. Həmin gecə Səməd Vurğun qonşuda, Abdulla Şaiqin evində Yeni ili qarşılayırdı. Uşağa Eldəniz adını da o qoyub.\n\nEldəniz 13 yaşında «Sevil» tamaşasında Gündüz rolunu oynayıb. Kinoda ilk filmi «Əhməd haradadır?» olub. «Bir cənub şəhərində» filmindəki Tofiq rolu isə ona böyük tamaşaçı sevgisi gətirib. O, 30-dan çox filmə çəkilib, teatrda 100-dən çox tamaşada oynayıb.\n\nXalq artisti Mikayıl Mirzə də yanvarın 1-də, 1947-ci ildə doğulub. Bu gün birinin 90, o birinin 80 yaşı tamam olardı.\n\n📩 Köhnə Azərbaycan filmlərini sevən valideyninə göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Dövlət Film Fondu, Kulis.az, Kinobiz.az, Bizim Yol\nFoto: Dövlət Film Fondu, Kulis.az, Bizim Yol, Kinobiz.az; Səməd Vurğun — Vladimir Savostyanov (ictimai mülkiyyət, Wikimedia Commons)\nSəs: elevenlabs.io\n\n#EldənizZeynalov #MikayılMirzə #SəmədVurğun #Azərbaycankinosu #bilirdinizmi",
+  "send_line": "📩 Köhnə Azərbaycan filmlərini sevən valideyninə göndər",
+  "first_comment": "Eldəniz Zeynalovu ən çox hansı filmdən xatırlayırsınız? 👇",
+  "youtube_title": "Eldəniz Zeynalov 90: adını Səməd Vurğun qoyub #EldənizZeynalov #Azərbaycan #kino",
+  "tag": "none — both actors and Səməd Vurğun have died (TAG rule)",
+  "visual_ideas": [
+   "Frame 0: film-fund portrait full-bleed, big '90', name label.",
+   "Səməd Vurğun 1947 portrait, label 'SƏMƏD VURĞUN' (photo is from 1947, don't date it 1937); soft snow and '31 DEKABR → 1 YANVAR' calendar flip.",
+   "Young Eldəniz (Bizim Yol photo) for the stage beat, '13 YAŞ'.",
+   "Colour film still (Kulis) for '30+ FİLM'; label only his name, the film is not identified.",
+   "Mikayıl Mirzə portrait, '1 YANVAR 1937 · 1 YANVAR 1947'; end on the first portrait, CTA + send line."
+  ],
+  "photos_extra": [
+   {
+    "path": "fetch/img/0101t_eldeniz_filmfond.jpg",
+    "credit": "Dövlət Film Fondu",
+    "source": "https://filmfond.az/2022/01/10/eld%C9%99niz-zeynalov-85/",
+    "note": "768×1024 B/W portrait, sharp, no watermark seen → frame 0."
+   },
+   {
+    "path": "fetch/img/0101t_eldeniz_bizimyol.jpg",
+    "credit": "Bizim Yol",
+    "source": "https://bizimyol.info/az/news/371351.html",
+    "note": "650×370, young, smiling; low resolution → sharp copy on a blurred fill, ≤ 3 s. Probably a film frame, don't name the film."
+   },
+   {
+    "path": "fetch/img/0101t_eldeniz_kulis.jpg",
+    "credit": "Kulis.az",
+    "source": "https://kulis.az/xeber/media/bosqabindaki-kufteleri-qardasina-satan-aktyor-eldeniz-zeynalovun-heyat-hekayeti-20202",
+    "note": "750×477 colour film still; film not identified; blurred fill, ≤ 3 s."
+   },
+   {
+    "path": "fetch/img/0101t_vurgun47.jpg",
+    "credit": "Vladimir Savostyanov, 1947 (ictimai mülkiyyət)",
+    "source": "https://commons.wikimedia.org/wiki/File:Səməd_Vurğun_(1947).jpg",
+    "note": "566×765."
+   },
+   {
+    "path": "fetch/img/0101t_vurgun42.jpg",
+    "credit": "Naməlum müəllif, 1942 (ictimai mülkiyyət)",
+    "source": "https://commons.wikimedia.org/wiki/File:Samad_Vurgun_(1942).jpg",
+    "note": "524×744, spare."
+   },
+   {
+    "path": "fetch/img/0101t_mirze_kinobiz.jpg",
+    "credit": "Kinobiz.az",
+    "source": "https://kinobiz.az/az/filmmaker/mikayil-mirza",
+    "note": "Mikayıl Mirzə, only 325×459 → blurred fill."
+   }
+  ],
+  "photo_note": "fetch/img/0101t_eldeniz_kinobiz.jpg is the same portrait, smaller: don't use. Seen as a contact sheet and the portrait at full size on 1 Jan.",
+  "voice": "pending"
+ }
 }

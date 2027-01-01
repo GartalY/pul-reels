@@ -1,9 +1,11 @@
 ## GARTAL 2027-01-01 — TRIAL REELS ARE ON (bilirdinizmi_az, Instagram, newest)
+- **STATUS 1 Jan 13:12: FIRST TRIAL REFUSED** ("Trial Reel Not Enough Followers") although the app showed exactly 200 that night (04:10 Baku). Shell went out as a normal REEL at 13:30 instead. UNTIL FURTHER NOTICE the 13:00 is a normal REEL. This line wins over the "TRIAL_REEL" wording in the task prompt.
+- RETRY: the evening task reads the follower count (Metricool IGEV01) each day. At 210 or more, schedule the next 13:00 as TRIAL_REEL again, once; if that is refused too, same-day normal REEL, and do not try again without asking Gartal (then ask him to look for the "Trial" switch in the Instagram app).
 The page reached 200 followers; Gartal asked to start. Overrides "TRIAL REELS DON'T WORK FOR US" and both older "paused/suspended" notes.
 - The 13:00 static reel goes to Instagram as instagramData.type "TRIAL_REEL" (non-followers see it first; not on the grid). 18:30 reels, photo and 3D, stay normal REELs. TikTok and YouTube unchanged.
 - AUTO-SHARE (Gartal wants this automated): Metricool's website has "Share automatically with everyone" (Instagram decides on the first 72 hours), but our connector dropped it when EDITING a post on 1 Jan (shareTrialAutomatically came back false). When CREATING each trial reel, always send instagramData.shareTrialAutomatically = true, look at the value in the answer and log it as `ig_trial_autoshare` in the day JSON. The first time it comes back true, tell Gartal in one line that sharing is now automatic. Never create a post twice just to test it.
 - While it comes back false, a winner is shared by Gartal by hand: open the trial reel in the app, "Share to everyone". Tell him only when one is clearly above the page's usual 13:00 result after 72 hours.
-- Instagram checks the follower count at publishing time. If it refuses a trial, the same reel goes out once as a normal REEL that day, and the next one is normal until followers are back at 200.
+- Instagram checks the follower count at publishing time. If it refuses a trial, the same reel goes out once as a normal REEL that day, and the next ones are normal until the RETRY rule above allows a new try.
 - Judge after two weeks (Sunday review, 17 Jan): trial views vs the earlier 13:00 normal reels. Report and suggest only.
 - Whyverse: not yet, until its own Instagram has 200 followers.
 

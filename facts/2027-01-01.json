@@ -319,7 +319,7 @@
   "loved_person": true,
   "tiebreak": false,
   "tiktok_swap": false,
-  "trend_check_2": "~14:55-15:05 Baku: searches for AZ news 1 Jan 2027, jubilees and birthdays, AZ athletes/awards, world news 1 Jan; report.az/apa.az/lent.az results. No living loved Azerbaijani with bigger news today, so the 09:10 pick stays. No 2027 jubilee article about Zeynalov found. oxu.az, report.az front page and Google Trends AZ not opened. Skipped: first babies of 2027, fireworks, fires, road accidents.",
+  "trend_check_2": "~14:51-14:57 Baku: searches for AZ news 1 Jan 2027, jubilees and birthdays, AZ athletes/awards, world news 1 Jan; report.az/apa.az/lent.az results. No living loved Azerbaijani with bigger news today, so the 09:10 pick stays. No 2027 jubilee article about Zeynalov found. oxu.az, report.az front page and Google Trends AZ not opened. Skipped: first babies of 2027, fireworks, fires, road accidents.",
   "runner_ups": [
    {
     "story": "Mikayıl Mirzə, 80 years since his birth, also TODAY (1 Jan 1947). Could be its own reel, but he is the payoff of this one; fewer verified details and only one small photo.",
@@ -359,7 +359,7 @@
   ],
   "reel_hook": "90 İL: ELDƏNİZ ZEYNALOVUN ADINI SƏMƏD VURĞUN QOYUB",
   "hook_pick": "Number, a face every parent knows and a second household name; hardly anyone knows the story, and it happened on New Year's night.",
-  "context_check": "(1) He is no longer alive → '90 yaşı tamam olardı', never '90 yaşı tamam oldu' or a cheerful 'təbrik edirik'. (2) Death year 2001 (Film Fund, kinobiz, Wikipedia, Bizim Yol) vs 2003 (Kulis): leave the year out. Illness, money and family troubles: LEAVE OUT. (3) People's Artist: Kulis says he never got it; Film Fund, kinobiz say he did and Bizim Yol says only on his deathbed → don't build a beat on the title. (4) Film count: 30+ (Film Fund) or about 50 (Bizim Yol) → '30-dan çox'. (5) The naming story: kulis.az has the New Year party, Film Fund and kinobiz confirm that Vurğun named him. (6) «Əhməd haradadır?»: sources disagree on which role he played → only 'ilk filmi'. (7) «Yol əhvalatı» and «Bizim Cəbiş müəllim»: small roles, don't call him the lead. (8) Mikayıl Mirzə as his friend: one source (Bizim Yol); same birthday: Wikipedia, kinobiz, culture calendar. 2nd check 1 Jan ~15:00: Film Fund (born 1 Jan 1937, Vurğun named him, Tofiq = first big film role, 30+ films), Milli.az (New Year's night 31 Dec to 1 Jan, Şaiq next door, stage at 13, Mirzə called 'sənət dostu'), kinobiz (Vurğun, stage at 13; Mirzə born 1 Jan 1947). So the friendship now has 2 sources.",
+  "context_check": "(1) He is no longer alive → '90 yaşı tamam olardı', never '90 yaşı tamam oldu' or a cheerful 'təbrik edirik'. (2) Death year 2001 (Film Fund, kinobiz, Wikipedia, Bizim Yol) vs 2003 (Kulis): leave the year out. Illness, money and family troubles: LEAVE OUT. (3) People's Artist: Kulis says he never got it; Film Fund, kinobiz say he did and Bizim Yol says only on his deathbed → don't build a beat on the title. (4) Film count: 30+ (Film Fund) or about 50 (Bizim Yol) → '30-dan çox'. (5) The naming story: kulis.az has the New Year party, Film Fund and kinobiz confirm that Vurğun named him. (6) «Əhməd haradadır?»: sources disagree on which role he played → only 'ilk filmi'. (7) «Yol əhvalatı» and «Bizim Cəbiş müəllim»: small roles, don't call him the lead. (8) Mikayıl Mirzə as his friend: one source (Bizim Yol); same birthday: Wikipedia, kinobiz, culture calendar. 2nd check 1 Jan ~14:55: Film Fund (born 1 Jan 1937, Vurğun named him, Tofiq = first big film role, 30+ films), Milli.az (New Year's night 31 Dec to 1 Jan, Şaiq next door, stage at 13, Mirzə called 'sənət dostu'), kinobiz (Vurğun, stage at 13; Mirzə born 1 Jan 1947). So the friendship now has 2 sources.",
   "voice_text": "Doxsan il əvvəl, Yeni il gecəsi doğulan Eldəniz Zeynalovun adını Səməd Vurğun qoyub! Bu sevimli aktyor on üç yaşında səhnəyə çıxdı, Bir cənub şəhərində filmindəki Tofiq rolu ilə isə məşhurlaşdı. Bu gün onun doxsan yaşı tamam olardı. Dostu, aktyor Mikayıl Mirzə də yanvarın birində, düz on il sonra doğulmuşdu. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
   "word_count": 57,
   "language_check": "Section L: full connected sentences, numbers written out, name in the 1st sentence, 'tamam olardı' because he has died.",
@@ -414,6 +414,24 @@
    }
   ],
   "photo_note": "fetch/img/0101t_eldeniz_kinobiz.jpg is the same portrait, smaller: don't use. Seen as a contact sheet and the portrait at full size on 1 Jan.",
-  "voice": "pending"
+  "voice": "arif",
+  "voice_error": null,
+  "arif_mp3": "reels/arif/2027-01-01_1830.mp3",
+  "arif_raw_mp3": "reels/arif/2027-01-01_1830_raw.mp3",
+  "words_json": "reels/arif/2027-01-01_1830.words.json",
+  "arif_duration_s": 24.973,
+  "atempo": 0.92,
+  "arif_credits": {
+   "charged": 354,
+   "remaining_before": 32530,
+   "remaining_after": 32176,
+   "monthly_quota": 32530,
+   "attempts": 1,
+   "generation_id": "W1Nlzkh0oPKrtzVZm0JH",
+   "flow_id": "RYVB9n7FEIsDuOGQgpPR",
+   "generated_at": "14:58 Baku",
+   "note": "Starter plan; remaining_after = 32530 - 354 (calculated)"
+  },
+  "voice_note": "NATURAL VOICE (Gartal 24 Dec): mix from the _raw.mp3, highpass=60 + atempo=0.92 only; no denoise/gate/EQ. Add up to 0.35 s sentence pauses + end hold; Arif pauses little between sentences. On-screen film title in quotes: «Bir cənub şəhərində»."
  }
 }

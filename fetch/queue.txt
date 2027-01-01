@@ -68,3 +68,10 @@ s0101_gentoo4.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 0101w_L12.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/2020-11_Kerguelen_Islands_-_Gentoo_penguin_12.jpg/3840px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_12.jpg
 0101w_L16.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/2020-11_Kerguelen_Islands_-_Gentoo_penguin_16.jpg/3840px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_16.jpg
 0101w_L20.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/2020-11_Kerguelen_Islands_-_Gentoo_penguin_20.jpg/3840px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_20.jpg
+0102_s1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Yury+Grigorovich+choreographer
+0102_s2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Григорович+балетмейстер
+0102_s3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Kirov+theatre+Leningrad+1960s
+0102_s4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mariinsky+Theatre+facade
+0102_s5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Legend+of+Love+ballet
+0102_s6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Arif+Malikov+composer
+0102_s7.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Легенда+о+любви+балет

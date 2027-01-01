@@ -1,3 +1,6 @@
+## GARTAL 2027-01-01 — ONE LONG EPISODE A WEEK (newest)
+"2 videos for the Azerbaijani and 1 video for English, because we already know that English long videos is not success." Whyverse long episode only on Tuesday; the Saturday night belongs to bilirdinizmi_az (az_long/PLAN.md). Older "two a week" notes are closed.
+
 ## GARTAL 2027-01-01 — ONLY THE USA (Whyverse, newest, overrides every older topic and time rule)
 Gartal: "Azerbaijani page is only about Azerbaijan, English page is only about the USA. For the long YouTube videos, for the English one, let's keep it in USA also."
 From 2 Jan 2027, EVERY Whyverse video (3D, trend Short, static fact, long episode and its cut Short) is about the USA.

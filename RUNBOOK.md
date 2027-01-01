@@ -1,3 +1,10 @@
+## GARTAL 2027-01-02 — TAGS WHEN THE PERSON HAS DIED (bilirdinizmi_az, Instagram, newest)
+Gartal missed a tag on the Eldəniz Zeynalov reel (he died in 2001, so the 31 Dec rule gave "no tag" and nobody told him).
+- If the person in the story has died, never tag an account in their name. Tag the ONE cultural institution most closely tied to their work instead: their theatre, film studio, conservatoire, museum, club. Official account only, confirmed as before. This also applies to theatres and museums owned by the state; ministries and officials stay out.
+- Confirmed handles: Academic National Drama Theatre @azdrama.official.page (azdrama.az), Opera and Ballet Theatre @operabalet.az (official YouTube channel links it).
+- Never tag or name relatives who are private people; Gartal contacts family himself.
+- The daily message to Gartal ALWAYS says who was tagged, or "no tag" and why, in a few words.
+
 ## GARTAL 2027-01-01 — ONLY AZERBAIJAN (bilirdinizmi_az, newest, overrides every older topic rule)
 Gartal: "Azerbaijani page is only about Azerbaijan."
 From 2 Jan 2027 EVERY reel (13:00, 18:30 photo, 3D) has Azerbaijan as its subject: a place, region, person, nature, food, music, sport, science or history of Azerbaijan, or an Azerbaijani (or someone born here) who did something in the world.

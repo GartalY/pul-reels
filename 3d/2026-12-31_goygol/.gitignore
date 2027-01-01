@@ -1,0 +1,9 @@
+# rebuilt by geo.py + prep.py (10 s)
+data/*.bin
+data/*.npy
+data/*.png
+ref/
+st/
+audio/
+package-lock.json
+node_modules

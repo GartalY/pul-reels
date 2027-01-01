@@ -1,7 +1,8 @@
 ## GARTAL 2027-01-01 — TRIAL REELS ARE ON (bilirdinizmi_az, Instagram, newest)
 The page reached 200 followers; Gartal asked to start. Overrides "TRIAL REELS DON'T WORK FOR US" and both older "paused/suspended" notes.
 - The 13:00 static reel goes to Instagram as instagramData.type "TRIAL_REEL" (non-followers see it first; not on the grid). 18:30 reels, photo and 3D, stay normal REELs. TikTok and YouTube unchanged.
-- The connector ignores shareTrialAutomatically (it came back false on 1 Jan). So a winner is shared by Gartal by hand: open the trial reel in the app, "Share to everyone". Tell him only when one is clearly above the page's usual 13:00 result after 72 hours.
+- AUTO-SHARE (Gartal wants this automated): Metricool's website has "Share automatically with everyone" (Instagram decides on the first 72 hours), but our connector dropped it when EDITING a post on 1 Jan (shareTrialAutomatically came back false). When CREATING each trial reel, always send instagramData.shareTrialAutomatically = true, look at the value in the answer and log it as `ig_trial_autoshare` in the day JSON. The first time it comes back true, tell Gartal in one line that sharing is now automatic. Never create a post twice just to test it.
+- While it comes back false, a winner is shared by Gartal by hand: open the trial reel in the app, "Share to everyone". Tell him only when one is clearly above the page's usual 13:00 result after 72 hours.
 - Instagram checks the follower count at publishing time. If it refuses a trial, the same reel goes out once as a normal REEL that day, and the next one is normal until followers are back at 200.
 - Judge after two weeks (Sunday review, 17 Jan): trial views vs the earlier 13:00 normal reels. Report and suggest only.
 - Whyverse: not yet, until its own Instagram has 200 followers.

@@ -21,7 +21,7 @@ jobs:
               [ "$code" = 200 ] && { mv /tmp/f "fetch/img/$name"; break; }
               echo "$name $code retry $k"; sleep $((k*15))
             done
-            sleep 4
+            case "$url" in *wikimedia*) sleep 4;; *) sleep 0.15;; esac
           done < fetch/queue.txt
       - name: Commit
         run: |

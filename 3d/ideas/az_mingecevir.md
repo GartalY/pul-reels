@@ -1,4 +1,4 @@
-NEXT: 4 JAN 2027, 18:30 (region series #1, Mingəçevir). Gartal may still change it in chat.
+Region series #4, 10 Jan 2027. The 23 Dec 13:00 photo reel already gave the basic numbers: tell the story of the valley before the water.
 
 # bilirdinizmi_az — "Mingəçevir dənizinin yerində nə var idi?" (a valley disappears, a sea appears)
 Same recipe as Göygöl: one valley, one camera. Dry Kür valley with the river and villages (before 1945) -> the earth dam grows at Bozdağ -> 1953 the water starts to rise -> today's "sea", 70 km long -> cutaway under the water: the old valley -> back to the surface.

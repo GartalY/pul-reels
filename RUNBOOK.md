@@ -2,7 +2,7 @@
 Gartal, after Göygöl (209.8K TikTok, 17K YouTube in 19 hours): "it's something they experience themselves. That's their houses, that's their place, that's their region. So we have to be very specific about the regions."
 - Every AZ 3D video is about ONE named place people live in or visit: a lake, river, mountain, village or town of one region. The region is named in the first line, the first subtitle, the caption and the hashtags (#Mingəçevir, #Şəki…).
 - Best shape so far: "how did this place become what it is" (before -> change -> today) with a surprise in the first line.
-- A different region each time; go round the whole country. Queue: Səbayıl (2 Jan, kept by Gartal) -> Mingəçevir -> Şəki -> Naxçıvan (Batabat) -> Quba (Xınalıq) -> then Lənkəran/Lerik, Qəbələ, Şamaxı, Gəncə, Qax, Qobustan…
+- A different region each time; go round the whole country. Queue: Səbayıl (2 Jan, kept by Gartal) -> Şəki (4 Jan) -> Naxçıvan, Batabat (6 Jan) -> Quba, Xınalıq (8 Jan) -> Mingəçevir (10 Jan) -> then Lənkəran/Lerik, Qəbələ, Şamaxı, Gəncə, Qax, Qobustan…
 - 13:00 facts and 18:30 photo reels: when two topics are equally good, take the one tied to a named region. LOVED AZERBAIJANI FIRST stays; name the person's home region when it is verified.
 - End with a question for locals ("Siz buradansınız?", "Ailənizdən kim görüb?"). Region requests in the comments (Gartal sends them) go to the top of the queue.
 - Places near the former conflict: only nature, history and culture; no war, no borders, no claims about neighbours.

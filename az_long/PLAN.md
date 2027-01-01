@@ -1,8 +1,10 @@
 # Long Azerbaijani YouTube videos (bilirdinizmi_az) — agreed with Gartal 1 Jan 2027
 Gartal: "we will have to make longer videos for Azerbaijani YouTube page, because if we don't do that, we are never gonna earn anything."
-STATUS (Gartal 1 Jan 2027, 12:52 Budapest): "2 videos for the Azerbaijani and 1 video for English" a week.
-- EN long: Tuesday 00:23 only. AZ long: Saturday 00:23 build, Sunday 20:00 Baku on YouTube, from 2 Jan.
-- The SECOND AZ video a week (Thursday 00:23) starts when there are enough Arif credits: 2 a week need about 40,000 a month on top of about 20,000 for the daily voice; Starter gives 30,000. Gartal decides about a bigger plan. Until then one a week, and only while credits allow (January: about 2–3 in total).
+STATUS (Gartal 1 Jan 2027, 12:55 Budapest, final): ONE Azerbaijani and ONE English long video a week. "See how it affects."
+- AZ: built Saturday 00:23, YouTube Sunday 20:00 Baku, from 3 Jan. EN (USA): built and published Tuesday.
+- No second AZ video a week unless Gartal says so. Only while Arif credits allow; the daily 18:30 voice comes first. Starter has room for about 2-3 in January: tell Gartal before one has to be skipped.
+- After 4 AZ videos: compare views, minutes watched and new subscribers, AZ against EN. Report and suggest; Gartal decides.
+- He verifies the channel (covers) after he lands in Baku on 2 Jan. If the cover is missing, send him the jpg to upload in YouTube Studio.
 
 TOPIC ORDER: 1 Göygöl (full story) · 2 Zeynəb Xanlarova (life story, no politics) · 3 the best region video of January · then from comments.
 

@@ -4,7 +4,7 @@ STATUS (Gartal 1 Jan 2027, 12:55 Budapest, final): ONE Azerbaijani and ONE Engli
 - AZ: built Saturday 00:23, YouTube Sunday 20:00 Baku, from 3 Jan. EN (USA): built and published Tuesday.
 - No second AZ video a week unless Gartal says so. Only while Arif credits allow; the daily 18:30 voice comes first. Starter has room for about 2-3 in January: tell Gartal before one has to be skipped.
 - After 4 AZ videos: compare views, minutes watched and new subscribers, AZ against EN. Report and suggest; Gartal decides.
-- He verifies the channel (covers) after he lands in Baku on 2 Jan. If the cover is missing, send him the jpg to upload in YouTube Studio.
+- CHANNEL IS PHONE-VERIFIED (YouTube page seen on Gartal's screen 2 Jan 2027, 03:44): never ask him to verify again. The failed covers on our Shorts must have another cause, probably that YouTube has not enabled Shorts covers for this channel. Covers on long videos should work; check the first one right after it is published. If the cover is missing, send him the jpg to upload in YouTube Studio.
 
 TOPIC ORDER: ~~1 Göygöl (full story)~~ DONE, scheduled 3 Jan 2027 20:00 Baku (az_long/2027-01-03_goygol/, Metricool 498566041, 3,378 credits) · 2 Zeynəb Xanlarova (life story, no politics) · 3 the best region video of January · then from comments.
 

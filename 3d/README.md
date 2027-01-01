@@ -27,3 +27,10 @@ Copy the engine from there: scene.js (renderer, sky, water + reflection, fog, bl
 - eleven_v4 returns word times now, so subtitles no longer need to be matched by ear.
 - Check brightness jumps with the overlay off: a big number that ticks looks like a picture jump in the measurement.
 - 5 s a frame per worker with 100,000 trees: start the render before 07:00.
+
+## Lessons from 1 Jan 2027 (Lituya Bay, `3d/2027-01-01_lituya-wave/`)
+- Water, slides and floods: calculate them (`sim.py`, 30 s) on the real terrain instead of drawing them. Tune one number to the measured fact, then check the others.
+- Foam must leave gaps of blue: full white foam looks like snow. Smear the foam along the flow.
+- Run `jump.py` on every finished segment: it finds pops of one frame that a contact sheet hides. Fade effects in and out, never switch them on.
+- About 2 s a frame per worker, 75 min for 63 s. Everything from topic to schedule took 2 hours.
+- `sim.py | head` or `prep2.py | head` stops the script early and leaves half-written data.

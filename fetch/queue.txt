@@ -64,5 +64,7 @@ s0101_gentoo4.json https://commons.wikimedia.org/w/api.php?action=query&format=j
 0101w_s14.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/2020-11_Kerguelen_Islands_-_Gentoo_penguin_14.jpg/500px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_14.jpg
 0101w_s16.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/2020-11_Kerguelen_Islands_-_Gentoo_penguin_16.jpg/500px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_16.jpg
 0101w_s20.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/2020-11_Kerguelen_Islands_-_Gentoo_penguin_20.jpg/500px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_20.jpg
-0101w_s26.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/2020-11_Kerguelen_Islands_-_Gentoo_penguin_26.jpg/500px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_26.jpg
-0101w_s27.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/2020-11_Kerguelen_Islands_-_Gentoo_penguin_27.jpg/500px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_27.jpg
+0101w_L06.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/2020-11_Kerguelen_Islands_-_Gentoo_penguin_06.jpg/3840px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_06.jpg
+0101w_L12.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/2020-11_Kerguelen_Islands_-_Gentoo_penguin_12.jpg/3840px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_12.jpg
+0101w_L16.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/2020-11_Kerguelen_Islands_-_Gentoo_penguin_16.jpg/3840px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_16.jpg
+0101w_L20.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/2020-11_Kerguelen_Islands_-_Gentoo_penguin_20.jpg/3840px-2020-11_Kerguelen_Islands_-_Gentoo_penguin_20.jpg

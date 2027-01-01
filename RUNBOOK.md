@@ -1,3 +1,13 @@
+## GARTAL 2027-01-01 — ONE REGION PER VIDEO (bilirdinizmi_az, newest)
+Gartal, after Göygöl (209.8K TikTok, 17K YouTube in 19 hours): "it's something they experience themselves. That's their houses, that's their place, that's their region. So we have to be very specific about the regions."
+- Every AZ 3D video is about ONE named place people live in or visit: a lake, river, mountain, village or town of one region. The region is named in the first line, the first subtitle, the caption and the hashtags (#Mingəçevir, #Şəki…).
+- Best shape so far: "how did this place become what it is" (before -> change -> today) with a surprise in the first line.
+- A different region each time; go round the whole country. Queue: Səbayıl (2 Jan, kept by Gartal) -> Mingəçevir -> Şəki -> Naxçıvan (Batabat) -> Quba (Xınalıq) -> then Lənkəran/Lerik, Qəbələ, Şamaxı, Gəncə, Qax, Qobustan…
+- 13:00 facts and 18:30 photo reels: when two topics are equally good, take the one tied to a named region. LOVED AZERBAIJANI FIRST stays; name the person's home region when it is verified.
+- End with a question for locals ("Siz buradansınız?", "Ailənizdən kim görüb?"). Region requests in the comments (Gartal sends them) go to the top of the queue.
+- Places near the former conflict: only nature, history and culture; no war, no borders, no claims about neighbours.
+- Do not promise Göygöl numbers; compare each region video with the median of the last ten AZ videos in the Sunday review.
+
 ## GARTAL 2027-01-01 — TRIAL REELS ARE ON (bilirdinizmi_az, Instagram, newest)
 - **STATUS 1 Jan 13:12: FIRST TRIAL REFUSED** ("Trial Reel Not Enough Followers") although the app showed exactly 200 that night (04:10 Baku). Shell went out as a normal REEL at 13:30 instead. UNTIL FURTHER NOTICE the 13:00 is a normal REEL. This line wins over the "TRIAL_REEL" wording in the task prompt.
 - RETRY: the evening task reads the follower count (Metricool IGEV01) each day. At 210 or more, schedule the next 13:00 as TRIAL_REEL again, once; if that is refused too, same-day normal REEL, and do not try again without asking Gartal (then ask him to look for the "Trial" switch in the Instagram app).

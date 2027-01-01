@@ -1,0 +1,4 @@
+# bilirdinizmi_az — "Şəki əvvəl başqa yerdə idi" (a flood moves a whole city) — region series #2, Şəki (suggested 6 Jan)
+Old Şəki by the river Kiş -> 1772 mudflow -> people move to higher ground, near the Nuxa fortress -> today's red roofs grow -> ends at the Khan's Palace.
+Checked 1 Jan 2027: old town destroyed by the flood/mudflow of the Kiş in 1772, resettled on higher ground (UNESCO whc 1549; archnet.org/sites/3710; unesco.preslib.az). Fortress by Hacı Çələbi, 1743–1755, walls close to 1,200 m (Archnet; second source needed). Shebeke windows without nails or glue (Wikipedia; unesco.preslib.az).
+The palace MUST look exactly like the real one (collect 10+ photos). Year of building differs between sources: leave it out. Sober: no victims shown. Nobody knows exactly how old Şəki looked: "sxematik".

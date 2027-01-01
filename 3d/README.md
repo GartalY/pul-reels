@@ -1,5 +1,6 @@
 # Daily 3D video — how it works (Gartal, 28 Dec 2026)
 **LOCKED TOPIC: 2 Jan 2027 (AZ, 18:30) = `3d/ideas/az_sebayil.md`, approved by Gartal. It wins over every other idea and over the "no repeats" rule.**
+**AZ ORDER AFTER THAT (Gartal 1 Jan 2027: one named region per video):** 4 Jan `az_mingecevir.md`, 6 Jan `az_sheki_1772.md`, 8 Jan `az_batabat.md`, 10 Jan `az_xinaliq.md`. A change by Gartal in chat or in the newest RUNBOOK section wins. Older AZ ideas wait.
 **One 3D video a day, alternating brands.** Days since 2026-12-29 (Asia/Baku): EVEN = bilirdinizmi_az 18:30 (Arif), ODD = Whyverse 19:00 (Kokoro af_heart).
 29 Dec AZ (Caspian, scheduled) · 30 Dec EN · 31 Dec AZ · 1 Jan EN · …
 Only the 05:23 Baku task builds 3D, and only for that same day, so two builds never overlap. On its off day each brand posts its usual photo reel with voice.

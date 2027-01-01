@@ -27,3 +27,8 @@ s0102_arshin.json https://commons.wikimedia.org/w/api.php?action=query&format=js
 s0102_vurgun.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Samad%20Vurgun
 0101t_eldeniz_kinobiz.jpg https://kinobiz.az/storage/filmmakers/November2025/kZRXTVMTo56AuDt7aqcb.jpg
 0101t_eldeniz_filmfond.jpg https://filmfond.az/wp-content/uploads/2022/01/0-31-768x1024.jpg
+s0102_lindley.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=William%20Heerlein%20Lindley
+s0102_shollar.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Shollar%20water
+s0102_bakuwater.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Baku%201910%20water%20old
+s0102_kirov.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mariinsky%20Theatre%20Saint%20Petersburg
+s0101_sahda.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Azerbaijan%20State%20Academic%20Drama%20Theatre%20Baku

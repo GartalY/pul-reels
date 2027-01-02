@@ -28,3 +28,8 @@ wv0102_n2.jpg https://www.nps.gov/common/uploads/cropped_image/primary/CD38F99C-
 wv0102_n3.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/Mammoth%20Cave%20Broadway%20nps.jpg
 wv0102_n4.jpg https://www.nps.gov/common/uploads/cropped_image/primary/CB983A96-F60C-64FC-0A9073D7DD90773B.jpg?width=1600&quality=90&mode=crop
 wv0102_n5.jpg https://www.nps.gov/common/uploads/cropped_image/primary/F22B024A-C173-2F3B-52F188540ABE860C.jpg?width=1600&quality=90&mode=crop
+wv0102_b1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Broadway_in_Mammoth_Cave_%28cb95cab6-1dd8-b71b-0b84-ea686b6e98bd%29.jpg
+wv0102_b2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Chief_City_in_Mammoth_Cave%2C_NPS_Photo_%289318a6d9-6d92-494d-8e61-5933fc96c734%29.jpg?width=3840
+wv0102_b5.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Mammoth_Cave_Historic_Tour_2025a.jpg?width=3840
+wv0102_b3.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Mammoth_Cave_Historic_Tour_2025h.jpg?width=1920
+wv0102_b4.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Mammoth_Cave_Historic_Tour_2025n.jpg?width=1920

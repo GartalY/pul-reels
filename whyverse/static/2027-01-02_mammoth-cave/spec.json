@@ -1,0 +1,44 @@
+{
+ "hook": "426 MILES",
+ "hook_sub": "Kentucky's Mammoth Cave is the longest known cave on Earth.",
+ "hook_dur": 1.5,
+ "first_pill": "IT STARTED IN 1972",
+ "beats": [
+  "Cavers proved that two Kentucky caves connect. Total then: 144 miles.",
+  "They kept mapping. Today it's 426 miles, about 3 times as long.",
+  "That's longer than the Grand Canyon (277 miles). And explorers aren't done."
+ ],
+ "credit": "Photos: National Park Service, incl. Thomas DiGiovannangelo (public domain) \u00b7 Source: National Park Service",
+ "cta": "Send this to a friend from Kentucky",
+ "seed": 102,
+ "out_dur": 1.8,
+ "preview_at": [
+  0,
+  3,
+  7,
+  11,
+  14.0
+ ],
+ "photos": [
+  {
+   "file": "whyverse/static/2027-01-02_mammoth-cave/p1.jpg",
+   "from_beat": 0,
+   "cx": 0.66
+  },
+  {
+   "file": "whyverse/static/2027-01-02_mammoth-cave/p2.jpg",
+   "from_beat": 0,
+   "cx": 0.42
+  },
+  {
+   "file": "whyverse/static/2027-01-02_mammoth-cave/p3.jpg",
+   "from_beat": 1,
+   "cx": 0.6
+  },
+  {
+   "file": "whyverse/static/2027-01-02_mammoth-cave/p4.jpg",
+   "from_beat": 2,
+   "cx": 0.42
+  }
+ ]
+}

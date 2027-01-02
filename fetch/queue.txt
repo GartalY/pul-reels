@@ -15,3 +15,4 @@ v_s5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&gener
 v_s6.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=100&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=640&gsrsearch=Lokbatan%20oil%20gusher
 v_nasa.html https://science.nasa.gov/earth/earth-observatory/satellites-spot-a-ghost-island-153799/
 v_ne.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries.geojson
+v_s7.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=60&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=640&gsrsearch=Qobustan%20vulkan

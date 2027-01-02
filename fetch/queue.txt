@@ -23,3 +23,6 @@ wv0102_p26.jpg https://upload.wikimedia.org/wikipedia/commons/7/70/Mammoth_Cave_
 wv0102_usgs.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/Mammoth%20Cave%20Broadway%20nps_0.jpg
 wv0102_s4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File:MammothCaveNPS.jpg|File:Mammoth_Cave_tour.jpg|File:Mammoth_Cave_National_Park_007.jpg&prop=imageinfo&iiprop=url|size|extmetadata
 wv0102_s5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Mammoth_Cave&gcmtype=file&gcmlimit=100&prop=imageinfo&iiprop=url|size|extmetadata
+wv0102_n1.jpg https://www.nps.gov/common/uploads/cropped_image/primary/F7E58243-FDD9-B660-6A9AEEF26F032767.jpg?width=1600&quality=90&mode=crop
+wv0102_n2.jpg https://www.nps.gov/common/uploads/cropped_image/primary/CD38F99C-BA89-251D-EE92309EC4187180.jpg?width=1600&quality=90&mode=crop
+wv0102_n3.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/Mammoth%20Cave%20Broadway%20nps.jpg

@@ -1,0 +1,232 @@
+{
+ "date": "2027-01-03",
+ "status": "planned",
+ "format": "quality_reset_2026-11-12",
+ "content_format": {
+  "13:00": "static factgen reel (facts[0])",
+  "18:30": "photo reel with Arif voice: loved person / AZ trend of 3 Jan (see loved_person_soon) — else facts[1]"
+ },
+ "planned_note": "Planned in the 2027-01-02 09:10 run. Sun 3 Jan = Whyverse 3D day, so bilirdinizmi gets its photo reel at 18:30. The long Göygöl video is scheduled on YouTube at 20:00. facts[0] = Yanar bulaq (Astara, nature). facts[1] = Bakı–Şollar (Xaçmaz, engineering), unused spare. Other spares: Çövkən (if unused 1 Jan), Murtuza Muxtarov, Duzdağ, Kasparov–Deep Blue, Azersky, Gəmiqaya, Qara Qarayev.",
+ "format_log": {
+  "13:00": "fact"
+ },
+ "pending_schedule": [],
+ "format_13": "fact",
+ "loved_person_soon": [
+  {
+   "who": "Üzeyir Hacıbəyov / first films of «Arşın mal alan»",
+   "date": "January 1917 = 110 years (culture calendar: 3 Jan)",
+   "region": "Bakı",
+   "strength": "Best candidate for the 3 Jan photo day at 18:30, unless a living loved person has real news.",
+   "CORRECTION": "The note in facts/2027-01-02.json mixes up two films. In 1916–17 there were TWO: (a) Svetlov's, for the Pirone brothers' company «Filma», with Hüseynqulu Sarabski as Əsgər and a man, Əhməd Ağdamski, as Gülçöhrə; (b) a quick one by Belyakov from Petersburg, with amateurs and WITHOUT the author's permission, which Hacıbəyov had stopped after about two days.",
+   "source_conflict": "Who was on screen on 3 Jan? Culture calendar, AzTC, Wikipedia: Svetlov's film, pulled because Hacıbəyov disliked it. Kulis 64418: Belyakov's film on 3 Jan, stopped 4 Jan, and Svetlov's premiere on 20 April. President Library and an older Kulis text: Belyakov's on 20 April, for two days. OurBaku, citing Kine-jurnal 1917: 16 January at the Forum, pulled over a dispute with the author.",
+   "safe_to_say": "110 years ago, in 1917, «Arşın mal alan» reached the screen in Baku for the first time. One version was filmed without Üzeyir bəy's permission and he had it stopped; it ran only about two days. In the other, a man played Gülçöhrə.",
+   "do_not_say": "'düz bu gün', 3 yanvar as a certain premiere day, or which film ran that day. Do not mention Belyakov's or the actors' ethnicity.",
+   "hook_ideas": [
+    "110 İL ƏVVƏL: GÜLÇÖHRƏNİ KİŞİ OYNAYIB",
+    "1917: ÜZEYİR BƏY ÖZ ƏSƏRİNİN FİLMİNİ DAYANDIRTDI",
+    "2 GÜN: İCAZƏSİZ «ARŞIN MAL ALAN»"
+   ],
+   "photos_in_repo": [
+    "fetch/img/2026-12-09_2_arshin1917.jpg (2040×1294 cast photo; credit in facts/2026-12-09.json)",
+    "fetch/img/2026-11-29_1_hajibeyov.jpg",
+    "fetch/img/2026-11-29_1_hajibeyov1913.jpg",
+    "fetch/img/2026-11-29_1_sarabski.jpg"
+   ],
+   "repeat_check": "The 1945 film was the backup of 9 and 11 Dec; «Leyli və Məcnun» 1908 was told in Nov. Use only the 1917 story.",
+   "sources": [
+    "https://kulis.az/index.php/xeber/tarix/ermeni-rejissorun-gizli-plani-uzeyir-beyin-icazesiz-cekilen-filminin-numayisi-nece-dayandirildi-64418",
+    "https://uzeyirhajibeyli.preslib.az/az/page/mPVYXcK",
+    "https://vestikavkaza.ru/articles/kak-ekranizirovali-arsin-mal-alana.html",
+    "https://ourbaku.com/index.php/Баку_и_кино",
+    "https://medeniyyet.info.az/page/news/42139/Teqvim--31-dekabr--4-yanvar.html",
+    "https://aztc.gov.az/en/posts/id:483",
+    "https://aki.az/milli-kino-tariximizdən-arsin-mal-alan/"
+   ]
+  },
+  {
+   "who": "Əhməd Yusifov, judoka",
+   "date": "1 Jan: first of the ministry's first athlete ranking of 2027, 445 points",
+   "note": "Real news of this week, but less of a household name; runner-up for 3 Jan. Check his latest results first.",
+   "sources": [
+    "https://en.axar.az/news/sports/1163892.html",
+    "https://www.idman.biz/az/news/other/174847"
+   ]
+  },
+  {
+   "who": "Kövkəb Səfərəliyeva, pianist",
+   "date": "3 Jan (born 3 Jan 1907, 120 years)",
+   "note": "Jubilee, less known; still only one source.",
+   "sources": [
+    "https://medeniyyet.info.az/page/news/42139/Teqvim--31-dekabr--4-yanvar.html"
+   ]
+  },
+  {
+   "who": "Rafael Dadaşov, actor",
+   "date": "4 Jan (born 1946, 81)",
+   "note": "4 Jan is a 3D day; one source; check his current status first.",
+   "sources": [
+    "https://medeniyyet.info.az/page/news/42139/Teqvim--31-dekabr--4-yanvar.html"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "type": "reel",
+   "slot": "13:00",
+   "static": true,
+   "voiced": false,
+   "format": "fact",
+   "region": "Astara (Ərçivan kəndi)",
+   "cat": "Təbiət / Maraqlı yerlər (Astara, Yanar bulaq)",
+   "subject": "Yanar bulaq, village of Ərçivan, Astara district, just off the Baku–Astara road. In the 1970s geologists looking for groundwater drilled an artesian well; sulphurous water came up together with methane. Hold a flame to it and it burns on top of running water. It is the gas that burns, not the water.",
+   "context_check": "(1) Water does not burn, methane does (Xalq qəzeti, APA TV, Cənublu) → say it plainly, it is the payoff. (2) Year and depth differ: 1972 / 62 m (Milli.Az), 1973 / 80 m (APA TV), mid-1970s / 100 m (Cənublu) → only '1970-ci illərdə', no depth. (3) Healing claims: LEAVE OUT, also 'safe to drink while burning'. (4) 'The sun set it on fire' is a villager's story (Milli.Az, AzerNews) → leave out. (5) Not a natural spring: a drilled well → 'quyu qazdılar'. (6) No call to light it: add 'Evdə təkrar etməyin'. (7) Do not mix with Yanar Dağ (Absheron; already told). (8) The plaque names a local man: don't name him. (9) Photos of 2016 show the wall and pool, no flame: never fake a flame on the photo.",
+   "hook_options": [
+    "1970-Cİ İLLƏR: SU AXTARDILAR, YANAR BULAQ TAPDILAR",
+    "ASTARADA SUYU «YANAN» BULAQ: YANAR BULAQ",
+    "SU AXIR, ÜSTÜNDƏ ALOV YANIR: ASTARA",
+    "1 BULAQ, HƏM SU, HƏM OD: ƏRÇİVAN, ASTARA",
+    "SU NECƏ YANA BİLƏR? CAVAB ASTARADADIR"
+   ],
+   "reel_hook": "ASTARA: 1 BULAQ, HƏM SU, HƏM OD",
+   "hook_pick_reason": "Region first (ONE REGION PER VIDEO), a number, and a contradiction people want explained; short enough for frame 0 beside the real 'YANAR BULAQ' sign.",
+   "reel_beats": [
+    "Bu, Astaranın Ərçivan kəndindəki Yanar bulaqdır.",
+    "1970-ci illərdə geoloqlar burada yeraltı su axtarırdılar.",
+    "Quyu qazdılar və yerin altından kükürdlü su çıxdı.",
+    "Amma bu suya alov yaxınlaşdıranda üstündə od yanır!",
+    "Bəs su necə yanır? Əslində yanan su deyil.",
+    "Su ilə birlikdə yerin altından metan qazı çıxır. Yanan həmin qazdır."
+   ],
+   "closing_question": "Siz Astaradansınız? Yanar bulağı görmüsünüz?",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 Astaralı dostuna göndər",
+   "caption": "Astara, Yanar bulaq: su axır, üstündə od yanır\n\nYanar bulaq Astara rayonunun Ərçivan kəndində, Bakı–Astara yolunun yaxınlığındadır. 1970-ci illərdə geoloqlar burada yeraltı su axtarırdılar. Onlar quyu qazdılar və kükürdlü su üzə çıxdı.\n\nSuya alov yaxınlaşdıranda o, sanki yanmağa başlayır. Əslində isə yanan su deyil. Su ilə birlikdə yerin altından metan qazı çıxır və alovlanan həmin qazdır.\n\n⚠️ Bunu özünüz təkrar etməyin: metan təhlükəli qazdır.\n\nSiz Astaradansınız? Yanar bulağı görmüsünüz?\n\n📩 Astaralı dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Xalq qəzeti, APA TV, Milli.Az, AZƏRTAC\nFoto: Tərxan Paşazadə (CC BY-SA 4.0), Азербайджан-е-Джануби (CC BY-SA 4.0), Sefer azeri (CC0) — Wikimedia Commons\n\n#Astara #Ərçivan #YanarBulaq #Azərbaycan #bilirdinizmi",
+   "first_comment": "Yanar bulağı öz gözünüzlə görmüsünüz? 👇",
+   "youtube_title": "Yanar bulaq, Astara: su axır, üstündə od yanır #Astara #YanarBulaq #Ərçivan",
+   "tag": "none — a place, no organisation in the story",
+   "photo": {
+    "path": "fetch/img/0103_1_bulaq1.jpg",
+    "credit": "Tərxan Paşazadə, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ərçivan,_Yanar_Bulaq.jpg",
+    "cx": 0.4,
+    "cy": 0.4,
+    "full": true,
+    "note": "3328×1872, brick wall with the big 'YANAR BULAQ' letters. Landscape: crop around the letters (x about 0.15–0.45) so the whole name stays readable, or use the blurred-fill rule."
+   },
+   "photos_extra": [
+    {
+     "path": "fetch/img/0103_1_bulaq3.jpg",
+     "credit": "Tərxan Paşazadə, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Ərçivan,_Yanar_Bulaq_3.jpg",
+     "note": "3328×1872, pool with ducks at the spring. Car at the top left: crop it off."
+    },
+    {
+     "path": "fetch/img/0103_1_bulaq2.jpg",
+     "credit": "Tərxan Paşazadə, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Ərçivan,_Yanar_Bulaq_2.jpg",
+     "note": "Plaque close-up with a local man's name and 'YANAR BULAQ KOMPLEKSİ'. Use only if the name can be cropped off."
+    },
+    {
+     "path": "fetch/img/0103_1_rail.jpg",
+     "credit": "Азербайджан-е-Джануби, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Astara_railway.jpg",
+     "note": "2576×1932, 'ASTARA STANSİYASI': label 'ASTARA'. Dark: brighten slightly."
+    },
+    {
+     "path": "fetch/img/0103_1_center.jpg",
+     "credit": "Sefer azeri, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Astara_city_center.jpg",
+     "note": "1276×685, town centre with palms; small, blurred-fill. Label 'ASTARA', not the village."
+    }
+   ],
+   "sources": [
+    "https://xalqqazeti.az/az/sosial-heyat/250801-yanar-bulaq-tebietin-mocuzesidir",
+    "https://apa.tv/xeber/xeberler/-21814",
+    "https://news.milli.az/society/272764.html",
+    "https://cenublu.az/faydali/od-va-su-yanar-bulaq-video",
+    "https://azertag.az/en/xeber/yanar_bulag___unusual_fire_spring-1345126",
+    "https://www.azernews.az/travel/149672.html"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "reel",
+   "slot": "18:30",
+   "motion": true,
+   "fps": 60,
+   "voiced": true,
+   "format": "fact",
+   "cat": "Mühəndislik / Şəhər tarixi (Xaçmaz, Bakı–Şollar su kəməri)",
+   "subject": "Bakı–Şollar water pipeline: 187 km from the springs near Xudat (Xaçmaz) to Baku, put into use February 1917. British engineer William Heerlein Lindley invited in 1899; real work started 1904, stopped after the 1905 revolution, main building about 1911–1917. First about 16 000 m³ a day, 109 000 m³ by the 1930s. Still working. Lindley (1853–1917), who also worked on water systems in Warsaw, Prague and Iași, died on 30 Dec 1917, the year the water arrived.",
+   "context_check": "(1) Opening day: 18 or 20 February 1917 by source; people may have used the water from January → 'fevralında' in the caption, only '1917' in the voice. (2) Length: 187 km (AZ sources) vs 110 miles = 177 km (Azerbaijan International) → '187 km', source named in the caption. (3) Tağıyev: popular stories say he paid for the line; one historian says the money was a 27 M rouble city loan → say only that he invited/supported Lindley, or leave him out. (4) Invited in 1899; '1889' in one article is a slip. (5) 'Longest in Europe' not verified → don't say it. (6) 'The whole 187 km by gravity' not verified → don't say it. (7) Cholera: one short neutral mention at most. (8) In the group photos the exact position of Lindley is not stated → label 'ŞOLLAR TİKİNTİSİ', not one face.",
+   "hook_options": [
+    "187 KM: BAKIYA İÇMƏLİ SU BELƏ GƏLDİ",
+    "18 İL GÖZLƏYƏN SU: BAKI–ŞOLLAR KƏMƏRİ",
+    "1917: BAKININ KRANINDAN DAĞ SUYU AXDI",
+    "187 KM BORU, 110 YAŞ: ŞOLLAR HƏLƏ DƏ İŞLƏYİR",
+    "BAKIYA SU GƏTİRƏN İNGİLİS: 18 İL, 187 KM"
+   ],
+   "reel_hook": "187 KM, 18 İL: BAKIYA ŞOLLAR SUYU BELƏ GƏLDİ",
+   "hook_pick_reason": "Two numbers plus a word every Baku family uses; the engineer's fate is the payoff.",
+   "reel_beats": [
+    "XIX əsrin sonunda Bakı böyüyürdü, amma şəhərdə təmiz su çatmırdı.",
+    "1899-cu ildə şəhər ingilis mühəndis Vilyam Lindleyi dəvət etdi.",
+    "O, bol və təmiz suyu Bakıdan 187 kilometr uzaqda, Xudat yaxınlığındakı Şollarda tapdı.",
+    "İnqilab və müharibə işi dəfələrlə ləngitdi."
+   ],
+   "twist": "Su Bakıya yalnız 1917-ci ildə, 18 il sonra çatdı.",
+   "payoff": "Lindley həmin ilin dekabrında vəfat etdi. Onun layihə etdiyi kəmər isə bu gün də işləyir!",
+   "cta": "Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "voice_text_draft": "Şollar suyu Bakıya yüz səksən yeddi kilometr yol gəlir. Amma şəhər bu suyu düz on səkkiz il gözləyib. On doqquzuncu əsrin sonunda Bakı sürətlə böyüyürdü və təmiz su çatmırdı. Min səkkiz yüz doxsan doqquzuncu ildə şəhər ingilis mühəndis Vilyam Lindleyi dəvət etdi. O, bol və təmiz suyu Xudat yaxınlığında, Şollarda tapdı. Lakin inqilab, sonra da müharibə işi ləngitdi. Su Bakıya yalnız min doqquz yüz on yeddinci ildə çatdı. Lindley həmin ilin dekabrında vəfat etdi. Onun layihə etdiyi kəmər isə bu gün də işləyir. Bəyən və izlə — hər gün bilmədiyin bir fakt!",
+   "send_line": "📩 «Şollar suyu kimisi yoxdur» deyən dostuna göndər",
+   "caption": "Şollar suyu Bakıya necə gəldi: 187 km və 18 il\n\nXIX əsrin sonunda Bakıda təmiz su çatmırdı. 1899-cu ildə şəhər ingilis mühəndis Vilyam Lindleyi dəvət etdi. O, suyu Xudat yaxınlığındakı Şollar bulaqlarında tapdı. 1905-ci il inqilabı və Birinci Dünya müharibəsi işi ləngitdi. 187 kilometrlik kəmər 1917-ci ilin fevralında istifadəyə verildi.\n\nLindley Varşava və Praqada da su və kanalizasiya sistemləri üzərində işləmişdi. O, 1917-ci il dekabrın 30-da vəfat etdi. Kəmər isə bu gün də işləyir.\n\n📩 «Şollar suyu kimisi yoxdur» deyən dostuna göndər\n\n👉 Bəyən və izlə — hər gün bilmədiyin bir fakt!\n\nMənbə: Azerbaijan International, Bakı-Xəbər, Sizinyol, Wikipedia\nFoto: naməlum müəlliflər (ictimai mülkiyyət) — Wikimedia Commons\nSəs: elevenlabs.io\n\n#Şollar #Xaçmaz #Bakı #tarix #bilirdinizmi",
+   "first_comment": "Xaçmazlılar, Şollar bulaqlarını görmüsünüz? Bəs bakılılar, evinizə Şollar suyu gəlir? 👇",
+   "youtube_title": "Şollar suyu Bakıya necə gəldi: 187 km, 18 il #Şollar #Bakı #tarix",
+   "tag": "none — historical",
+   "visual_ideas": [
+    "Frame 0: water fills a glass, pipe line behind it, '187 KM · 18 İL'.",
+    "Lindley portrait full-bleed, label 'VİLYAM LİNDLEY'.",
+    "Map Xudat–Şollar → Bakı, blue line grows with a km counter to 187.",
+    "Construction group photo and the 1910s car on the road to the works.",
+    "Year counter 1899 → 1917, a tap opens; CTA + send line."
+   ],
+   "photos_extra": [
+    {
+     "path": "fetch/img/0102_2_eng1.jpg",
+     "credit": "Naməlum müəllif (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:William_Heerlein_Lindley,_Mammad_Hasan_Hajinski_and_other_engineers_in_the_construction_of_the_Shollar_water_system.jpg",
+     "note": "2048×1293, engineers on site; crop off the handwriting at the top."
+    },
+    {
+     "path": "fetch/img/0102_2_eng2.jpg",
+     "credit": "Naməlum müəllif (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:William_Heerlein_Lindley,_Mammad_Hasan_Hajinski_and_other_engineers_in_the_construction_of_the_Shollar-Baku_water_system.jpg",
+     "note": "2048×1327, second shot; crop off the handwriting at the top."
+    },
+    {
+     "path": "fetch/img/0102_2_way.jpg",
+     "credit": "Naməlum müəllif (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:On_the_way_to_irrigation_structures_of_the_Shollar-Baku_water_system.jpg",
+     "note": "1912×1368, old car on the way to the works."
+    },
+    {
+     "path": "fetch/img/0102_2_lindley.jpg",
+     "credit": "Naməlum müəllif (ictimai mülkiyyət)",
+     "source": "https://commons.wikimedia.org/wiki/File:W_H_Lindley_(1853_1917)_COV_Praha_Bubenec.jpg",
+     "note": "2636×3828, photo of a framed portrait at an angle with reflections → crop tightly to the face, no frame."
+    }
+   ],
+   "sources": [
+    "https://azer.com/aiweb/categories/magazine/ai102_folder/102_articles/102_shollar_zelichowski.html",
+    "https://azer.com/aiweb/categories/magazine/ai102_folder/102_articles/102_shollar_chronology.html",
+    "https://www.baki-xeber.com/iqtisadiyyat/58306.html",
+    "https://sizinyol.org/108-ildir-isl%C9%99y%C9%99n-sollar-su-k%C9%99m%C9%99rinin-baslangic-noqt%C9%99si-fotolar/",
+    "https://en.wikipedia.org/wiki/William_Heerlein_Lindley"
+   ],
+   "region": "Xaçmaz (Xudat, Şollar) → Bakı",
+   "reuse_note": "Unused spare from facts/2027-01-02.json (that 18:30 slot is the 3D video). Verified 1 Jan from five sources; no new research 2 Jan. End question for locals added 2 Jan."
+  }
+ ]
+}

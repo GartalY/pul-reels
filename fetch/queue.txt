@@ -24,3 +24,6 @@ s0103_h2.html https://news.milli.az/society/272764.html
 s0103_h3.html https://cenublu.az/faydali/od-va-su-yanar-bulaq-video
 s0103_h4.html https://azertag.az/en/xeber/yanar_bulag___unusual_fire_spring-1345126
 s0103_h5.html https://www.azernews.az/travel/149672.html
+0103_1_news_cenublu.jpg https://cenublu.az/storage/photos/2025/03/Cenub-Sayt-7-2.jpg
+0103_1_news_azernews.jpg https://www.azernews.az/media/2019/04/26/yanarbulag2.jpg
+0103_1_news_milli.jpg https://news.milli.az/media/n/clickable/204433/08/1/272764.jpg

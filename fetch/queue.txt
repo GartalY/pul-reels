@@ -8,3 +8,14 @@ s0103_ar2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&
 s0103_ar3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Ahmed%20Agdamski
 s0103_ar4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Uzeyir%20Hajibeyov
 s0103_ar5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Arshin%20mal%20alan
+0103_1_bulaq1.jpg https://upload.wikimedia.org/wikipedia/commons/1/1c/%C6%8Fr%C3%A7ivan%2C_Yanar_Bulaq.jpg
+0103_1_bulaq2.jpg https://upload.wikimedia.org/wikipedia/commons/3/31/%C6%8Fr%C3%A7ivan%2C_Yanar_Bulaq_2.jpg
+0103_1_bulaq3.jpg https://upload.wikimedia.org/wikipedia/commons/5/54/%C6%8Fr%C3%A7ivan%2C_Yanar_Bulaq_3.jpg
+0103_1_center.jpg https://upload.wikimedia.org/wikipedia/commons/9/90/Astara_city_center.jpg
+0103_1_beach.jpg https://upload.wikimedia.org/wikipedia/commons/1/18/Astara_beach_houses.jpg
+0103_1_rail.jpg https://upload.wikimedia.org/wikipedia/commons/7/78/Astara_railway.jpg
+s0103_b1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Sarabski
+s0103_b2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Uzeyir%20Hajibeyli
+s0103_b3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Arshin
+s0103_b4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Agdamski
+s0103_b5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Hac%C4%B1b%C9%99yov%20%C3%9Czeyir

@@ -6,3 +6,6 @@
 0103_1_rail.jpg https://upload.wikimedia.org/wikipedia/commons/7/78/Astara_railway.jpg
 0103_1_news_cenublu.jpg https://cenublu.az/storage/photos/2025/03/Cenub-Sayt-7-2.jpg
 0103_1_news_azernews.jpg https://www.azernews.az/media/2019/04/26/yanarbulag2.jpg
+wv0102_s1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mammoth%20Cave%20National%20Park%20filetype:bitmap
+wv0102_s2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mammoth%20Cave%20Kentucky%20passage%20tour%20filetype:bitmap
+wv0102_s3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Mammoth%20Cave%20historic%20entrance%20stairs%20filetype:bitmap

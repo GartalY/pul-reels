@@ -1,3 +1,13 @@
+## GARTAL 2027-01-02 — THREE LONG VIDEOS A MONTH, GARTAL FILMS OR ARIF, DAILY VOICE FIRST (bilirdinizmi_az, newest)
+Final, replaces "one a week" and "two a week": THREE long YouTube videos a month, one every 10 days. The task starts on the 2nd, 12th and 22nd.
+- Morning: script + notification to Gartal. Deadline the next day 23:00 Baku, video the day after at 20:00 (next free 20:00 if taken).
+- He films and replies in the same chat: HIS face and HIS voice. Face on screen about 15-25% of the time. Never change his face or voice with AI.
+- He does not film: the same video with Arif and no presenter, but ONLY if at least 650 ElevenLabs credits remain for every day until the reset after it (about 7.6 credits a word). Otherwise no recording: the script waits for his voice or for credits. The daily videos must never lose Arif because of a long video. Claude never pays.
+- Never an AI face, never another AI voice. Model: "Why do Ryanair planes land so hard?" by @devamettikce (felt opening, each answer raises the next question, every claim shown, a reason to send it at the end).
+- 2-3 vertical shorts from each long video on 18:30 of non-3D days, only in empty slots. The daily tasks then skip by themselves.
+- Before the FIRST video with his face: send it and wait for his clear "ok". After that, and for every Arif version: send it before it goes live with "reply 'stop' to hold it".
+- His raw video never goes on a public branch. Clean audio: reels/gartal_voice/. At 30 minutes in total, tell him once that a copy of his voice can be tried (his decision).
+
 ## GARTAL 2027-01-02 — TAGS WHEN THE PERSON HAS DIED (bilirdinizmi_az, Instagram, newest)
 Gartal missed a tag on the Eldəniz Zeynalov reel (he died in 2001, so the 31 Dec rule gave "no tag" and nobody told him).
 - If the person in the story has died, never tag an account in their name. Tag the ONE cultural institution most closely tied to their work instead: their theatre, film studio, conservatoire, museum, club. Official account only, confirmed as before. This also applies to theatres and museums owned by the state; ministries and officials stay out.

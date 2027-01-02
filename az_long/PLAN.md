@@ -1,4 +1,7 @@
 # Long Azerbaijani YouTube videos (bilirdinizmi_az) — agreed with Gartal 1 Jan 2027
+**NEWEST (Gartal 2 Jan 2027, final): THREE a month, started on the 2nd, 12th and 22nd. He films, or Arif if the credit rule allows. See RUNBOOK "THREE LONG VIDEOS A MONTH". Older lines about one a week no longer count.**
+- #2 Palçıq vulkanları, "Vulkanlarımız niyə soyuqdur?" (az_long/2027-01-04_palciq-vulkanlari/): WAITING for Gartal's clips, slot 4 Jan 20:00. Arif not allowed: 15,076 credits on 2 Jan, the daily voice alone needs 18,850 until 1 Feb.
+- Clean voice of Gartal so far: 0 minutes.
 Gartal: "we will have to make longer videos for Azerbaijani YouTube page, because if we don't do that, we are never gonna earn anything."
 STATUS (Gartal 1 Jan 2027, 12:55 Budapest, final): ONE Azerbaijani and ONE English long video a week. "See how it affects."
 - AZ: built Saturday 00:23, YouTube Sunday 20:00 Baku, from 3 Jan. EN (USA): built and published Tuesday.

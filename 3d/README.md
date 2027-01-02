@@ -1,5 +1,5 @@
 # Daily 3D video — how it works (Gartal, 28 Dec 2026)
-**LOCKED TOPIC: 2 Jan 2027 (AZ, 18:30) = `3d/ideas/az_sebayil.md`, approved by Gartal. It wins over every other idea and over the "no repeats" rule.**
+2 Jan 2027 (AZ) = Səbayıl, done and scheduled. Nothing is locked now: follow the two orders below.
 **EN ORDER (Gartal 1 Jan 2027: English page only USA, one state or place per video, 12:00 New York):** 3 Jan `en_crater_lake.md`, 5 Jan `en_niagara_1969.md`, 7 Jan `en_chicago_raised.md`, 9 Jan `en_st_helens.md`. Files marked PARKED are never used.
 **AZ ORDER AFTER THAT (Gartal 1 Jan 2027: one named region per video):** 4 Jan `az_sheki_1772.md`, 6 Jan `az_batabat.md`, 8 Jan `az_xinaliq.md`, 10 Jan `az_mingecevir.md` (Mingəçevir had a 13:00 photo reel on 23 Dec, so it waits). These beat the "no repeats" rule. A change by Gartal in chat or in the newest RUNBOOK section wins. Older AZ ideas wait.
 **One 3D video a day, alternating brands.** Days since 2026-12-29 (Asia/Baku): EVEN = bilirdinizmi_az 18:30 (Arif), ODD = Whyverse 12:00 New York, 21:00 Baku in winter (Kokoro af_heart).
@@ -36,3 +36,12 @@ Copy the engine from there: scene.js (renderer, sky, water + reflection, fog, bl
 - Run `jump.py` on every finished segment: it finds pops of one frame that a contact sheet hides. Fade effects in and out, never switch them on.
 - About 2 s a frame per worker, 75 min for 63 s. Everything from topic to schedule took 2 hours.
 - `sim.py | head` or `prep2.py | head` stops the script early and leaves half-written data.
+
+## Lessons from 2 Jan 2027 (Səbayıl, `3d/2027-01-02_sebayil/`)
+- A real city is possible: OpenStreetMap building outlines through fetch/queue.txt + height tiles + Sentinel-2 (`geo.py`). Best for every place that local people know.
+- Look for an excavation plan on Wikimedia for lost buildings, and for photos of real objects that can become relief (`slabs.py`).
+- Before the hook is written, check what the place looks like TODAY. The idea said "sunken castle", but the ruins are an islet above the water, and that was the better hook.
+- The camera can cross the water in one shot: draw the same moment twice, above and below, and wipe along a wavy line (`wipe` in film.js).
+- Check every camera take-off frame by frame: a smooth track can still start too fast.
+- Keep an unused outline point out of polygons (first = last point gives NaN and the mesh disappears without an error).
+- 2.8 s a frame per worker, 1 h for 43 s, plus 35 min for repaired pieces. Run `jump.py` on the first pieces while the rest renders.

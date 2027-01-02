@@ -211,7 +211,7 @@
   }
  ],
  "photo_note": "All photos opened on 1 Jan as a contact sheet; no watermark seen. Look at full size before the build.",
- "status_note": "Only 13:00 is scheduled. 18:30 (3D Səbayıl) is still to be built by the 05:23 task on 2 Jan; empty in getScheduledPosts at 20:59 on 1 Jan.",
+ "status_note": "13:00 and 18:30 are both scheduled.",
  "media": {
   "13:00 Arif Məlikov": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2027-01-02_1300_arif_melikov.mp4"
  },
@@ -233,5 +233,34 @@
   "13:00": "none — the people in the story have died"
  },
  "ig_trial": false,
- "ig_trial_note": "Normal REEL: trial refused on 1 Jan, last follower count in Metricool 198 (30 Dec), below the 210 retry rule."
+ "ig_trial_note": "Normal REEL: trial refused on 1 Jan, last follower count in Metricool 198 (30 Dec), below the 210 retry rule.",
+ "reel_1830": {
+  "topic": "3D: Səbayıl qalası (XIII əsr, 180 m, 15 bürc, 1306 zəlzələsi, 700-ə yaxın daş)",
+  "format": "3d",
+  "voice": "arif",
+  "arif_credits": 531,
+  "source": "3d/2027-01-02_sebayil",
+  "media": "2027-01-02_1830_sebayil3d.mp4",
+  "status": "SCHEDULED",
+  "note": "do not build another 18:30 reel",
+  "metricool": 498836638,
+  "tiktok": 498836665,
+  "youtube": 498836686,
+  "yt_thumb": "https://raw.githubusercontent.com/GartalY/pul-reels/bilirdinizmi-media/reels/2027-01-02_1830_sebayil3d_thumb_yt.jpg",
+  "tag": "none: a historic ruin without its own official account",
+  "region": "Bakı, Səbayıl",
+  "audio_check": {
+   "integrated_lufs": -14.7,
+   "peak_dbtp": -1.5,
+   "sfx_under_voice_db": 25,
+   "loudest_gap_db": -30.2
+  },
+  "voice_check": "500 Hz-12 kHz within 0.1 dB of the raw recording",
+  "sources": [
+   "https://unesco.preslib.az/en/page/MyrZIFLBjC",
+   "https://www.azer.com/aiweb/categories/magazine/82_folder/82_articles/82_sabayil.html",
+   "https://en.wikipedia.org/wiki/Sabayil_Castle",
+   "https://rg.ru/2015/02/24/bashni.html"
+  ]
+ }
 }

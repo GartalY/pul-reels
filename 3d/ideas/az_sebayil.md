@@ -1,3 +1,5 @@
+USED 2 Jan 2027, 18:30 (3d/2027-01-02_sebayil/). Do not build again.
+
 LOCKED FOR 2 JAN 2027, 18:30 (approved by Gartal in chat, 31 Dec 2026). Build this one, not another idea.
 "No repeats" does NOT block it: the 10-11 Nov two-part reel was one still photo with the old voice (part 1: 1 138 TikTok, 954 YouTube, above the page's usual then; part 2: 232 and 43). So tell it as ONE complete film, never in parts, with a new hook.
 

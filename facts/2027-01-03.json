@@ -81,7 +81,7 @@
    "region": "Astara (Ərçivan kəndi)",
    "cat": "Təbiət / Maraqlı yerlər (Astara, Yanar bulaq)",
    "subject": "Yanar bulaq, village of Ərçivan, Astara district, just off the Baku–Astara road. In the 1970s geologists looking for groundwater drilled an artesian well; sulphurous water came up together with methane. Hold a flame to it and it burns on top of running water. It is the gas that burns, not the water.",
-   "context_check": "(1) Water does not burn, methane does (Xalq qəzeti, APA TV, Cənublu) → say it plainly, it is the payoff. (2) Year and depth differ: 1972 / 62 m (Milli.Az), 1973 / 80 m (APA TV), mid-1970s / 100 m (Cənublu) → only '1970-ci illərdə', no depth. (3) Healing claims: LEAVE OUT, also 'safe to drink while burning'. (4) 'The sun set it on fire' is a villager's story (Milli.Az, AzerNews) → leave out. (5) Not a natural spring: a drilled well → 'quyu qazdılar'. (6) No call to light it: add 'Evdə təkrar etməyin'. (7) Do not mix with Yanar Dağ (Absheron; already told). (8) The plaque names a local man: don't name him. (9) The Commons photos show no flame; the AzerNews close-up does. Never draw a flame onto a photo.",
+   "context_check": "(1) Water does not burn, methane does (Xalq qəzeti, APA TV, Cənublu) → say it plainly, it is the payoff. (2) Year and depth differ: 1972 / 62 m (Milli.Az), 1973 / 80 m (APA TV), mid-1970s / 100 m (Cənublu) → only '1970-ci illərdə', no depth. (3) Healing claims: LEAVE OUT, also 'safe to drink while burning'. (4) 'The sun set it on fire' is a villager's story (Milli.Az, AzerNews) → leave out. (5) Not a natural spring: a drilled well → 'quyu qazdılar'. (6) No call to light it: add 'Evdə təkrar etməyin'. (7) Do not mix with Yanar Dağ (Absheron; already told). (8) The plaque names a local man: don't name him. (9) No photo we have clearly shows the flame: never draw one onto a photo or label a photo as burning.",
    "hook_options": [
     "1970-Cİ İLLƏR: SU AXTARDILAR, YANAR BULAQ TAPDILAR",
     "ASTARADA SUYU «YANAN» BULAQ: YANAR BULAQ",
@@ -121,7 +121,7 @@
      "credit": "AzerNews",
      "source": "https://www.azernews.az/travel/149672.html",
      "agency": true,
-     "note": "1000×541 close-up: water bubbling over the pipe with small orange flames at the top. No watermark seen in the preview; look at full size before use. Best for the 'üstündə od yanır' and payoff beats. Crop out the hand on the right; keep it to 2–3 s."
+     "note": "1000×541 close-up of water bubbling over the pipe. Viewed at full size: orange patches may be faint flames or only reflections, so do NOT label it as fire; use it for the water and gas beats (bubbles). No watermark. Published by AzerNews, the original photographer is not known. Crop out the hand on the right; 2–3 s."
     },
     {
      "path": "fetch/img/0103_1_news_cenublu.jpg",
@@ -164,7 +164,7 @@
     "https://www.azernews.az/travel/149672.html"
    ],
    "agency_photos": [
-    "fetch/img/0103_1_news_azernews.jpg (only if used: news photo, no flame photo exists on Commons; rule of 22 Nov 2026)",
+    "fetch/img/0103_1_news_azernews.jpg (only if used: news photo, no close-up of the water exists on Commons; rule of 22 Nov 2026)",
     "fetch/img/0103_1_news_cenublu.jpg (optional)"
    ],
    "caption_note": "Credit only the photos that are really used; add Cənublu if its photo is used."

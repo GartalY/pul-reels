@@ -10,13 +10,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download queued photos
+      - name: Download queued photos slowly
         run: |
           mkdir -p fetch/img
           while read -r name url; do
             [ -z "$name" ] && continue
             [ -f "fetch/img/$name" ] && continue
-            curl -sSL --max-time 60 -o "fetch/img/$name" "$url" || echo "failed $name"
+            for k in 1 2 3 4 5; do
+              code=$(curl -sSL --max-time 120 -A "bilirdinizmi-photo-fetcher/1.0 (https://github.com/GartalY/pul-reels)" -w '%{http_code}' -o /tmp/f "$url") || code=000
+              [ "$code" = 200 ] && { mv /tmp/f "fetch/img/$name"; break; }
+              echo "$name $code retry $k"; sleep $((k*15))
+            done
+            case "$url" in *wikimedia*) sleep 4;; *) sleep 0.15;; esac
           done < fetch/queue.txt
       - name: Commit
         run: |

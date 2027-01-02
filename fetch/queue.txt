@@ -19,3 +19,8 @@ s0103_b2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&g
 s0103_b3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Arshin
 s0103_b4.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Agdamski
 s0103_b5.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|size|extmetadata&gsrsearch=Hac%C4%B1b%C9%99yov%20%C3%9Czeyir
+s0103_h1.html https://xalqqazeti.az/az/sosial-heyat/250801-yanar-bulaq-tebietin-mocuzesidir
+s0103_h2.html https://news.milli.az/society/272764.html
+s0103_h3.html https://cenublu.az/faydali/od-va-su-yanar-bulaq-video
+s0103_h4.html https://azertag.az/en/xeber/yanar_bulag___unusual_fire_spring-1345126
+s0103_h5.html https://www.azernews.az/travel/149672.html
